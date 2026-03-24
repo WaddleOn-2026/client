@@ -47,6 +47,12 @@
         "x": 1000,
         "y": 560
     },
+    "212": {
+        "key": "agentlobbymulti",
+        "path": "agentlobbymulti/AgentLobbyMulti",
+        "x": 1000,
+        "y": 560
+    },
     "220": {
         "key": "Lodge",
         "path": "lodge/Lodge",
@@ -89,9 +95,33 @@
         "x": 780,
         "y": 790
     },
+    "330": {
+        "key": "Pizza",
+        "path": "pizza/Pizza",
+        "x": 760,
+        "y": 680
+    },
     "400": {
         "key": "Beach",
         "path": "beach/Beach",
+        "x": 840,
+        "y": 680
+    },
+    "410": {
+        "key": "light",
+        "path": "light/Light",
+        "x": 840,
+        "y": 680
+    },
+    "411": {
+        "key": "beacon",
+        "path": "beacon/Beacon",
+        "x": 840,
+        "y": 680
+    },
+    "436": {
+        "key": "pufflewild",
+        "path": "pufflewild/PuffleWild",
         "x": 840,
         "y": 680
     },
@@ -119,6 +149,12 @@
         "x": 748,
         "y": 720
     },
+    "804": {
+        "key": "boiler",
+        "path": "boiler/Boiler",
+        "x": 780,
+        "y": 400
+    },
     "805": {
         "key": "Berg",
         "path": "berg/Berg",
@@ -136,6 +172,12 @@
         "path": "shack/Shack",
         "x": 760,
         "y": 680
+    },
+    "808": {
+        "key": "Mine",
+        "path": "mine/Mine",
+        "x": 780,
+        "y": 400
     },
     "809": {
         "key": "Forest",

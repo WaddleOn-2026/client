@@ -1,47 +1,13 @@
 {
 	"generator_info": "Shape definitions generated with PhysicsEditor. Visit https://www.codeandweb.com/physicseditor",
-	"block": {
-		"type": "fromPhysicsEditor",
-		"label": "block",
-		"isStatic": true,
-		"density": 0.1,
-		"restitution": 0,
-		"friction": 0.1,
-		"frictionAir": 0.01,
-		"frictionStatic": 0.5,
-		"collisionFilter": {
-			"group": 0,
-			"category": 1,
-			"mask": 255
-		},
-		"fixtures": [
-			{
-				"label": "",
-				"isSensor": false,
-				"vertices": [
-					[ { "x":548, "y":806 }, { "x":388, "y":808 }, { "x":325, "y":826 }, { "x":0, "y":960 }, { "x":548, "y":960 } ],
-					[ { "x":1022, "y":806 }, { "x":1022, "y":960 }, { "x":1520, "y":960 }, { "x":1257, "y":806 } ],
-					[ { "x":1520, "y":960 }, { "x":1520, "y":0 }, { "x":1110, "y":628 }, { "x":1257, "y":806 } ],
-					[ { "x":1520, "y":0 }, { "x":0, "y":0 }, { "x":865, "y":577 }, { "x":1110, "y":628 } ],
-					[ { "x":659, "y":625 }, { "x":694, "y":578 }, { "x":0, "y":0 }, { "x":512, "y":626 } ],
-					[ { "x":899, "y":626 }, { "x":1110, "y":628 }, { "x":865, "y":577 } ],
-					[ { "x":373, "y":659 }, { "x":512, "y":626 }, { "x":0, "y":0 }, { "x":174, "y":660 } ],
-					[ { "x":865, "y":577 }, { "x":0, "y":0 }, { "x":694, "y":578 } ],
-					[ { "x":174, "y":660 }, { "x":0, "y":0 }, { "x":15, "y":759 } ],
-					[ { "x":0, "y":0 }, { "x":0, "y":960 }, { "x":14, "y":826 } ],
-					[ { "x":14, "y":826 }, { "x":0, "y":960 }, { "x":325, "y":826 } ]
-				]
-			}
-		]
-	},
 	"dojo": {
 		"type": "fromPhysicsEditor",
 		"label": "dojo",
 		"isStatic": true,
-		"density": 0.1,
+		"density": 0.10000000149011612,
 		"restitution": 0,
-		"friction": 0.1,
-		"frictionAir": 0.01,
+		"friction": 0.10000000149011612,
+		"frictionAir": 0.009999999776482582,
 		"frictionStatic": 0.5,
 		"collisionFilter": {
 			"group": 0,
@@ -53,19 +19,19 @@
 				"label": "",
 				"isSensor": false,
 				"vertices": [
-					[ { "x":652, "y":622 }, { "x":902, "y":622 }, { "x":902, "y":562 }, { "x":652, "y":562 } ]
+					[ { "x":681, "y":534 }, { "x":629, "y":644 }, { "x":924, "y":644 }, { "x":872, "y":534 } ]
 				]
 			}
 		]
 	},
-	"dojohide": {
+	"shack": {
 		"type": "fromPhysicsEditor",
-		"label": "dojohide",
+		"label": "shack",
 		"isStatic": true,
-		"density": 0.1,
+		"density": 0.10000000149011612,
 		"restitution": 0,
-		"friction": 0.1,
-		"frictionAir": 0.01,
+		"friction": 0.10000000149011612,
+		"frictionAir": 0.009999999776482582,
 		"frictionStatic": 0.5,
 		"collisionFilter": {
 			"group": 0,
@@ -77,19 +43,19 @@
 				"label": "",
 				"isSensor": false,
 				"vertices": [
-					[ { "x":330, "y":650 }, { "x":238, "y":651 }, { "x":192, "y":694 }, { "x":330, "y":694 } ]
+					[ { "x":987, "y":805 }, { "x":585, "y":805 }, { "x":528, "y":960 }, { "x":1035, "y":960 } ]
 				]
 			}
 		]
 	},
-	"map": {
+	"block": {
 		"type": "fromPhysicsEditor",
-		"label": "map",
+		"label": "block",
 		"isStatic": true,
-		"density": 0.1,
+		"density": 0.10000000149011612,
 		"restitution": 0,
-		"friction": 0.1,
-		"frictionAir": 0.01,
+		"friction": 0.10000000149011612,
+		"frictionAir": 0.009999999776482582,
 		"frictionStatic": 0.5,
 		"collisionFilter": {
 			"group": 0,
@@ -101,7 +67,18 @@
 				"label": "",
 				"isSensor": false,
 				"vertices": [
-					[ { "x":526, "y":973 }, { "x":1056, "y":973 }, { "x":1056, "y":825 }, { "x":526, "y":825 } ]
+					[ { "x":324, "y":960 }, { "x":323, "y":796 }, { "x":-1, "y":-1 }, { "x":-1, "y":960 } ],
+					[ { "x":323, "y":796 }, { "x":484, "y":545 }, { "x":-1, "y":-1 } ],
+					[ { "x":-1, "y":-1 }, { "x":484, "y":545 }, { "x":1068, "y":545 }, { "x":1521, "y":-2 } ],
+					[ { "x":1168, "y":670 }, { "x":1509, "y":693 }, { "x":1521, "y":-2 }, { "x":1068, "y":545 } ],
+					[ { "x":1508, "y":961 }, { "x":1521, "y":961 }, { "x":1521, "y":-2 } ]
+				]
+			},
+			{
+				"label": "",
+				"isSensor": false,
+				"vertices": [
+					[ { "x":324, "y":946 }, { "x":324, "y":961 }, { "x":1508, "y":961 }, { "x":1508, "y":946 } ]
 				]
 			}
 		]

@@ -1,0 +1,994 @@
+{
+    "anims": [
+        {
+            "key": "boat",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0021",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0041",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0042",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0043",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0044",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0045",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0046",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0047",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0048",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0049",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0050",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0051",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0052",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0053",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0054",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0055",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0056",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0057",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0058",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0059",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0060",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0061",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0062",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0063",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0064",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0065",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0066",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0067",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0068",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0069",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0070",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0071",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0072",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0073",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0074",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0075",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0076",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0077",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0078",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0079",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat/boat0080",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "boat_hover",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0021",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0041",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0042",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0043",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0044",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0045",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0046",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0047",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0048",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0049",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0050",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0051",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0052",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0053",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0054",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0055",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0056",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0057",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0058",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0059",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0060",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0061",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0062",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0063",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0064",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0065",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0066",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0067",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0068",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0069",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0070",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0071",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0072",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0073",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0074",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0075",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0076",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0077",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0078",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0079",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "dock",
+                    "frame": "boat_hover/boat_hover0080",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        }
+    ],
+    "globalTimeScale": 1,
+    "meta": {
+        "app": "Phaser Editor 2D v3",
+        "contentType": "Phaser v3 Animations"
+    },
+    "settings": {
+        "sourceLang": "JAVA_SCRIPT",
+        "esModule": false,
+        "generateCode": false
+    }
+}

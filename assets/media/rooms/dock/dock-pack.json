@@ -8,6 +8,11 @@
                 "key": "dock"
             },
             {
+                "url": "assets/media/rooms/dock/dock-anims.json",
+                "type": "animation",
+                "key": "dock-anims"
+            },
+            {
                 "url": "assets/media/rooms/dock/dock-physics.json",
                 "type": "json",
                 "key": "dock-physics"
@@ -18,6 +23,8 @@
         "app": "Phaser Editor 2D - Asset Pack Editor",
         "contentType": "phasereditor2d.pack.core.AssetContentType",
         "url": "https://phasereditor2d.com",
-        "version": 2
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
     }
 }

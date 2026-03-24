@@ -8,11 +8,6 @@
                 "key": "village"
             },
             {
-                "url": "assets/media/rooms/village/village-anims.json",
-                "type": "animation",
-                "key": "village-anims"
-            },
-            {
                 "url": "assets/media/rooms/village/village-physics.json",
                 "type": "json",
                 "key": "village-physics"
@@ -24,6 +19,7 @@
         "contentType": "phasereditor2d.pack.core.AssetContentType",
         "url": "https://phasereditor2d.com",
         "version": 2,
-        "showAllFilesInBlocks": false
+        "showAllFilesInBlocks": false,
+        "visible": true
     }
 }

@@ -1,0 +1,419 @@
+{
+	"textures": [
+		{
+			"image": "boiler.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1821,
+				"h": 971
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "bg",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1526,
+						"h": 969
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1526,
+						"h": 969
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 1526,
+						"h": 969
+					}
+				},
+				{
+					"filename": "cave-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 176,
+						"h": 398
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 176,
+						"h": 398
+					},
+					"frame": {
+						"x": 1529,
+						"y": 1,
+						"w": 176,
+						"h": 398
+					}
+				},
+				{
+					"filename": "cab0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 122,
+						"h": 86
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 113,
+						"h": 75
+					},
+					"frame": {
+						"x": 1707,
+						"y": 1,
+						"w": 113,
+						"h": 75
+					}
+				},
+				{
+					"filename": "cab0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 122,
+						"h": 86
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 111,
+						"h": 73
+					},
+					"frame": {
+						"x": 1707,
+						"y": 78,
+						"w": 111,
+						"h": 73
+					}
+				},
+				{
+					"filename": "cab0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 122,
+						"h": 86
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 109,
+						"h": 71
+					},
+					"frame": {
+						"x": 1707,
+						"y": 153,
+						"w": 109,
+						"h": 71
+					}
+				},
+				{
+					"filename": "cab0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 122,
+						"h": 86
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 106,
+						"h": 67
+					},
+					"frame": {
+						"x": 1707,
+						"y": 226,
+						"w": 106,
+						"h": 67
+					}
+				},
+				{
+					"filename": "cab0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 122,
+						"h": 86
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 106,
+						"h": 67
+					},
+					"frame": {
+						"x": 1707,
+						"y": 226,
+						"w": 106,
+						"h": 67
+					}
+				},
+				{
+					"filename": "archives-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 96,
+						"h": 108
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 96,
+						"h": 108
+					},
+					"frame": {
+						"x": 1707,
+						"y": 295,
+						"w": 96,
+						"h": 108
+					}
+				},
+				{
+					"filename": "cave",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 176,
+						"h": 398
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 176,
+						"h": 361
+					},
+					"frame": {
+						"x": 1529,
+						"y": 401,
+						"w": 176,
+						"h": 361
+					}
+				},
+				{
+					"filename": "archives",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 96,
+						"h": 108
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 9,
+						"w": 96,
+						"h": 99
+					},
+					"frame": {
+						"x": 1707,
+						"y": 405,
+						"w": 96,
+						"h": 99
+					}
+				},
+				{
+					"filename": "smoke0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 44,
+						"h": 139
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 44,
+						"h": 137
+					},
+					"frame": {
+						"x": 1529,
+						"y": 764,
+						"w": 44,
+						"h": 137
+					}
+				},
+				{
+					"filename": "smoke0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 44,
+						"h": 139
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 4,
+						"w": 44,
+						"h": 135
+					},
+					"frame": {
+						"x": 1707,
+						"y": 506,
+						"w": 44,
+						"h": 135
+					}
+				},
+				{
+					"filename": "smoke0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 44,
+						"h": 139
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 30,
+						"w": 44,
+						"h": 109
+					},
+					"frame": {
+						"x": 1753,
+						"y": 506,
+						"w": 44,
+						"h": 109
+					}
+				},
+				{
+					"filename": "smoke0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 44,
+						"h": 139
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 42,
+						"h": 125
+					},
+					"frame": {
+						"x": 1753,
+						"y": 617,
+						"w": 42,
+						"h": 125
+					}
+				},
+				{
+					"filename": "smoke0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 44,
+						"h": 139
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 22,
+						"w": 42,
+						"h": 117
+					},
+					"frame": {
+						"x": 1707,
+						"y": 643,
+						"w": 42,
+						"h": 117
+					}
+				},
+				{
+					"filename": "cab0005",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 122,
+						"h": 86
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 122,
+						"h": 86
+					},
+					"frame": {
+						"x": 1575,
+						"y": 764,
+						"w": 122,
+						"h": 86
+					}
+				},
+				{
+					"filename": "cab0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 122,
+						"h": 86
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 119,
+						"h": 83
+					},
+					"frame": {
+						"x": 1699,
+						"y": 764,
+						"w": 119,
+						"h": 83
+					}
+				},
+				{
+					"filename": "cab0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 122,
+						"h": 86
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 117,
+						"h": 81
+					},
+					"frame": {
+						"x": 1699,
+						"y": 849,
+						"w": 117,
+						"h": 81
+					}
+				},
+				{
+					"filename": "cab0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 122,
+						"h": 86
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 115,
+						"h": 78
+					},
+					"frame": {
+						"x": 1575,
+						"y": 852,
+						"w": 115,
+						"h": 78
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:096e6d408287afe6e4dbb6b8980be687:bca22b43bc5146e26d5536195b8c4dc9:f02bae148dc533d479231a6c339cd512$"
+	}
+}

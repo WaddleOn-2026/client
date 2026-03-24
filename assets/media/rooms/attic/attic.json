@@ -1,11 +1,11 @@
 {
 	"textures": [
 		{
-			"image": "attic-0.png",
+			"image": "attic-0.webp",
 			"format": "RGBA8888",
 			"size": {
-				"w": 2032,
-				"h": 1942
+				"w": 2041,
+				"h": 2048
 			},
 			"scale": 1,
 			"frames": [
@@ -14,424 +14,104 @@
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 1575,
-						"h": 984
+						"w": 1785,
+						"h": 986
 					},
 					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
-						"w": 1575,
-						"h": 984
+						"w": 1785,
+						"h": 986
 					},
 					"frame": {
 						"x": 1,
 						"y": 1,
-						"w": 1575,
-						"h": 984
-					},
-					"anchor": {
-						"x": 0,
-						"y": 0
+						"w": 1785,
+						"h": 986
 					}
 				},
 				{
-					"filename": "box",
+					"filename": "fg",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 324,
-						"h": 724
+						"w": 1844,
+						"h": 562
 					},
 					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
-						"w": 324,
-						"h": 724
-					},
-					"frame": {
-						"x": 1578,
-						"y": 1,
-						"w": 324,
-						"h": 724
-					},
-					"anchor": {
-						"x": 0,
-						"y": 1
-					}
-				},
-				{
-					"filename": "horse/horse0001",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 29,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 1578,
-						"y": 727,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0067",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 29,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 1578,
-						"y": 727,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0014",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 28,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 1801,
-						"y": 727,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "table/game_2-hover",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 102,
-						"h": 86
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 102,
-						"h": 85
-					},
-					"frame": {
-						"x": 1904,
-						"y": 1,
-						"w": 102,
-						"h": 85
-					},
-					"anchor": {
-						"x": 0.5392156862745098,
-						"y": 0.5581395348837209
-					}
-				},
-				{
-					"filename": "table/game_3-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 104,
-						"h": 82
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 104,
-						"h": 82
-					},
-					"frame": {
-						"x": 1904,
-						"y": 88,
-						"w": 104,
-						"h": 82
-					},
-					"anchor": {
-						"x": 0.5384615384615384,
-						"y": 0.47560975609756095
-					}
-				},
-				{
-					"filename": "table/game_3",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 104,
-						"h": 82
-					},
-					"spriteSourceSize": {
-						"x": 17,
-						"y": 0,
-						"w": 87,
-						"h": 80
-					},
-					"frame": {
-						"x": 1904,
-						"y": 172,
-						"w": 87,
-						"h": 80
-					},
-					"anchor": {
-						"x": 0.5384615384615384,
-						"y": 0.47560975609756095
-					}
-				},
-				{
-					"filename": "table/game_2",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 102,
-						"h": 86
-					},
-					"spriteSourceSize": {
-						"x": 12,
-						"y": 8,
-						"w": 83,
-						"h": 78
-					},
-					"frame": {
-						"x": 1904,
-						"y": 254,
-						"w": 83,
-						"h": 78
-					},
-					"anchor": {
-						"x": 0.5392156862745098,
-						"y": 0.5581395348837209
-					}
-				},
-				{
-					"filename": "table/game_4-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 108,
-						"h": 77
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 108,
-						"h": 77
-					},
-					"frame": {
-						"x": 1904,
-						"y": 334,
-						"w": 108,
-						"h": 77
-					},
-					"anchor": {
-						"x": 0.4537037037037037,
-						"y": 0.4675324675324675
-					}
-				},
-				{
-					"filename": "table/game_1-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 102,
-						"h": 77
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 102,
-						"h": 77
-					},
-					"frame": {
-						"x": 1904,
-						"y": 413,
-						"w": 102,
-						"h": 77
-					},
-					"anchor": {
-						"x": 0.5490196078431373,
-						"y": 0.4935064935064935
-					}
-				},
-				{
-					"filename": "table/game_4",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 108,
-						"h": 77
-					},
-					"spriteSourceSize": {
-						"x": 10,
-						"y": 3,
-						"w": 98,
-						"h": 71
-					},
-					"frame": {
-						"x": 1904,
-						"y": 492,
-						"w": 98,
-						"h": 71
-					},
-					"anchor": {
-						"x": 0.4537037037037037,
-						"y": 0.4805194805194805
-					}
-				},
-				{
-					"filename": "table/game_1",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 102,
-						"h": 77
-					},
-					"spriteSourceSize": {
-						"x": 9,
-						"y": 3,
-						"w": 86,
-						"h": 70
-					},
-					"frame": {
-						"x": 1904,
-						"y": 565,
-						"w": 86,
-						"h": 70
-					},
-					"anchor": {
-						"x": 0.5490196078431373,
-						"y": 0.4935064935064935
-					}
-				},
-				{
-					"filename": "horse/horse0018",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 6,
-						"w": 242,
-						"h": 296
+						"w": 1844,
+						"h": 562
 					},
 					"frame": {
 						"x": 1,
-						"y": 987,
-						"w": 242,
-						"h": 296
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"y": 989,
+						"w": 1844,
+						"h": 562
 					}
 				},
 				{
-					"filename": "horse/horse0020",
+					"filename": "seat5_top",
 					"rotated": false,
-					"trimmed": true,
+					"trimmed": false,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 504,
+						"h": 294
 					},
 					"spriteSourceSize": {
 						"x": 0,
-						"y": 6,
-						"w": 242,
-						"h": 296
-					},
-					"frame": {
-						"x": 245,
-						"y": 987,
-						"w": 242,
-						"h": 296
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0019",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 6,
-						"w": 241,
-						"h": 296
-					},
-					"frame": {
-						"x": 489,
-						"y": 987,
-						"w": 241,
-						"h": 296
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0015",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 26,
 						"y": 0,
-						"w": 221,
-						"h": 302
+						"w": 504,
+						"h": 294
 					},
 					"frame": {
-						"x": 732,
-						"y": 987,
-						"w": 221,
-						"h": 302
+						"x": 1,
+						"y": 1553,
+						"w": 504,
+						"h": 294
+					}
+				},
+				{
+					"filename": "seat3",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 252,
+						"h": 206
 					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 252,
+						"h": 206
+					},
+					"frame": {
+						"x": 1788,
+						"y": 1,
+						"w": 252,
+						"h": 206
+					}
+				},
+				{
+					"filename": "table",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 359,
+						"h": 306
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 359,
+						"h": 306
+					},
+					"frame": {
+						"x": 507,
+						"y": 1553,
+						"w": 359,
+						"h": 306
 					}
 				},
 				{
@@ -439,224 +119,20 @@
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 1,
-						"y": 6,
-						"w": 241,
-						"h": 296
-					},
-					"frame": {
-						"x": 1,
-						"y": 1285,
-						"w": 241,
-						"h": 296
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0038",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 29,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 244,
-						"y": 1285,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0039",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 28,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 1,
-						"y": 1583,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0040",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 28,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 467,
-						"y": 1285,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0042",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 27,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 955,
-						"y": 987,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0017",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 5,
-						"y": 4,
 						"w": 238,
-						"h": 298
-					},
-					"frame": {
-						"x": 1178,
-						"y": 1031,
-						"w": 238,
-						"h": 298
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0043",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"h": 216
 					},
 					"spriteSourceSize": {
-						"x": 27,
-						"y": 0,
-						"w": 221,
-						"h": 302
+						"x": 17,
+						"y": 12,
+						"w": 209,
+						"h": 198
 					},
 					"frame": {
-						"x": 690,
-						"y": 1291,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0022",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 6,
-						"y": 4,
-						"w": 237,
-						"h": 298
-					},
-					"frame": {
-						"x": 224,
-						"y": 1589,
-						"w": 237,
-						"h": 298
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0044",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 28,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 463,
-						"y": 1589,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 1,
+						"y": 1849,
+						"w": 209,
+						"h": 198
 					}
 				},
 				{
@@ -664,1085 +140,104 @@
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 238,
+						"h": 216
 					},
 					"spriteSourceSize": {
-						"x": 27,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 913,
-						"y": 1291,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0046",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 28,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 1418,
-						"y": 1031,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0047",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 28,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 1136,
-						"y": 1331,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0023",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 14,
-						"y": 2,
-						"w": 231,
-						"h": 300
-					},
-					"frame": {
-						"x": 686,
-						"y": 1595,
-						"w": 231,
-						"h": 300
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "arm",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 175,
-						"h": 251
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 175,
-						"h": 251
-					},
-					"frame": {
-						"x": 919,
-						"y": 1595,
-						"w": 175,
-						"h": 251
-					},
-					"anchor": {
-						"x": 0.49714285714285716,
-						"y": 0.649402390438247
-					}
-				},
-				{
-					"filename": "horse/horse0016",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 15,
-						"y": 2,
-						"w": 230,
-						"h": 300
-					},
-					"frame": {
-						"x": 1359,
-						"y": 1335,
-						"w": 230,
-						"h": 300
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0024",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 25,
-						"y": 1,
-						"w": 222,
-						"h": 301
-					},
-					"frame": {
-						"x": 1096,
-						"y": 1635,
-						"w": 222,
-						"h": 301
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "table/table_2",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 167,
-						"h": 132
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 53,
-						"w": 167,
-						"h": 79
-					},
-					"frame": {
-						"x": 919,
-						"y": 1848,
-						"w": 167,
-						"h": 79
-					},
-					"anchor": {
-						"x": 0.46107784431137727,
-						"y": 0.7651515151515151
-					}
-				},
-				{
-					"filename": "horse/horse0048",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 28,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 1591,
-						"y": 1335,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0049",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 28,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 1320,
-						"y": 1637,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0051",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 29,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 1641,
-						"y": 1031,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0052",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 29,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 1543,
-						"y": 1639,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0002",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 1,
-						"w": 220,
-						"h": 301
-					},
-					"frame": {
-						"x": 1766,
-						"y": 1639,
-						"w": 220,
-						"h": 301
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0006",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 15,
-						"w": 217,
-						"h": 299
-					},
-					"frame": {
-						"x": 1814,
-						"y": 1335,
-						"w": 217,
-						"h": 299
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "table/table_3",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 151,
-						"h": 134
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 39,
-						"w": 151,
-						"h": 95
-					},
-					"frame": {
-						"x": 1864,
-						"y": 1031,
-						"w": 151,
-						"h": 95
-					},
-					"anchor": {
-						"x": 0.48344370860927155,
-						"y": 0.6417910447761194
-					}
-				},
-				{
-					"filename": "table/table_4",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 149,
-						"h": 81
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 149,
-						"h": 81
-					},
-					"frame": {
-						"x": 1864,
-						"y": 1128,
-						"w": 149,
-						"h": 81
-					},
-					"anchor": {
-						"x": 0.5033557046979866,
-						"y": 0.5308641975308642
-					}
-				},
-				{
-					"filename": "table/table_1",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 136,
-						"h": 101
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 35,
-						"w": 136,
-						"h": 66
-					},
-					"frame": {
-						"x": 1864,
-						"y": 1211,
-						"w": 136,
-						"h": 66
-					},
-					"anchor": {
-						"x": 0.7941176470588235,
-						"y": 0.7920792079207921
-					}
-				}
-			]
-		},
-		{
-			"image": "attic-1.png",
-			"format": "RGBA8888",
-			"size": {
-				"w": 1549,
-				"h": 1819
-			},
-			"scale": 1,
-			"frames": [
-				{
-					"filename": "horse/horse0003",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 5,
-						"w": 220,
-						"h": 297
-					},
-					"frame": {
-						"x": 1,
-						"y": 1,
-						"w": 220,
-						"h": 297
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0004",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 9,
-						"w": 220,
-						"h": 297
-					},
-					"frame": {
-						"x": 223,
-						"y": 1,
-						"w": 220,
-						"h": 297
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0011",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 8,
-						"w": 220,
-						"h": 297
-					},
-					"frame": {
-						"x": 445,
-						"y": 1,
-						"w": 220,
-						"h": 297
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0012",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 4,
-						"w": 220,
-						"h": 298
-					},
-					"frame": {
-						"x": 667,
-						"y": 1,
-						"w": 220,
-						"h": 298
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0010",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
+						"x": 16,
 						"y": 12,
-						"w": 218,
-						"h": 298
+						"w": 209,
+						"h": 198
 					},
 					"frame": {
-						"x": 889,
-						"y": 1,
-						"w": 218,
-						"h": 298
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 212,
+						"y": 1849,
+						"w": 209,
+						"h": 198
 					}
 				},
 				{
-					"filename": "horse/horse0007",
+					"filename": "seat5",
 					"rotated": false,
-					"trimmed": true,
+					"trimmed": false,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 258,
+						"h": 187
 					},
 					"spriteSourceSize": {
-						"x": 30,
-						"y": 16,
-						"w": 217,
-						"h": 298
-					},
-					"frame": {
-						"x": 1109,
-						"y": 1,
-						"w": 217,
-						"h": 298
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0005",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 13,
-						"w": 218,
-						"h": 299
-					},
-					"frame": {
-						"x": 1328,
-						"y": 1,
-						"w": 218,
-						"h": 299
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0009",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 14,
-						"w": 218,
-						"h": 299
-					},
-					"frame": {
-						"x": 1,
-						"y": 300,
-						"w": 218,
-						"h": 299
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0008",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 15,
-						"w": 217,
-						"h": 299
-					},
-					"frame": {
-						"x": 221,
-						"y": 300,
-						"w": 217,
-						"h": 299
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0029",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 2,
-						"w": 220,
-						"h": 300
-					},
-					"frame": {
-						"x": 440,
-						"y": 300,
-						"w": 220,
-						"h": 300
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0030",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 2,
-						"w": 220,
-						"h": 300
-					},
-					"frame": {
-						"x": 662,
-						"y": 301,
-						"w": 220,
-						"h": 300
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0031",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 2,
-						"w": 220,
-						"h": 300
-					},
-					"frame": {
-						"x": 884,
-						"y": 301,
-						"w": 220,
-						"h": 300
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0032",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 2,
-						"w": 220,
-						"h": 300
-					},
-					"frame": {
-						"x": 1106,
-						"y": 301,
-						"w": 220,
-						"h": 300
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0033",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 2,
-						"w": 220,
-						"h": 300
-					},
-					"frame": {
-						"x": 1328,
-						"y": 302,
-						"w": 220,
-						"h": 300
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0028",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 1,
-						"w": 220,
-						"h": 301
-					},
-					"frame": {
-						"x": 1,
-						"y": 601,
-						"w": 220,
-						"h": 301
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0034",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 1,
-						"w": 220,
-						"h": 301
-					},
-					"frame": {
-						"x": 223,
-						"y": 602,
-						"w": 220,
-						"h": 301
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0035",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 1,
-						"w": 220,
-						"h": 301
-					},
-					"frame": {
-						"x": 445,
-						"y": 603,
-						"w": 220,
-						"h": 301
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0053",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 29,
+						"x": 0,
 						"y": 0,
-						"w": 221,
-						"h": 302
+						"w": 258,
+						"h": 187
 					},
 					"frame": {
-						"x": 667,
-						"y": 603,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 868,
+						"y": 1553,
+						"w": 258,
+						"h": 187
 					}
 				},
 				{
-					"filename": "horse/horse0058",
+					"filename": "seat4_top",
 					"rotated": false,
-					"trimmed": true,
+					"trimmed": false,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 244,
+						"h": 192
 					},
 					"spriteSourceSize": {
-						"x": 29,
+						"x": 0,
 						"y": 0,
-						"w": 221,
-						"h": 302
+						"w": 244,
+						"h": 192
 					},
 					"frame": {
-						"x": 890,
-						"y": 603,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 1788,
+						"y": 209,
+						"w": 244,
+						"h": 192
 					}
 				},
 				{
-					"filename": "horse/horse0059",
+					"filename": "box_open",
 					"rotated": false,
-					"trimmed": true,
+					"trimmed": false,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 245,
+						"h": 189
 					},
 					"spriteSourceSize": {
-						"x": 29,
+						"x": 0,
 						"y": 0,
-						"w": 221,
-						"h": 302
+						"w": 245,
+						"h": 189
 					},
 					"frame": {
-						"x": 1113,
-						"y": 604,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 1788,
+						"y": 403,
+						"w": 245,
+						"h": 189
 					}
 				},
 				{
-					"filename": "horse/horse0013",
+					"filename": "box_close",
 					"rotated": false,
-					"trimmed": true,
+					"trimmed": false,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 242,
+						"h": 173
 					},
 					"spriteSourceSize": {
-						"x": 30,
+						"x": 0,
 						"y": 0,
-						"w": 220,
-						"h": 302
+						"w": 242,
+						"h": 173
 					},
 					"frame": {
-						"x": 1,
-						"y": 904,
-						"w": 220,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0025",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 28,
-						"y": 0,
-						"w": 220,
-						"h": 302
-					},
-					"frame": {
-						"x": 223,
-						"y": 905,
-						"w": 220,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0026",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 29,
-						"y": 0,
-						"w": 220,
-						"h": 302
-					},
-					"frame": {
-						"x": 445,
-						"y": 906,
-						"w": 220,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0060",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 29,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 667,
-						"y": 907,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0061",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 29,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 890,
-						"y": 907,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0062",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 29,
-						"y": 0,
-						"w": 221,
-						"h": 302
-					},
-					"frame": {
-						"x": 1113,
-						"y": 908,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 1128,
+						"y": 1553,
+						"w": 242,
+						"h": 173
 					}
 				},
 				{
@@ -1750,249 +245,766 @@
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 238,
+						"h": 216
 					},
 					"spriteSourceSize": {
-						"x": 30,
-						"y": 0,
-						"w": 220,
-						"h": 302
-					},
-					"frame": {
 						"x": 1,
-						"y": 1208,
-						"w": 220,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
-					}
-				},
-				{
-					"filename": "horse/horse0036",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 250,
-						"h": 314
-					},
-					"spriteSourceSize": {
-						"x": 30,
-						"y": 0,
-						"w": 220,
-						"h": 302
+						"y": 21,
+						"w": 218,
+						"h": 192
 					},
 					"frame": {
-						"x": 223,
-						"y": 1209,
-						"w": 220,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 1788,
+						"y": 594,
+						"w": 218,
+						"h": 192
 					}
 				},
 				{
-					"filename": "horse/horse0037",
+					"filename": "horse/horse0046",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 238,
+						"h": 216
 					},
 					"spriteSourceSize": {
-						"x": 30,
-						"y": 0,
-						"w": 220,
-						"h": 302
+						"x": 17,
+						"y": 11,
+						"w": 209,
+						"h": 199
 					},
 					"frame": {
-						"x": 445,
-						"y": 1210,
-						"w": 220,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 1788,
+						"y": 788,
+						"w": 209,
+						"h": 199
 					}
 				},
 				{
-					"filename": "horse/horse0063",
+					"filename": "horse/horse0028",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 238,
+						"h": 216
 					},
 					"spriteSourceSize": {
-						"x": 29,
-						"y": 0,
-						"w": 221,
-						"h": 302
+						"x": 0,
+						"y": 22,
+						"w": 219,
+						"h": 191
 					},
 					"frame": {
-						"x": 667,
-						"y": 1211,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 1372,
+						"y": 1553,
+						"w": 219,
+						"h": 191
 					}
 				},
 				{
-					"filename": "horse/horse0064",
+					"filename": "horse/horse0029",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 238,
+						"h": 216
 					},
 					"spriteSourceSize": {
-						"x": 29,
-						"y": 0,
-						"w": 221,
-						"h": 302
+						"x": 0,
+						"y": 22,
+						"w": 218,
+						"h": 191
 					},
 					"frame": {
-						"x": 890,
-						"y": 1211,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 1593,
+						"y": 1553,
+						"w": 218,
+						"h": 191
 					}
 				},
 				{
-					"filename": "horse/horse0065",
+					"filename": "horse/horse0039",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 238,
+						"h": 216
 					},
 					"spriteSourceSize": {
-						"x": 29,
+						"x": 53,
 						"y": 0,
-						"w": 221,
-						"h": 302
+						"w": 185,
+						"h": 216
 					},
 					"frame": {
-						"x": 1113,
-						"y": 1212,
-						"w": 221,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 1847,
+						"y": 989,
+						"w": 185,
+						"h": 216
 					}
 				},
 				{
-					"filename": "horse/horse0041",
+					"filename": "horse/horse0040",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 54,
+						"y": 0,
+						"w": 184,
+						"h": 216
+					},
+					"frame": {
+						"x": 1847,
+						"y": 1207,
+						"w": 184,
+						"h": 216
+					}
+				},
+				{
+					"filename": "horse/horse0030",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 22,
+						"w": 218,
+						"h": 191
+					},
+					"frame": {
+						"x": 868,
+						"y": 1742,
+						"w": 218,
+						"h": 191
+					}
+				},
+				{
+					"filename": "box",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 183,
+						"h": 202
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 183,
+						"h": 202
+					},
+					"frame": {
+						"x": 1847,
+						"y": 1425,
+						"w": 183,
+						"h": 202
+					}
+				},
+				{
+					"filename": "horse/horse0031",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 21,
+						"w": 218,
+						"h": 192
+					},
+					"frame": {
+						"x": 1813,
+						"y": 1629,
+						"w": 218,
+						"h": 192
+					}
+				},
+				{
+					"filename": "seat4",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 174,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 174,
+						"h": 160
+					},
+					"frame": {
+						"x": 423,
+						"y": 1861,
+						"w": 174,
+						"h": 160
+					}
+				},
+				{
+					"filename": "seat_top",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 149,
+						"h": 187
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 4,
+						"w": 149,
+						"h": 183
+					},
+					"frame": {
+						"x": 599,
+						"y": 1861,
+						"w": 149,
+						"h": 183
+					}
+				},
+				{
+					"filename": "horse/horse0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 6,
+						"w": 199,
+						"h": 204
+					},
+					"frame": {
+						"x": 1088,
+						"y": 1742,
+						"w": 199,
+						"h": 204
+					}
+				},
+				{
+					"filename": "horse/horse0024",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 18,
+						"w": 215,
+						"h": 194
+					},
+					"frame": {
+						"x": 1289,
+						"y": 1746,
+						"w": 215,
+						"h": 194
+					}
+				},
+				{
+					"filename": "horse/horse0025",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 4,
+						"y": 19,
+						"w": 216,
+						"h": 193
+					},
+					"frame": {
+						"x": 1506,
+						"y": 1746,
+						"w": 216,
+						"h": 193
+					}
+				},
+				{
+					"filename": "horse/horse0026",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 20,
+						"w": 217,
+						"h": 192
+					},
+					"frame": {
+						"x": 1724,
+						"y": 1823,
+						"w": 217,
+						"h": 192
+					}
+				},
+				{
+					"filename": "puffle",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 110,
+						"h": 105
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 110,
+						"h": 105
+					},
+					"frame": {
+						"x": 1289,
+						"y": 1942,
+						"w": 110,
+						"h": 105
+					}
+				},
+				{
+					"filename": "seat1",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 105,
+						"h": 96
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 105,
+						"h": 96
+					},
+					"frame": {
+						"x": 750,
+						"y": 1861,
+						"w": 105,
+						"h": 96
+					}
+				},
+				{
+					"filename": "dimension/stars0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 1,
+						"w": 95,
+						"h": 94
+					},
+					"frame": {
+						"x": 1401,
+						"y": 1942,
+						"w": 95,
+						"h": 94
+					}
+				},
+				{
+					"filename": "dimension/stars0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
 					},
 					"spriteSourceSize": {
 						"x": 28,
+						"y": 31,
+						"w": 102,
+						"h": 83
+					},
+					"frame": {
+						"x": 750,
+						"y": 1959,
+						"w": 102,
+						"h": 83
+					}
+				},
+				{
+					"filename": "dimension/ring0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 10,
+						"w": 173,
+						"h": 107
+					},
+					"frame": {
+						"x": 857,
+						"y": 1935,
+						"w": 173,
+						"h": 107
+					}
+				},
+				{
+					"filename": "fence1",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 92,
+						"h": 95
+					},
+					"spriteSourceSize": {
+						"x": 0,
 						"y": 0,
-						"w": 220,
-						"h": 302
+						"w": 92,
+						"h": 95
+					},
+					"frame": {
+						"x": 1943,
+						"y": 1823,
+						"w": 92,
+						"h": 95
+					}
+				},
+				{
+					"filename": "dimension/stars0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 51,
+						"y": 5,
+						"w": 85,
+						"h": 87
+					},
+					"frame": {
+						"x": 1943,
+						"y": 1920,
+						"w": 85,
+						"h": 87
+					}
+				},
+				{
+					"filename": "dimension/stars0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 14,
+						"y": 40,
+						"w": 124,
+						"h": 31
+					},
+					"frame": {
+						"x": 1506,
+						"y": 1941,
+						"w": 124,
+						"h": 31
+					}
+				},
+				{
+					"filename": "dimension/stars0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 44,
+						"w": 111,
+						"h": 53
+					},
+					"frame": {
+						"x": 1498,
+						"y": 1974,
+						"w": 111,
+						"h": 53
+					}
+				},
+				{
+					"filename": "dimension/stars0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 21,
+						"y": 18,
+						"w": 99,
+						"h": 71
+					},
+					"frame": {
+						"x": 1032,
+						"y": 1948,
+						"w": 99,
+						"h": 71
+					}
+				},
+				{
+					"filename": "dimension/stars0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 43,
+						"y": 45,
+						"w": 113,
+						"h": 37
+					},
+					"frame": {
+						"x": 1133,
+						"y": 1948,
+						"w": 113,
+						"h": 37
+					}
+				}
+			]
+		},
+		{
+			"image": "attic-1.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2019,
+				"h": 1158
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "horse/horse0032",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 4,
+						"y": 19,
+						"w": 216,
+						"h": 193
 					},
 					"frame": {
 						"x": 1,
-						"y": 1512,
-						"w": 220,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"y": 1,
+						"w": 216,
+						"h": 193
 					}
 				},
 				{
-					"filename": "horse/horse0050",
+					"filename": "horse/horse0033",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 238,
+						"h": 216
 					},
 					"spriteSourceSize": {
-						"x": 29,
-						"y": 0,
-						"w": 220,
-						"h": 302
+						"x": 7,
+						"y": 17,
+						"w": 215,
+						"h": 194
 					},
 					"frame": {
-						"x": 223,
-						"y": 1513,
-						"w": 220,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 1,
+						"y": 196,
+						"w": 215,
+						"h": 194
 					}
 				},
 				{
-					"filename": "horse/horse0054",
+					"filename": "horse/horse0023",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 238,
+						"h": 216
 					},
 					"spriteSourceSize": {
-						"x": 30,
-						"y": 0,
-						"w": 220,
-						"h": 302
+						"x": 9,
+						"y": 16,
+						"w": 213,
+						"h": 195
 					},
 					"frame": {
-						"x": 445,
-						"y": 1514,
-						"w": 220,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 1,
+						"y": 392,
+						"w": 213,
+						"h": 195
 					}
 				},
 				{
-					"filename": "horse/horse0066",
+					"filename": "horse/horse0022",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 238,
+						"h": 216
 					},
 					"spriteSourceSize": {
-						"x": 29,
-						"y": 0,
-						"w": 221,
-						"h": 302
+						"x": 13,
+						"y": 14,
+						"w": 211,
+						"h": 197
 					},
 					"frame": {
-						"x": 667,
-						"y": 1515,
-						"w": 221,
-						"h": 302
+						"x": 1,
+						"y": 589,
+						"w": 211,
+						"h": 197
+					}
+				},
+				{
+					"filename": "horse/horse0034",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
 					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+					"spriteSourceSize": {
+						"x": 12,
+						"y": 14,
+						"w": 211,
+						"h": 197
+					},
+					"frame": {
+						"x": 1,
+						"y": 788,
+						"w": 211,
+						"h": 197
+					}
+				},
+				{
+					"filename": "horse/horse0035",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 18,
+						"y": 11,
+						"w": 208,
+						"h": 199
+					},
+					"frame": {
+						"x": 219,
+						"y": 1,
+						"w": 208,
+						"h": 199
+					}
+				},
+				{
+					"filename": "horse/horse0047",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 21,
+						"y": 10,
+						"w": 206,
+						"h": 200
+					},
+					"frame": {
+						"x": 429,
+						"y": 1,
+						"w": 206,
+						"h": 200
+					}
+				},
+				{
+					"filename": "horse/horse0020",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 9,
+						"w": 204,
+						"h": 201
+					},
+					"frame": {
+						"x": 637,
+						"y": 1,
+						"w": 204,
+						"h": 201
+					}
+				},
+				{
+					"filename": "horse/horse0044",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 26,
+						"y": 8,
+						"w": 203,
+						"h": 202
+					},
+					"frame": {
+						"x": 843,
+						"y": 1,
+						"w": 203,
+						"h": 202
+					}
+				},
+				{
+					"filename": "horse/horse0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 7,
+						"w": 202,
+						"h": 203
+					},
+					"frame": {
+						"x": 1048,
+						"y": 1,
+						"w": 202,
+						"h": 203
 					}
 				},
 				{
@@ -2000,74 +1012,1574 @@
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 238,
+						"h": 216
 					},
 					"spriteSourceSize": {
-						"x": 30,
-						"y": 0,
-						"w": 220,
-						"h": 302
+						"x": 28,
+						"y": 7,
+						"w": 202,
+						"h": 203
 					},
 					"frame": {
-						"x": 890,
-						"y": 1515,
-						"w": 220,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 1048,
+						"y": 1,
+						"w": 202,
+						"h": 203
 					}
 				},
 				{
-					"filename": "horse/horse0056",
+					"filename": "horse/horse0002",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 238,
+						"h": 216
 					},
 					"spriteSourceSize": {
-						"x": 30,
-						"y": 0,
-						"w": 220,
-						"h": 302
+						"x": 28,
+						"y": 7,
+						"w": 202,
+						"h": 203
 					},
 					"frame": {
-						"x": 890,
-						"y": 1515,
-						"w": 220,
-						"h": 302
-					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+						"x": 1252,
+						"y": 1,
+						"w": 202,
+						"h": 203
 					}
 				},
 				{
-					"filename": "horse/horse0057",
+					"filename": "horse/horse0003",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 250,
-						"h": 314
+						"w": 238,
+						"h": 216
 					},
 					"spriteSourceSize": {
-						"x": 30,
-						"y": 0,
-						"w": 220,
-						"h": 302
+						"x": 28,
+						"y": 7,
+						"w": 202,
+						"h": 203
 					},
 					"frame": {
-						"x": 1112,
-						"y": 1516,
-						"w": 220,
-						"h": 302
+						"x": 1456,
+						"y": 1,
+						"w": 202,
+						"h": 203
+					}
+				},
+				{
+					"filename": "horse/horse0036",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
 					},
-					"anchor": {
-						"x": 0.544,
-						"y": 0.5031847133757962
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 7,
+						"w": 202,
+						"h": 203
+					},
+					"frame": {
+						"x": 1660,
+						"y": 1,
+						"w": 202,
+						"h": 203
+					}
+				},
+				{
+					"filename": "horse/horse0048",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 27,
+						"y": 8,
+						"w": 202,
+						"h": 202
+					},
+					"frame": {
+						"x": 218,
+						"y": 202,
+						"w": 202,
+						"h": 202
+					}
+				},
+				{
+					"filename": "horse/horse0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 7,
+						"w": 201,
+						"h": 203
+					},
+					"frame": {
+						"x": 422,
+						"y": 203,
+						"w": 201,
+						"h": 203
+					}
+				},
+				{
+					"filename": "horse/horse0049",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 32,
+						"y": 5,
+						"w": 199,
+						"h": 205
+					},
+					"frame": {
+						"x": 625,
+						"y": 204,
+						"w": 199,
+						"h": 205
+					}
+				},
+				{
+					"filename": "horse/horse0054",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 6,
+						"w": 199,
+						"h": 204
+					},
+					"frame": {
+						"x": 826,
+						"y": 205,
+						"w": 199,
+						"h": 204
+					}
+				},
+				{
+					"filename": "horse/horse0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 33,
+						"y": 5,
+						"w": 198,
+						"h": 205
+					},
+					"frame": {
+						"x": 1027,
+						"y": 206,
+						"w": 198,
+						"h": 205
+					}
+				},
+				{
+					"filename": "horse/horse0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 35,
+						"y": 4,
+						"w": 197,
+						"h": 207
+					},
+					"frame": {
+						"x": 1227,
+						"y": 206,
+						"w": 197,
+						"h": 207
+					}
+				},
+				{
+					"filename": "horse/horse0043",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 35,
+						"y": 4,
+						"w": 197,
+						"h": 207
+					},
+					"frame": {
+						"x": 1426,
+						"y": 206,
+						"w": 197,
+						"h": 207
+					}
+				},
+				{
+					"filename": "horse/horse0019",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 34,
+						"y": 5,
+						"w": 197,
+						"h": 206
+					},
+					"frame": {
+						"x": 1625,
+						"y": 206,
+						"w": 197,
+						"h": 206
+					}
+				},
+				{
+					"filename": "horse/horse0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 39,
+						"y": 3,
+						"w": 194,
+						"h": 208
+					},
+					"frame": {
+						"x": 1824,
+						"y": 206,
+						"w": 194,
+						"h": 208
+					}
+				},
+				{
+					"filename": "horse/horse0053",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 34,
+						"y": 5,
+						"w": 197,
+						"h": 205
+					},
+					"frame": {
+						"x": 216,
+						"y": 406,
+						"w": 197,
+						"h": 205
+					}
+				},
+				{
+					"filename": "horse/horse0052",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 36,
+						"y": 4,
+						"w": 196,
+						"h": 207
+					},
+					"frame": {
+						"x": 214,
+						"y": 613,
+						"w": 196,
+						"h": 207
+					}
+				},
+				{
+					"filename": "horse/horse0050",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 38,
+						"y": 4,
+						"w": 195,
+						"h": 207
+					},
+					"frame": {
+						"x": 415,
+						"y": 408,
+						"w": 195,
+						"h": 207
+					}
+				},
+				{
+					"filename": "horse/horse0051",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 4,
+						"w": 195,
+						"h": 207
+					},
+					"frame": {
+						"x": 412,
+						"y": 617,
+						"w": 195,
+						"h": 207
+					}
+				},
+				{
+					"filename": "horse/horse0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 38,
+						"y": 4,
+						"w": 194,
+						"h": 207
+					},
+					"frame": {
+						"x": 612,
+						"y": 411,
+						"w": 194,
+						"h": 207
+					}
+				},
+				{
+					"filename": "horse/horse0037",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 39,
+						"y": 3,
+						"w": 194,
+						"h": 208
+					},
+					"frame": {
+						"x": 808,
+						"y": 411,
+						"w": 194,
+						"h": 208
+					}
+				},
+				{
+					"filename": "horse/horse0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 3,
+						"w": 192,
+						"h": 209
+					},
+					"frame": {
+						"x": 609,
+						"y": 620,
+						"w": 192,
+						"h": 209
+					}
+				},
+				{
+					"filename": "horse/horse0018",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 2,
+						"w": 192,
+						"h": 210
+					},
+					"frame": {
+						"x": 803,
+						"y": 621,
+						"w": 192,
+						"h": 210
+					}
+				},
+				{
+					"filename": "horse/horse0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 44,
+						"y": 2,
+						"w": 191,
+						"h": 210
+					},
+					"frame": {
+						"x": 1004,
+						"y": 413,
+						"w": 191,
+						"h": 210
+					}
+				},
+				{
+					"filename": "horse/horse0042",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 43,
+						"y": 2,
+						"w": 191,
+						"h": 210
+					},
+					"frame": {
+						"x": 997,
+						"y": 625,
+						"w": 191,
+						"h": 210
+					}
+				},
+				{
+					"filename": "horse/horse0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 45,
+						"y": 1,
+						"w": 190,
+						"h": 212
+					},
+					"frame": {
+						"x": 1197,
+						"y": 415,
+						"w": 190,
+						"h": 212
+					}
+				},
+				{
+					"filename": "horse/horse0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 46,
+						"y": 1,
+						"w": 190,
+						"h": 212
+					},
+					"frame": {
+						"x": 1389,
+						"y": 415,
+						"w": 190,
+						"h": 212
+					}
+				},
+				{
+					"filename": "horse/horse0017",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 46,
+						"y": 1,
+						"w": 190,
+						"h": 212
+					},
+					"frame": {
+						"x": 1190,
+						"y": 629,
+						"w": 190,
+						"h": 212
+					}
+				},
+				{
+					"filename": "horse/horse0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 47,
+						"y": 1,
+						"w": 189,
+						"h": 213
+					},
+					"frame": {
+						"x": 1382,
+						"y": 629,
+						"w": 189,
+						"h": 213
+					}
+				},
+				{
+					"filename": "horse/horse0015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 47,
+						"y": 1,
+						"w": 189,
+						"h": 213
+					},
+					"frame": {
+						"x": 214,
+						"y": 822,
+						"w": 189,
+						"h": 213
+					}
+				},
+				{
+					"filename": "horse/horse0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 47,
+						"y": 1,
+						"w": 189,
+						"h": 212
+					},
+					"frame": {
+						"x": 405,
+						"y": 826,
+						"w": 189,
+						"h": 212
+					}
+				},
+				{
+					"filename": "horse/horse0038",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 48,
+						"y": 0,
+						"w": 189,
+						"h": 214
+					},
+					"frame": {
+						"x": 596,
+						"y": 831,
+						"w": 189,
+						"h": 214
+					}
+				},
+				{
+					"filename": "horse/horse0041",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 238,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 0,
+						"w": 188,
+						"h": 214
+					},
+					"frame": {
+						"x": 787,
+						"y": 833,
+						"w": 188,
+						"h": 214
+					}
+				},
+				{
+					"filename": "thing",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 145,
+						"h": 173
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 145,
+						"h": 173
+					},
+					"frame": {
+						"x": 1864,
+						"y": 1,
+						"w": 145,
+						"h": 173
+					}
+				},
+				{
+					"filename": "seat",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 157,
+						"h": 138
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 157,
+						"h": 138
+					},
+					"frame": {
+						"x": 1,
+						"y": 987,
+						"w": 157,
+						"h": 138
+					}
+				},
+				{
+					"filename": "dimension/bg",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 174,
+						"h": 117
+					},
+					"frame": {
+						"x": 977,
+						"y": 837,
+						"w": 174,
+						"h": 117
+					}
+				},
+				{
+					"filename": "dimension/ring0005",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 174,
+						"h": 117
+					},
+					"frame": {
+						"x": 977,
+						"y": 956,
+						"w": 174,
+						"h": 117
+					}
+				},
+				{
+					"filename": "dimension/ring0008",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 174,
+						"h": 117
+					},
+					"frame": {
+						"x": 160,
+						"y": 1040,
+						"w": 174,
+						"h": 117
+					}
+				},
+				{
+					"filename": "dimension/ring0015",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 174,
+						"h": 117
+					},
+					"frame": {
+						"x": 336,
+						"y": 1040,
+						"w": 174,
+						"h": 117
+					}
+				},
+				{
+					"filename": "dimension/ring0018",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 174,
+						"h": 117
+					},
+					"frame": {
+						"x": 1153,
+						"y": 843,
+						"w": 174,
+						"h": 117
+					}
+				},
+				{
+					"filename": "dimension/ring0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 10,
+						"w": 173,
+						"h": 107
+					},
+					"frame": {
+						"x": 1153,
+						"y": 962,
+						"w": 173,
+						"h": 107
+					}
+				},
+				{
+					"filename": "dimension/ring0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 0,
+						"w": 167,
+						"h": 117
+					},
+					"frame": {
+						"x": 1329,
+						"y": 844,
+						"w": 167,
+						"h": 117
+					}
+				},
+				{
+					"filename": "dimension/ring0017",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 0,
+						"w": 167,
+						"h": 117
+					},
+					"frame": {
+						"x": 1328,
+						"y": 963,
+						"w": 167,
+						"h": 117
+					}
+				},
+				{
+					"filename": "seat2",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 134,
+						"h": 124
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 134,
+						"h": 124
+					},
+					"frame": {
+						"x": 1498,
+						"y": 844,
+						"w": 134,
+						"h": 124
+					}
+				},
+				{
+					"filename": "dimension/ring0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 10,
+						"y": 0,
+						"w": 157,
+						"h": 117
+					},
+					"frame": {
+						"x": 1497,
+						"y": 970,
+						"w": 157,
+						"h": 117
+					}
+				},
+				{
+					"filename": "dimension/ring0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 12,
+						"y": 8,
+						"w": 162,
+						"h": 109
+					},
+					"frame": {
+						"x": 512,
+						"y": 1047,
+						"w": 162,
+						"h": 109
+					}
+				},
+				{
+					"filename": "dimension/stars0023",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 29,
+						"w": 107,
+						"h": 62
+					},
+					"frame": {
+						"x": 676,
+						"y": 1047,
+						"w": 107,
+						"h": 62
+					}
+				},
+				{
+					"filename": "dimension/stars0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 32,
+						"y": 31,
+						"w": 118,
+						"h": 46
+					},
+					"frame": {
+						"x": 676,
+						"y": 1111,
+						"w": 118,
+						"h": 46
+					}
+				},
+				{
+					"filename": "dimension/stars0024",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 31,
+						"w": 150,
+						"h": 53
+					},
+					"frame": {
+						"x": 785,
+						"y": 1049,
+						"w": 150,
+						"h": 53
+					}
+				},
+				{
+					"filename": "dimension/stars0025",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 10,
+						"y": 35,
+						"w": 139,
+						"h": 42
+					},
+					"frame": {
+						"x": 796,
+						"y": 1104,
+						"w": 139,
+						"h": 42
+					}
+				},
+				{
+					"filename": "dimension/ring0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 8,
+						"y": 0,
+						"w": 165,
+						"h": 117
+					},
+					"frame": {
+						"x": 1625,
+						"y": 414,
+						"w": 165,
+						"h": 117
+					}
+				},
+				{
+					"filename": "dimension/ring0020",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 8,
+						"y": 0,
+						"w": 165,
+						"h": 117
+					},
+					"frame": {
+						"x": 1792,
+						"y": 416,
+						"w": 165,
+						"h": 117
+					}
+				},
+				{
+					"filename": "dimension/ring0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 10,
+						"y": 3,
+						"w": 164,
+						"h": 114
+					},
+					"frame": {
+						"x": 1581,
+						"y": 533,
+						"w": 164,
+						"h": 114
+					}
+				},
+				{
+					"filename": "dimension/ring0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 0,
+						"w": 163,
+						"h": 117
+					},
+					"frame": {
+						"x": 1573,
+						"y": 649,
+						"w": 163,
+						"h": 117
+					}
+				},
+				{
+					"filename": "dimension/ring0019",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 10,
+						"y": 3,
+						"w": 164,
+						"h": 114
+					},
+					"frame": {
+						"x": 1747,
+						"y": 535,
+						"w": 164,
+						"h": 114
+					}
+				},
+				{
+					"filename": "dimension/ring0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 0,
+						"w": 163,
+						"h": 117
+					},
+					"frame": {
+						"x": 1738,
+						"y": 651,
+						"w": 163,
+						"h": 117
+					}
+				},
+				{
+					"filename": "dimension/stars0022",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 54,
+						"y": 25,
+						"w": 119,
+						"h": 72
+					},
+					"frame": {
+						"x": 1573,
+						"y": 768,
+						"w": 119,
+						"h": 72
+					}
+				},
+				{
+					"filename": "dimension/ring0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 12,
+						"y": 7,
+						"w": 162,
+						"h": 109
+					},
+					"frame": {
+						"x": 1694,
+						"y": 770,
+						"w": 162,
+						"h": 109
+					}
+				},
+				{
+					"filename": "dimension/stars0018",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 65,
+						"y": 11,
+						"w": 61,
+						"h": 82
+					},
+					"frame": {
+						"x": 937,
+						"y": 1075,
+						"w": 61,
+						"h": 82
+					}
+				},
+				{
+					"filename": "dimension/stars0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 34,
+						"y": 39,
+						"w": 122,
+						"h": 48
+					},
+					"frame": {
+						"x": 1000,
+						"y": 1075,
+						"w": 122,
+						"h": 48
+					}
+				},
+				{
+					"filename": "fence",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 55,
+						"h": 98
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 55,
+						"h": 98
+					},
+					"frame": {
+						"x": 1959,
+						"y": 416,
+						"w": 55,
+						"h": 98
+					}
+				},
+				{
+					"filename": "dimension/ring0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 10,
+						"y": 0,
+						"w": 157,
+						"h": 117
+					},
+					"frame": {
+						"x": 1858,
+						"y": 770,
+						"w": 157,
+						"h": 117
+					}
+				},
+				{
+					"filename": "dimension/stars0017",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 53,
+						"y": 15,
+						"w": 74,
+						"h": 86
+					},
+					"frame": {
+						"x": 1153,
+						"y": 1071,
+						"w": 74,
+						"h": 86
+					}
+				},
+				{
+					"filename": "seat6",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 93,
+						"h": 73
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 93,
+						"h": 73
+					},
+					"frame": {
+						"x": 1229,
+						"y": 1071,
+						"w": 93,
+						"h": 73
+					}
+				},
+				{
+					"filename": "dimension/stars0021",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 26,
+						"w": 70,
+						"h": 75
+					},
+					"frame": {
+						"x": 1324,
+						"y": 1082,
+						"w": 70,
+						"h": 75
+					}
+				},
+				{
+					"filename": "dimension/stars0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 25,
+						"w": 91,
+						"h": 66
+					},
+					"frame": {
+						"x": 1396,
+						"y": 1082,
+						"w": 91,
+						"h": 66
+					}
+				},
+				{
+					"filename": "dimension/stars0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 40,
+						"y": 47,
+						"w": 101,
+						"h": 54
+					},
+					"frame": {
+						"x": 1489,
+						"y": 1089,
+						"w": 101,
+						"h": 54
+					}
+				},
+				{
+					"filename": "dimension/ring0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 12,
+						"y": 8,
+						"w": 162,
+						"h": 109
+					},
+					"frame": {
+						"x": 1656,
+						"y": 881,
+						"w": 162,
+						"h": 109
+					}
+				},
+				{
+					"filename": "dimension/ring0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 12,
+						"y": 7,
+						"w": 162,
+						"h": 109
+					},
+					"frame": {
+						"x": 1656,
+						"y": 992,
+						"w": 162,
+						"h": 109
+					}
+				},
+				{
+					"filename": "dimension/stars0015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 36,
+						"y": 34,
+						"w": 84,
+						"h": 79
+					},
+					"frame": {
+						"x": 1820,
+						"y": 889,
+						"w": 84,
+						"h": 79
+					}
+				},
+				{
+					"filename": "dimension/stars0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 33,
+						"w": 112,
+						"h": 39
+					},
+					"frame": {
+						"x": 1906,
+						"y": 889,
+						"w": 112,
+						"h": 39
+					}
+				},
+				{
+					"filename": "puffle1",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 82,
+						"h": 71
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 82,
+						"h": 71
+					},
+					"frame": {
+						"x": 1820,
+						"y": 970,
+						"w": 82,
+						"h": 71
+					}
+				},
+				{
+					"filename": "dimension/stars0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 25,
+						"y": 33,
+						"w": 79,
+						"h": 58
+					},
+					"frame": {
+						"x": 1820,
+						"y": 1043,
+						"w": 79,
+						"h": 58
+					}
+				},
+				{
+					"filename": "dimension/stars0020",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 56,
+						"y": 21,
+						"w": 66,
+						"h": 78
+					},
+					"frame": {
+						"x": 1913,
+						"y": 535,
+						"w": 66,
+						"h": 78
+					}
+				},
+				{
+					"filename": "dimension/stars0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 56,
+						"y": 11,
+						"w": 74,
+						"h": 76
+					},
+					"frame": {
+						"x": 1906,
+						"y": 930,
+						"w": 74,
+						"h": 76
+					}
+				},
+				{
+					"filename": "dimension/stars0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 44,
+						"y": 37,
+						"w": 69,
+						"h": 72
+					},
+					"frame": {
+						"x": 1913,
+						"y": 615,
+						"w": 69,
+						"h": 72
+					}
+				},
+				{
+					"filename": "dimension/stars0019",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 73,
+						"y": 14,
+						"w": 55,
+						"h": 72
+					},
+					"frame": {
+						"x": 1903,
+						"y": 689,
+						"w": 55,
+						"h": 72
 					}
 				}
 			]
@@ -2076,6 +2588,6 @@
 	"meta": {
 		"app": "https://www.codeandweb.com/texturepacker",
 		"version": "3.0",
-		"smartupdate": "$TexturePacker:SmartUpdate:10173db08b02d001475788ca1692504e:fd659d382304400c9fd090bae3980898:14921ec7cf3fbd80c4a69d60d7a5d1f8$"
+		"smartupdate": "$TexturePacker:SmartUpdate:62a8e3624f1c5e4cc21da120f402849c:e181af67f121754782c4fe32c50bbeb1:7f67a6fde858a0884ea8af0c1fa7ee6f$"
 	}
 }

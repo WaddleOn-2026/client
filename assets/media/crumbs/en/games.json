@@ -44,6 +44,10 @@
         "path": "thinice/bootstrap.swf",
         "music": 111
     },
+    "910": {
+        "key": "pizzatron",
+        "path": "pizzatron/bootstrap.swf"
+    },
     "911": {
         "key": "mission3",
         "path": "quests/q3/quest.swf"

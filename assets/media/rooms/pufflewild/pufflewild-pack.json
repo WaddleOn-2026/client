@@ -1,0 +1,30 @@
+{
+    "section1": {
+        "files": [
+            {
+                "type": "multiatlas",
+                "url": "assets/media/rooms/pufflewild/pufflewild.json",
+                "path": "assets/media/rooms/pufflewild",
+                "key": "pufflewild"
+            },
+            {
+                "url": "assets/media/rooms/pufflewild/pufflewild-anims.json",
+                "type": "animation",
+                "key": "pufflewild-anims"
+            },
+            {
+                "url": "assets/media/rooms/pufflewild/pufflewild-physics.json",
+                "type": "json",
+                "key": "pufflewild-physics"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

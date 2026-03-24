@@ -1,11 +1,11 @@
 {
 	"textures": [
 		{
-			"image": "book-0.png",
+			"image": "book-0.webp",
 			"format": "RGBA8888",
 			"size": {
-				"w": 1897,
-				"h": 977
+				"w": 2046,
+				"h": 2042
 			},
 			"scale": 1,
 			"frames": [
@@ -14,149 +14,1249 @@
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 1532,
-						"h": 977
+						"w": 1769,
+						"h": 991
 					},
 					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
-						"w": 1532,
-						"h": 977
+						"w": 1769,
+						"h": 991
 					},
 					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 1769,
+						"h": 991
+					}
+				},
+				{
+					"filename": "desk2",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 229,
+						"h": 128
+					},
+					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
-						"w": 1532,
-						"h": 977
+						"w": 229,
+						"h": 128
 					},
-					"anchor": {
+					"frame": {
+						"x": 1772,
+						"y": 1,
+						"w": 229,
+						"h": 128
+					}
+				},
+				{
+					"filename": "squiggle/squiggle0006",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 34,
+						"h": 58
+					},
+					"spriteSourceSize": {
 						"x": 0,
-						"y": 0
+						"y": 0,
+						"w": 34,
+						"h": 58
+					},
+					"frame": {
+						"x": 2003,
+						"y": 1,
+						"w": 34,
+						"h": 58
+					}
+				},
+				{
+					"filename": "squiggle/squiggle0007",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 34,
+						"h": 58
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 34,
+						"h": 58
+					},
+					"frame": {
+						"x": 2003,
+						"y": 1,
+						"w": 34,
+						"h": 58
+					}
+				},
+				{
+					"filename": "coffee",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 123,
+						"h": 211
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 2039,
+						"y": 1,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "squiggle/squiggle0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 34,
+						"h": 58
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 34,
+						"h": 56
+					},
+					"frame": {
+						"x": 2003,
+						"y": 61,
+						"w": 34,
+						"h": 56
+					}
+				},
+				{
+					"filename": "squiggle/squiggle0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 34,
+						"h": 58
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 34,
+						"h": 56
+					},
+					"frame": {
+						"x": 2003,
+						"y": 61,
+						"w": 34,
+						"h": 56
+					}
+				},
+				{
+					"filename": "squiggle/squiggle0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 34,
+						"h": 58
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 34,
+						"h": 56
+					},
+					"frame": {
+						"x": 2003,
+						"y": 61,
+						"w": 34,
+						"h": 56
+					}
+				},
+				{
+					"filename": "squiggle/squiggle0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 34,
+						"h": 58
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 0,
+						"w": 33,
+						"h": 58
+					},
+					"frame": {
+						"x": 2003,
+						"y": 119,
+						"w": 33,
+						"h": 58
+					}
+				},
+				{
+					"filename": "squiggle/squiggle0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 34,
+						"h": 58
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 0,
+						"w": 33,
+						"h": 58
+					},
+					"frame": {
+						"x": 2003,
+						"y": 119,
+						"w": 33,
+						"h": 58
+					}
+				},
+				{
+					"filename": "bulletin",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 227,
+						"h": 252
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 227,
+						"h": 252
+					},
+					"frame": {
+						"x": 1772,
+						"y": 131,
+						"w": 227,
+						"h": 252
 					}
 				},
 				{
 					"filename": "books-hover",
 					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 369,
-						"h": 351
-					},
-					"spriteSourceSize": {
-						"x": 28,
-						"y": 63,
-						"w": 232,
-						"h": 117
-					},
-					"frame": {
-						"x": 1534,
-						"y": 0,
-						"w": 232,
-						"h": 117
-					},
-					"anchor": {
-						"x": 0.35501355013550134,
-						"y": 0.28205128205128205
-					}
-				},
-				{
-					"filename": "table/table",
-					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 115,
-						"h": 93
+						"w": 221,
+						"h": 294
 					},
 					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
-						"w": 115,
-						"h": 93
+						"w": 221,
+						"h": 294
 					},
 					"frame": {
-						"x": 1768,
-						"y": 0,
-						"w": 115,
-						"h": 93
-					},
-					"anchor": {
-						"x": 0.5043478260869565,
-						"y": 0.4838709677419355
+						"x": 1772,
+						"y": 385,
+						"w": 221,
+						"h": 294
 					}
 				},
 				{
-					"filename": "table/game-hover",
+					"filename": "rack",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 107,
-						"h": 49
+						"w": 50,
+						"h": 134
 					},
 					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
-						"w": 107,
-						"h": 49
+						"w": 50,
+						"h": 134
 					},
 					"frame": {
-						"x": 1768,
-						"y": 95,
-						"w": 107,
-						"h": 49
-					},
-					"anchor": {
-						"x": 0.5046728971962616,
-						"y": 0.5102040816326531
+						"x": 1995,
+						"y": 385,
+						"w": 50,
+						"h": 134
 					}
 				},
 				{
-					"filename": "chair_front",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 227,
-						"h": 168
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 227,
-						"h": 168
-					},
-					"frame": {
-						"x": 1534,
-						"y": 119,
-						"w": 227,
-						"h": 168
-					},
-					"anchor": {
-						"x": 0.5022026431718062,
-						"y": 0.5178571428571429
-					}
-				},
-				{
-					"filename": "table/game",
+					"filename": "books",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 107,
-						"h": 49
+						"w": 221,
+						"h": 294
 					},
 					"spriteSourceSize": {
 						"x": 1,
+						"y": 1,
+						"w": 219,
+						"h": 292
+					},
+					"frame": {
+						"x": 1772,
+						"y": 681,
+						"w": 219,
+						"h": 292
+					}
+				},
+				{
+					"filename": "fg",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1740,
+						"h": 996
+					},
+					"spriteSourceSize": {
+						"x": 0,
 						"y": 0,
-						"w": 105,
+						"w": 1740,
+						"h": 996
+					},
+					"frame": {
+						"x": 1,
+						"y": 994,
+						"w": 1740,
+						"h": 996
+					}
+				},
+				{
+					"filename": "art-hover",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 328,
+						"h": 260
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 67,
+						"w": 302,
+						"h": 191
+					},
+					"frame": {
+						"x": 1743,
+						"y": 994,
+						"w": 302,
+						"h": 191
+					}
+				},
+				{
+					"filename": "art_sign-pt",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 77,
+						"h": 14
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 77,
+						"h": 14
+					},
+					"frame": {
+						"x": 1772,
+						"y": 975,
+						"w": 77,
+						"h": 14
+					}
+				},
+				{
+					"filename": "art_sign",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 77,
+						"h": 14
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 77,
+						"h": 14
+					},
+					"frame": {
+						"x": 1851,
+						"y": 975,
+						"w": 77,
+						"h": 14
+					}
+				},
+				{
+					"filename": "art_sign-es",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 77,
+						"h": 14
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 14
+					},
+					"frame": {
+						"x": 1930,
+						"y": 975,
+						"w": 76,
+						"h": 14
+					}
+				},
+				{
+					"filename": "desk",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 299,
+						"h": 345
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 299,
+						"h": 345
+					},
+					"frame": {
+						"x": 1743,
+						"y": 1187,
+						"w": 299,
+						"h": 345
+					}
+				},
+				{
+					"filename": "game-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 106,
+						"h": 49
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 106,
 						"h": 49
 					},
 					"frame": {
-						"x": 1763,
-						"y": 146,
-						"w": 105,
+						"x": 1,
+						"y": 1992,
+						"w": 106,
+						"h": 49
+					}
+				},
+				{
+					"filename": "game",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 106,
 						"h": 49
 					},
-					"anchor": {
-						"x": 0.5046728971962616,
-						"y": 0.5102040816326531
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 0,
+						"w": 102,
+						"h": 49
+					},
+					"frame": {
+						"x": 109,
+						"y": 1992,
+						"w": 102,
+						"h": 49
+					}
+				},
+				{
+					"filename": "wanted-pt",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 67,
+						"h": 45
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 67,
+						"h": 45
+					},
+					"frame": {
+						"x": 213,
+						"y": 1992,
+						"w": 67,
+						"h": 45
+					}
+				},
+				{
+					"filename": "wood",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 157,
+						"h": 502
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 157,
+						"h": 502
+					},
+					"frame": {
+						"x": 1743,
+						"y": 1534,
+						"w": 157,
+						"h": 502
+					}
+				},
+				{
+					"filename": "drawers",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 133,
+						"h": 219
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 133,
+						"h": 219
+					},
+					"frame": {
+						"x": 1902,
+						"y": 1534,
+						"w": 133,
+						"h": 219
+					}
+				},
+				{
+					"filename": "wanted",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 67,
+						"h": 45
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 4,
+						"w": 62,
+						"h": 38
+					},
+					"frame": {
+						"x": 282,
+						"y": 1992,
+						"w": 62,
+						"h": 38
+					}
+				},
+				{
+					"filename": "wanted-es",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 67,
+						"h": 45
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 4,
+						"w": 64,
+						"h": 36
+					},
+					"frame": {
+						"x": 346,
+						"y": 1992,
+						"w": 64,
+						"h": 36
+					}
+				},
+				{
+					"filename": "mancala_btn-es-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 121,
+						"h": 261
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 121,
+						"h": 261
+					},
+					"frame": {
+						"x": 1902,
+						"y": 1755,
+						"w": 121,
+						"h": 261
+					}
+				}
+			]
+		},
+		{
+			"image": "book-1.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2044,
+				"h": 1785
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "machine",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 769,
+						"h": 463
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 769,
+						"h": 463
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 769,
+						"h": 463
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0017",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 63,
+						"y": 58,
+						"w": 784,
+						"h": 435
+					},
+					"frame": {
+						"x": 772,
+						"y": 1,
+						"w": 784,
+						"h": 435
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 753,
+						"h": 440
+					},
+					"frame": {
+						"x": 1,
+						"y": 466,
+						"w": 753,
+						"h": 440
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 3,
+						"y": 3,
+						"w": 755,
+						"h": 437
+					},
+					"frame": {
+						"x": 1,
+						"y": 908,
+						"w": 755,
+						"h": 437
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 7,
+						"w": 754,
+						"h": 437
+					},
+					"frame": {
+						"x": 1,
+						"y": 1347,
+						"w": 754,
+						"h": 437
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 10,
+						"w": 748,
+						"h": 437
+					},
+					"frame": {
+						"x": 757,
+						"y": 1347,
+						"w": 748,
+						"h": 437
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 18,
+						"w": 744,
+						"h": 421
+					},
+					"frame": {
+						"x": 772,
+						"y": 438,
+						"w": 744,
+						"h": 421
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 15,
+						"y": 14,
+						"w": 742,
+						"h": 425
+					},
+					"frame": {
+						"x": 758,
+						"y": 861,
+						"w": 742,
+						"h": 425
+					}
+				},
+				{
+					"filename": "art",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 328,
+						"h": 260
+					},
+					"spriteSourceSize": {
+						"x": 16,
+						"y": 71,
+						"w": 283,
+						"h": 179
+					},
+					"frame": {
+						"x": 1558,
+						"y": 1,
+						"w": 283,
+						"h": 179
+					}
+				},
+				{
+					"filename": "seat3",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 208,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 208,
+						"h": 248
+					},
+					"frame": {
+						"x": 1558,
+						"y": 182,
+						"w": 208,
+						"h": 248
+					}
+				},
+				{
+					"filename": "seat2",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 186,
+						"h": 216
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 186,
+						"h": 216
+					},
+					"frame": {
+						"x": 1843,
+						"y": 1,
+						"w": 186,
+						"h": 216
+					}
+				},
+				{
+					"filename": "box",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 178,
+						"h": 199
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 178,
+						"h": 199
+					},
+					"frame": {
+						"x": 1768,
+						"y": 219,
+						"w": 178,
+						"h": 199
+					}
+				},
+				{
+					"filename": "book-es",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 135
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 0,
+						"w": 95,
+						"h": 124
+					},
+					"frame": {
+						"x": 1948,
+						"y": 219,
+						"w": 95,
+						"h": 124
+					}
+				},
+				{
+					"filename": "mancala_btn-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 121,
+						"h": 261
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 121,
+						"h": 261
+					},
+					"frame": {
+						"x": 1518,
+						"y": 438,
+						"w": 121,
+						"h": 261
+					}
+				},
+				{
+					"filename": "mancala_btn-pt-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 121,
+						"h": 261
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 121,
+						"h": 261
+					},
+					"frame": {
+						"x": 1641,
+						"y": 432,
+						"w": 121,
+						"h": 261
+					}
+				},
+				{
+					"filename": "book-pt",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 135
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 0,
+						"w": 95,
+						"h": 124
+					},
+					"frame": {
+						"x": 1948,
+						"y": 345,
+						"w": 95,
+						"h": 124
+					}
+				},
+				{
+					"filename": "machine_top",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 535,
+						"h": 267
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 535,
+						"h": 267
+					},
+					"frame": {
+						"x": 1502,
+						"y": 861,
+						"w": 535,
+						"h": 267
+					}
+				},
+				{
+					"filename": "desk1",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 182,
+						"h": 141
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 182,
+						"h": 141
+					},
+					"frame": {
+						"x": 1502,
+						"y": 1130,
+						"w": 182,
+						"h": 141
+					}
+				},
+				{
+					"filename": "mancala_btn-es",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 121,
+						"h": 261
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 2,
+						"w": 120,
+						"h": 259
+					},
+					"frame": {
+						"x": 1507,
+						"y": 1273,
+						"w": 120,
+						"h": 259
+					}
+				},
+				{
+					"filename": "desk3",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 120,
+						"h": 230
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 120,
+						"h": 230
+					},
+					"frame": {
+						"x": 1507,
+						"y": 1534,
+						"w": 120,
+						"h": 230
+					}
+				},
+				{
+					"filename": "mancala_btn-pt",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 121,
+						"h": 261
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 2,
+						"w": 120,
+						"h": 259
+					},
+					"frame": {
+						"x": 1629,
+						"y": 1273,
+						"w": 120,
+						"h": 259
+					}
+				},
+				{
+					"filename": "plant",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 156,
+						"h": 198
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 156,
+						"h": 198
+					},
+					"frame": {
+						"x": 1629,
+						"y": 1534,
+						"w": 156,
+						"h": 198
+					}
+				},
+				{
+					"filename": "seat1",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 149,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 149,
+						"h": 117
+					},
+					"frame": {
+						"x": 1686,
+						"y": 1130,
+						"w": 149,
+						"h": 117
+					}
+				},
+				{
+					"filename": "mancala_btn",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 121,
+						"h": 261
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 2,
+						"w": 120,
+						"h": 259
+					},
+					"frame": {
+						"x": 1751,
+						"y": 1249,
+						"w": 120,
+						"h": 259
+					}
+				},
+				{
+					"filename": "table1",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 97,
+						"h": 257
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 97,
+						"h": 257
+					},
+					"frame": {
+						"x": 1787,
+						"y": 1510,
+						"w": 97,
+						"h": 257
+					}
+				},
+				{
+					"filename": "chair",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 115,
+						"h": 151
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 115,
+						"h": 151
+					},
+					"frame": {
+						"x": 1518,
+						"y": 701,
+						"w": 115,
+						"h": 151
+					}
+				},
+				{
+					"filename": "times_sign-pt",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 174,
+						"h": 81
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 174,
+						"h": 81
+					},
+					"frame": {
+						"x": 1837,
+						"y": 1130,
+						"w": 174,
+						"h": 81
+					}
+				},
+				{
+					"filename": "coffee-hover",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 123,
+						"h": 211
+					},
+					"spriteSourceSize": {
+						"x": 4,
+						"y": 5,
+						"w": 119,
+						"h": 188
+					},
+					"frame": {
+						"x": 1873,
+						"y": 1213,
+						"w": 119,
+						"h": 188
+					}
+				},
+				{
+					"filename": "table",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 120,
+						"h": 104
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 120,
+						"h": 104
+					},
+					"frame": {
+						"x": 1873,
+						"y": 1403,
+						"w": 120,
+						"h": 104
+					}
+				},
+				{
+					"filename": "seat",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 123,
+						"h": 127
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 123,
+						"h": 127
+					},
+					"frame": {
+						"x": 1886,
+						"y": 1509,
+						"w": 123,
+						"h": 127
+					}
+				},
+				{
+					"filename": "book-es-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 97,
+						"h": 135
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 97,
+						"h": 135
+					},
+					"frame": {
+						"x": 1886,
+						"y": 1638,
+						"w": 97,
+						"h": 135
 					}
 				},
 				{
@@ -174,64 +1274,94 @@
 						"h": 135
 					},
 					"frame": {
-						"x": 1763,
-						"y": 197,
+						"x": 1886,
+						"y": 1638,
 						"w": 97,
 						"h": 135
-					},
-					"anchor": {
-						"x": 0,
-						"y": 0
 					}
 				},
 				{
-					"filename": "chair_table",
+					"filename": "book-pt-hover",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 217,
-						"h": 241
+						"w": 97,
+						"h": 135
 					},
 					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
-						"w": 217,
-						"h": 241
+						"w": 97,
+						"h": 135
 					},
 					"frame": {
-						"x": 1534,
-						"y": 289,
-						"w": 217,
-						"h": 241
-					},
-					"anchor": {
-						"x": 0.5069124423963134,
-						"y": 0.5103734439834025
+						"x": 1886,
+						"y": 1638,
+						"w": 97,
+						"h": 135
 					}
 				},
 				{
-					"filename": "poster",
+					"filename": "times_sign",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 152,
-						"h": 181
+						"w": 174,
+						"h": 81
 					},
 					"spriteSourceSize": {
-						"x": 6,
-						"y": 5,
-						"w": 144,
-						"h": 176
+						"x": 0,
+						"y": 0,
+						"w": 174,
+						"h": 80
 					},
 					"frame": {
-						"x": 1753,
-						"y": 334,
-						"w": 144,
-						"h": 176
+						"x": 1768,
+						"y": 420,
+						"w": 174,
+						"h": 80
+					}
+				},
+				{
+					"filename": "wood1",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 162,
+						"h": 162
 					},
-					"anchor": {
+					"spriteSourceSize": {
 						"x": 0,
-						"y": 0
+						"y": 0,
+						"w": 162,
+						"h": 162
+					},
+					"frame": {
+						"x": 1764,
+						"y": 502,
+						"w": 162,
+						"h": 162
+					}
+				},
+				{
+					"filename": "times_sign-es",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 174,
+						"h": 81
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 4,
+						"w": 174,
+						"h": 72
+					},
+					"frame": {
+						"x": 1764,
+						"y": 666,
+						"w": 174,
+						"h": 72
 					}
 				},
 				{
@@ -249,89 +1379,389 @@
 						"h": 124
 					},
 					"frame": {
-						"x": 1753,
-						"y": 512,
+						"x": 1928,
+						"y": 502,
 						"w": 95,
 						"h": 124
-					},
-					"anchor": {
-						"x": 0,
-						"y": 0
 					}
 				},
 				{
-					"filename": "books",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 369,
-						"h": 351
-					},
-					"spriteSourceSize": {
-						"x": 43,
-						"y": 49,
-						"w": 217,
-						"h": 131
-					},
-					"frame": {
-						"x": 1534,
-						"y": 532,
-						"w": 217,
-						"h": 131
-					},
-					"anchor": {
-						"x": 0.35501355013550134,
-						"y": 0.28205128205128205
-					}
-				},
-				{
-					"filename": "poster-hover",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 152,
-						"h": 181
-					},
-					"spriteSourceSize": {
-						"x": 3,
-						"y": 2,
-						"w": 149,
-						"h": 179
-					},
-					"frame": {
-						"x": 1534,
-						"y": 665,
-						"w": 149,
-						"h": 179
-					},
-					"anchor": {
-						"x": 0,
-						"y": 0
-					}
-				},
-				{
-					"filename": "chair_back",
+					"filename": "plant1",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 190,
-						"h": 141
+						"w": 101,
+						"h": 98
 					},
 					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
-						"w": 190,
-						"h": 141
+						"w": 101,
+						"h": 98
 					},
 					"frame": {
-						"x": 1685,
-						"y": 665,
-						"w": 190,
-						"h": 141
+						"x": 1940,
+						"y": 628,
+						"w": 101,
+						"h": 98
+					}
+				},
+				{
+					"filename": "mancala_table",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 116,
+						"h": 94
 					},
-					"anchor": {
-						"x": 0.5052631578947369,
-						"y": 0.46808510638297873
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 116,
+						"h": 94
+					},
+					"frame": {
+						"x": 1641,
+						"y": 695,
+						"w": 116,
+						"h": 94
+					}
+				},
+				{
+					"filename": "newspaper",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 106,
+						"h": 103
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 106,
+						"h": 103
+					},
+					"frame": {
+						"x": 1759,
+						"y": 740,
+						"w": 106,
+						"h": 103
+					}
+				},
+				{
+					"filename": "fence",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 94
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 94
+					},
+					"frame": {
+						"x": 1867,
+						"y": 740,
+						"w": 76,
+						"h": 94
+					}
+				},
+				{
+					"filename": "seat4",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 78,
+						"h": 82
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 78,
+						"h": 82
+					},
+					"frame": {
+						"x": 1945,
+						"y": 728,
+						"w": 78,
+						"h": 82
+					}
+				},
+				{
+					"filename": "seat5",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 78,
+						"h": 82
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 78,
+						"h": 82
+					},
+					"frame": {
+						"x": 1945,
+						"y": 728,
+						"w": 78,
+						"h": 82
+					}
+				}
+			]
+		},
+		{
+			"image": "book-2.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1526,
+				"h": 2038
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "newspapers/newspapers0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 54,
+						"w": 776,
+						"h": 418
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 776,
+						"h": 418
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 21,
+						"w": 746,
+						"h": 418
+					},
+					"frame": {
+						"x": 779,
+						"y": 1,
+						"w": 746,
+						"h": 418
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 55,
+						"y": 51,
+						"w": 774,
+						"h": 409
+					},
+					"frame": {
+						"x": 1,
+						"y": 421,
+						"w": 774,
+						"h": 409
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 27,
+						"y": 25,
+						"w": 748,
+						"h": 414
+					},
+					"frame": {
+						"x": 777,
+						"y": 421,
+						"w": 748,
+						"h": 414
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 51,
+						"y": 47,
+						"w": 771,
+						"h": 402
+					},
+					"frame": {
+						"x": 1,
+						"y": 832,
+						"w": 771,
+						"h": 402
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 29,
+						"w": 751,
+						"h": 410
+					},
+					"frame": {
+						"x": 774,
+						"y": 837,
+						"w": 751,
+						"h": 410
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 43,
+						"y": 40,
+						"w": 767,
+						"h": 399
+					},
+					"frame": {
+						"x": 1,
+						"y": 1236,
+						"w": 767,
+						"h": 399
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 47,
+						"y": 43,
+						"w": 769,
+						"h": 396
+					},
+					"frame": {
+						"x": 1,
+						"y": 1637,
+						"w": 769,
+						"h": 396
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 35,
+						"y": 32,
+						"w": 753,
+						"h": 407
+					},
+					"frame": {
+						"x": 772,
+						"y": 1249,
+						"w": 753,
+						"h": 407
+					}
+				},
+				{
+					"filename": "newspapers/newspapers0018",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 67,
+						"y": 62,
+						"w": 686,
+						"h": 379
+					},
+					"frame": {
+						"x": 772,
+						"y": 1658,
+						"w": 686,
+						"h": 379
+					}
+				}
+			]
+		},
+		{
+			"image": "book-3.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 759,
+				"h": 405
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "newspapers/newspapers0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 847,
+						"h": 493
+					},
+					"spriteSourceSize": {
+						"x": 39,
+						"y": 36,
+						"w": 757,
+						"h": 403
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 757,
+						"h": 403
 					}
 				}
 			]
@@ -340,6 +1770,6 @@
 	"meta": {
 		"app": "https://www.codeandweb.com/texturepacker",
 		"version": "3.0",
-		"smartupdate": "$TexturePacker:SmartUpdate:34381b1aeb95f5d7f831c724457ecb9d:7baf2c112f11d2ab6457cf5a9739567e:e272a02ce59fdcd7682b45dbe7debc60$"
+		"smartupdate": "$TexturePacker:SmartUpdate:16d82aa55fb7965303fc23c32cbb1e7e:78fbd1fbb0f34921e6e9b32c48d182ba:5a7420e203867354fd3eef2dedaa1538$"
 	}
 }

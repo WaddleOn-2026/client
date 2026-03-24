@@ -1,0 +1,30 @@
+{
+    "section1": {
+        "files": [
+            {
+                "type": "multiatlas",
+                "url": "assets/media/rooms/boiler/boiler.json",
+                "path": "assets/media/rooms/boiler",
+                "key": "boiler"
+            },
+            {
+                "url": "assets/media/rooms/boiler/boiler-anims.json",
+                "type": "animation",
+                "key": "boiler-anims"
+            },
+            {
+                "url": "assets/media/rooms/boiler/boiler-physics.json",
+                "type": "json",
+                "key": "boiler-physics"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

@@ -1,0 +1,1019 @@
+{
+    "anims": [
+        {
+            "key": "register_in",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0018",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "register_out",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0021",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "cash/cash0033",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "care_play",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "pizza",
+                    "frame": "care/care0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0021",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0041",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0042",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0043",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0044",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0045",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0046",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0047",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0048",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0049",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0050",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0051",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0052",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0053",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0054",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0055",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0056",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0057",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0058",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0059",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0060",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0061",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0062",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0063",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0064",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0065",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0066",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0067",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0068",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0069",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0070",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0071",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0072",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0073",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0074",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0075",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0076",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0077",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0078",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0079",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0080",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0081",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0082",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0083",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0084",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0085",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0086",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0087",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0088",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0089",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0090",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0091",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0092",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0093",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0094",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0095",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0096",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0097",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0098",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0099",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0100",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0101",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0102",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0103",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0104",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0105",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0106",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0107",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0108",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0109",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0110",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0111",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0112",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0113",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0114",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0115",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0116",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0117",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0118",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0119",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0120",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0121",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0122",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0123",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0124",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0125",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0126",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0127",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0128",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0129",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0130",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0131",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0132",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0133",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0134",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0135",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0136",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0137",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0138",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0139",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pizza",
+                    "frame": "care/care0140",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        }
+    ],
+    "globalTimeScale": 1,
+    "meta": {
+        "app": "Phaser Editor 2D v3",
+        "contentType": "Phaser v3 Animations"
+    },
+    "settings": {
+        "sourceLang": "JAVA_SCRIPT",
+        "esModule": false,
+        "generateCode": false
+    }
+}

@@ -1,0 +1,4102 @@
+{
+    "anims": [
+        {
+            "key": "raccoon",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0021",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0041",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0042",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0043",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0044",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0045",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0046",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0047",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0048",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0049",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0050",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0051",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0052",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0053",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0054",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0055",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0056",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0057",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0058",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0059",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0060",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0061",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0062",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0063",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0064",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0065",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0066",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0067",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0068",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0069",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0070",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0071",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0072",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0073",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0074",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0075",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0076",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0077",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0078",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0079",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0080",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0081",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0082",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0083",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0084",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0085",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0086",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0087",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0088",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0089",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0090",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0091",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0092",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0093",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0094",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0095",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0096",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0097",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0098",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0099",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0100",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0101",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0102",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0103",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0104",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0105",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0106",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0107",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0108",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0109",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0110",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0111",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0112",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0113",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0114",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0115",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0116",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0117",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0118",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0119",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0120",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0121",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0122",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0123",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0124",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0125",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0126",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0127",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0128",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0129",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0130",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0131",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0132",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0133",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0134",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0135",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0136",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0137",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0138",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0139",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "raccoon/raccoon0140",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "bunny",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0021",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0041",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0042",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0043",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0044",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0045",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0046",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0047",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0048",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0049",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0050",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0051",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0052",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0053",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0054",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0055",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0056",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0057",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0058",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0059",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0060",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0061",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0062",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0063",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0064",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0065",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0066",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0067",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0068",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0069",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0070",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0071",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0072",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0073",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0074",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0075",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0076",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0077",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0078",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0079",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0080",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0081",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0082",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0083",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0084",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0085",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0086",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0087",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0088",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0089",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0090",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0091",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0092",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0093",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0094",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0095",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0096",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0097",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0098",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0099",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0100",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0101",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0102",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0103",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0104",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0105",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0106",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0107",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0108",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0109",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0110",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0111",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0112",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0113",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0114",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0115",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0116",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0117",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0118",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0119",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0120",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0121",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0122",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0123",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0124",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0125",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0126",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0127",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0128",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0129",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0130",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0131",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0132",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0133",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0134",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0135",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0136",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0137",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0138",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0139",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "bunny/bunny0140",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "sasquatch",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0021",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0041",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0042",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0043",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0044",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0045",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0046",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0047",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0048",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0049",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0050",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0051",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0052",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0053",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0054",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0055",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0056",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0057",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0058",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0059",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0060",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0061",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0062",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0063",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0064",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0065",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0066",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0067",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0068",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0069",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0070",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0071",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0072",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0073",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0074",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0075",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0076",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0077",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0078",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0079",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0080",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0081",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0082",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0083",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0084",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0085",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0086",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0087",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0088",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0089",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0090",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0091",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0092",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0093",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0094",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0095",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0096",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0097",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0098",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0099",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0100",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0101",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0102",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0103",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0104",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0105",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0106",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0107",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0108",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0109",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0110",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0111",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0112",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0113",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0114",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0115",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0116",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0117",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0118",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0119",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0120",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0121",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0122",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0123",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0124",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0125",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0126",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0127",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0128",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0129",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0130",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0131",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0132",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0133",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0134",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0135",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0136",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0137",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0138",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0139",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "sasquatch/sasquatch0140",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "unicorn",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0021",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0041",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0042",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0043",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0044",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0045",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0046",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0047",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0048",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0049",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0050",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0051",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0052",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0053",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0054",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0055",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0056",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0057",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0058",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0059",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0060",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0061",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0062",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0063",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0064",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0065",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0066",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0067",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0068",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0069",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0070",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0071",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0072",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0073",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0074",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0075",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0076",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0077",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0078",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0079",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0080",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0081",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0082",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0083",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0084",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0085",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0086",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0087",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0088",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0089",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0090",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0091",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0092",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0093",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0094",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0095",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0096",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0097",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0098",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0099",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0100",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0101",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0102",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0103",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0104",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0105",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0106",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0107",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0108",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0109",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0110",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0111",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0112",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0113",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0114",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0115",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0116",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0117",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0118",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0119",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0120",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0121",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0122",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0123",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0124",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0125",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0126",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0127",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0128",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0129",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0130",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0131",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0132",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0133",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0134",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0135",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0136",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0137",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0138",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0139",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "unicorn/unicorn0140",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "deer",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0021",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0041",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0042",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0043",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0044",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0045",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0046",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0047",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0048",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0049",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0050",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0051",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0052",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0053",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0054",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0055",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0056",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0057",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0058",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0059",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0060",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0061",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0062",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0063",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0064",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0065",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0066",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0067",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0068",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0069",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0070",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0071",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0072",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0073",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0074",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0075",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0076",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0077",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0078",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0079",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0080",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0081",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0082",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0083",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0084",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0085",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0086",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0087",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0088",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0089",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0090",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0091",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0092",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0093",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0094",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0095",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0096",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0097",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0098",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0099",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0100",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0101",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0102",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0103",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0104",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0105",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0106",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0107",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0108",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0109",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0110",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0111",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0112",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "pufflewild",
+                    "frame": "deer/deer0113",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        }
+    ],
+    "globalTimeScale": 1,
+    "meta": {
+        "app": "Phaser Editor 2D v3",
+        "contentType": "Phaser v3 Animations"
+    },
+    "settings": {
+        "sourceLang": "JAVA_SCRIPT",
+        "esModule": false,
+        "generateCode": false
+    }
+}

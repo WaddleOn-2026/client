@@ -1,0 +1,67 @@
+{
+    "section1": {
+        "files": [
+            {
+                "url": [
+                    "assets/media/rooms/light/sounds/acousticGuitarTrack.mp3"
+                ],
+                "type": "audio",
+                "key": "acousticGuitarTrack"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/light/sounds/bassGuitarTrack.mp3"
+                ],
+                "type": "audio",
+                "key": "bassGuitarTrack"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/light/sounds/drumTrack.mp3"
+                ],
+                "type": "audio",
+                "key": "drumTrack"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/light/sounds/electricGuitarTrack.mp3"
+                ],
+                "type": "audio",
+                "key": "electricGuitarTrack"
+            },
+            {
+                "type": "multiatlas",
+                "url": "assets/media/rooms/light/light.json",
+                "path": "assets/media/rooms/light",
+                "key": "light"
+            },
+            {
+                "url": "assets/media/rooms/light/light-physics.json",
+                "type": "json",
+                "key": "light-physics"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/light/sounds/tromboneTrack.mp3"
+                ],
+                "type": "audio",
+                "key": "tromboneTrack"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/light/sounds/tubaTrack.mp3"
+                ],
+                "type": "audio",
+                "key": "tubaTrack"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

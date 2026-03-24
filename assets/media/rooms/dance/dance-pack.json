@@ -16,13 +16,6 @@
                 "url": "assets/media/rooms/dance/dance-physics.json",
                 "type": "json",
                 "key": "dance-physics"
-            },
-            {
-                "url": [
-                    "assets/media/music/MUS_Evergreen_CrossingOver_NightClub.mp3"
-                ],
-                "type": "audio",
-                "key": "MUS_Evergreen_CrossingOver_NightClub"
             }
         ]
     },
@@ -30,6 +23,8 @@
         "app": "Phaser Editor 2D - Asset Pack Editor",
         "contentType": "phasereditor2d.pack.core.AssetContentType",
         "url": "https://phasereditor2d.com",
-        "version": 2
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
     }
 }

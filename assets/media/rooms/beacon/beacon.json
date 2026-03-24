@@ -1,0 +1,1375 @@
+{
+	"textures": [
+		{
+			"image": "beacon-0.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2048,
+				"h": 2048
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "bg",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1622,
+						"h": 1060
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1622,
+						"h": 1060
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 1622,
+						"h": 1060
+					}
+				},
+				{
+					"filename": "fg",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1318,
+						"h": 325
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1318,
+						"h": 325
+					},
+					"frame": {
+						"x": 1,
+						"y": 1063,
+						"w": 1318,
+						"h": 325
+					}
+				},
+				{
+					"filename": "light_front_off",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 654,
+						"h": 519
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 654,
+						"h": 519
+					},
+					"frame": {
+						"x": 1321,
+						"y": 1063,
+						"w": 654,
+						"h": 519
+					}
+				},
+				{
+					"filename": "light_front_top",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 759,
+						"h": 252
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 759,
+						"h": 252
+					},
+					"frame": {
+						"x": 1,
+						"y": 1390,
+						"w": 759,
+						"h": 252
+					}
+				},
+				{
+					"filename": "light_front",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 367
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 367
+					},
+					"frame": {
+						"x": 762,
+						"y": 1390,
+						"w": 250,
+						"h": 367
+					}
+				},
+				{
+					"filename": "light_bottom_off",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 602,
+						"h": 403
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 602,
+						"h": 403
+					},
+					"frame": {
+						"x": 1,
+						"y": 1644,
+						"w": 602,
+						"h": 403
+					}
+				},
+				{
+					"filename": "fence",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 144,
+						"h": 199
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 144,
+						"h": 199
+					},
+					"frame": {
+						"x": 605,
+						"y": 1644,
+						"w": 144,
+						"h": 199
+					}
+				},
+				{
+					"filename": "light_off/light_off0001",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 280,
+						"h": 280
+					},
+					"frame": {
+						"x": 1014,
+						"y": 1390,
+						"w": 280,
+						"h": 280
+					}
+				},
+				{
+					"filename": "light_on",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 602,
+						"h": 403
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 602,
+						"h": 403
+					},
+					"frame": {
+						"x": 1296,
+						"y": 1584,
+						"w": 602,
+						"h": 403
+					}
+				},
+				{
+					"filename": "light_off/light_off0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 7,
+						"w": 266,
+						"h": 267
+					},
+					"frame": {
+						"x": 1014,
+						"y": 1672,
+						"w": 266,
+						"h": 267
+					}
+				},
+				{
+					"filename": "light_off/light_off0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 14,
+						"y": 14,
+						"w": 252,
+						"h": 253
+					},
+					"frame": {
+						"x": 751,
+						"y": 1759,
+						"w": 252,
+						"h": 253
+					}
+				},
+				{
+					"filename": "switch/switch0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 18,
+						"w": 107,
+						"h": 142
+					},
+					"frame": {
+						"x": 605,
+						"y": 1845,
+						"w": 107,
+						"h": 142
+					}
+				},
+				{
+					"filename": "light_off/light_off0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1005,
+						"y": 1941,
+						"w": 56,
+						"h": 94
+					}
+				},
+				{
+					"filename": "light_off/light_off0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1063,
+						"y": 1941,
+						"w": 56,
+						"h": 94
+					}
+				},
+				{
+					"filename": "light_off/light_off0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1121,
+						"y": 1941,
+						"w": 56,
+						"h": 94
+					}
+				},
+				{
+					"filename": "light_off/light_off0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1179,
+						"y": 1941,
+						"w": 56,
+						"h": 94
+					}
+				},
+				{
+					"filename": "light_off/light_off0015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1237,
+						"y": 1941,
+						"w": 56,
+						"h": 94
+					}
+				},
+				{
+					"filename": "switch/switch0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 82,
+						"h": 160
+					},
+					"frame": {
+						"x": 1900,
+						"y": 1584,
+						"w": 82,
+						"h": 160
+					}
+				},
+				{
+					"filename": "switch/switch0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 82,
+						"h": 160
+					},
+					"frame": {
+						"x": 1900,
+						"y": 1584,
+						"w": 82,
+						"h": 160
+					}
+				},
+				{
+					"filename": "switch/switch0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 82,
+						"h": 160
+					},
+					"frame": {
+						"x": 1900,
+						"y": 1584,
+						"w": 82,
+						"h": 160
+					}
+				},
+				{
+					"filename": "switch/switch0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 82,
+						"h": 160
+					},
+					"frame": {
+						"x": 1900,
+						"y": 1584,
+						"w": 82,
+						"h": 160
+					}
+				},
+				{
+					"filename": "switch/switch0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 82,
+						"h": 160
+					},
+					"frame": {
+						"x": 1900,
+						"y": 1584,
+						"w": 82,
+						"h": 160
+					}
+				},
+				{
+					"filename": "switch/switch0015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 82,
+						"h": 160
+					},
+					"frame": {
+						"x": 1900,
+						"y": 1584,
+						"w": 82,
+						"h": 160
+					}
+				},
+				{
+					"filename": "switch/switch0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 82,
+						"h": 160
+					},
+					"frame": {
+						"x": 1900,
+						"y": 1584,
+						"w": 82,
+						"h": 160
+					}
+				},
+				{
+					"filename": "switch/switch0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 82,
+						"h": 160
+					},
+					"frame": {
+						"x": 1900,
+						"y": 1746,
+						"w": 82,
+						"h": 160
+					}
+				},
+				{
+					"filename": "light_off/light_off0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1900,
+						"y": 1908,
+						"w": 56,
+						"h": 94
+					}
+				},
+				{
+					"filename": "light_off/light_off0017",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1958,
+						"y": 1908,
+						"w": 56,
+						"h": 94
+					}
+				},
+				{
+					"filename": "light_off/light_off0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 21,
+						"y": 21,
+						"w": 238,
+						"h": 239
+					},
+					"frame": {
+						"x": 1625,
+						"y": 1,
+						"w": 238,
+						"h": 239
+					}
+				},
+				{
+					"filename": "light_off/light_off0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 28,
+						"w": 224,
+						"h": 225
+					},
+					"frame": {
+						"x": 1625,
+						"y": 242,
+						"w": 224,
+						"h": 225
+					}
+				},
+				{
+					"filename": "light_off/light_off0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 35,
+						"y": 35,
+						"w": 210,
+						"h": 211
+					},
+					"frame": {
+						"x": 1625,
+						"y": 469,
+						"w": 210,
+						"h": 211
+					}
+				},
+				{
+					"filename": "jetpack-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 300,
+						"h": 205
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 300,
+						"h": 205
+					},
+					"frame": {
+						"x": 1625,
+						"y": 682,
+						"w": 300,
+						"h": 205
+					}
+				},
+				{
+					"filename": "light_off/light_off0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 42,
+						"w": 196,
+						"h": 197
+					},
+					"frame": {
+						"x": 1837,
+						"y": 469,
+						"w": 196,
+						"h": 197
+					}
+				},
+				{
+					"filename": "telescope",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 174,
+						"h": 187
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 174,
+						"h": 187
+					},
+					"frame": {
+						"x": 1851,
+						"y": 242,
+						"w": 174,
+						"h": 187
+					}
+				},
+				{
+					"filename": "light_off/light_off0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 49,
+						"w": 182,
+						"h": 182
+					},
+					"frame": {
+						"x": 1865,
+						"y": 1,
+						"w": 182,
+						"h": 182
+					}
+				},
+				{
+					"filename": "jetpack",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 300,
+						"h": 205
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 34,
+						"w": 300,
+						"h": 171
+					},
+					"frame": {
+						"x": 1625,
+						"y": 889,
+						"w": 300,
+						"h": 171
+					}
+				},
+				{
+					"filename": "switch/switch0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 82,
+						"h": 160
+					},
+					"frame": {
+						"x": 1927,
+						"y": 668,
+						"w": 82,
+						"h": 160
+					}
+				},
+				{
+					"filename": "switch/switch0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 1,
+						"w": 82,
+						"h": 159
+					},
+					"frame": {
+						"x": 1927,
+						"y": 830,
+						"w": 82,
+						"h": 159
+					}
+				},
+				{
+					"filename": "light_off/light_off0018",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1977,
+						"y": 991,
+						"w": 56,
+						"h": 94
+					}
+				},
+				{
+					"filename": "light_off/light_off0019",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1977,
+						"y": 1087,
+						"w": 56,
+						"h": 94
+					}
+				},
+				{
+					"filename": "light_off/light_off0020",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1977,
+						"y": 1183,
+						"w": 56,
+						"h": 94
+					}
+				},
+				{
+					"filename": "light_off/light_off0021",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1977,
+						"y": 1279,
+						"w": 56,
+						"h": 94
+					}
+				},
+				{
+					"filename": "light_off/light_off0022",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1977,
+						"y": 1375,
+						"w": 56,
+						"h": 94
+					}
+				},
+				{
+					"filename": "light_off/light_off0023",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1977,
+						"y": 1471,
+						"w": 56,
+						"h": 94
+					}
+				},
+				{
+					"filename": "light_off/light_off0024",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1984,
+						"y": 1567,
+						"w": 56,
+						"h": 94
+					}
+				},
+				{
+					"filename": "light_off/light_off0025",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 113,
+						"y": 118,
+						"w": 56,
+						"h": 94
+					},
+					"frame": {
+						"x": 1984,
+						"y": 1567,
+						"w": 56,
+						"h": 94
+					}
+				}
+			]
+		},
+		{
+			"image": "beacon-1.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1624,
+				"h": 1583
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "bg_off",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1622,
+						"h": 1060
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1622,
+						"h": 1060
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 1622,
+						"h": 1060
+					}
+				},
+				{
+					"filename": "light_front_on",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 654,
+						"h": 519
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 654,
+						"h": 519
+					},
+					"frame": {
+						"x": 1,
+						"y": 1063,
+						"w": 654,
+						"h": 519
+					}
+				},
+				{
+					"filename": "light_off/light_off0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 57,
+						"y": 57,
+						"w": 167,
+						"h": 167
+					},
+					"frame": {
+						"x": 657,
+						"y": 1063,
+						"w": 167,
+						"h": 167
+					}
+				},
+				{
+					"filename": "light_off/light_off0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 280,
+						"h": 280
+					},
+					"spriteSourceSize": {
+						"x": 65,
+						"y": 65,
+						"w": 150,
+						"h": 151
+					},
+					"frame": {
+						"x": 826,
+						"y": 1063,
+						"w": 150,
+						"h": 151
+					}
+				},
+				{
+					"filename": "switch/switch0019",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 18,
+						"w": 107,
+						"h": 142
+					},
+					"frame": {
+						"x": 978,
+						"y": 1063,
+						"w": 107,
+						"h": 142
+					}
+				},
+				{
+					"filename": "switch/switch0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 18,
+						"w": 96,
+						"h": 142
+					},
+					"frame": {
+						"x": 1087,
+						"y": 1063,
+						"w": 96,
+						"h": 142
+					}
+				},
+				{
+					"filename": "switch/switch0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 11,
+						"w": 82,
+						"h": 149
+					},
+					"frame": {
+						"x": 1185,
+						"y": 1063,
+						"w": 82,
+						"h": 149
+					}
+				},
+				{
+					"filename": "switch/switch0017",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 11,
+						"w": 82,
+						"h": 149
+					},
+					"frame": {
+						"x": 978,
+						"y": 1207,
+						"w": 82,
+						"h": 149
+					}
+				},
+				{
+					"filename": "switch/switch0018",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 18,
+						"w": 96,
+						"h": 142
+					},
+					"frame": {
+						"x": 657,
+						"y": 1232,
+						"w": 96,
+						"h": 142
+					}
+				},
+				{
+					"filename": "switch/switch0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 18,
+						"w": 89,
+						"h": 142
+					},
+					"frame": {
+						"x": 755,
+						"y": 1232,
+						"w": 89,
+						"h": 142
+					}
+				},
+				{
+					"filename": "switch/switch0020",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 18,
+						"w": 89,
+						"h": 142
+					},
+					"frame": {
+						"x": 846,
+						"y": 1216,
+						"w": 89,
+						"h": 142
+					}
+				},
+				{
+					"filename": "switch/switch0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 18,
+						"w": 82,
+						"h": 142
+					},
+					"frame": {
+						"x": 1062,
+						"y": 1207,
+						"w": 82,
+						"h": 142
+					}
+				},
+				{
+					"filename": "switch/switch0022",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 18,
+						"w": 82,
+						"h": 142
+					},
+					"frame": {
+						"x": 1062,
+						"y": 1207,
+						"w": 82,
+						"h": 142
+					}
+				},
+				{
+					"filename": "switch/switch0026",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 18,
+						"w": 82,
+						"h": 142
+					},
+					"frame": {
+						"x": 1062,
+						"y": 1207,
+						"w": 82,
+						"h": 142
+					}
+				},
+				{
+					"filename": "switch/switch0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 18,
+						"w": 82,
+						"h": 142
+					},
+					"frame": {
+						"x": 1146,
+						"y": 1214,
+						"w": 82,
+						"h": 142
+					}
+				},
+				{
+					"filename": "switch/switch0021",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 18,
+						"w": 82,
+						"h": 142
+					},
+					"frame": {
+						"x": 1062,
+						"y": 1351,
+						"w": 82,
+						"h": 142
+					}
+				},
+				{
+					"filename": "switch/switch0023",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 18,
+						"w": 82,
+						"h": 142
+					},
+					"frame": {
+						"x": 657,
+						"y": 1376,
+						"w": 82,
+						"h": 142
+					}
+				},
+				{
+					"filename": "switch/switch0024",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 18,
+						"w": 82,
+						"h": 142
+					},
+					"frame": {
+						"x": 741,
+						"y": 1376,
+						"w": 82,
+						"h": 142
+					}
+				},
+				{
+					"filename": "switch/switch0025",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 107,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 18,
+						"w": 82,
+						"h": 142
+					},
+					"frame": {
+						"x": 825,
+						"y": 1376,
+						"w": 82,
+						"h": 142
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:1fe8b08cb89f4b4c58e4a69b252d1a66:567b9d29a0f18bd9861564d417a5d187:3e9da99a686882fd2d725ea6aad50d04$"
+	}
+}
