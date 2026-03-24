@@ -19,79 +19,231 @@
     "displayList": [
         {
             "type": "Image",
-            "id": "35457aaa-97a7-4ce5-8a8c-50288c3378b3",
+            "id": "d00d76aa-ceea-4713-a622-c0c28fb034e5",
             "label": "bg",
             "texture": {
                 "key": "attic",
                 "frame": "bg"
             },
-            "x": -11,
-            "y": -6,
-            "originX": 0,
-            "originY": 0
+            "x": 788,
+            "y": 478
         },
         {
             "type": "Image",
-            "id": "5415a75b-9831-4ffa-a621-3222772839b7",
-            "label": "arm",
+            "id": "2e590b3d-7554-4677-a466-ac379194f608",
+            "label": "puffle",
             "texture": {
                 "key": "attic",
-                "frame": "arm"
+                "frame": "puffle"
             },
-            "x": 223,
-            "y": 606,
-            "originX": 0.497143,
-            "originY": 0.649402
+            "x": 1332,
+            "y": 501.11796818253663,
+            "originY": 0.48207583340859705
+        },
+        {
+            "type": "Image",
+            "id": "be58038f-90dc-4a0e-86f9-3ce2eb0f913c",
+            "label": "puffle1",
+            "texture": {
+                "key": "attic",
+                "frame": "puffle1"
+            },
+            "x": 1386,
+            "y": 574.9704018712539,
+            "originY": 0.7390189712434452
         },
         {
             "type": "Sprite",
-            "id": "744bf6b7-7721-40a8-9619-6d45e1fc6b44",
+            "id": "3c02ca23-a7d6-4a5f-a766-57862fa2131a",
             "label": "horse",
             "components": [
-                "SimpleButton",
-                "Animation"
+                "Animation",
+                "SimpleButton"
             ],
             "Animation.key": "horse/horse",
-            "Animation.end": 67,
+            "Animation.end": 55,
             "Animation.repeat": 0,
+            "Animation.autoPlay": false,
             "Animation.onHover": true,
             "Animation.stopOnOut": false,
+            "SimpleButton.pixelPerfect": true,
+            "SimpleButton.useHandCursor": false,
             "texture": {
                 "key": "attic",
                 "frame": "horse/horse0001"
             },
-            "x": 1365,
-            "y": 633,
-            "originX": 0.544,
-            "originY": 0.503185
+            "x": 1461.4442007718626,
+            "y": 621.2958592278852,
+            "originX": 0.5123707021648405,
+            "originY": 0.7235918122472429
         },
         {
             "type": "Image",
-            "id": "65a936ef-a9a8-486c-977e-31ccc0f17219",
-            "label": "box",
+            "id": "af44ccd1-a6b2-4634-918f-24e2b26acdb6",
+            "label": "seat",
             "texture": {
                 "key": "attic",
-                "frame": "box"
+                "frame": "seat"
             },
-            "x": -7,
-            "y": 964,
-            "originX": 0,
-            "originY": 1
+            "x": 1155.8809814453125,
+            "y": 600.7294607773533,
+            "originX": 0.6648470933318208,
+            "originY": 0.10673530704467385
         },
         {
-            "prefabId": "d3866883-7507-4f66-a7e3-bc9a896c4a22",
-            "id": "b7299c9d-fbcb-4d63-9534-1ecdf57d3e0e",
-            "unlock": [
-                "x",
-                "y"
-            ],
-            "label": "table204",
-            "scope": "CLASS",
-            "x": 1140,
-            "y": 814
+            "type": "Image",
+            "id": "96bc0fb9-e6c6-4e64-b716-6bdc63e8fc4f",
+            "label": "seat1",
+            "texture": {
+                "key": "attic",
+                "frame": "seat1"
+            },
+            "x": 1053,
+            "y": 704.0420790185194,
+            "originY": 0.09418845148245343
         },
         {
-            "prefabId": "d2fdc365-c022-4a72-8cdf-3f339d862cf6",
+            "type": "Image",
+            "id": "4881da51-f3e3-482a-82e3-64da5c3391f8",
+            "label": "table",
+            "texture": {
+                "key": "attic",
+                "frame": "table"
+            },
+            "x": 1084.523019794673,
+            "y": 720.4983649243786,
+            "originX": 0.008420808548419277,
+            "originY": 0.5963999216365182
+        },
+        {
+            "type": "Image",
+            "id": "7b70efec-6336-48a4-b2cb-ba4f2ef4468f",
+            "label": "seat2",
+            "texture": {
+                "key": "attic",
+                "frame": "seat2"
+            },
+            "x": 1162.6038885132582,
+            "y": 774.3983731261834,
+            "originX": 0.5343571036901844,
+            "originY": 0.1483740104554538
+        },
+        {
+            "type": "Image",
+            "id": "12d0f956-1c06-4c4b-902f-357b2c3b21b0",
+            "label": "seat6",
+            "texture": {
+                "key": "attic",
+                "frame": "seat6"
+            },
+            "x": 308,
+            "y": 439.03916198120277,
+            "originY": 0.14437183321156027
+        },
+        {
+            "type": "Image",
+            "id": "185793d5-b1f8-48dd-bc51-a107e2270ffe",
+            "label": "seat3",
+            "texture": {
+                "key": "attic",
+                "frame": "seat3"
+            },
+            "x": 141.26142008076602,
+            "y": 526.6515248001309,
+            "originX": 0.4454818257173255,
+            "originY": 0.4885996349520918
+        },
+        {
+            "type": "Image",
+            "id": "b253c3e1-724e-4728-892f-a48bdce7d5d1",
+            "label": "seat_top",
+            "texture": {
+                "key": "attic",
+                "frame": "seat_top"
+            },
+            "x": 70.75527954101562,
+            "y": 583.2256958383667,
+            "originX": 0.713122647472496,
+            "originY": 0.6509395929776443
+        },
+        {
+            "type": "Image",
+            "id": "59519ecc-c55f-4f42-b515-8989b788980d",
+            "label": "fence",
+            "texture": {
+                "key": "attic",
+                "frame": "fence"
+            },
+            "x": 742.1574172888048,
+            "y": 491.2649230957031,
+            "originX": 0.4846795194349356,
+            "originY": 0.400662428829339
+        },
+        {
+            "type": "Image",
+            "id": "34a94329-f66c-4a49-99ee-8e02606451eb",
+            "label": "fence1",
+            "texture": {
+                "key": "attic",
+                "frame": "fence1"
+            },
+            "x": 873.5,
+            "y": 589
+        },
+        {
+            "type": "Image",
+            "id": "3a15e68c-ccfb-4f61-925f-b938acf39988",
+            "label": "seat5",
+            "texture": {
+                "key": "attic",
+                "frame": "seat5"
+            },
+            "x": 794.6602172851562,
+            "y": 705.0594427255791,
+            "originX": 0.6459698247361143,
+            "originY": 0.22759071807568423
+        },
+        {
+            "type": "Image",
+            "id": "ad0d5528-e08e-48b2-a4f1-a92e8e3ff3a6",
+            "label": "seat5_top",
+            "texture": {
+                "key": "attic",
+                "frame": "seat5_top"
+            },
+            "x": 615.434869469569,
+            "y": 854.636962890625,
+            "originX": 0.35602157648051413,
+            "originY": 0.5429830400230791
+        },
+        {
+            "type": "Image",
+            "id": "7268f314-635f-484a-a2a8-577515ad3a6f",
+            "label": "seat4",
+            "texture": {
+                "key": "attic",
+                "frame": "seat4"
+            },
+            "x": 120.19107055664062,
+            "y": 678.0384100370438,
+            "originX": 0.5125923526370734,
+            "originY": 0.28774015586133217
+        },
+        {
+            "type": "Image",
+            "id": "f5230fda-f915-49e2-bf6d-2839b55825cb",
+            "label": "seat4_top",
+            "texture": {
+                "key": "attic",
+                "frame": "seat4_top"
+            },
+            "x": 324.37069357696066,
+            "y": 732.4210815429688,
+            "originX": 1.022011039249839,
+            "originY": 0.2001099770261797
+        },
+        {
+            "prefabId": "79900ae0-9499-4b86-b218-2aa3a502bb4b",
             "id": "10978010-998d-4d10-a499-dedb1a0b8d9e",
             "unlock": [
                 "x",
@@ -99,20 +251,8 @@
             ],
             "label": "table203",
             "scope": "CLASS",
-            "x": 800,
-            "y": 772
-        },
-        {
-            "prefabId": "8163f2e4-12be-4ba3-9eb1-464060e5ecd3",
-            "id": "13d058c1-5258-4e05-b754-8e0db4562ace",
-            "unlock": [
-                "x",
-                "y"
-            ],
-            "label": "table202",
-            "scope": "CLASS",
-            "x": 481,
-            "y": 774
+            "x": 663,
+            "y": 644
         },
         {
             "prefabId": "d2fdc365-c022-4a72-8cdf-3f339d862cf6",
@@ -121,13 +261,25 @@
                 "x",
                 "y"
             ],
-            "label": "table201",
+            "label": "table202",
             "scope": "CLASS",
-            "x": 861,
-            "y": 593
+            "x": 541,
+            "y": 700
         },
         {
-            "prefabId": "a6e91d83-75ce-421c-94ea-d375188195eb",
+            "prefabId": "434a10ea-4e75-41a1-8f93-bb717462a888",
+            "id": "13d058c1-5258-4e05-b754-8e0db4562ace",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "table201",
+            "scope": "CLASS",
+            "x": 393.5,
+            "y": 705
+        },
+        {
+            "prefabId": "29d34b11-1a2c-42ba-8cf1-feb47cb51830",
             "id": "d21611fa-2e39-4c5e-8fc1-d9e5303a15b5",
             "unlock": [
                 "x",
@@ -135,8 +287,164 @@
             ],
             "label": "table200",
             "scope": "CLASS",
-            "x": 601,
-            "y": 633
+            "x": 276,
+            "y": 610.5
+        },
+        {
+            "type": "Container",
+            "id": "a3385c93-7889-453d-beef-334c9e511e83",
+            "label": "foreground",
+            "x": 1680.993585368835,
+            "y": 1149.502389886177,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "6de89d31-4568-4162-b295-b2a225891e99",
+                    "label": "box_back",
+                    "texture": {
+                        "key": "attic",
+                        "frame": "box"
+                    },
+                    "x": -696.9936312226112,
+                    "y": -274.5022933690366
+                },
+                {
+                    "type": "Image",
+                    "id": "5b0b61e4-b8c0-41fc-96f1-9a9901830b8f",
+                    "label": "box_close",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "attic",
+                        "frame": "box_close"
+                    },
+                    "x": -705.9936312226112,
+                    "y": -304.5022933690366
+                },
+                {
+                    "type": "Sprite",
+                    "id": "4f2bff06-8d97-4fd1-93c0-556828bdefff",
+                    "label": "dimension_anim",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "attic",
+                        "frame": "dimension/bg"
+                    },
+                    "x": -695.9936312226112,
+                    "y": -315.0022933690366,
+                    "visible": false
+                },
+                {
+                    "type": "Sprite",
+                    "id": "acada6d1-0b81-42f6-8c19-61593d26ed45",
+                    "label": "dimension_ring",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "dimension/ring",
+                    "Animation.end": 20,
+                    "Animation.autoPlay": false,
+                    "texture": {
+                        "key": "attic",
+                        "frame": "dimension/ring0001"
+                    },
+                    "x": -696,
+                    "y": -314.5,
+                    "visible": false
+                },
+                {
+                    "type": "Sprite",
+                    "id": "b60cd4e6-5b14-4fab-9d61-28f1bff9397d",
+                    "label": "dimension_stars",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "dimension/stars",
+                    "Animation.end": 25,
+                    "Animation.autoPlay": false,
+                    "texture": {
+                        "key": "attic",
+                        "frame": "dimension/stars0001"
+                    },
+                    "x": -696,
+                    "y": -315,
+                    "visible": false
+                },
+                {
+                    "type": "Image",
+                    "id": "926a58c3-b2ce-4a8c-bd77-545a27fa7292",
+                    "label": "box_open",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "attic",
+                        "frame": "box_open"
+                    },
+                    "x": -674.9936312226112,
+                    "y": -348.5022933690366,
+                    "visible": false
+                },
+                {
+                    "type": "Image",
+                    "id": "b5fd09ff-1e21-4bff-8c0a-85d483d6c7f6",
+                    "label": "thing",
+                    "texture": {
+                        "key": "attic",
+                        "frame": "thing"
+                    },
+                    "x": -801.9936312226112,
+                    "y": -305.5022933690366
+                },
+                {
+                    "type": "Image",
+                    "id": "4730624a-4163-45dc-a706-ee865c77b405",
+                    "label": "fg",
+                    "texture": {
+                        "key": "attic",
+                        "frame": "fg"
+                    },
+                    "x": -921.9936312226112,
+                    "y": -281.0022933690366
+                }
+            ]
+        },
+        {
+            "type": "Rectangle",
+            "id": "88e38a58-27c8-4e1a-a79f-31de08312bef",
+            "label": "lodge",
+            "components": [
+                "Zone",
+                "MoveTo"
+            ],
+            "MoveTo.x": "1242",
+            "MoveTo.y": "504",
+            "x": 1227,
+            "y": 303,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "width": 275,
+            "height": 430
+        },
+        {
+            "type": "Rectangle",
+            "id": "86739cf9-a801-42fd-a9f1-0e33348010c4",
+            "label": "dimension",
+            "components": [
+                "Zone",
+                "MoveTo"
+            ],
+            "Zone.hoverCallback": "() => this.onDimensionOver()",
+            "Zone.hoverOutCallback": "() => this.onDimensionOut()",
+            "MoveTo.x": "976",
+            "MoveTo.y": "816",
+            "x": 997,
+            "y": 837,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "width": 155,
+            "height": 120
         }
     ],
     "plainObjects": [],
@@ -151,14 +459,27 @@
             "id": "167f5623-6351-4c6d-ad9c-fa45cd2b2108",
             "label": "sort",
             "objectIds": [
-                "65a936ef-a9a8-486c-977e-31ccc0f17219",
-                "5415a75b-9831-4ffa-a621-3222772839b7",
-                "744bf6b7-7721-40a8-9619-6d45e1fc6b44",
                 "13d058c1-5258-4e05-b754-8e0db4562ace",
                 "d21611fa-2e39-4c5e-8fc1-d9e5303a15b5",
                 "196decac-e92d-4938-81d3-a7b0cc0e2ee3",
                 "10978010-998d-4d10-a499-dedb1a0b8d9e",
-                "b7299c9d-fbcb-4d63-9534-1ecdf57d3e0e"
+                "a3385c93-7889-453d-beef-334c9e511e83",
+                "12d0f956-1c06-4c4b-902f-357b2c3b21b0",
+                "185793d5-b1f8-48dd-bc51-a107e2270ffe",
+                "b253c3e1-724e-4728-892f-a48bdce7d5d1",
+                "2e590b3d-7554-4677-a466-ac379194f608",
+                "be58038f-90dc-4a0e-86f9-3ce2eb0f913c",
+                "3c02ca23-a7d6-4a5f-a766-57862fa2131a",
+                "4881da51-f3e3-482a-82e3-64da5c3391f8",
+                "af44ccd1-a6b2-4634-918f-24e2b26acdb6",
+                "96bc0fb9-e6c6-4e64-b716-6bdc63e8fc4f",
+                "7b70efec-6336-48a4-b2cb-ba4f2ef4468f",
+                "59519ecc-c55f-4f42-b515-8989b788980d",
+                "34a94329-f66c-4a49-99ee-8e02606451eb",
+                "ad0d5528-e08e-48b2-a4f1-a92e8e3ff3a6",
+                "3a15e68c-ccfb-4f61-925f-b938acf39988",
+                "7268f314-635f-484a-a2a8-577515ad3a6f",
+                "f5230fda-f915-49e2-bf6d-2839b55825cb"
             ]
         }
     ]

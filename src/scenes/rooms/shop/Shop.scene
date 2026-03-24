@@ -18,33 +18,137 @@
     "displayList": [
         {
             "type": "Image",
-            "id": "46f71fe7-03d6-4683-a9e5-320b6461a1ee",
-            "label": "bg",
-            "components": [],
+            "id": "88bc0fe3-61d8-4f38-9d82-56eef9a73800",
+            "label": "background",
             "texture": {
                 "key": "shop",
-                "frame": "bg"
+                "frame": "background"
             },
-            "originX": 0,
-            "originY": 0
+            "x": 760,
+            "y": 465
         },
         {
             "type": "Image",
-            "id": "3bfa42c0-a436-44cf-86a8-37b091f9fda0",
-            "label": "box",
-            "components": [],
+            "id": "99f6b8f8-8ce1-4897-b9d0-8f442d7b0641",
+            "label": "chair",
             "texture": {
                 "key": "shop",
-                "frame": "box"
+                "frame": "chair"
             },
-            "x": 22,
-            "y": 933,
-            "originX": 0.4098360655737705,
-            "originY": 0.7272727272727273
+            "x": 1359,
+            "y": 353.8952732397186,
+            "originY": 0.4454806780821474
+        },
+        {
+            "type": "Container",
+            "id": "80b2ace9-13ad-4790-bb7d-44165715bf57",
+            "label": "table_shop",
+            "x": 1342.5464033541245,
+            "y": 492.13258640042227,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "0937046b-10d0-4d1c-989f-270554df9f65",
+                    "label": "table",
+                    "texture": {
+                        "key": "shop",
+                        "frame": "table"
+                    },
+                    "x": 0.4536032442463238,
+                    "y": -40.1325795834465
+                },
+                {
+                    "type": "Sprite",
+                    "id": "1d92f58d-27a3-44ba-b6e7-102bc46fad0d",
+                    "label": "display",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton",
+                        "Animation"
+                    ],
+                    "SimpleButton.pixelPerfect": true,
+                    "SimpleButton.useHandCursor": false,
+                    "Animation.key": "display",
+                    "Animation.end": 24,
+                    "Animation.repeat": 0,
+                    "Animation.autoPlay": false,
+                    "Animation.onHover": true,
+                    "Animation.stopOnOut": false,
+                    "texture": {
+                        "key": "shop",
+                        "frame": "display0001"
+                    },
+                    "x": 62.953603244246324,
+                    "y": -64.1325795834465
+                },
+                {
+                    "type": "Sprite",
+                    "id": "ded4472d-134e-471b-86de-7688adcf4343",
+                    "label": "register",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.hoverCallback": "() => this.onRegisterOver()",
+                    "SimpleButton.pixelPerfect": true,
+                    "SimpleButton.useHandCursor": false,
+                    "texture": {
+                        "key": "shop",
+                        "frame": "register0001"
+                    },
+                    "x": -64,
+                    "y": -148
+                }
+            ]
         },
         {
             "type": "Image",
-            "id": "3cd503be-8016-4426-ad8e-3c7518a4a732",
+            "id": "eaad21f1-6e8a-41a7-a41c-02e2cc9e24ab",
+            "label": "chest",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "chest",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "MoveTo.x": "1320",
+            "MoveTo.y": "590",
+            "texture": {
+                "key": "shop",
+                "frame": "chest"
+            },
+            "x": 1344.5,
+            "y": 569.5518815505158,
+            "originY": 0.7794717406146286
+        },
+        {
+            "type": "Image",
+            "id": "2ab2ab5b-3297-4261-9be6-719157332266",
+            "label": "seat2",
+            "texture": {
+                "key": "shop",
+                "frame": "seat2"
+            },
+            "x": 1105,
+            "y": 581.9390996407741,
+            "originY": 0.13740592624705036
+        },
+        {
+            "type": "Image",
+            "id": "d8ddf9ff-9c93-4eb4-8477-52f20bddf9d7",
+            "label": "seat3",
+            "texture": {
+                "key": "shop",
+                "frame": "seat3"
+            },
+            "x": 1045,
+            "y": 646.2441264040397,
+            "originY": 0.15429675133947532
+        },
+        {
+            "type": "Image",
+            "id": "f0e6f21c-177b-4568-b1ee-6f9542b37b0b",
             "label": "door",
             "components": [
                 "Button",
@@ -53,179 +157,202 @@
             "Button.spriteName": "door",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
-            "MoveTo.x": 1080,
-            "MoveTo.y": 466,
+            "MoveTo.x": "1100",
+            "MoveTo.y": "360",
             "texture": {
                 "key": "shop",
                 "frame": "door"
             },
-            "x": 1028,
-            "y": 132,
-            "originX": 0,
-            "originY": 0
+            "x": 1098.5,
+            "y": 234
         },
         {
             "type": "Sprite",
-            "id": "02dc49d0-9606-4307-98f3-627e2f056f2c",
-            "label": "speaker",
+            "id": "22d395bd-6682-497c-b512-a841672e3ae5",
+            "label": "audio",
             "components": [
-                "SimpleButton",
                 "Animation"
             ],
-            "SimpleButton.pixelPerfect": true,
-            "Animation.key": "speaker/speaker",
-            "Animation.end": 30,
-            "Animation.repeat": 0,
-            "Animation.autoPlay": false,
-            "Animation.onHover": true,
-            "Animation.stopOnOut": false,
+            "Animation.key": "audio",
+            "Animation.end": 10,
             "texture": {
                 "key": "shop",
-                "frame": "speaker/speaker0003"
+                "frame": "audio0001"
             },
-            "x": -2,
-            "y": 175,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Container",
-            "id": "0fa846db-53ed-4ef1-a4f3-ed6f5e9df94c",
-            "label": "container",
-            "components": [],
-            "x": 1324.9695028627973,
-            "y": 663.5011002882876,
-            "list": [
-                {
-                    "type": "Image",
-                    "id": "78314dc0-d6d0-4aef-a1c6-28389cb7b71d",
-                    "label": "counter",
-                    "components": [],
-                    "texture": {
-                        "key": "shop",
-                        "frame": "counter"
-                    },
-                    "x": 0.030536885885567244,
-                    "y": 1.4989092534428892,
-                    "originX": 0.4,
-                    "originY": 0.8102766798418972
-                },
-                {
-                    "type": "Sprite",
-                    "id": "a9db8d0e-fb78-4440-a758-1a2a61b0413a",
-                    "label": "phone",
-                    "scope": "CLASS",
-                    "components": [
-                        "Animation"
-                    ],
-                    "Animation.key": "phone/phone",
-                    "Animation.end": 55,
-                    "Animation.repeat": 0,
-                    "Animation.autoPlay": false,
-                    "Animation.onHover": true,
-                    "Animation.stopOnOut": false,
-                    "texture": {
-                        "key": "shop",
-                        "frame": "phone/phone0001"
-                    },
-                    "x": 63.03053688588557,
-                    "y": -177.5010907465571,
-                    "originX": 0,
-                    "originY": 0
-                },
-                {
-                    "type": "Sprite",
-                    "id": "0e8b50c3-2b5a-4d04-bc0d-ae79c0ecf2a9",
-                    "label": "register",
-                    "scope": "CLASS",
-                    "components": [
-                        "Animation"
-                    ],
-                    "Animation.key": "register/register",
-                    "Animation.end": 35,
-                    "Animation.repeat": 0,
-                    "Animation.autoPlay": false,
-                    "Animation.onHover": true,
-                    "Animation.stopOnOut": false,
-                    "texture": {
-                        "key": "shop",
-                        "frame": "register/register0001"
-                    },
-                    "x": -102.96946311411443,
-                    "y": -289.5010907465571,
-                    "originX": 0,
-                    "originY": 0
-                }
-            ]
-        },
-        {
-            "type": "Rectangle",
-            "id": "1390e2df-c976-4d52-90a4-521ccaffd0d4",
-            "label": "registerZone",
-            "components": [
-                "Zone"
-            ],
-            "Zone.hoverCallback": "() => this.register.__Animation.play()",
-            "x": 1292,
-            "y": 467,
-            "alpha": 0.5,
-            "isFilled": true,
-            "fillColor": "#00ff00",
-            "width": 110,
-            "height": 100
-        },
-        {
-            "type": "Rectangle",
-            "id": "205fb8aa-d568-472e-bd38-6fc33cdca4e4",
-            "label": "phoneZone",
-            "components": [
-                "Zone"
-            ],
-            "Zone.hoverCallback": "() => this.phone.__Animation.play()",
-            "x": 1428,
-            "y": 541,
-            "alpha": 0.5,
-            "isFilled": true,
-            "fillColor": "#00ff00",
-            "width": 75,
-            "height": 60
+            "x": 756.5,
+            "y": 221
         },
         {
             "type": "Image",
-            "id": "d9d3f441-7715-4324-826e-6839691ce8d1",
-            "label": "catalog",
+            "id": "da5a34f9-615f-428f-adc0-7aed3f037d56",
+            "label": "curtain",
             "components": [
-                "Button"
+                "Button",
+                "MoveTo"
             ],
-            "Button.spriteName": "catalog",
-            "Button.callback": "() => this.interface.loadWidget('ClothingCatalog')",
+            "Button.spriteName": "curtain",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
+            "MoveTo.x": "470",
+            "MoveTo.y": "390",
             "texture": {
                 "key": "shop",
-                "frame": "catalog"
+                "frame": "curtain"
             },
-            "x": 1340,
-            "y": 1055,
-            "originX": 0,
-            "originY": 2
+            "x": 454.5,
+            "y": 278
+        },
+        {
+            "type": "Image",
+            "id": "e013d6dc-5048-4cde-9905-0b8ee5354b96",
+            "label": "clothes",
+            "texture": {
+                "key": "shop",
+                "frame": "clothes"
+            },
+            "x": 355,
+            "y": 508.76177551653024,
+            "originY": 0.713772986648012
+        },
+        {
+            "type": "Image",
+            "id": "4484bb68-3916-4156-aaf6-e2a70840eadd",
+            "label": "seat",
+            "texture": {
+                "key": "shop",
+                "frame": "seat"
+            },
+            "x": 292,
+            "y": 630
+        },
+        {
+            "type": "Image",
+            "id": "07bd4850-afab-4864-b315-52de04b9599e",
+            "label": "seat_top",
+            "texture": {
+                "key": "shop",
+                "frame": "seat_top"
+            },
+            "x": 306,
+            "y": 694.431136560986,
+            "originY": 0.7173153450205424
+        },
+        {
+            "type": "Image",
+            "id": "7fcdb258-bc77-47c2-a3cd-d65561a2db9b",
+            "label": "seat1",
+            "texture": {
+                "key": "shop",
+                "frame": "seat1"
+            },
+            "x": 335,
+            "y": 748
+        },
+        {
+            "type": "Image",
+            "id": "b78dd93a-6339-41eb-b42d-4066c2da5c40",
+            "label": "seat1_top",
+            "texture": {
+                "key": "shop",
+                "frame": "seat1_top"
+            },
+            "x": 350,
+            "y": 816.804237489733,
+            "originY": 0.6885430286487126
+        },
+        {
+            "type": "Image",
+            "id": "f7fec45f-a7c2-4c97-89a2-f7a126954911",
+            "label": "light",
+            "texture": {
+                "key": "shop",
+                "frame": "light"
+            },
+            "x": 500,
+            "y": 109
+        },
+        {
+            "type": "Image",
+            "id": "ec07c84c-6766-4807-b6f2-2c03c659ec42",
+            "label": "foreground",
+            "texture": {
+                "key": "shop",
+                "frame": "foreground"
+            },
+            "x": 1632.5,
+            "y": 978.5,
+            "originX": 1,
+            "originY": 1
+        },
+        {
+            "type": "Container",
+            "id": "fb29b06b-360b-4099-9501-052ee6b62a63",
+            "label": "interface_catalogs",
+            "x": 1632.4752221961078,
+            "y": 979.3435033898297,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "b0877412-899f-4078-b81f-02bf4b244f95",
+                    "label": "clothing",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "clothing",
+                    "Button.callback": "() => this.interface.loadWidget('ClothingCatalog')",
+                    "Button.activeFrame": false,
+                    "Button.pixelPerfect": true,
+                    "texture": {
+                        "key": "shop",
+                        "frame": "clothing"
+                    },
+                    "x": -226.4752633998835,
+                    "y": -105.34353973744919
+                },
+                {
+                    "type": "Image",
+                    "id": "83d1a766-d1b8-49e7-ba9b-9d363deb5e8b",
+                    "label": "redemption",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "redemption",
+                    "Button.activeFrame": false,
+                    "Button.pixelPerfect": true,
+                    "texture": {
+                        "key": "shop",
+                        "frame": "redemption"
+                    },
+                    "x": -234.4752633998835,
+                    "y": -216.3435397374492
+                }
+            ]
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     },
     "lists": [
         {
             "id": "74808b14-d54a-4e8f-8e73-510aada4154f",
             "label": "sort",
             "objectIds": [
-                "0fa846db-53ed-4ef1-a4f3-ed6f5e9df94c",
-                "3bfa42c0-a436-44cf-86a8-37b091f9fda0",
-                "d9d3f441-7715-4324-826e-6839691ce8d1"
+                "fb29b06b-360b-4099-9501-052ee6b62a63",
+                "ec07c84c-6766-4807-b6f2-2c03c659ec42",
+                "80b2ace9-13ad-4790-bb7d-44165715bf57",
+                "eaad21f1-6e8a-41a7-a41c-02e2cc9e24ab",
+                "99f6b8f8-8ce1-4897-b9d0-8f442d7b0641",
+                "e013d6dc-5048-4cde-9905-0b8ee5354b96",
+                "4484bb68-3916-4156-aaf6-e2a70840eadd",
+                "07bd4850-afab-4864-b315-52de04b9599e",
+                "7fcdb258-bc77-47c2-a3cd-d65561a2db9b",
+                "b78dd93a-6339-41eb-b42d-4066c2da5c40",
+                "2ab2ab5b-3297-4261-9be6-719157332266",
+                "d8ddf9ff-9c93-4eb4-8477-52f20bddf9d7"
             ]
         }
     ]

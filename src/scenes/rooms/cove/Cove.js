@@ -1,6 +1,6 @@
 import RoomScene from '../RoomScene'
 
-import { Animation, Button, MoveTo } from '@components/components'
+import { Animation, Button, MoveTo, ShowHint, SimpleButton } from '@components/components'
 
 
 /* START OF COMPILED CODE */
@@ -10,6 +10,8 @@ export default class Cove extends RoomScene {
     constructor() {
         super("Cove");
 
+        /** @type {Phaser.GameObjects.Sprite} */
+        this.catalog_obj;
         /** @type {Array<Phaser.GameObjects.Image|Phaser.GameObjects.Sprite>} */
         this.sort;
 
@@ -33,146 +35,208 @@ export default class Cove extends RoomScene {
     /** @returns {void} */
     _create() {
 
-        // bg
-        const bg = this.add.image(-2, -15, "cove", "bg");
-        bg.setOrigin(0, 0);
+        // background
+        this.add.image(736, 435, "cove", "background");
 
-        // cliff_1
-        const cliff_1 = this.add.image(-5, 5, "cove", "cliff_1");
-        cliff_1.setOrigin(0, 0);
+        // chair
+        const chair = this.add.image(1122.4808349609375, 446.1038406653372, "cove", "chair");
+        chair.setOrigin(0.5467248439792574, 0.4692064692645214);
 
-        // water_water_15
-        const water_water_15 = this.add.image(1109, 673, "cove", "water/water_15");
-        water_water_15.setOrigin(0.5011135857461024, 2.909090909090909);
+        // chair1
+        this.add.image(1312, 536, "cove", "chair1");
 
-        // water_water_14
-        const water_water_14 = this.add.image(1034, 695, "cove", "water/water_14");
-        water_water_14.setOrigin(0.5, 1.9545454545454546);
+        // chair1_front
+        const chair1_front = this.add.image(1317.340087890625, 547.2269074048932, "cove", "chair1_front");
+        chair1_front.setOrigin(0.22365928761528323, 0.742944114066411);
 
-        // water_water_13
-        const water_water_13 = this.add.image(1002, 717, "cove", "water/water_13");
-        water_water_13.setOrigin(0.5006993006993007, 1.9545454545454546);
+        // fishs
+        const fishs = this.add.image(142.92039723969856, 547.2289428710938, "cove", "fishs");
+        fishs.setOrigin(0.6590208375077141, 0.7222794293451765);
 
-        // water_water_12
-        const water_water_12 = this.add.image(995, 739, "cove", "water/water_12");
-        water_water_12.setOrigin(0.5, 1.9545454545454546);
+        // life_front
+        const life_front = this.add.image(840.443603515625, 261.7193440699814, "cove", "life_front");
+        life_front.setOrigin(0.31682033293429485, 0.8995799443980665);
 
-        // water_water_11
-        const water_water_11 = this.add.image(1011, 761, "cove", "water/water_11");
-        water_water_11.setOrigin(0.5005662514156285, 1.9545454545454546);
+        // life_jacket
+        const life_jacket = this.add.image(456.8244797162127, 365.2579650878906, "cove", "life_jacket");
+        life_jacket.setOrigin(0.41746743154640514, 0.8548379246783714);
 
-        // water_water_10
-        const water_water_10 = this.add.image(1031, 783, "cove", "water/water_10");
-        water_water_10.setOrigin(0.5005045408678103, 1.9545454545454546);
+        // soda
+        const soda = this.add.image(909, 526.3774587700337, "cove", "soda");
+        soda.setOrigin(0.5, 0.7481437594225379);
 
-        // water_water_9
-        const water_water_9 = this.add.image(1024, 805, "cove", "water/water_9");
-        water_water_9.setOrigin(0.5, 1.9545454545454546);
+        // surf_shack
+        const surf_shack = this.add.image(1251.0020175794402, 366.8509008935769, "cove", "surf_shack");
+        surf_shack.setOrigin(0.4294157207440005, 0.8679508425856894);
 
-        // water_water_8
-        const water_water_8 = this.add.image(1014, 827, "cove", "water/water_8");
-        water_water_8.setOrigin(0.5, 1.65625);
+        // surf_sign
+        const surf_sign = this.add.image(1259, 366.9719915325895, "cove", "surf_sign");
+        surf_sign.setOrigin(0.5, 2.4150166942513605);
 
-        // water_water_7
-        const water_water_7 = this.add.image(1008, 849, "cove", "water/water_7");
-        water_water_7.setOrigin(0.5004821600771456, 1.9545454545454546);
+        // table
+        const table = this.add.image(1216.5, 476.16162353684047, "cove", "table");
+        table.setOrigin(0.5, 0.7057928258608087);
 
-        // water_water_6
-        const water_water_6 = this.add.image(1008, 871, "cove", "water/water_6");
-        water_water_6.setOrigin(0.5004812319538018, 1.9545454545454546);
+        // rod
+        const rod = this.add.image(1031, 499.5418428814006, "cove", "rod");
+        rod.setOrigin(0.5, 0.6671832817996444);
 
-        // water_water_5
-        const water_water_5 = this.add.image(1018, 893, "cove", "water/water_5");
-        water_water_5.setOrigin(0.5, 1.9545454545454546);
+        // rod1
+        const rod1 = this.add.image(1104.407032804009, 553.6478271484375, "cove", "rod1");
+        rod1.setOrigin(0.7432611584676853, 0.837314451704496);
 
-        // water_water_4
-        const water_water_4 = this.add.image(1026, 915, "cove", "water/water_4");
-        water_water_4.setOrigin(0.5005015045135406, 1.9545454545454546);
+        // rod2
+        const rod2 = this.add.image(1268.1595944601638, 575.0101436433706, "cove", "rod2");
+        rod2.setOrigin(0.49719864820054605, 0.736068971864122);
 
-        // water_water_3
-        const water_water_3 = this.add.image(1005, 937, "cove", "water/water_3");
-        water_water_3.setOrigin(0.5, 1.9545454545454546);
+        // wood
+        const wood = this.add.image(373, 621.541693712318, "cove", "wood");
+        wood.setOrigin(0.5, 0.19863505918689348);
 
-        // water_water_2
-        const water_water_2 = this.add.image(1005, 959, "cove", "water/water_2");
-        water_water_2.setOrigin(0.5, 1.9545454545454546);
+        // parasol
+        const parasol = this.add.image(242.8691124496595, 526.0635986328125, "cove", "parasol");
+        parasol.setOrigin(0.6406012291692872, 0.6477819508637204);
 
-        // water_water_1
-        const water_water_1 = this.add.image(1005, 981, "cove", "water/water_1");
-        water_water_1.setOrigin(0.5, 1.9545454545454546);
+        // water
+        const water = this.add.image(1158, 657.0576751733537, "cove", "water");
+        water.setOrigin(0.5, 1.2298943260615312);
 
-        // hut
-        const hut = this.add.image(1326, 423, "cove", "hut");
-        hut.setOrigin(0.5537459283387622, 0.43842364532019706);
+        // water1
+        const water1 = this.add.image(1035, 680.7797024810119, "cove", "water1");
+        water1.setOrigin(0.5, 1.3308955673187226);
 
-        // hut_wall
-        const hut_wall = this.add.image(1440, 545, "cove", "hut_wall");
-        hut_wall.setOrigin(0.5210526315789473, 0.8577777777777778);
+        // water2
+        const water2 = this.add.image(980, 704.362437006169, "cove", "water2");
+        water2.setOrigin(0.5, 1.402838045734954);
 
-        // boards
-        const boards = this.add.image(1101, 485, "cove", "boards");
-        boards.setOrigin(0.502262443438914, 0.8586956521739131);
+        // water3
+        const water3 = this.add.image(959, 726.4861667779714, "cove", "water3");
+        water3.setOrigin(0.5, 1.3766433895881909);
 
-        // rock_1
-        const rock_1 = this.add.image(461, 884, "cove", "rock_1");
-        rock_1.setOrigin(0.456, 0.6329113924050633);
+        // water4
+        const water4 = this.add.image(1009, 745.3880811197236, "cove", "water4");
+        water4.setOrigin(0.5, 1.2449127781692524);
 
-        // fg
-        const fg = this.add.image(-12, 963, "cove", "fg");
-        fg.setOrigin(0, 1);
+        // water5
+        const water5 = this.add.image(1001, 768.028082971439, "cove", "water5");
+        water5.setOrigin(0.5, 1.3194583168835885);
 
-        // log_1
-        const log_1 = this.add.image(108, 285, "cove", "log_1");
-        log_1.setOrigin(0, 0);
+        // water6
+        const water6 = this.add.image(1002, 787.9986970388215, "cove", "water6");
+        water6.setOrigin(0.5, 1.2726680472191612);
 
-        // fire
-        const fire = this.add.sprite(435, 600, "cove", "fire0001");
-        fire.setOrigin(0.5029239766081871, 0.7318840579710145);
+        // water7
+        const water7 = this.add.image(1002, 810.7825948586367, "cove", "water7");
+        water7.setOrigin(0.5, 1.3082997663016676);
 
-        // chair_arm
-        const chair_arm = this.add.image(633, 283, "cove", "chair_arm");
-        chair_arm.setOrigin(0.40298507462686567, 0.7115384615384616);
+        // water8
+        const water8 = this.add.image(1053, 832.2027019555122, "cove", "water8");
+        water8.setOrigin(0.5, 1.2819398520852745);
+
+        // water9
+        const water9 = this.add.image(1077, 854.3146548200544, "cove", "water9");
+        water9.setOrigin(0.5, 1.2870297645479292);
+
+        // water10
+        const water10 = this.add.image(1086, 877.1566087960617, "cove", "water10");
+        water10.setOrigin(0.5, 1.3253003998209878);
+
+        // water11
+        const water11 = this.add.image(1029, 899.6875711204416, "cove", "water11");
+        water11.setOrigin(0.5, 1.349435050929163);
+
+        // water12
+        const water12 = this.add.image(1085, 921.1571955928332, "cove", "water12");
+        water12.setOrigin(0.5, 1.3253270724015094);
+
+        // water13
+        const water13 = this.add.image(1088, 943.1571955928332, "cove", "water13");
+        water13.setOrigin(0.5, 1.3253270724015094);
+
+        // water14
+        const water14 = this.add.image(1088, 947.0000112273996, "cove", "water14");
+
+        // waves
+        const waves = this.add.image(1241, 667.1501717260732, "cove", "waves");
+        waves.setOrigin(0.5, 0.5225885398741379);
+
+        // rock
+        const rock = this.add.image(504.4975280761719, 805.0119214847434, "cove", "rock");
+        rock.setOrigin(0.48247621138581537, 0.13498361077020107);
+
+        // tree
+        const tree = this.add.image(132, 546, "cove", "tree");
+        tree.setOrigin(1, 0);
+
+        // tree1
+        const tree1 = this.add.image(1445.6316653479041, 592.0672971316501, "cove", "tree1");
+        tree1.setOrigin(0.32975986103916705, 0.6007465963288635);
+
+        // chair_front
+        this.add.image(470, 239, "cove", "chair_front");
 
         // binoculars
-        const binoculars = this.add.image(651, 300, "cove", "binoculars0001");
-        binoculars.setOrigin(1.0597014925373134, 1.1666666666666667);
+        const binoculars = this.add.image(440.5, 220, "cove", "binoculars");
 
-        // silver_board
-        const silver_board = this.add.image(1463, 557, "cove", "silver_board");
-        silver_board.setOrigin(0.5167785234899329, 0.8613445378151261);
+        // fire
+        const fire = this.add.sprite(375, 623.2751643526394, "cove", "fire0001");
+        fire.setOrigin(0.5, 0.6653041393630867);
 
-        // rock_4
-        const rock_4 = this.add.image(1497, 583, "cove", "rock_4");
-        rock_4.setOrigin(0.5094339622641509, 0.5423728813559322);
+        // foreground
+        const foreground = this.add.image(1537, 988, "cove", "foreground");
+        foreground.setOrigin(1, 1);
 
-        // rock_2
-        const rock_2 = this.add.image(1292, 697, "cove", "rock_2");
-        rock_2.setOrigin(0.4935064935064935, 0.6458333333333334);
+        // catalog_obj
+        const catalog_obj = this.add.sprite(961.0460927912509, 335.2304433022591, "cove", "catalog_obj0001");
+        catalog_obj.scaleX = -1;
+        catalog_obj.angle = 9;
+        catalog_obj.setOrigin(1.0000000061890562, 1.904592702395062);
 
-        // rock_3
-        const rock_3 = this.add.image(1447, 690, "cove", "rock_3");
-        rock_3.setOrigin(0.5588235294117647, 0.5949367088607594);
-
-        // hut_stool
-        const hut_stool = this.add.image(1310, 493, "cove", "hut_stool");
-        hut_stool.setOrigin(0.5, 0.5185185185185185);
+        // catalog
+        const catalog = this.add.image(1502.5, 992.0310891322946, "cove", "catalog");
+        catalog.setOrigin(1, 1.4447318129923818);
 
         // lists
-        const sort = [water_water_15, water_water_1, water_water_2, water_water_3, water_water_4, water_water_5, water_water_6, water_water_7, water_water_8, water_water_9, water_water_10, water_water_11, water_water_12, water_water_13, water_water_14, hut_wall, boards, rock_1, fire, chair_arm, binoculars, silver_board, rock_3, rock_2, rock_4, fg];
+        const sort = [foreground, catalog, tree, parasol, fishs, rock, tree1, water, water1, water2, water3, water4, water5, water6, water7, water8, water9, water10, water11, water12, water13, water14, waves, wood, fire, catalog_obj, life_jacket, soda, life_front, surf_shack, surf_sign, chair, table, chair1_front, rod2, rod, rod1];
 
-        // hut (components)
-        const hutButton = new Button(hut);
-        hutButton.spriteName = "hut";
-        hutButton.activeFrame = false;
-        const hutMoveTo = new MoveTo(hut);
-        hutMoveTo.x = 1250;
-        hutMoveTo.y = 500;
+        // waves (components)
+        const wavesButton = new Button(waves);
+        wavesButton.spriteName = "waves";
+        wavesButton.activeFrame = false;
+        wavesButton.pixelPerfect = true;
+        const wavesShowHint = new ShowHint(waves);
+        wavesShowHint.text = "waves_hint";
+        const wavesMoveTo = new MoveTo(waves);
+        wavesMoveTo.x = 1230;
+        wavesMoveTo.y = 700;
+
+        // binoculars (components)
+        const binocularsButton = new Button(binoculars);
+        binocularsButton.spriteName = "binoculars";
+        binocularsButton.activeFrame = false;
 
         // fire (components)
         const fireAnimation = new Animation(fire);
         fireAnimation.key = "fire";
-        fireAnimation.end = 10;
+        fireAnimation.end = 20;
 
+        // catalog_obj (components)
+        const catalog_objSimpleButton = new SimpleButton(catalog_obj);
+        catalog_objSimpleButton.pixelPerfect = true;
+        const catalog_objAnimation = new Animation(catalog_obj);
+        catalog_objAnimation.key = "catalog_obj";
+        catalog_objAnimation.end = 7;
+        catalog_objAnimation.repeat = 0;
+        catalog_objAnimation.autoPlay = false;
+        catalog_objAnimation.onHover = true;
+
+        // catalog (components)
+        const catalogButton = new Button(catalog);
+        catalogButton.spriteName = "catalog";
+        catalogButton.activeFrame = false;
+        catalogButton.pixelPerfect = true;
+
+        this.catalog_obj = catalog_obj;
         this.sort = sort;
 
         this.events.emit("scene-awake");

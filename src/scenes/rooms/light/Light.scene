@@ -1,0 +1,431 @@
+{
+    "id": "2511b4da-d81e-4931-9d4f-4b8ff5ee8e31",
+    "sceneType": "SCENE",
+    "settings": {
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "superClassName": "RoomScene",
+        "preloadMethodName": "_preload",
+        "preloadPackFiles": [
+            "yukon/assets/media/rooms/light/light-pack.json"
+        ],
+        "createMethodName": "_create",
+        "sceneKey": "Light",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Image",
+            "id": "111d2f18-b3ff-489f-8fd9-df562fdd6612",
+            "label": "bg",
+            "texture": {
+                "key": "light",
+                "frame": "bg"
+            },
+            "x": 758,
+            "y": 481
+        },
+        {
+            "type": "Sprite",
+            "id": "c95d8253-bec2-4db6-9bdc-9d04ad5a6016",
+            "label": "box",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "box",
+            "Animation.end": 10,
+            "texture": {
+                "key": "light",
+                "frame": "box0001"
+            },
+            "x": 123.5,
+            "y": 300
+        },
+        {
+            "type": "Sprite",
+            "id": "435f1641-2e34-4b83-b116-8d4e2b4a2578",
+            "label": "box1",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "box1",
+            "Animation.end": 10,
+            "texture": {
+                "key": "light",
+                "frame": "box10001"
+            },
+            "x": 348,
+            "y": 335
+        },
+        {
+            "type": "Container",
+            "id": "39f718f3-b967-46a5-a38c-fb41ad654131",
+            "label": "box2",
+            "x": 622.3649761023644,
+            "y": 478.4537658691406,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "1926eda7-a5f2-4322-9bf1-7d9654f2d489",
+                    "label": "box2_support",
+                    "texture": {
+                        "key": "light",
+                        "frame": "box2_support"
+                    },
+                    "x": 2.635034133201316,
+                    "y": -99.45377069622106
+                },
+                {
+                    "type": "Sprite",
+                    "id": "b0526f2a-9b49-4af0-9ccc-752553083731",
+                    "label": "box2_an",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "box2",
+                    "Animation.end": 10,
+                    "texture": {
+                        "key": "light",
+                        "frame": "box20001"
+                    },
+                    "x": 7.635034133201316,
+                    "y": -173.45377069622106
+                }
+            ]
+        },
+        {
+            "type": "Sprite",
+            "id": "d4c5d037-7490-4032-ae1c-71ee2ff08320",
+            "label": "box3",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "box3",
+            "Animation.end": 10,
+            "texture": {
+                "key": "light",
+                "frame": "box30001"
+            },
+            "x": 74.1553468455786,
+            "y": 904.9248304615503,
+            "originX": 0.9576474609932991,
+            "originY": 0.6722071179374458
+        },
+        {
+            "type": "Image",
+            "id": "6eb5bbae-3a4e-4acb-a009-c6fa97511b11",
+            "label": "wire",
+            "texture": {
+                "key": "light",
+                "frame": "wire"
+            },
+            "x": 339,
+            "y": 665
+        },
+        {
+            "type": "Image",
+            "id": "b5a58c14-6fea-4e3a-a9b7-c1c793889e8e",
+            "label": "piano",
+            "texture": {
+                "key": "light",
+                "frame": "piano"
+            },
+            "x": 311,
+            "y": 671.1555115640946,
+            "originX": 0,
+            "originY": 0.4188121362835075
+        },
+        {
+            "type": "Image",
+            "id": "14797bf8-1c23-4357-ba83-2de91099252e",
+            "label": "microphone",
+            "texture": {
+                "key": "light",
+                "frame": "microphone"
+            },
+            "x": 291.5,
+            "y": 633.8498508300862,
+            "originX": 0,
+            "originY": 0.7618261941894926
+        },
+        {
+            "type": "Image",
+            "id": "b0c03837-af57-4534-975a-9cc9aba1bb4c",
+            "label": "seat",
+            "texture": {
+                "key": "light",
+                "frame": "seat"
+            },
+            "x": 708,
+            "y": 642.2379880318193,
+            "originX": 0,
+            "originY": 0.3594091464300802
+        },
+        {
+            "type": "Image",
+            "id": "94732a19-df31-4643-9ac9-9137ff5ece56",
+            "label": "seat1",
+            "texture": {
+                "key": "light",
+                "frame": "seat"
+            },
+            "x": 901,
+            "y": 655.2503144560077,
+            "originX": 0,
+            "originY": 0.35952701601168624
+        },
+        {
+            "type": "Image",
+            "id": "666ccbcc-2b30-4132-8b5f-aa9ed382d443",
+            "label": "seat2",
+            "texture": {
+                "key": "light",
+                "frame": "seat"
+            },
+            "x": 931,
+            "y": 739.4526928681523,
+            "originX": 0,
+            "originY": 0.36145421779192694
+        },
+        {
+            "type": "Image",
+            "id": "85528b25-6839-4f42-b0c5-6434d55c1037",
+            "label": "seat3",
+            "texture": {
+                "key": "light",
+                "frame": "seat1"
+            },
+            "x": 713,
+            "y": 757
+        },
+        {
+            "type": "Image",
+            "id": "898b7072-71bc-4c30-8496-36a067285b3c",
+            "label": "seat3_top",
+            "texture": {
+                "key": "light",
+                "frame": "seat1_top"
+            },
+            "x": 680,
+            "y": 764.6517421362065,
+            "originX": 0,
+            "originY": 0.5259976432523972
+        },
+        {
+            "type": "Image",
+            "id": "7a9dd272-cfdb-46f7-8cc2-65a0606451c7",
+            "label": "seat4",
+            "texture": {
+                "key": "light",
+                "frame": "seat1"
+            },
+            "x": 918,
+            "y": 856
+        },
+        {
+            "type": "Image",
+            "id": "db4a7a1e-10e7-44d4-99f9-122dda83179f",
+            "label": "seat4_top",
+            "texture": {
+                "key": "light",
+                "frame": "seat1_top"
+            },
+            "x": 885,
+            "y": 862.7289516485661,
+            "originX": 0,
+            "originY": 0.5267544279271184
+        },
+        {
+            "type": "Image",
+            "id": "7ce3fc29-2400-403d-b39f-4314de71c471",
+            "label": "seat5",
+            "texture": {
+                "key": "light",
+                "frame": "seat2"
+            },
+            "x": 623,
+            "y": 835
+        },
+        {
+            "type": "Image",
+            "id": "5744d7c3-7be2-42cf-bdb4-58be192c1be0",
+            "label": "seat5_top",
+            "texture": {
+                "key": "light",
+                "frame": "seat2_top"
+            },
+            "x": 579.5,
+            "y": 850.51513671875,
+            "originX": 0,
+            "originY": 0.6331663031171794
+        },
+        {
+            "type": "Image",
+            "id": "97b768b6-573a-4a05-b23a-4de95e898098",
+            "label": "door",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "door",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "MoveTo.x": "470",
+            "MoveTo.y": "494",
+            "texture": {
+                "key": "light",
+                "frame": "door"
+            },
+            "x": 448.5,
+            "y": 395
+        },
+        {
+            "type": "Image",
+            "id": "0948209a-f0a6-4864-8898-143a351ef55c",
+            "label": "fence",
+            "texture": {
+                "key": "light",
+                "frame": "fence"
+            },
+            "x": 1288.2816174279087,
+            "y": 587.4937048601076,
+            "originX": 0.9843752760955354,
+            "originY": 0.9251323408228406
+        },
+        {
+            "type": "Image",
+            "id": "cd4cd603-d5d2-4e7f-881c-9571b64f6360",
+            "label": "instruments",
+            "components": [
+                "Button"
+            ],
+            "Button.spriteName": "instruments",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "texture": {
+                "key": "light",
+                "frame": "instruments"
+            },
+            "x": 1176,
+            "y": 537
+        },
+        {
+            "type": "Sprite",
+            "id": "d3092bba-3bd2-403b-8f14-17b1153fdac5",
+            "label": "top",
+            "components": [
+                "Animation",
+                "SimpleButton"
+            ],
+            "Animation.key": "top/top",
+            "Animation.end": 26,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "Animation.onHover": true,
+            "Animation.stopOnOut": false,
+            "SimpleButton.callback": "() => this.triggerRoom(411, 350, 810)",
+            "SimpleButton.pixelPerfect": true,
+            "texture": {
+                "key": "light",
+                "frame": "top/top0001"
+            },
+            "x": 316.5,
+            "y": 61
+        },
+        {
+            "type": "Image",
+            "id": "7ecb7a89-6cd8-4a6c-b1c2-4a2ed2c13483",
+            "label": "lighthouse",
+            "texture": {
+                "key": "light",
+                "frame": "lighthouse"
+            },
+            "x": 951,
+            "y": 46
+        },
+        {
+            "type": "Sprite",
+            "id": "90ede484-9d08-4d89-a102-192504faef07",
+            "label": "drums",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "drums/drums",
+            "Animation.end": 62,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "light",
+                "frame": "drums/drums0001"
+            },
+            "x": 177.5,
+            "y": 508.7514736197,
+            "originY": 0.6761475274219696
+        },
+        {
+            "type": "Rectangle",
+            "id": "6c09a662-4129-49c8-85b5-abd8d422529f",
+            "label": "drumsZone",
+            "scope": "CLASS",
+            "components": [
+                "Zone"
+            ],
+            "Zone.callback": "() => this.world.client.sendMove(174, 450)",
+            "Zone.useHandCursor": false,
+            "x": 172,
+            "y": 486,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "width": 116,
+            "height": 122
+        },
+        {
+            "type": "Image",
+            "id": "2fa580af-a4e3-40f4-8ccd-258feaa49717",
+            "label": "catalog",
+            "components": [
+                "Button"
+            ],
+            "Button.spriteName": "catalog",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "texture": {
+                "key": "light",
+                "frame": "catalog"
+            },
+            "x": 1491,
+            "y": 948,
+            "originX": 1,
+            "originY": 1
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "lists": [
+        {
+            "id": "be497d52-5991-4b03-8e0c-fe03b495f47e",
+            "label": "sort",
+            "objectIds": [
+                "2fa580af-a4e3-40f4-8ccd-258feaa49717",
+                "90ede484-9d08-4d89-a102-192504faef07",
+                "b5a58c14-6fea-4e3a-a9b7-c1c793889e8e",
+                "14797bf8-1c23-4357-ba83-2de91099252e",
+                "d4c5d037-7490-4032-ae1c-71ee2ff08320",
+                "0948209a-f0a6-4864-8898-143a351ef55c",
+                "39f718f3-b967-46a5-a38c-fb41ad654131",
+                "666ccbcc-2b30-4132-8b5f-aa9ed382d443",
+                "94732a19-df31-4643-9ac9-9137ff5ece56",
+                "b0c03837-af57-4534-975a-9cc9aba1bb4c",
+                "898b7072-71bc-4c30-8496-36a067285b3c",
+                "db4a7a1e-10e7-44d4-99f9-122dda83179f",
+                "5744d7c3-7be2-42cf-bdb4-58be192c1be0"
+            ]
+        }
+    ]
+}

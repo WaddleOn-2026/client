@@ -18,246 +18,384 @@
     "displayList": [
         {
             "type": "Image",
-            "id": "fb3a02e1-470c-4b33-a3f0-ea6bbe0ed425",
+            "id": "6d48d8b6-7056-48a6-a4f5-50f769828bd3",
             "label": "bg",
-            "components": [],
             "texture": {
                 "key": "plaza",
                 "frame": "bg"
             },
-            "x": -18,
-            "y": -2,
-            "originX": 0,
-            "originY": 0
+            "x": 746,
+            "y": 450
         },
         {
             "type": "Image",
-            "id": "924c61e4-abb7-4066-8ec9-f7a98abdba1a",
-            "label": "pet_door",
-            "components": [
-                "Button",
-                "MoveTo"
-            ],
-            "Button.spriteName": "pet_door",
-            "Button.activeFrame": false,
-            "Button.pixelPerfect": true,
-            "MoveTo.x": 340,
-            "MoveTo.y": 540,
+            "id": "95d9f075-a81d-4093-9249-d53bf9fbd3ba",
+            "label": "park",
+            "scope": "CLASS",
             "texture": {
                 "key": "plaza",
-                "frame": "pet_door"
+                "frame": "park"
             },
-            "x": 333,
-            "y": 489,
-            "originX": 0.473118,
-            "originY": 0.678218
+            "x": 137,
+            "y": 359
         },
         {
             "type": "Image",
-            "id": "8765e580-25dd-483f-8083-9cff48de2f75",
-            "label": "cave_door",
-            "components": [
-                "Button",
-                "MoveTo"
-            ],
-            "Button.spriteName": "cave_door",
-            "Button.activeFrame": false,
-            "Button.pixelPerfect": true,
-            "MoveTo.x": 560,
-            "MoveTo.y": 500,
+            "id": "d952ebaf-9cbb-4463-942c-91506219c019",
+            "label": "bg1",
             "texture": {
                 "key": "plaza",
-                "frame": "cave_door"
+                "frame": "bg1"
             },
-            "x": 564,
-            "y": 510,
-            "originX": 0.473684,
-            "originY": 0.781513
-        },
-        {
-            "type": "Image",
-            "id": "b523771a-425c-42a3-8512-8209c7bc2d7a",
-            "label": "pizza_door",
-            "components": [
-                "Button",
-                "MoveTo"
-            ],
-            "Button.spriteName": "pizza_door",
-            "Button.activeFrame": false,
-            "Button.pixelPerfect": true,
-            "MoveTo.x": 1152,
-            "MoveTo.y": 500,
-            "texture": {
-                "key": "plaza",
-                "frame": "pizza_door"
-            },
-            "x": 1194,
-            "y": 410,
-            "originX": 0.5311,
-            "originY": 0.442211
+            "x": 771,
+            "y": 312
         },
         {
             "type": "Sprite",
-            "id": "4cbdd610-b504-42d8-8743-1fbda48c3c9b",
-            "label": "stage_lights_back",
+            "id": "ad36468d-953d-44b0-bb47-9e30f4b1da9c",
+            "label": "cannon",
+            "scope": "CLASS",
             "components": [
                 "Animation"
             ],
-            "Animation.key": "stage_lights_back",
-            "Animation.end": 16,
+            "Animation.key": "cannon",
+            "Animation.end": 13,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
             "texture": {
                 "key": "plaza",
-                "frame": "stage_lights_back0001"
+                "frame": "cannon0001"
             },
-            "x": 851,
-            "y": 174,
-            "originX": 0.5011764705882353
+            "x": 324,
+            "y": 436
         },
         {
             "type": "Image",
-            "id": "1d1d724b-4983-4e2d-962f-0cddd22b1c1f",
-            "label": "stage_screen",
-            "components": [],
+            "id": "3a14cb67-dedb-4ee3-b8f9-49c6f403d7d8",
+            "label": "tree",
             "texture": {
                 "key": "plaza",
-                "frame": "stage_screen"
+                "frame": "tree"
             },
-            "x": 847,
-            "y": 221
+            "x": 1575,
+            "y": 707.4575983969573,
+            "originY": 0.5726029790931244
+        },
+        {
+            "type": "Image",
+            "id": "c68f0c75-ad94-4825-ad1b-de23baf847ee",
+            "label": "hotel",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "hotel",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "MoveTo.x": "682",
+            "MoveTo.y": "470",
+            "texture": {
+                "key": "plaza",
+                "frame": "hotel"
+            },
+            "x": 685,
+            "y": 409
+        },
+        {
+            "type": "Image",
+            "id": "03a1a80b-2945-498e-91b3-eb3bf1510fff",
+            "label": "pet",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "pet",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "MoveTo.x": "426",
+            "MoveTo.y": "490",
+            "texture": {
+                "key": "plaza",
+                "frame": "pet"
+            },
+            "x": 419.5,
+            "y": 433
+        },
+        {
+            "type": "Image",
+            "id": "e27d6f8d-58bf-41e0-917c-c21124d2ff74",
+            "label": "pizza",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "pizza",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "MoveTo.x": "1254",
+            "MoveTo.y": "490",
+            "texture": {
+                "key": "plaza",
+                "frame": "pizza"
+            },
+            "x": 1259,
+            "y": 426
+        },
+        {
+            "type": "Image",
+            "id": "74c91867-b077-44f6-96df-ee3fdab9f049",
+            "label": "stage",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "stage",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "MoveTo.x": "858",
+            "MoveTo.y": "470",
+            "texture": {
+                "key": "plaza",
+                "frame": "stage"
+            },
+            "x": 857,
+            "y": 401,
+            "scaleX": -1
+        },
+        {
+            "type": "Image",
+            "id": "fd433ce4-6bb8-4053-83b1-f2ccc6c3b7cc",
+            "label": "stage1",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "stage",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "MoveTo.x": "1038",
+            "MoveTo.y": "470",
+            "texture": {
+                "key": "plaza",
+                "frame": "stage"
+            },
+            "x": 1046,
+            "y": 403
+        },
+        {
+            "type": "Image",
+            "id": "a07edcf9-7f4f-448f-9725-8dce8bc44cc8",
+            "label": "ticket",
+            "texture": {
+                "key": "plaza",
+                "frame": "ticket"
+            },
+            "x": 951.5,
+            "y": 391
+        },
+        {
+            "type": "Image",
+            "id": "9d272331-dc45-4fcb-961a-b8045fe5fe17",
+            "label": "plaza_top",
+            "texture": {
+                "key": "plaza",
+                "frame": "plaza_top"
+            },
+            "x": 529,
+            "y": 285.5
         },
         {
             "type": "Sprite",
-            "id": "bc77f388-6cf6-4a0d-a2e2-aa77337d24e0",
-            "label": "stage_lights_front",
+            "id": "e3967ca4-1d76-4f54-89dc-23d4ccf29c4d",
+            "label": "stage_lights1",
             "components": [
                 "Animation"
             ],
-            "Animation.key": "stage_lights_front",
-            "Animation.end": 16,
+            "Animation.key": "stage_lights1",
+            "Animation.end": 15,
             "texture": {
                 "key": "plaza",
-                "frame": "stage_lights_front0001"
+                "frame": "stage_lights10001"
             },
-            "x": 853,
-            "y": 166
+            "x": 952,
+            "y": 164
         },
         {
-            "type": "Image",
-            "id": "d1edf127-2391-44cd-a58f-48dc7184c82b",
-            "label": "lamp",
-            "components": [],
-            "texture": {
-                "key": "plaza",
-                "frame": "lamp"
-            },
-            "x": 129,
-            "y": 827,
-            "originX": 0.5099009900990099,
-            "originY": 0.9323076923076923
-        },
-        {
-            "type": "Image",
-            "id": "73ddca4b-f3a4-41ff-921b-240bad12cbe8",
-            "label": "title",
-            "components": [],
-            "texture": {
-                "key": "plaza",
-                "frame": "title"
-            },
-            "x": 725,
-            "y": 200,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Image",
-            "id": "51061cdc-f70a-4e59-b0f3-2a5aa91e8040",
-            "label": "stage_door_1",
+            "type": "Sprite",
+            "id": "1192374a-8b2d-457e-a7a6-acb85bd14d8c",
+            "label": "stage_lights",
             "components": [
-                "Button",
+                "Animation"
+            ],
+            "Animation.key": "stage_lights",
+            "Animation.end": 15,
+            "texture": {
+                "key": "plaza",
+                "frame": "stage_lights0001"
+            },
+            "x": 952.5,
+            "y": 155
+        },
+        {
+            "type": "Image",
+            "id": "e7a27445-f8f7-44c8-88e1-67100e89228f",
+            "label": "stage_top",
+            "texture": {
+                "key": "plaza",
+                "frame": "stage_top"
+            },
+            "x": 946.5,
+            "y": 182
+        },
+        {
+            "type": "Image",
+            "id": "a86a8c65-99d7-4d28-b20b-3573382ed20f",
+            "label": "signs",
+            "texture": {
+                "key": "plaza",
+                "frame": "signs"
+            },
+            "x": 821,
+            "y": 187
+        },
+        {
+            "type": "Sprite",
+            "id": "1996dd95-62e3-4fcf-8f02-1adc7e2607e3",
+            "label": "manhole",
+            "scope": "CLASS",
+            "texture": {
+                "key": "plaza",
+                "frame": "manhole0001"
+            },
+            "x": 544,
+            "y": 519.1740398125452,
+            "originY": 0.6462841009642936
+        },
+        {
+            "type": "Image",
+            "id": "28efeb0c-e5bc-4a31-b2fe-5d574c19d951",
+            "label": "fg",
+            "texture": {
+                "key": "plaza",
+                "frame": "fg"
+            },
+            "x": 1686,
+            "y": 1008.5,
+            "originX": 1,
+            "originY": 1
+        },
+        {
+            "type": "Sprite",
+            "id": "4e7acf06-2db0-439f-8f25-3bea7f249e42",
+            "label": "smoke",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "smoke/smoke",
+            "Animation.end": 12,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "plaza",
+                "frame": "smoke/smoke0001"
+            },
+            "x": 227,
+            "y": 237
+        },
+        {
+            "type": "Sprite",
+            "id": "19db66b1-3ab5-41d2-b289-a85adc211822",
+            "label": "puffle",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "puffle/puffle",
+            "Animation.end": 12,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "plaza",
+                "frame": "puffle/puffle0001"
+            },
+            "x": 35,
+            "y": 245
+        },
+        {
+            "type": "Rectangle",
+            "id": "bfb14c94-9d80-408c-b39c-b790f6059712",
+            "label": "park_hit",
+            "components": [
+                "Zone",
                 "MoveTo"
             ],
-            "Button.spriteName": "stage_door_1",
-            "Button.activeFrame": false,
-            "MoveTo.x": 730,
-            "MoveTo.y": 460,
-            "texture": {
-                "key": "plaza",
-                "frame": "stage_door_1"
-            },
-            "x": 733,
-            "y": 385,
-            "originX": 0.5045871559633027,
-            "originY": 0.4567901234567901
+            "Zone.hoverCallback": "() => this.park.setFrame(\"park-hover\");",
+            "Zone.hoverOutCallback": "() => this.park.setFrame(\"park\");",
+            "MoveTo.x": "170",
+            "MoveTo.y": "530",
+            "x": 168,
+            "y": 360,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "width": 200,
+            "height": 270
         },
         {
-            "type": "Image",
-            "id": "50a9ce54-f89e-4569-b0b8-86b834c33508",
-            "label": "stage_door_2",
+            "type": "Rectangle",
+            "id": "30171de0-fa27-489c-b9b2-8235b59d33fe",
+            "label": "cannon_hit",
             "components": [
-                "Button",
+                "Zone"
+            ],
+            "Zone.hoverCallback": "() => this.onCannonOver()",
+            "Zone.useHandCursor": false,
+            "x": 309,
+            "y": 425,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "width": 48,
+            "height": 90
+        },
+        {
+            "type": "Ellipse",
+            "id": "b1c36460-2cb5-403c-8250-81c29faa027e",
+            "label": "manhole_hit",
+            "components": [
+                "Zone",
                 "MoveTo"
             ],
-            "Button.spriteName": "stage_door_2",
-            "Button.activeFrame": false,
-            "MoveTo.x": 960,
-            "MoveTo.y": 460,
-            "texture": {
-                "key": "plaza",
-                "frame": "stage_door_2"
-            },
-            "x": 958,
-            "y": 385,
-            "originX": 0.5045871559633027,
-            "originY": 0.4567901234567901
-        },
-        {
-            "type": "Image",
-            "id": "e6064661-b8d1-44d5-baa6-27a0f534f6a5",
-            "label": "tickets",
-            "components": [
-                "SimpleButton",
-                "MoveTo"
-            ],
-            "MoveTo.x": 846,
-            "MoveTo.y": 426,
-            "texture": {
-                "key": "plaza",
-                "frame": "tickets"
-            },
-            "x": 846,
-            "y": 457,
-            "originX": 0.49612403100775193,
-            "originY": 0.9247311827956989
-        },
-        {
-            "type": "Image",
-            "id": "4778c541-1443-4ddf-b416-858568a08728",
-            "label": "text",
-            "components": [],
-            "texture": {
-                "key": "plaza",
-                "frame": "text"
-            },
-            "x": 851,
-            "y": 248,
-            "originY": 0.49333333333333335
+            "Zone.hoverCallback": "() => this.onManholeOver()",
+            "Zone.hoverOutCallback": "() => this.onManholeOut()",
+            "MoveTo.x": "540",
+            "MoveTo.y": "550",
+            "x": 544,
+            "y": 547,
+            "angle": -5,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "width": 115,
+            "height": 55
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     },
     "lists": [
         {
             "id": "9c185332-22f1-4d89-8194-2666eda5e6ad",
             "label": "sort",
             "objectIds": [
-                "d1edf127-2391-44cd-a58f-48dc7184c82b",
-                "e6064661-b8d1-44d5-baa6-27a0f534f6a5"
+                "28efeb0c-e5bc-4a31-b2fe-5d574c19d951",
+                "1996dd95-62e3-4fcf-8f02-1adc7e2607e3",
+                "3a14cb67-dedb-4ee3-b8f9-49c6f403d7d8"
             ]
         }
     ]

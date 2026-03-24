@@ -1,6 +1,6 @@
 import RoomScene from '../RoomScene'
 
-import { Animation, Button, MoveTo, ShowHint, Zone } from '@components/components'
+import { Animation, SimpleButton, Button, MoveTo, ShowHint, Zone } from '@components/components'
 
 
 /* START OF COMPILED CODE */
@@ -13,17 +13,17 @@ export default class Dock extends RoomScene {
         /** @type {Phaser.GameObjects.Sprite} */
         this.boat;
         /** @type {Phaser.GameObjects.Sprite} */
-        this.rings;
-        /** @type {Array<Phaser.GameObjects.Image|Phaser.GameObjects.Sprite>} */
+        this.tubes;
+        /** @type {Array<Phaser.GameObjects.Image|Phaser.GameObjects.Sprite|Phaser.GameObjects.Container>} */
         this.sort;
 
 
         /* START-USER-CTR-CODE */
 
         this.roomTriggers = {
-            'beach': () => this.triggerRoom(400, 950, 430),
-            'village': () => this.triggerRoom(200, 1300, 760),
-            'town': () => this.triggerRoom(100, 368, 640),
+            'beach': () => this.triggerRoom(400, 1130, 410),
+            'village': () => this.triggerRoom(200, 1330, 700),
+            'town': () => this.triggerRoom(100, 190, 640),
             'hydro': () => this.triggerGame(903)
         }
 
@@ -39,92 +39,127 @@ export default class Dock extends RoomScene {
     /** @returns {void} */
     _create() {
 
-        // bg
-        const bg = this.add.image(-48, 0, "dock", "bg");
-        bg.setOrigin(0, 0);
+        // background
+        this.add.image(840, 446.5, "dock", "background");
 
-        // post_1
-        const post_1 = this.add.image(443, 592, "dock", "post_1");
-        post_1.setOrigin(0.55, 0.54782609);
+        // trees
+        const trees = this.add.image(1462, 595.0695770398003, "dock", "trees");
+        trees.setOrigin(0.5, 0.7759910679747594);
+
+        // catalog
+        const catalog = this.add.container(781.832275390625, 663.4509531627685);
+
+        // wood
+        const wood = this.add.image(0.16773648505045458, -21.45096998251472, "dock", "wood");
+        catalog.add(wood);
+
+        // hydro_obj
+        const hydro_obj = this.add.sprite(-30.332263514949545, -19.45096998251472, "dock", "hydro_obj0001");
+        catalog.add(hydro_obj);
+
+        // fence
+        const fence = this.add.image(1213, 765.4555387353888, "dock", "fence");
+        fence.setOrigin(0.5, 0.8643060801690519);
+
+        // seat
+        const seat = this.add.image(178, 323, "dock", "seat");
+
+        // seat_top
+        const seat_top = this.add.image(116, 388.3386990108523, "dock", "seat_top");
+        seat_top.setOrigin(0.5, 0.7446669275068732);
+
+        // table
+        const table = this.add.image(936.5, 320.24560444281366, "dock", "table");
+        table.setOrigin(0.5, 0.4080820892548176);
+
+        // stairs
+        const stairs = this.add.image(366, 420.3348585406, "dock", "stairs");
+        stairs.setOrigin(0.5, 0.24941019063298211);
+
+        // lamp
+        const lamp = this.add.image(475.5, 506.7788372049411, "dock", "lamp");
+        lamp.setOrigin(0.5, 0.5617369016812922);
+
+        // fence_boat
+        const fence_boat = this.add.container(179.39180588100336, 614.0913272028371);
 
         // boat
-        const boat = this.add.sprite(231, 639, "dock", "boat");
-        boat.setOrigin(0.49477351916376305, 0.5091743119266054);
+        const boat = this.add.sprite(-12.391807712182839, 27.908705507465584, "dock", "boat/boat0001");
+        boat.play("boat");
+        fence_boat.add(boat);
 
-        // dock
-        const dock = this.add.image(187, 593, "dock", "dock");
-        dock.setOrigin(0, 0);
+        // fence1
+        const fence1 = this.add.image(50.10819228781716, 9.408766542621834, "dock", "fence1");
+        fence_boat.add(fence1);
 
-        // post_2
-        const post_2 = this.add.image(572, 619, "dock", "post_2");
-        post_2.setOrigin(0.43243243243243246, 0.49137931034482757);
+        // block
+        const block = this.add.image(540, 646.5397037622864, "dock", "block");
+        block.setOrigin(0.5, 0.558491121659496);
 
-        // post_3
-        const post_3 = this.add.image(367, 882, "dock", "post_3");
-        post_3.setOrigin(0.5384615384615384, 0.806282722513089);
+        // block1
+        const block1 = this.add.image(295.5, 864.9289075177023, "dock", "block1");
+        block1.setOrigin(0.5, 0.7373713582501573);
 
-        // post_4
-        const post_4 = this.add.image(164, 832, "dock", "post_4");
-        post_4.setOrigin(0.4943820224719101, 0.7960526315789473);
+        // tubes
+        const tubes = this.add.sprite(522, 739.4849147153109, "dock", "tubes/tubes0001");
+        tubes.setOrigin(0.5, 0.8157233891128493);
 
-        // box
-        const box = this.add.image(434, 652, "dock", "box");
-        box.setOrigin(0.4915254237288136, 0.7142857142857143);
+        // hydro_catalog
+        const hydro_catalog = this.add.image(1503.5, 944, "dock", "hydro_catalog");
+        hydro_catalog.setOrigin(1, 1);
 
-        // bollard_1
-        const bollard_1 = this.add.image(353, 689, "dock", "bollard_1");
-        bollard_1.setOrigin(0.5, 0.9302325581395349);
-
-        // bollard_2
-        const bollard_2 = this.add.image(279, 732, "dock", "bollard_2");
-        bollard_2.setOrigin(0.5, 0.9215686274509803);
-
-        // rings
-        const rings = this.add.sprite(632, 668, "dock", "rings0001");
-        rings.setOrigin(0.4975124378109453, 0.8127659574468085);
-
-        // right_sign
-        this.add.image(1366, 270, "dock", "right_sign");
-
-        // left_sign
-        this.add.image(120, 345, "dock", "left_sign");
-
-        // boards
-        const boards = this.add.image(740, 746, "dock", "boards");
-        boards.setOrigin(0.5, 0.7721088435374149);
-
-        // zone
-        const zone = this.add.rectangle(631, 633, 135, 160);
-        zone.alpha = 0.5;
-        zone.isFilled = true;
-        zone.fillColor = 65280;
+        // tubes_hit
+        const tubes_hit = this.add.polygon(526, 716, "17.328166645185618 42.05625185663655 8.85856622788306 34.9417875061024 10.813263768192115 11.194622404239425 24.3507319832145 -0.8386826757804613 44.907628161581755 -8.860886062460423 76.50371221776248 -9.66590826066286 116.44784891580929 -8.687343102147267 126.61857924258828 -5.810097022861029 141.53667371726624 1.9713569362461385 149.09005182612316 13.30142409953146 153.70600511486907 20.43517009122968 153.70600511486907 27.988548200086598 152.02747664623416 31.765237254515114 149.50968394328186 34.70266207462612 161.6790153408847 41.83640806632434 170.2368620137795 55.2325535712218 166.68869041911773 68.4165564215182 161.8689270442294 74.7726675760456 168.44999214541758 80.41465703242422 170.7689507100896 84.43142454623116 172.52170364841135 89.36637198376907 172.9342628166616 103.52122405251464 167.34651472434962 112.49298858503325 164.92277834958963 115.41248921826686 155.26486372726328 123.08409580706416 141.3415262355918 130.03179521589743 125.92055609543917 136.0208335802339 107.70397157866574 138.84842790865048 94.36753713648835 139.95805031687098 57.575783626345014 139.0900095373364 42.35614101913444 137.03656569350642 32.33050342867028 134.62074940664752 24.1167280533503 131.600979048074 11.396756153870797 124.53784241584573 2.6066108434403077 117.91810335490426 -2.5211504430810123 108.79670314498071 -2.5268899231185173 92.1623299890041 6.487078111038343 78.64492565938372 4.115589994193627 71.53046130884957 3.4380219608094222 64.41599695831542 2.7604539274252176 60.01180474131809 5.809510077654139 52.558556374091836");
+        tubes_hit.isFilled = true;
+        tubes_hit.fillColor = 1690752;
+        tubes_hit.fillAlpha = 0.5;
 
         // lists
-        const sort = [post_3, post_4, post_1, post_2, rings, bollard_2, bollard_1, dock, box, boards];
+        const sort = [hydro_catalog, stairs, tubes, seat, seat_top, lamp, block1, block, fence, trees, table, catalog, fence_boat];
+
+        // hydro_obj (components)
+        const hydro_objAnimation = new Animation(hydro_obj);
+        hydro_objAnimation.key = "hydro_obj";
+        hydro_objAnimation.end = 4;
+        hydro_objAnimation.repeat = 0;
+        hydro_objAnimation.autoPlay = false;
+        hydro_objAnimation.onHover = true;
+        const hydro_objSimpleButton = new SimpleButton(hydro_obj);
+        hydro_objSimpleButton.pixelPerfect = true;
 
         // boat (components)
-        const boatButton = new Button(boat);
-        boatButton.spriteName = "boat";
-        boatButton.activeFrame = false;
-        boatButton.pixelPerfect = true;
-        new MoveTo(boat);
+        const boatSimpleButton = new SimpleButton(boat);
+        boatSimpleButton.hoverCallback = () => this.onBoatHover();
+        boatSimpleButton.hoverOutCallback = () => this.onBoatOut();
+        boatSimpleButton.pixelPerfect = true;
+        const boatMoveTo = new MoveTo(boat);
+        boatMoveTo.x = 220;
+        boatMoveTo.y = 640;
         const boatShowHint = new ShowHint(boat);
         boatShowHint.text = "hydro_hint";
 
-        // rings (components)
-        const ringsAnimation = new Animation(rings);
-        ringsAnimation.key = "rings";
-        ringsAnimation.end = 34;
-        ringsAnimation.repeat = 0;
-        ringsAnimation.autoPlay = false;
-        ringsAnimation.stopOnOut = false;
+        // tubes (components)
+        const tubesAnimation = new Animation(tubes);
+        tubesAnimation.key = "tubes/tubes";
+        tubesAnimation.end = 34;
+        tubesAnimation.repeat = 0;
+        tubesAnimation.autoPlay = false;
+        tubesAnimation.onHover = true;
+        tubesAnimation.stopOnOut = false;
 
-        // zone (components)
-        const zoneZone = new Zone(zone);
-        zoneZone.hoverCallback = () => this.onRingsOver();
+        // hydro_catalog (components)
+        const hydro_catalogButton = new Button(hydro_catalog);
+        hydro_catalogButton.spriteName = "hydro_catalog";
+        hydro_catalogButton.activeFrame = false;
+        hydro_catalogButton.pixelPerfect = true;
+
+        // tubes_hit (components)
+        const tubes_hitZone = new Zone(tubes_hit);
+        tubes_hitZone.hoverCallback = () => this.tubes.__Animation.play();
+        tubes_hitZone.useHandCursor = false;
 
         this.boat = boat;
-        this.rings = rings;
+        this.tubes = tubes;
         this.sort = sort;
 
         this.events.emit("scene-awake");
@@ -133,26 +168,18 @@ export default class Dock extends RoomScene {
 
     /* START-USER-CODE */
 
-    create() {
-        super.create()
+    onBoatHover() {
+        const currentFrame = this.boat.anims?.currentFrame?.index ?? 0;
+        const safeFrame = Phaser.Math.Clamp(currentFrame, 0, this.boat.anims.getTotalFrames() - 1);
 
-        this.up = false
-
-        this.time.addEvent({
-            delay: 1500,
-            callback: () => this.floatBoat(),
-            loop: true
-        })
+        this.boat.play({ key: "boat_hover", startFrame: safeFrame });
     }
 
-    onRingsOver() {
-        this.rings.__Animation.play()
-    }
+    onBoatOut() {
+        const currentFrame = this.boat.anims?.currentFrame?.index ?? 0;
+        const safeFrame = Phaser.Math.Clamp(currentFrame, 0, this.boat.anims.getTotalFrames() - 1);
 
-    floatBoat() {
-        let value = (this.up) ? -2 : 2
-        this.boat.y += value
-        this.up = !this.up
+        this.boat.play({ key: "boat", startFrame: safeFrame });
     }
 
     /* END-USER-CODE */

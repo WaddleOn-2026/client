@@ -19,181 +19,336 @@
     "displayList": [
         {
             "type": "Image",
-            "id": "9276e7ab-0fd9-44c4-a644-321d4c8c2888",
+            "id": "593b1553-a3d3-4478-beb8-72aef1f64441",
             "label": "bg",
             "texture": {
                 "key": "mtn",
                 "frame": "bg"
             },
-            "x": -21,
-            "y": -19,
-            "originX": 0,
-            "originY": 0
+            "x": 737,
+            "y": 442
+        },
+        {
+            "type": "Image",
+            "id": "5a68ec7e-da88-435a-9ed2-451b6671bb03",
+            "label": "cable",
+            "texture": {
+                "key": "mtn",
+                "frame": "cable"
+            },
+            "x": 1202,
+            "y": 358.5
         },
         {
             "type": "Sprite",
-            "id": "eaf9e9be-ca78-4327-be22-3bddc6fb28a7",
-            "label": "chair",
+            "id": "ae8273a6-d9e6-4527-8b0e-524e35b128c4",
+            "label": "chairlift",
             "components": [
                 "Animation"
             ],
-            "Animation.key": "chair/chair",
-            "Animation.end": 87,
+            "Animation.key": "chairlift/chairlift",
+            "Animation.end": 235,
             "texture": {
                 "key": "mtn",
-                "frame": "chair/chair0001"
+                "frame": "chairlift/chairlift0001"
             },
-            "x": 846,
-            "y": 75,
-            "originX": 0,
-            "originY": 0
+            "x": 1288,
+            "y": 409
         },
         {
             "type": "Image",
-            "id": "1abbdc89-c43a-40a3-9750-3d0d7a800f8e",
-            "label": "mountain",
+            "id": "b132098c-061f-465a-9ff7-164b10c2279d",
+            "label": "mtn",
             "texture": {
                 "key": "mtn",
-                "frame": "mountain"
+                "frame": "mtn"
             },
-            "x": -21,
-            "y": 214,
-            "originX": 0,
-            "originY": 0
+            "x": 771,
+            "y": 553
+        },
+        {
+            "type": "Sprite",
+            "id": "3bfd67f5-b8af-4cd3-91a9-7d553e2c35ba",
+            "label": "chairlift_back",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "chairlift_back/chairlift_back",
+            "Animation.end": 235,
+            "texture": {
+                "key": "mtn",
+                "frame": "chairlift_back/chairlift_back0001"
+            },
+            "x": 468,
+            "y": 134
         },
         {
             "type": "Image",
-            "id": "9aa8b583-902d-4dfe-a8cf-cc853faf2676",
-            "label": "pole",
+            "id": "5a210eca-0c63-4a32-a7ab-573d948ce4e6",
+            "label": "line1",
             "texture": {
                 "key": "mtn",
-                "frame": "pole"
+                "frame": "line1"
             },
-            "x": 727,
-            "y": 359,
-            "originX": 0.6204081632653061,
-            "originY": 0.9194630872483222
+            "x": 898,
+            "y": 89
         },
         {
             "type": "Image",
-            "id": "124720c1-f214-45b6-88d4-0325da8e2114",
-            "label": "sled",
+            "id": "f3493cdf-5fba-4562-91be-dd1a5be44dd7",
+            "label": "mtn_part",
             "texture": {
                 "key": "mtn",
-                "frame": "sled"
+                "frame": "mtn_part"
             },
-            "x": 532,
-            "y": 284,
-            "originX": 0.8289473684210527,
-            "originY": 0.7647058823529411
+            "x": 951,
+            "y": 335
         },
         {
             "type": "Image",
-            "id": "cd1933ae-fcd6-41e3-96e7-4b9b0636560b",
-            "label": "catalogSmall",
+            "id": "c72d476e-32cd-40ed-8762-b3c16bb82c68",
+            "label": "line",
             "texture": {
                 "key": "mtn",
-                "frame": "catalog_small"
+                "frame": "line"
             },
-            "x": 520,
-            "y": 407,
-            "originX": 0.49230769230769234,
-            "originY": 3.685185185185185
+            "x": 997,
+            "y": 89
         },
         {
             "type": "Image",
-            "id": "85cf3723-7671-4140-a0c0-d0f430f57910",
-            "label": "express",
+            "id": "f28eb897-5f53-4050-990b-ecea3da8feef",
+            "label": "sleds",
             "texture": {
                 "key": "mtn",
-                "frame": "express"
+                "frame": "sleds"
             },
-            "x": 1065,
-            "y": 809,
-            "originX": 0.4647887323943662,
-            "originY": 0.875
+            "x": 606,
+            "y": 206
+        },
+        {
+            "type": "Sprite",
+            "id": "ebd3b757-ac95-4626-a626-18f11640cd34",
+            "label": "chairlift_front",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "chairlift_front/chairlift_front",
+            "Animation.end": 235,
+            "texture": {
+                "key": "mtn",
+                "frame": "chairlift_front/chairlift_front0001"
+            },
+            "x": 503,
+            "y": 144
         },
         {
             "type": "Image",
-            "id": "7bbb8294-2b6c-499d-a669-848e6a4508ca",
-            "label": "penguinRun",
+            "id": "db55d2ac-b389-4e2a-afa6-29b32bc86028",
+            "label": "store_back",
             "texture": {
                 "key": "mtn",
-                "frame": "penguin_run"
+                "frame": "store_back"
             },
-            "x": 524,
-            "y": 606,
-            "originX": 0.6390977443609023,
-            "originY": 0.943089430894309
+            "x": 1037,
+            "y": 265
+        },
+        {
+            "type": "Image",
+            "id": "a8053fce-9165-45d5-b95e-f80843b281a9",
+            "label": "store",
+            "texture": {
+                "key": "mtn",
+                "frame": "store"
+            },
+            "x": 1039.9154135662588,
+            "y": 322.98218392635795,
+            "originX": 0.315492528441402,
+            "originY": 0.8916072609818072
+        },
+        {
+            "type": "Sprite",
+            "id": "d20a93ae-f582-4f08-8387-f7c9b4ec44ed",
+            "label": "catalog_obj",
+            "components": [
+                "Animation",
+                "SimpleButton"
+            ],
+            "Animation.key": "catalog_obj",
+            "Animation.end": 7,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "Animation.onHover": true,
+            "SimpleButton.pixelPerfect": true,
+            "texture": {
+                "key": "mtn",
+                "frame": "catalog_obj0001"
+            },
+            "x": 487,
+            "y": 179,
+            "angle": -10
+        },
+        {
+            "type": "Image",
+            "id": "44b02fea-47ac-43d1-b566-8790ad01a495",
+            "label": "sticker",
+            "texture": {
+                "key": "mtn",
+                "frame": "sticker"
+            },
+            "x": 477,
+            "y": 158
         },
         {
             "prefabId": "a0e50964-499b-4974-bffb-4291c8761c1e",
             "id": "88d14316-b60a-45bc-8831-3f80be700cfc",
             "unlock": [
                 "x",
-                "y"
+                "y",
+                "visible"
             ],
             "label": "waddle103",
             "scope": "CLASS",
-            "x": 1062,
-            "y": 623
+            "x": 1141,
+            "y": 583,
+            "visible": true
         },
         {
             "prefabId": "fa57a518-a6ca-4530-b085-02f1255ce157",
             "id": "18e304e8-8cc2-42b4-b8b5-49056864e58b",
             "unlock": [
                 "x",
-                "y"
+                "y",
+                "visible"
             ],
             "label": "waddle102",
             "scope": "CLASS",
-            "x": 852,
-            "y": 737
+            "x": 937,
+            "y": 629,
+            "visible": true
         },
         {
             "prefabId": "cfba7939-223b-4c0c-8197-fcf232ce3eb7",
             "id": "6471c65c-90ac-401f-ad4b-f0cfc6744920",
             "unlock": [
                 "x",
-                "y"
+                "y",
+                "visible"
             ],
             "label": "waddle101",
             "scope": "CLASS",
-            "x": 561,
-            "y": 658
+            "x": 634,
+            "y": 609,
+            "visible": true
         },
         {
             "prefabId": "dc249af0-ec06-46cc-8fc3-66c3a7288a6d",
             "id": "d0aaf43c-c7b5-4804-ad63-de3b273f6afe",
             "unlock": [
                 "x",
-                "y"
+                "y",
+                "visible"
             ],
             "label": "waddle100",
             "scope": "CLASS",
-            "x": 259,
-            "y": 510
+            "x": 205,
+            "y": 479,
+            "visible": true
+        },
+        {
+            "type": "Image",
+            "id": "285bd396-5c90-4dce-b631-ca16c71b3be9",
+            "label": "sign",
+            "texture": {
+                "key": "mtn",
+                "frame": "sign"
+            },
+            "x": 1195.2647459711436,
+            "y": 575.854244837002,
+            "originX": 0.34504394417725565,
+            "originY": 0.8315338868765686
+        },
+        {
+            "type": "Image",
+            "id": "035d272f-35d6-42a8-a9e0-48b440e882f8",
+            "label": "sign1",
+            "texture": {
+                "key": "mtn",
+                "frame": "sign1"
+            },
+            "x": 1001.1810042887467,
+            "y": 673.9150520548454,
+            "originX": 0.4128689728769982,
+            "originY": 0.8450648121298073
+        },
+        {
+            "type": "Image",
+            "id": "cde03b58-c77a-4e22-83af-6b073e975c62",
+            "label": "sign2",
+            "texture": {
+                "key": "mtn",
+                "frame": "sign2"
+            },
+            "x": 483.73960916307084,
+            "y": 604.6912387953245,
+            "originX": 0.5971067684785649,
+            "originY": 0.821581190305114
+        },
+        {
+            "type": "Image",
+            "id": "3a723881-af24-48eb-a4ef-021b6df49936",
+            "label": "fg",
+            "texture": {
+                "key": "mtn",
+                "frame": "fg"
+            },
+            "x": 884,
+            "y": 969,
+            "originX": 1,
+            "originY": 1
+        },
+        {
+            "type": "Image",
+            "id": "fa9cb15d-06c0-458f-814c-1818ddeffaa8",
+            "label": "catalog",
+            "components": [
+                "Button"
+            ],
+            "Button.spriteName": "catalog",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "texture": {
+                "key": "mtn",
+                "frame": "catalog"
+            },
+            "x": 1501,
+            "y": 947.5,
+            "originX": 1,
+            "originY": 1
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 4
+        "version": 5
     },
     "lists": [
         {
             "id": "5ae19c1d-cf39-4d6e-a5fa-935dde376775",
             "label": "sort",
             "objectIds": [
-                "7bbb8294-2b6c-499d-a669-848e6a4508ca",
-                "85cf3723-7671-4140-a0c0-d0f430f57910",
-                "9aa8b583-902d-4dfe-a8cf-cc853faf2676",
                 "d0aaf43c-c7b5-4804-ad63-de3b273f6afe",
                 "6471c65c-90ac-401f-ad4b-f0cfc6744920",
                 "18e304e8-8cc2-42b4-b8b5-49056864e58b",
-                "88d14316-b60a-45bc-8831-3f80be700cfc"
+                "88d14316-b60a-45bc-8831-3f80be700cfc",
+                "3a723881-af24-48eb-a4ef-021b6df49936",
+                "fa9cb15d-06c0-458f-814c-1818ddeffaa8",
+                "a8053fce-9165-45d5-b95e-f80843b281a9",
+                "285bd396-5c90-4dce-b631-ca16c71b3be9",
+                "035d272f-35d6-42a8-a9e0-48b440e882f8",
+                "cde03b58-c77a-4e22-83af-6b073e975c62"
             ]
         }
     ]

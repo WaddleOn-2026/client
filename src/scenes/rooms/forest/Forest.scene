@@ -18,133 +18,527 @@
     "displayList": [
         {
             "type": "Image",
-            "id": "5080d887-d532-415b-83ec-53af0f423cce",
+            "id": "e84979d9-eb60-4dc1-aa9d-02ae8824f417",
             "label": "bg",
-            "components": [],
             "texture": {
                 "key": "forest",
                 "frame": "bg"
             },
-            "x": -24,
-            "y": -13,
-            "originX": 0,
-            "originY": 0
+            "x": 786,
+            "y": 456
+        },
+        {
+            "type": "Sprite",
+            "id": "66344f03-0b3a-4f1e-ac81-6c9bc1482294",
+            "label": "water_effect",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water_effect",
+            "Animation.end": 6,
+            "texture": {
+                "key": "forest",
+                "frame": "water_effect0001"
+            },
+            "x": 828,
+            "y": 169
+        },
+        {
+            "type": "Sprite",
+            "id": "9a9407cf-bf7f-4392-bc8c-5f1853f17776",
+            "label": "water_effect1",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water_effect1",
+            "Animation.end": 6,
+            "texture": {
+                "key": "forest",
+                "frame": "water_effect10001"
+            },
+            "x": 837,
+            "y": 234
+        },
+        {
+            "type": "Sprite",
+            "id": "fe2f0421-1ae5-49d2-ae8b-2a94e8b27a52",
+            "label": "water_effect2",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water_effect2",
+            "Animation.end": 16,
+            "texture": {
+                "key": "forest",
+                "frame": "water_effect20001"
+            },
+            "x": 843,
+            "y": 307
+        },
+        {
+            "type": "Sprite",
+            "id": "84958afd-9f7b-4163-b662-e3fbc611f24a",
+            "label": "water_effect3",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water_effect3",
+            "Animation.end": 30,
+            "texture": {
+                "key": "forest",
+                "frame": "water_effect30001"
+            },
+            "x": 831,
+            "y": 237
         },
         {
             "type": "Image",
-            "id": "6e3db976-9917-4d00-b9c1-bf0c18983238",
-            "label": "rock0001",
-            "components": [],
+            "id": "67e94f49-439b-4437-9b10-84e415477ccd",
+            "label": "bg_tree",
             "texture": {
                 "key": "forest",
-                "frame": "rock0001"
+                "frame": "bg_tree"
             },
-            "x": 254,
-            "y": 681,
-            "originX": 0.6005747126436781,
-            "originY": 0.7300884955752213
+            "x": 622,
+            "y": 178
         },
         {
             "type": "Image",
-            "id": "a0c5ffb3-138e-40ad-a79c-f9bb8cb88507",
-            "label": "tree",
-            "components": [],
+            "id": "dc26763e-fe8a-45d5-8558-a311a84453cd",
+            "label": "tree1",
             "texture": {
                 "key": "forest",
-                "frame": "tree"
+                "frame": "tree1"
             },
-            "x": -17,
-            "y": 272,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Image",
-            "id": "68230858-5ed1-4a66-b956-6f9ba462bf8b",
-            "label": "fg",
-            "components": [],
-            "texture": {
-                "key": "forest",
-                "frame": "fg"
-            },
-            "x": -1,
-            "y": 969,
-            "originX": 0,
+            "x": 791.5,
+            "y": 315,
+            "originX": 1,
             "originY": 1
         },
         {
             "type": "Image",
-            "id": "f375e9d0-76b5-4bff-a7bc-68ab12b63736",
-            "label": "middle",
-            "components": [],
+            "id": "8c2c6adb-b2fc-4909-916a-e3b3d68e7550",
+            "label": "rock1",
             "texture": {
                 "key": "forest",
-                "frame": "middle"
+                "frame": "rock1"
             },
-            "x": 781,
-            "y": 548,
-            "originY": 0.608540925266904
+            "x": 827.6537119106777,
+            "y": 328.56419205954825,
+            "originX": 0.9582321243021692,
+            "originY": 0.55483372399305
         },
         {
             "type": "Image",
-            "id": "956385da-974c-4842-8041-66c0c32df5ea",
-            "label": "stairs",
-            "components": [],
+            "id": "5d67fd5f-3660-4837-bdda-5eae1866d95e",
+            "label": "stem1",
             "texture": {
                 "key": "forest",
-                "frame": "stairs"
+                "frame": "stem1"
             },
-            "x": 1129,
-            "y": 302,
+            "x": 903.7658931749075,
+            "y": 359.1275985161622,
+            "originX": 0.9803421010187705,
+            "originY": 0.4567773491582529
+        },
+        {
+            "type": "Image",
+            "id": "0bfe232b-0bf5-4e23-be41-ac351a9b61e9",
+            "label": "bush",
+            "texture": {
+                "key": "forest",
+                "frame": "bush"
+            },
+            "x": 378.7895839268506,
+            "y": 265.3533480235123,
+            "originX": 0.8482465327237548,
+            "originY": 0.6125643850675442
+        },
+        {
+            "type": "Image",
+            "id": "d1e3de2d-702f-403c-b814-9b3ddabe7ed6",
+            "label": "bush1",
+            "texture": {
+                "key": "forest",
+                "frame": "bush1"
+            },
+            "x": 391.5,
+            "y": 285.19189164549806,
             "originX": 0,
-            "originY": 0
+            "originY": 0.6896929093891134
         },
         {
             "type": "Image",
-            "id": "44a1f1df-8536-406f-a92e-d43130ae3799",
-            "label": "rail",
-            "components": [],
+            "id": "96045b08-b9bf-47e9-8627-1f1267241c37",
+            "label": "tree",
             "texture": {
                 "key": "forest",
-                "frame": "rail"
+                "frame": "tree"
             },
-            "x": 1441,
-            "y": 831,
-            "originY": 0.5885714285714285
+            "x": 351.43597412109375,
+            "y": 297.68428558796893,
+            "originX": 0.3761646798630416,
+            "originY": 0.9381688199228705
         },
         {
             "type": "Image",
-            "id": "610c10a8-e1b6-47bf-9293-ac3f7bf11de7",
+            "id": "c3254f1a-9d14-47fe-a78e-91c1d4835a1d",
+            "label": "bush2",
+            "texture": {
+                "key": "forest",
+                "frame": "bush2"
+            },
+            "x": 379.5,
+            "y": 316.6278367098295,
+            "originX": 0,
+            "originY": 0.688781314257728
+        },
+        {
+            "type": "Image",
+            "id": "4782c0c4-0ebd-491b-b32a-10cbd0b4dc72",
+            "label": "stem",
+            "texture": {
+                "key": "forest",
+                "frame": "stem"
+            },
+            "x": 392,
+            "y": 333.8763072990345,
+            "originX": 0,
+            "originY": 0.5779833233606588
+        },
+        {
+            "type": "Container",
+            "id": "8145d55a-20a9-4ed1-a231-914e4caacf9a",
+            "label": "shadows",
+            "x": 1087,
+            "y": 318.8365173339844,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "110d5332-d79e-4081-b857-636435dc92d3",
+                    "label": "shadow",
+                    "texture": {
+                        "key": "forest",
+                        "frame": "shadow"
+                    },
+                    "y": -46.83653894599166
+                },
+                {
+                    "type": "Image",
+                    "id": "78a0b11a-8f69-4121-a198-3c32d1b6da7c",
+                    "label": "shadow1",
+                    "texture": {
+                        "key": "forest",
+                        "frame": "shadow1"
+                    },
+                    "y": -46.83653894599166
+                },
+                {
+                    "type": "Image",
+                    "id": "1811eabf-cf3d-4108-9228-006e1e352d38",
+                    "label": "shadow2",
+                    "texture": {
+                        "key": "forest",
+                        "frame": "shadow2"
+                    },
+                    "y": -46.83653894599166
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "id": "6acffe29-6e92-4d1e-a865-29f94102368c",
+            "label": "cave",
+            "texture": {
+                "key": "forest",
+                "frame": "cave"
+            },
+            "x": 1042.7049560546875,
+            "y": 319.53705884060736,
+            "originX": 0.3554397224655975,
+            "originY": 0.8643190882821106
+        },
+        {
+            "type": "Image",
+            "id": "b4acd573-43fa-401a-9a81-bf82bd9c04c8",
+            "label": "rock",
+            "texture": {
+                "key": "forest",
+                "frame": "rock"
+            },
+            "x": 1150.5,
+            "y": 341.2247080377287,
+            "originX": 0,
+            "originY": 0.350772126179022
+        },
+        {
+            "type": "Image",
+            "id": "14c90a9b-6ad3-46f1-99d3-42d2c1fb2773",
+            "label": "bush3",
+            "texture": {
+                "key": "forest",
+                "frame": "bush3"
+            },
+            "x": 1419.5,
+            "y": 452.18628218039737,
+            "originX": 0,
+            "originY": 0.6063410330622186
+        },
+        {
+            "type": "Image",
+            "id": "f90e6b65-bacc-4426-b9c8-18c518602e3f",
+            "label": "tree2",
+            "texture": {
+                "key": "forest",
+                "frame": "tree2"
+            },
+            "x": 1353.5,
+            "y": 464.33951029568976,
+            "originX": 0,
+            "originY": 0.6594124937206773
+        },
+        {
+            "type": "Image",
+            "id": "d4c4cef1-fdc5-49ff-85d4-e4ac32843342",
+            "label": "tree4",
+            "texture": {
+                "key": "forest",
+                "frame": "tree4"
+            },
+            "x": 1484.659647051017,
+            "y": 489.56078747913375,
+            "originX": 0.3684293966666517,
+            "originY": 0.9131294703413081
+        },
+        {
+            "type": "Image",
+            "id": "d3710dcd-c6ca-4b98-a7f0-22a054ea3bf6",
+            "label": "rock3",
+            "texture": {
+                "key": "forest",
+                "frame": "rock3"
+            },
+            "x": 1449.794677734375,
+            "y": 499.35054905301456,
+            "originX": 0.1918437163995366,
+            "originY": 0.3685250641885733
+        },
+        {
+            "type": "Image",
+            "id": "cbcde518-901c-4a46-95b3-46ca5bea893a",
+            "label": "tree3",
+            "texture": {
+                "key": "forest",
+                "frame": "tree3"
+            },
+            "x": 1512.5,
+            "y": 532.7471830336054,
+            "originX": 0,
+            "originY": 0.7284552598402111
+        },
+        {
+            "type": "Image",
+            "id": "5e690903-9b6e-4d42-829c-33c9f9c8161d",
+            "label": "bush7",
+            "texture": {
+                "key": "forest",
+                "frame": "bush7"
+            },
+            "x": 276.9530899456095,
+            "y": 594.3633691730074,
+            "originX": 0.8765849755826547,
+            "originY": 0.6248598695543062
+        },
+        {
+            "type": "Image",
+            "id": "24513e36-37d9-42e5-9688-d5e48d5d022c",
+            "label": "bush8",
+            "texture": {
+                "key": "forest",
+                "frame": "bush8"
+            },
+            "x": 245.48944559829673,
+            "y": 606.8668790288999,
+            "originX": 0.8188145066957067,
+            "originY": 0.4333380508416154
+        },
+        {
+            "type": "Image",
+            "id": "ce80a88e-7ca8-468b-90e2-2e542d1d378e",
+            "label": "bush6",
+            "texture": {
+                "key": "forest",
+                "frame": "bush6"
+            },
+            "x": 40.43717977940315,
+            "y": 680.0004945202046,
+            "originX": 0.8809882523563478,
+            "originY": 0.5574766760020347
+        },
+        {
+            "type": "Sprite",
+            "id": "45ed428d-9506-4b0f-bd88-4178cf43f753",
+            "label": "rock_cave",
+            "scope": "CLASS",
+            "components": [
+                "SimpleButton"
+            ],
+            "SimpleButton.hoverCallback": "() => this.onRockOver()",
+            "SimpleButton.pixelPerfect": true,
+            "SimpleButton.useHandCursor": false,
+            "texture": {
+                "key": "forest",
+                "frame": "rock_cave0001"
+            },
+            "x": 116.61711786437976,
+            "y": 731.5289581694684,
+            "originX": 0.6210713575692607,
+            "originY": 0.6773250396576136
+        },
+        {
+            "type": "Image",
+            "id": "47252b9b-6d42-4623-a63c-216a44c28844",
+            "label": "bush4",
+            "texture": {
+                "key": "forest",
+                "frame": "bush4"
+            },
+            "x": 1336,
+            "y": 694.9683876109962,
+            "originX": 0,
+            "originY": 0.47445888658553476
+        },
+        {
+            "type": "Image",
+            "id": "4210e46f-e5e2-408a-a384-09f1ca529905",
             "label": "sign",
-            "components": [],
             "texture": {
                 "key": "forest",
                 "frame": "sign"
             },
-            "x": 1317,
-            "y": 681,
-            "originX": 0.4794520547945205,
-            "originY": 0.9397590361445783
+            "x": 1371.5,
+            "y": 709.6224458241556,
+            "originX": 0,
+            "originY": 0.7773175315315429
+        },
+        {
+            "type": "Image",
+            "id": "2d5e78af-5473-41e0-ab3b-008d44428ce5",
+            "label": "cove",
+            "texture": {
+                "key": "forest",
+                "frame": "cove"
+            },
+            "x": 1355.61669921875,
+            "y": 758.3684935940939,
+            "originX": 0.4133266754747968,
+            "originY": 0.36208194918570163
+        },
+        {
+            "type": "Image",
+            "id": "cada945f-fba4-4e35-aff2-03c335f2bbfc",
+            "label": "back",
+            "texture": {
+                "key": "forest",
+                "frame": "back"
+            },
+            "x": 1165.5,
+            "y": 540,
+            "originX": 1
+        },
+        {
+            "type": "Image",
+            "id": "6cb82bb9-9dc6-4746-9067-c09f3b13e695",
+            "label": "tree7",
+            "texture": {
+                "key": "forest",
+                "frame": "tree7"
+            },
+            "x": 793.81201171875,
+            "y": 572.708285964779,
+            "originX": 0.8239048292599925,
+            "originY": 0.7706873895740636
+        },
+        {
+            "type": "Image",
+            "id": "e9f7090a-742c-44d4-986f-2ad1e3dacbd5",
+            "label": "front",
+            "texture": {
+                "key": "forest",
+                "frame": "front"
+            },
+            "x": 398.5,
+            "y": 606.3251475764873,
+            "originX": 0,
+            "originY": 0.636695512841812
+        },
+        {
+            "type": "Image",
+            "id": "5b63d1e3-3952-4668-8940-f0b56d8d4ffb",
+            "label": "rock2",
+            "texture": {
+                "key": "forest",
+                "frame": "rock2"
+            },
+            "x": 610.5,
+            "y": 809.0619814638488,
+            "originX": 0,
+            "originY": 0.3414781789956957
+        },
+        {
+            "type": "Image",
+            "id": "c425de68-5ec3-4c56-9951-0e3426d26104",
+            "label": "foreground",
+            "texture": {
+                "key": "forest",
+                "frame": "foreground"
+            },
+            "x": 1367.5,
+            "y": 1054.5,
+            "originX": 1,
+            "originY": 1
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     },
     "lists": [
         {
             "id": "adc6dee8-ab4a-4215-92af-f5272ec15c19",
             "label": "sort",
             "objectIds": [
-                "610c10a8-e1b6-47bf-9293-ac3f7bf11de7",
-                "44a1f1df-8536-406f-a92e-d43130ae3799",
-                "f375e9d0-76b5-4bff-a7bc-68ab12b63736",
-                "68230858-5ed1-4a66-b956-6f9ba462bf8b",
-                "a0c5ffb3-138e-40ad-a79c-f9bb8cb88507",
-                "6e3db976-9917-4d00-b9c1-bf0c18983238"
+                "8145d55a-20a9-4ed1-a231-914e4caacf9a",
+                "6acffe29-6e92-4d1e-a865-29f94102368c",
+                "b4acd573-43fa-401a-9a81-bf82bd9c04c8",
+                "8c2c6adb-b2fc-4909-916a-e3b3d68e7550",
+                "5d67fd5f-3660-4837-bdda-5eae1866d95e",
+                "dc26763e-fe8a-45d5-8558-a311a84453cd",
+                "0bfe232b-0bf5-4e23-be41-ac351a9b61e9",
+                "d1e3de2d-702f-403c-b814-9b3ddabe7ed6",
+                "c3254f1a-9d14-47fe-a78e-91c1d4835a1d",
+                "96045b08-b9bf-47e9-8627-1f1267241c37",
+                "4782c0c4-0ebd-491b-b32a-10cbd0b4dc72",
+                "14c90a9b-6ad3-46f1-99d3-42d2c1fb2773",
+                "f90e6b65-bacc-4426-b9c8-18c518602e3f",
+                "d4c4cef1-fdc5-49ff-85d4-e4ac32843342",
+                "d3710dcd-c6ca-4b98-a7f0-22a054ea3bf6",
+                "cbcde518-901c-4a46-95b3-46ca5bea893a",
+                "5e690903-9b6e-4d42-829c-33c9f9c8161d",
+                "24513e36-37d9-42e5-9688-d5e48d5d022c",
+                "ce80a88e-7ca8-468b-90e2-2e542d1d378e",
+                "45ed428d-9506-4b0f-bd88-4178cf43f753",
+                "4210e46f-e5e2-408a-a384-09f1ca529905",
+                "47252b9b-6d42-4623-a63c-216a44c28844",
+                "2d5e78af-5473-41e0-ab3b-008d44428ce5",
+                "c425de68-5ec3-4c56-9951-0e3426d26104",
+                "5b63d1e3-3952-4668-8940-f0b56d8d4ffb",
+                "cada945f-fba4-4e35-aff2-03c335f2bbfc",
+                "6cb82bb9-9dc6-4746-9067-c09f3b13e695",
+                "e9f7090a-742c-44d4-986f-2ad1e3dacbd5"
             ]
         }
     ]

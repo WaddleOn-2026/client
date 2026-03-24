@@ -1,6 +1,6 @@
 import RoomScene from '../RoomScene'
 
-import { Animation, Button, MoveTo, ShowHint, SimpleButton } from '@components/components'
+import { Animation, Button, MoveTo, ShowHint, SimpleButton, Zone } from '@components/components'
 
 
 /* START OF COMPILED CODE */
@@ -11,8 +11,12 @@ export default class Coffee extends RoomScene {
         super("Coffee");
 
         /** @type {Phaser.GameObjects.Sprite} */
-        this.board;
-        /** @type {Phaser.GameObjects.Image[]} */
+        this.cash;
+        /** @type {Phaser.GameObjects.Sprite} */
+        this.cash1;
+        /** @type {Phaser.GameObjects.Sprite} */
+        this.fruit;
+        /** @type {Array<Phaser.GameObjects.Image|Phaser.GameObjects.Sprite|Phaser.GameObjects.Container>} */
         this.sort;
 
 
@@ -21,12 +25,11 @@ export default class Coffee extends RoomScene {
         this.roomTriggers = {
             'town': () => this.triggerRoom(100, 580, 520),
             'beans': () => this.triggerGame(901),
-            'book': () => this.triggerRoom(111, 1200, 580)
+            'book': () => this.triggerRoom(111, 1250, 490),
+            'smoothie': null
         }
 
         this.music = '1'
-
-        this.boardToggle = true
 
         /* END-USER-CTR-CODE */
     }
@@ -40,103 +43,172 @@ export default class Coffee extends RoomScene {
     /** @returns {void} */
     _create() {
 
-        // bg
-        const bg = this.add.image(0, -7, "coffee", "bg");
-        bg.setOrigin(0, 0);
+        // background
+        this.add.image(730, 460, "coffee", "background");
 
-        // lamp
-        const lamp = this.add.image(172, -11, "coffee", "lamp");
-        lamp.setOrigin(0, 0);
+        // stair
+        this.add.image(1302, 351.5, "coffee", "stair");
 
-        // table
-        const table = this.add.image(414, 499, "coffee", "table");
-        table.setOrigin(0.5217391304347826, 0.5368421052631579);
+        // stair_door
+        const stair_door = this.add.image(1311, 377, "coffee", "stair_door");
 
-        // counter_back
-        const counter_back = this.add.image(850, 458, "coffee", "counter_back");
-        counter_back.setOrigin(0.27906976744186046, 0.8363636363636363);
+        // times_title
+        this.add.image(1311, 200, "coffee", "times_title");
 
-        // counter_front
-        const counter_front = this.add.image(808, 621, "coffee", "counter_front");
-        counter_front.setOrigin(0.2864583333333333, 0.8710801393728222);
-
-        // smoke
-        const smoke = this.add.sprite(903, 180, "coffee", "smoke0001");
-        smoke.setOrigin(0, 0);
-
-        // sign_back
-        const sign_back = this.add.image(903, 632, "coffee", "sign_back");
-        sign_back.setOrigin(0.5, 0.4789915966386555);
-
-        // sign_front
-        const sign_front = this.add.image(880, 695, "coffee", "sign_front");
-        sign_front.setOrigin(0.5190839694656488, 0.8827586206896552);
-
-        // board
-        const board = this.add.sprite(947, 146, "coffee", "board0001");
-        board.setOrigin(0, 0);
-
-        // machine_1
-        const machine_1 = this.add.image(952, 468, "coffee", "machine_1");
-        machine_1.setOrigin(0, 0);
-
-        // machine_2
-        const machine_2 = this.add.image(960, 314, "coffee", "machine_2");
-        machine_2.setOrigin(0, 0);
-
-        // machine_3
-        const machine_3 = this.add.image(1017, 406, "coffee", "machine_3");
-        machine_3.setOrigin(0, 0);
-
-        // bag
-        const bag = this.add.image(1073, 646, "coffee", "bag");
-        bag.setOrigin(0.4430379746835443, 0.5060240963855421);
+        // bulb
+        this.add.image(1345, 108, "coffee", "bulb");
 
         // beans
-        const beans = this.add.image(1012, 643, "coffee", "beans");
-        beans.setOrigin(0.3411764705882353, 0.5528455284552846);
-
-        // lamp_2
-        const lamp_2 = this.add.image(988, 151, "coffee", "lamp_2");
-        lamp_2.setOrigin(0, 0);
-
-        // stairs
-        const stairs = this.add.image(1203, 328, "coffee", "stairs");
-        stairs.setOrigin(0, 0);
+        const beans = this.add.sprite(1351.0478187760016, 766.0652465820312, "coffee", "beans/beans0001");
+        beans.setOrigin(0.4720215750056586, 0.5475988199154013);
 
         // door
-        const door = this.add.image(724, 135, "coffee", "door");
-        door.setOrigin(0, 0);
+        const door = this.add.image(709, 233, "coffee", "door");
+
+        // seat1
+        const seat1 = this.add.image(184.5, 436.93992692753056, "coffee", "seat1");
+        seat1.setOrigin(0, 0.2609168765577761);
+
+        // seat1_top
+        const seat1_top = this.add.image(166, 395.7655952031463, "coffee", "seat1_top");
+        seat1_top.setOrigin(0, 0.6011508520685803);
+
+        // seat
+        this.add.image(463.5, 265, "coffee", "seat");
+
+        // table
+        const table = this.add.image(373.5, 395.19080352675275, "coffee", "table");
+        table.setOrigin(0, 0.5322369502057903);
+
+        // table_cash
+        const table_cash = this.add.image(782.5, 369.15732362713277, "coffee", "table_cash");
+        table_cash.setOrigin(0, 0.44653114429776963);
+
+        // cash
+        const cash = this.add.sprite(844, 443.8994957005458, "coffee", "cash/cash0001");
+        cash.setOrigin(0, 0.6533291308378817);
+
+        // bars
+        const bars = this.add.image(235.791748046875, 507.1856282127975, "coffee", "bars");
+        bars.setOrigin(0.12573039027511662, 0.42215547713384094);
+
+        // seat3
+        const seat3 = this.add.image(1004, 657.5866175442499, "coffee", "seat3");
+        seat3.setOrigin(0, 0.04395120229340674);
+
+        // seat3_top
+        const seat3_top = this.add.image(1203, 691.3031866933403, "coffee", "seat3_top");
+        seat3_top.setOrigin(0.5, 0.24934840563098085);
+
+        // bean
+        const bean = this.add.image(1202.4207763671875, 694.6262163100128, "coffee", "bean");
+        bean.setOrigin(0.46514511452704865, 0.25942206084908453);
+
+        // seat2
+        this.add.image(711.5, 774, "coffee", "seat2");
+
+        // seat2_top
+        const seat2_top = this.add.image(624.5, 686.4787587304966, "coffee", "seat2_top");
+        seat2_top.setOrigin(0, 0.2197075011201663);
+
+        // seat2_top1
+        const seat2_top1 = this.add.image(638.5, 758.6833104264408, "coffee", "seat2_top1");
+        seat2_top1.setOrigin(0, 0.2894605290876033);
+
+        // table1
+        const table1 = this.add.image(827.5, 767.448842766603, "coffee", "table1");
+        table1.setOrigin(0, 0.6137358203529704);
+
+        // seat5
+        const seat5 = this.add.image(373.7064498201415, 773.3377203518476, "coffee", "seat5");
+        seat5.setOrigin(0.05984419897917983, 0.19397923262021094);
+
+        // seat4
+        const seat4 = this.add.image(397.9209136677793, 659.9732360269649, "coffee", "seat4");
+        seat4.setOrigin(0.08529794217599633, 0.18157502749862509);
+
+        // smoothie_bottom
+        const smoothie_bottom = this.add.image(56.29037887806908, 539.0231798541784, "coffee", "smoothie_bottom");
+        smoothie_bottom.setOrigin(0.36129939797436317, 0.32228674656231343);
+
+        // table_smoothie
+        const table_smoothie = this.add.container(260.16718008252894, 708.4959202236516);
+
+        // smoothie_table
+        const smoothie_table = this.add.image(-103.66719553381355, 82.50412357696848, "coffee", "smoothie_table");
+        table_smoothie.add(smoothie_table);
+
+        // cash1
+        const cash1 = this.add.sprite(20.332804466186445, -107.49587642303152, "coffee", "cash1/cash10001");
+        table_smoothie.add(cash1);
+
+        // fruit
+        const fruit = this.add.sprite(108, 784.5598281323524, "coffee", "fruit/fruit0001");
+        fruit.setOrigin(0.5, 0.6959683523648397);
+
+        // smoothie_smash_top
+        const smoothie_smash_top = this.add.container(49, 828.3266768312959);
+
+        // smoothie_light
+        const smoothie_light = this.add.image(0, -308.32666842645165, "coffee", "smoothie_light");
+        smoothie_smash_top.add(smoothie_light);
+
+        // smoothie_top
+        const smoothie_top = this.add.image(1, -474.82666842645165, "coffee", "smoothie_top");
+        smoothie_smash_top.add(smoothie_top);
+
+        // smoothie_smash
+        const smoothie_smash = this.add.container(142.9291615940566, 859.5477173670739);
+
+        // smoothie_sign
+        const smoothie_sign = this.add.image(-68.92916579287785, -478.54773462971355, "coffee", "smoothie_sign");
+        smoothie_smash.add(smoothie_sign);
+
+        // smoothie_title
+        const smoothie_title = this.add.image(-59.92916579287785, -482.54773462971355, "coffee", "smoothie_title");
+        smoothie_smash.add(smoothie_title);
+
+        // foreground
+        const foreground = this.add.image(1588, 985.5, "coffee", "foreground");
+        foreground.setOrigin(1, 1);
+
+        // cash_hit
+        const cash_hit = this.add.rectangle(898, 448, 84, 60);
+        cash_hit.isFilled = true;
+        cash_hit.fillColor = 1690752;
+        cash_hit.fillAlpha = 0.5;
+
+        // cash1_hit
+        const cash1_hit = this.add.rectangle(292, 620, 80, 72);
+        cash1_hit.isFilled = true;
+        cash1_hit.fillColor = 1690752;
+        cash1_hit.fillAlpha = 0.5;
 
         // lists
-        const sort = [beans, bag, sign_front, sign_back, counter_front, counter_back, table];
+        const sort = [foreground, seat3_top, seat3, bean, table1, seat2_top, seat2_top1, beans, table_smoothie, fruit, smoothie_smash, smoothie_smash_top, smoothie_bottom, bars, table, seat1, seat5, seat4, cash, table_cash, seat1_top];
 
-        // smoke (components)
-        const smokeAnimation = new Animation(smoke);
-        smokeAnimation.key = "smoke";
-        smokeAnimation.end = 5;
-
-        // board (components)
-        const boardSimpleButton = new SimpleButton(board);
-        boardSimpleButton.callback = () => this.onBoardClick();
-        boardSimpleButton.pixelPerfect = true;
+        // stair_door (components)
+        const stair_doorButton = new Button(stair_door);
+        stair_doorButton.spriteName = "stair_door";
+        stair_doorButton.activeFrame = false;
+        const stair_doorMoveTo = new MoveTo(stair_door);
+        stair_doorMoveTo.x = 1310;
+        stair_doorMoveTo.y = 510;
 
         // beans (components)
-        const beansButton = new Button(beans);
-        beansButton.spriteName = "beans";
-        beansButton.activeFrame = false;
-        beansButton.pixelPerfect = true;
-        new MoveTo(beans);
+        const beansAnimation = new Animation(beans);
+        beansAnimation.key = "beans/beans";
+        beansAnimation.end = 35;
+        beansAnimation.repeat = 0;
+        beansAnimation.autoPlay = false;
+        beansAnimation.onHover = true;
+        const beansSimpleButton = new SimpleButton(beans);
+        beansSimpleButton.pixelPerfect = true;
         const beansShowHint = new ShowHint(beans);
         beansShowHint.text = "beans_hint";
-
-        // stairs (components)
-        const stairsButton = new Button(stairs);
-        stairsButton.spriteName = "stairs";
-        stairsButton.activeFrame = false;
-        const stairsMoveTo = new MoveTo(stairs);
-        stairsMoveTo.x = 1255;
-        stairsMoveTo.y = 820;
+        const beansMoveTo = new MoveTo(beans);
+        beansMoveTo.x = 1380;
+        beansMoveTo.y = 650;
 
         // door (components)
         const doorButton = new Button(door);
@@ -144,10 +216,55 @@ export default class Coffee extends RoomScene {
         doorButton.activeFrame = false;
         doorButton.pixelPerfect = true;
         const doorMoveTo = new MoveTo(door);
-        doorMoveTo.x = 750;
-        doorMoveTo.y = 392;
+        doorMoveTo.x = 710;
+        doorMoveTo.y = 300;
 
-        this.board = board;
+        // cash (components)
+        const cashAnimation = new Animation(cash);
+        cashAnimation.key = "cash/cash";
+        cashAnimation.end = 53;
+        cashAnimation.repeat = 0;
+        cashAnimation.autoPlay = false;
+
+        // cash1 (components)
+        const cash1Animation = new Animation(cash1);
+        cash1Animation.key = "cash1/cash1";
+        cash1Animation.end = 39;
+        cash1Animation.repeat = 0;
+        cash1Animation.autoPlay = false;
+
+        // fruit (components)
+        const fruitAnimation = new Animation(fruit);
+        fruitAnimation.key = "fruit/fruit";
+        fruitAnimation.start = 2;
+        fruitAnimation.end = 60;
+        fruitAnimation.autoPlay = false;
+
+        // smoothie_light (components)
+        const smoothie_lightShowHint = new ShowHint(smoothie_light);
+        smoothie_lightShowHint.text = "smoothie_hint";
+        const smoothie_lightButton = new Button(smoothie_light);
+        smoothie_lightButton.spriteName = "smoothie_light";
+        smoothie_lightButton.hoverCallback = () => this.onSmoothieHover();
+        smoothie_lightButton.hoverOutCallback = () => this.onSmoothieOut();
+        smoothie_lightButton.activeFrame = false;
+        const smoothie_lightMoveTo = new MoveTo(smoothie_light);
+        smoothie_lightMoveTo.x = 136;
+        smoothie_lightMoveTo.y = 650;
+
+        // cash_hit (components)
+        const cash_hitZone = new Zone(cash_hit);
+        cash_hitZone.hoverCallback = () => this.onRegisterOver(this.cash);
+        cash_hitZone.useHandCursor = false;
+
+        // cash1_hit (components)
+        const cash1_hitZone = new Zone(cash1_hit);
+        cash1_hitZone.hoverCallback = () => this.onRegisterOver(this.cash1);
+        cash1_hitZone.useHandCursor = false;
+
+        this.cash = cash;
+        this.cash1 = cash1;
+        this.fruit = fruit;
         this.sort = sort;
 
         this.events.emit("scene-awake");
@@ -156,11 +273,18 @@ export default class Coffee extends RoomScene {
 
     /* START-USER-CODE */
 
-    onBoardClick() {
-        let animation = (this.boardToggle) ? 'board1' : 'board2'
+    onRegisterOver(cash) {
+        if (!cash.anims.isPlaying) {
+            cash.__Animation.play()
+        }
+    }
 
-        this.board.play(animation)
-        this.boardToggle = !this.boardToggle
+    onSmoothieHover() {
+        this.fruit.__Animation.play();
+    }
+
+    onSmoothieOut() {
+        this.fruit.__Animation.stop();
     }
 
     /* END-USER-CODE */

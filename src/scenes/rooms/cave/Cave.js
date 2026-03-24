@@ -10,6 +10,20 @@ export default class Cave extends RoomScene {
     constructor() {
         super("Cave");
 
+        /** @type {Phaser.GameObjects.Sprite} */
+        this.fish;
+        /** @type {Phaser.GameObjects.Sprite} */
+        this.fish2;
+        /** @type {Phaser.GameObjects.Sprite} */
+        this.crab;
+        /** @type {Phaser.GameObjects.Sprite} */
+        this.bubbles;
+        /** @type {Phaser.GameObjects.Sprite} */
+        this.bubbles2;
+        /** @type {Phaser.GameObjects.Sprite} */
+        this.bubbles3;
+        /** @type {Phaser.GameObjects.Sprite} */
+        this.crab2;
         /** @type {Phaser.GameObjects.Image[]} */
         this.sort;
 
@@ -17,9 +31,9 @@ export default class Cave extends RoomScene {
         /* START-USER-CTR-CODE */
 
         this.roomTriggers = {
-            'boiler': null,
-            'plaza': () => this.triggerRoom(300, 582, 588),
-            'mine': null
+            'boiler': () => this.triggerRoom(804, 624, 616),
+            'plaza': () => this.triggerRoom(300, 428, 732),
+            'mine': () => this.triggerRoom(808, 308, 554)
         }
 
         /* END-USER-CTR-CODE */
@@ -37,6 +51,36 @@ export default class Cave extends RoomScene {
         // window
         const window = this.add.image(515, 265, "cave", "window");
         window.setOrigin(0, 0);
+
+        // fish
+        const fish = this.add.sprite(789, 379, "cave", "fish/fish0001");
+
+        // fish2
+        const fish2 = this.add.sprite(850, 310, "cave", "fish/fish0001");
+        fish2.scaleX = -1;
+
+        // crab
+        const crab = this.add.sprite(368, 210, "cave", "crab/crab0001");
+        crab.setOrigin(0, 0);
+
+        // bubbles
+        const bubbles = this.add.sprite(562, 228, "cave", "bubbles/bubbles0001");
+        bubbles.setOrigin(0, 0);
+
+        // bubbles2
+        const bubbles2 = this.add.sprite(844, 228, "cave", "bubbles/bubbles0001");
+        bubbles2.scaleX = -1;
+        bubbles2.setOrigin(0, 0);
+
+        // bubbles3
+        const bubbles3 = this.add.sprite(1038, 228, "cave", "bubbles/bubbles0001");
+        bubbles3.setOrigin(0, 0);
+
+        // crab2
+        const crab2 = this.add.sprite(1274, 481, "cave", "crab/crab0001");
+        crab2.scaleX = -1;
+        crab2.scaleY = -1;
+        crab2.setOrigin(0, 0);
 
         // bg
         const bg = this.add.image(0, -14, "cave", "bg");
@@ -143,13 +187,62 @@ export default class Cave extends RoomScene {
         line.setOrigin(0.5006337135614702, 2.0555555555555554);
 
         // zone
-        const zone = this.add.rectangle(1319, 295, 115, 400);
+        const zone = this.add.rectangle(1322, 190, 115, 150);
         zone.alpha = 0.5;
         zone.isFilled = true;
         zone.fillColor = 65280;
 
         // lists
         const sort = [line, water_water_11, water_water_10, water_water_9, water_water_8, water_water_7, water_water_6, water_water_5, water_water_4, water_water_3, water_water_2, water_water_1, ladder_front, ladder_back, chair_front, fg_2, ceiling, fg_3, fg_1];
+
+        // fish (components)
+        const fishAnimation = new Animation(fish);
+        fishAnimation.key = "fish/fish";
+        fishAnimation.end = 140;
+        fishAnimation.repeat = 0;
+        fishAnimation.autoPlay = false;
+
+        // fish2 (components)
+        const fish2Animation = new Animation(fish2);
+        fish2Animation.key = "fish/fish";
+        fish2Animation.end = 140;
+        fish2Animation.repeat = 0;
+        fish2Animation.autoPlay = false;
+
+        // crab (components)
+        const crabAnimation = new Animation(crab);
+        crabAnimation.key = "crab/crab";
+        crabAnimation.end = 234;
+        crabAnimation.repeat = 0;
+        crabAnimation.autoPlay = false;
+
+        // bubbles (components)
+        const bubblesAnimation = new Animation(bubbles);
+        bubblesAnimation.key = "bubbles/bubbles";
+        bubblesAnimation.end = 56;
+        bubblesAnimation.repeat = 0;
+        bubblesAnimation.autoPlay = false;
+
+        // bubbles2 (components)
+        const bubbles2Animation = new Animation(bubbles2);
+        bubbles2Animation.key = "bubbles/bubbles";
+        bubbles2Animation.end = 56;
+        bubbles2Animation.repeat = 0;
+        bubbles2Animation.autoPlay = false;
+
+        // bubbles3 (components)
+        const bubbles3Animation = new Animation(bubbles3);
+        bubbles3Animation.key = "bubbles/bubbles";
+        bubbles3Animation.end = 56;
+        bubbles3Animation.repeat = 0;
+        bubbles3Animation.autoPlay = false;
+
+        // crab2 (components)
+        const crab2Animation = new Animation(crab2);
+        crab2Animation.key = "crab/crab";
+        crab2Animation.end = 234;
+        crab2Animation.repeat = 0;
+        crab2Animation.autoPlay = false;
 
         // door (components)
         const doorButton = new Button(door);
@@ -163,6 +256,13 @@ export default class Cave extends RoomScene {
         const zoneZone = new Zone(zone);
         zoneZone.callback = () => this.onZoneClick();
 
+        this.fish = fish;
+        this.fish2 = fish2;
+        this.crab = crab;
+        this.bubbles = bubbles;
+        this.bubbles2 = bubbles2;
+        this.bubbles3 = bubbles3;
+        this.crab2 = crab2;
         this.sort = sort;
 
         this.events.emit("scene-awake");
@@ -170,6 +270,39 @@ export default class Cave extends RoomScene {
 
 
     /* START-USER-CODE */
+
+    create() {
+        super.create();
+
+        this.scheduleNext();
+    }
+
+    scheduleNext() {
+        this.time.delayedCall(
+            4500 + Phaser.Math.Between(0, 10000),
+            this.randomChoose,
+            [],
+            this
+        );
+    }
+
+    randomChoose() {
+        const targets = [this.fish, this.fish2, this.crab, this.bubbles, this.bubbles2, this.bubbles3, this.crab2];
+
+        let choice = Phaser.Math.Between(0, targets.length - 1);
+        let selected = targets[choice];
+
+        if (choice === 0 && parseInt(selected.frame.name.slice(-4)) === 1) {
+            selected.y = selected.y + Phaser.Math.FloatBetween(-40, 100);
+        } else if (choice === 1 && parseInt(selected.frame.name.slice(-4)) === 1) {
+            selected.y = selected.y + Phaser.Math.FloatBetween(-80, 60);
+        }
+
+        if(!selected.anims.isPlaying) selected.__Animation.play();
+        selected.once('animationcomplete', () => selected.__Animation.stop());
+
+        this.scheduleNext();
+    }
 
     onZoneClick() {
         this.world.client.sendMove(1266, 572)

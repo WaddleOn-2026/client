@@ -1,0 +1,190 @@
+{
+    "id": "539b3ffd-5d0e-40f4-8b80-d3ca541fbcfe",
+    "sceneType": "SCENE",
+    "settings": {
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "superClassName": "RoomScene",
+        "preloadMethodName": "_preload",
+        "preloadPackFiles": [
+            "yukon/assets/media/rooms/boiler/boiler-pack.json"
+        ],
+        "createMethodName": "_create",
+        "sceneKey": "Boiler",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Image",
+            "id": "32e0be67-fde0-4e18-ae23-40075c5733d1",
+            "label": "bg",
+            "texture": {
+                "key": "boiler",
+                "frame": "bg"
+            },
+            "x": 759,
+            "y": 477
+        },
+        {
+            "type": "Image",
+            "id": "bef0a503-c2e5-439b-9eae-1c6c7889f89d",
+            "label": "cave",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "cave",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "MoveTo.x": "600",
+            "MoveTo.y": "554",
+            "texture": {
+                "key": "boiler",
+                "frame": "cave"
+            },
+            "x": 590,
+            "y": 364
+        },
+        {
+            "type": "Sprite",
+            "id": "d0b521ea-b1af-4cdd-99c3-149296c84408",
+            "label": "smoke",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "smoke",
+            "Animation.end": 5,
+            "texture": {
+                "key": "boiler",
+                "frame": "smoke0001"
+            },
+            "x": 261,
+            "y": 195
+        },
+        {
+            "type": "Container",
+            "id": "8b620523-9bc2-409f-af74-32713e8ecd50",
+            "label": "drawers",
+            "x": 823.5,
+            "y": 392,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "a81e34c9-709c-453c-a0ea-5011addd2642",
+                    "label": "cab5",
+                    "texture": {
+                        "key": "boiler",
+                        "frame": "cab0001"
+                    },
+                    "x": 116,
+                    "y": 149.5
+                },
+                {
+                    "type": "Image",
+                    "id": "e3cf1292-9af8-4704-b35e-e023c67f5d45",
+                    "label": "cab4",
+                    "texture": {
+                        "key": "boiler",
+                        "frame": "cab0001"
+                    },
+                    "y": 149.5
+                },
+                {
+                    "type": "Image",
+                    "id": "f79623e5-9a0d-4a7a-b3fe-f1f6cf6f9f51",
+                    "label": "cab3",
+                    "texture": {
+                        "key": "boiler",
+                        "frame": "cab0001"
+                    },
+                    "x": 119.5,
+                    "y": 75
+                },
+                {
+                    "type": "Image",
+                    "id": "33573b14-098b-4c58-9486-3b71b23a196c",
+                    "label": "cab2",
+                    "texture": {
+                        "key": "boiler",
+                        "frame": "cab0001"
+                    },
+                    "x": 3,
+                    "y": 74.5
+                },
+                {
+                    "type": "Image",
+                    "id": "74960813-afa5-48e4-a59d-4eb7caeefbe9",
+                    "label": "cab1",
+                    "texture": {
+                        "key": "boiler",
+                        "frame": "cab0001"
+                    },
+                    "x": 122
+                },
+                {
+                    "type": "Sprite",
+                    "id": "744fdbcc-8b6c-4280-98c1-fa6c174192fd",
+                    "label": "cab",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton",
+                        "ShowHint",
+                        "MoveTo"
+                    ],
+                    "SimpleButton.hoverCallback": "() => this.onCabOver()",
+                    "SimpleButton.hoverOutCallback": "() => this.onCabOut()",
+                    "SimpleButton.pixelPerfect": true,
+                    "ShowHint.text": "archives_hint",
+                    "MoveTo.x": "824",
+                    "MoveTo.y": "604",
+                    "texture": {
+                        "key": "boiler",
+                        "frame": "cab0001"
+                    },
+                    "x": 6
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "id": "0d716d7e-2c2f-4a46-8316-f168b0eb5678",
+            "label": "archives",
+            "components": [
+                "Button"
+            ],
+            "Button.spriteName": "archives",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "texture": {
+                "key": "boiler",
+                "frame": "archives"
+            },
+            "x": 1428,
+            "y": 854
+        },
+        {
+            "type": "Rectangle",
+            "id": "49fd9a4f-44cf-44e9-b4a9-d27e55c51e89",
+            "label": "dance",
+            "components": [
+                "Zone"
+            ],
+            "Zone.callback": "() => this.world.client.sendMove(1042, 560)",
+            "x": 1022,
+            "y": 268,
+            "isFilled": true,
+            "fillColor": "#00ff00",
+            "fillAlpha": 0.5,
+            "width": 118,
+            "height": 536
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

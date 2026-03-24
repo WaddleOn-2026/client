@@ -18,163 +18,543 @@
     "displayList": [
         {
             "type": "Image",
-            "id": "8fc441d9-2cd2-4728-8d28-e81bc40d58c1",
+            "id": "5cc31b5f-bd11-46b7-9731-a4a85b8ef1b4",
             "label": "bg",
-            "components": [],
             "texture": {
                 "key": "book",
                 "frame": "bg"
             },
-            "y": -6,
-            "originX": 0,
-            "originY": 0
+            "x": 761,
+            "y": 483
         },
         {
             "type": "Image",
-            "id": "3c785f09-b7ca-43cf-bf8b-b57183a3bea0",
+            "id": "25fc1663-2aaf-4e21-a8fb-1f4944fb17f9",
+            "label": "times_sign",
+            "texture": {
+                "key": "book",
+                "frame": "times_sign"
+            },
+            "x": 1015,
+            "y": 205
+        },
+        {
+            "type": "Image",
+            "id": "99006daf-5702-4fda-a5f3-759033f7a206",
+            "label": "desk",
+            "texture": {
+                "key": "book",
+                "frame": "desk"
+            },
+            "x": 1006.651078040176,
+            "y": 356.6377258300781,
+            "originX": 0.5423112977932307,
+            "originY": 0.5801093904885173
+        },
+        {
+            "type": "Image",
+            "id": "4f59e1f6-d176-4ebd-8fad-3efa331b51dd",
+            "label": "seat",
+            "texture": {
+                "key": "book",
+                "frame": "seat"
+            },
+            "x": 1068,
+            "y": 409.35499661876594,
+            "originY": 0.5972833928122933
+        },
+        {
+            "type": "Image",
+            "id": "d2a5fc77-de93-4f5a-b9e0-c9908b3d5c11",
+            "label": "desk1",
+            "texture": {
+                "key": "book",
+                "frame": "desk1"
+            },
+            "x": 1091.5,
+            "y": 433.94416250540104,
+            "originY": 0.3364833229469686
+        },
+        {
+            "type": "Image",
+            "id": "7245e9e4-8e5b-4f98-95f5-5ba45a10f5e9",
+            "label": "coffee",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "coffee",
+            "Button.activeFrame": false,
+            "MoveTo.x": "1262",
+            "MoveTo.y": "412",
+            "texture": {
+                "key": "book",
+                "frame": "coffee"
+            },
+            "x": 1267,
+            "y": 351
+        },
+        {
+            "type": "Image",
+            "id": "c8e0a813-309a-4efa-a0ed-cbbeb58ae18b",
+            "label": "seat_1",
+            "texture": {
+                "key": "book",
+                "frame": "seat2"
+            },
+            "x": 1403,
+            "y": 437.22889996689156,
+            "originY": 0.23254131278095785
+        },
+        {
+            "type": "Image",
+            "id": "7b0bb470-4069-4de4-b5b0-cb2b5042e901",
+            "label": "table_1",
+            "texture": {
+                "key": "book",
+                "frame": "table"
+            },
+            "x": 1421.8224271942177,
+            "y": 656.3832232318123,
+            "originX": 0.5151868932851471,
+            "originY": 0.20560791478023951
+        },
+        {
+            "type": "Image",
+            "id": "a97c0391-5466-4981-af7a-facd26dbf305",
+            "label": "plant",
+            "texture": {
+                "key": "book",
+                "frame": "plant"
+            },
+            "x": 1447.6168212890625,
+            "y": 596.8037109375,
+            "originX": 0.4462617622217901,
+            "originY": 0.4687057956548501
+        },
+        {
+            "type": "Image",
+            "id": "e6ea3503-b4e0-4c6c-93cc-3380295b8b42",
+            "label": "seat3",
+            "texture": {
+                "key": "book",
+                "frame": "seat3"
+            },
+            "x": 1381.0751953125,
+            "y": 733.7573791293224,
+            "originX": 0.4955535991303442,
+            "originY": 0.14015072624611807
+        },
+        {
+            "type": "Image",
+            "id": "f8694317-f995-4aa3-a1d3-d991c20e3e11",
+            "label": "mancala_btn",
+            "components": [
+                "Button"
+            ],
+            "Button.spriteName": "mancala_btn",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "texture": {
+                "key": "book",
+                "frame": "mancala_btn"
+            },
+            "x": 1451,
+            "y": 298
+        },
+        {
+            "type": "Image",
+            "id": "6992fbbb-f3c9-4b32-98dd-74239d301a48",
+            "label": "art",
+            "components": [
+                "Button"
+            ],
+            "Button.spriteName": "art",
+            "Button.activeFrame": false,
+            "texture": {
+                "key": "book",
+                "frame": "art"
+            },
+            "x": 632.5,
+            "y": 162
+        },
+        {
+            "type": "Image",
+            "id": "c02b968c-8714-4565-ba90-c88fe21bdfc4",
+            "label": "art_sign",
+            "texture": {
+                "key": "book",
+                "frame": "art_sign"
+            },
+            "x": 630,
+            "y": 75
+        },
+        {
+            "type": "Image",
+            "id": "ccf630cf-de1c-4643-ad30-1a8f379ca82f",
+            "label": "rack",
+            "texture": {
+                "key": "book",
+                "frame": "rack"
+            },
+            "x": 794,
+            "y": 302
+        },
+        {
+            "type": "Image",
+            "id": "e721eeac-d4b3-4322-8f63-3f2a4c18b55a",
+            "label": "plant1",
+            "texture": {
+                "key": "book",
+                "frame": "plant1"
+            },
+            "x": 796.1547102290826,
+            "y": 416.7913041752142,
+            "originX": 0.48172963597814017,
+            "originY": 0.5795030126030554
+        },
+        {
+            "type": "Image",
+            "id": "090111c0-a756-46bd-b32a-3f8b62ff6cad",
+            "label": "seat1",
+            "texture": {
+                "key": "book",
+                "frame": "seat1"
+            },
+            "x": 650,
+            "y": 302
+        },
+        {
+            "type": "Image",
+            "id": "e8cbcb47-c887-48c7-99cc-4c184760cba5",
+            "label": "desk2",
+            "texture": {
+                "key": "book",
+                "frame": "desk2"
+            },
+            "x": 623.4957457282578,
+            "y": 395.7721739509141,
+            "originX": 0.5043483705353433,
+            "originY": 0.4591575900303413
+        },
+        {
+            "type": "Image",
+            "id": "9221c367-4bfc-4b11-b2d4-81738043e4c1",
             "label": "books",
             "components": [
                 "Button"
             ],
             "Button.spriteName": "books",
             "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
             "texture": {
                 "key": "book",
                 "frame": "books"
             },
-            "x": 241,
-            "y": 267,
-            "originX": 0.35501355013550134,
-            "originY": 0.28205128205128205
+            "x": 424,
+            "y": 320
         },
         {
             "type": "Image",
-            "id": "3f068263-f4f5-4b66-88b0-078006583a4c",
-            "label": "chair_back",
-            "components": [],
+            "id": "45f1cc84-6fc7-49e6-90fd-e905178a39e1",
+            "label": "drawers",
             "texture": {
                 "key": "book",
-                "frame": "chair_back"
+                "frame": "drawers"
             },
-            "x": 175,
-            "y": 590,
-            "originX": 0.5052631578947369,
-            "originY": 0.46808510638297873
+            "x": 320,
+            "y": 446
         },
         {
             "type": "Image",
-            "id": "587577af-f9ef-471a-849a-09a07bc115b1",
-            "label": "chair_front",
-            "components": [],
+            "id": "ea007cd0-c051-42f1-ab7f-5486a94ed64d",
+            "label": "wood",
             "texture": {
                 "key": "book",
-                "frame": "chair_front"
+                "frame": "wood"
             },
-            "x": 180,
-            "y": 652,
-            "originX": 0.5022026431718062,
-            "originY": 0.5178571428571429
+            "x": 837.8042602539062,
+            "y": 467.099615343077,
+            "originX": 0.4286897991597307,
+            "originY": 0.952389667142545
         },
         {
             "type": "Image",
-            "id": "c9532f84-c85e-4dc4-bae4-aaaf8557e69e",
-            "label": "chair_table",
-            "components": [],
+            "id": "c7a9494f-2663-4115-b13d-d1bbdbeca0df",
+            "label": "fence",
             "texture": {
                 "key": "book",
-                "frame": "chair_table"
+                "frame": "fence"
             },
-            "x": 132,
-            "y": 722,
-            "originX": 0.5069124423963134,
-            "originY": 0.5103734439834025
+            "x": 883.7315119331935,
+            "y": 472.05299786212856,
+            "originX": 0.68067746792468,
+            "originY": 0.4899255410401496
+        },
+        {
+            "type": "Container",
+            "id": "0c250a71-8e47-4103-bd23-00751f14f6a8",
+            "label": "bulletin",
+            "x": 283.2626167629744,
+            "y": 675.7749088453544,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "82e18f14-85e3-4a52-8980-5123f2365708",
+                    "label": "bulletin_box",
+                    "texture": {
+                        "key": "book",
+                        "frame": "bulletin"
+                    },
+                    "x": 4.7373901039515545,
+                    "y": -68.77489118035953
+                },
+                {
+                    "type": "Image",
+                    "id": "ff62fd42-7526-40fb-9f44-3d6769028657",
+                    "label": "wanted",
+                    "texture": {
+                        "key": "book",
+                        "frame": "wanted"
+                    },
+                    "x": 33.73740684081889,
+                    "y": -119.77489871354783
+                }
+            ]
         },
         {
             "type": "Image",
-            "id": "b90ced99-35ae-410a-8a7c-e6fd81b16608",
-            "label": "poster",
-            "components": [
-                "Button"
-            ],
-            "Button.spriteName": "poster",
-            "Button.activeFrame": false,
-            "Button.pixelPerfect": true,
+            "id": "c32d2732-53bb-4367-adc7-568f7e6b2373",
+            "label": "box",
             "texture": {
                 "key": "book",
-                "frame": "poster"
+                "frame": "box"
             },
-            "x": 720,
-            "y": 97,
-            "originX": 0,
-            "originY": 0
+            "x": 97,
+            "y": 815
+        },
+        {
+            "type": "Image",
+            "id": "ebbc1453-8438-49b0-9bc8-beaa3f40c01c",
+            "label": "newspaper",
+            "texture": {
+                "key": "book",
+                "frame": "newspaper"
+            },
+            "x": 188,
+            "y": 918
+        },
+        {
+            "type": "Image",
+            "id": "1d8d57f1-919b-4f94-97d9-7cf98f835dd2",
+            "label": "seat4",
+            "texture": {
+                "key": "book",
+                "frame": "seat4"
+            },
+            "x": 478.2795256970168,
+            "y": 712.2571746945811,
+            "originX": 0.41384007150485375,
+            "originY": 0.09460008159310458
+        },
+        {
+            "type": "Image",
+            "id": "801f4a13-ac2c-4827-bb56-bff915d92506",
+            "label": "seat5",
+            "texture": {
+                "key": "book",
+                "frame": "seat5"
+            },
+            "x": 593.9712524414062,
+            "y": 712.7936675905752,
+            "originX": 0.36501611202427053,
+            "originY": 0.10114257491759057
+        },
+        {
+            "type": "Image",
+            "id": "0c55aba0-9da4-455d-ada4-0626edffe581",
+            "label": "table1",
+            "texture": {
+                "key": "book",
+                "frame": "table1"
+            },
+            "x": 1004,
+            "y": 700.927689269639,
+            "originY": 0.19232574568895067
+        },
+        {
+            "type": "Container",
+            "id": "14252bd6-0755-4540-ac0e-8ed4ad4a955d",
+            "label": "newsPaperMachine",
+            "x": 212.77650904038478,
+            "y": 830.3698481823933,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "5488448d-5c81-4460-b9c6-b6065c174fd8",
+                    "label": "machine",
+                    "texture": {
+                        "key": "book",
+                        "frame": "machine"
+                    },
+                    "x": 165.22349697058274,
+                    "y": -93.36985444555296
+                },
+                {
+                    "type": "Sprite",
+                    "id": "2485ff86-a06b-4211-be99-0952c207cdc8",
+                    "label": "newspapers",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "newspapers/newspapers",
+                    "Animation.end": 18,
+                    "Animation.autoPlay": false,
+                    "texture": {
+                        "key": "book",
+                        "frame": "newspapers/newspapers0001"
+                    },
+                    "x": 93.22349697058274,
+                    "y": -120.36985444555296
+                },
+                {
+                    "type": "Image",
+                    "id": "22d4d225-ab77-4a80-b351-094e96f363ac",
+                    "label": "machine_top",
+                    "texture": {
+                        "key": "book",
+                        "frame": "machine_top"
+                    },
+                    "x": 283.22349697058274,
+                    "y": 24.63014555444704
+                },
+                {
+                    "type": "Sprite",
+                    "id": "fd5167cc-33a0-469e-864a-dfb51b285a5d",
+                    "label": "squiggle",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "squiggle/squiggle",
+                    "Animation.end": 7,
+                    "Animation.autoPlay": false,
+                    "texture": {
+                        "key": "book",
+                        "frame": "squiggle/squiggle0001"
+                    },
+                    "x": 109.72349697058274,
+                    "y": -57.36985444555296
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "id": "9ae96540-477b-4beb-8f59-f14dc50b32af",
+            "label": "wood1",
+            "texture": {
+                "key": "book",
+                "frame": "wood1"
+            },
+            "x": 888,
+            "y": 688.5897970957092,
+            "originY": 0.8863567534499943
+        },
+        {
+            "type": "Image",
+            "id": "21aefa43-3217-4faf-ad15-c5fa6a8d38cb",
+            "label": "chair",
+            "texture": {
+                "key": "book",
+                "frame": "chair"
+            },
+            "x": 745.0255126953125,
+            "y": 718.5539605163183,
+            "originX": 0.06543935251097635,
+            "originY": 0.41757575186786033
+        },
+        {
+            "type": "Image",
+            "id": "b0a74889-6510-4ada-a272-41d8e89ab8da",
+            "label": "desk3",
+            "texture": {
+                "key": "book",
+                "frame": "desk3"
+            },
+            "x": 893,
+            "y": 718.8390019099535,
+            "originY": 0.37321326097570345
+        },
+        {
+            "type": "Ellipse",
+            "id": "b73be0c0-d82b-40ae-adf3-92e4cad2053b",
+            "label": "seat_hit",
+            "scope": "CLASS",
+            "x": 486,
+            "y": 746,
+            "fillColor": "#19cc80",
+            "width": 60,
+            "height": 60
+        },
+        {
+            "type": "Ellipse",
+            "id": "6dc78de6-4abb-402f-8ec5-e1dbfa8886db",
+            "label": "seat_hit1",
+            "scope": "CLASS",
+            "x": 606,
+            "y": 746,
+            "fillColor": "#19cc80",
+            "width": 60,
+            "height": 60
         },
         {
             "prefabId": "a31bdfcd-9fee-4e6e-b421-7edb8b8c7008",
             "id": "fd51e368-47f4-47df-a384-50368708110b",
             "unlock": [
                 "x",
-                "y",
-                "visible"
+                "y"
             ],
             "label": "table104",
             "scope": "CLASS",
-            "components": [],
-            "x": 1208,
-            "y": 755,
-            "visible": true,
-            "nestedPrefabs": [],
-            "list": []
+            "x": 1172,
+            "y": 800
         },
         {
             "prefabId": "a31bdfcd-9fee-4e6e-b421-7edb8b8c7008",
             "id": "62ad80e4-03cd-46be-bc97-88dde203d0d1",
             "unlock": [
                 "x",
-                "y",
-                "visible"
+                "y"
             ],
             "label": "table103",
             "scope": "CLASS",
-            "components": [],
-            "x": 806,
-            "y": 690,
-            "visible": true,
-            "nestedPrefabs": [],
-            "list": []
+            "x": 1286,
+            "y": 687
         },
         {
             "prefabId": "a31bdfcd-9fee-4e6e-b421-7edb8b8c7008",
             "id": "026d8187-0e90-4d76-a2e4-3ab5b5463b36",
             "unlock": [
                 "x",
-                "y",
-                "visible"
+                "y"
             ],
             "label": "table102",
             "scope": "CLASS",
-            "components": [],
-            "x": 426,
-            "y": 652,
-            "visible": true,
-            "nestedPrefabs": [],
-            "list": []
+            "x": 1773,
+            "y": 584
         },
         {
             "prefabId": "a31bdfcd-9fee-4e6e-b421-7edb8b8c7008",
             "id": "3c0f4d88-d38f-49e0-b90d-2389d36e4d50",
             "unlock": [
                 "x",
-                "y",
-                "visible"
+                "y"
             ],
             "label": "table101",
             "scope": "CLASS",
-            "components": [],
-            "x": 951,
-            "y": 453,
-            "visible": true,
-            "nestedPrefabs": [],
-            "list": []
+            "x": 1243,
+            "y": 568
         },
         {
             "prefabId": "a31bdfcd-9fee-4e6e-b421-7edb8b8c7008",
@@ -185,33 +565,81 @@
             ],
             "label": "table100",
             "scope": "CLASS",
-            "components": [],
-            "x": 651,
-            "y": 450,
-            "nestedPrefabs": [],
-            "list": []
+            "x": 1120,
+            "y": 657
+        },
+        {
+            "type": "Image",
+            "id": "1bb55ada-c38c-4c62-8d02-c9518a1ff4a2",
+            "label": "fg",
+            "texture": {
+                "key": "book",
+                "frame": "fg"
+            },
+            "x": 1629,
+            "y": 982,
+            "originX": 1,
+            "originY": 1
+        },
+        {
+            "type": "Image",
+            "id": "89caaf64-bd05-4e0d-9fbb-b08da8489416",
+            "label": "book",
+            "components": [
+                "Button"
+            ],
+            "Button.spriteName": "book",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "texture": {
+                "key": "book",
+                "frame": "book"
+            },
+            "x": 1480,
+            "y": 982.1359951549026,
+            "originX": 1,
+            "originY": 1.326933118010593
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     },
     "lists": [
         {
             "id": "8bce6f73-b3e7-48cf-9a02-7e5412e5397d",
             "label": "sort",
             "objectIds": [
-                "c9532f84-c85e-4dc4-bae4-aaaf8557e69e",
-                "587577af-f9ef-471a-849a-09a07bc115b1",
-                "3f068263-f4f5-4b66-88b0-078006583a4c",
                 "641156f5-cc76-4144-8f1a-e4648f3ddfc7",
                 "3c0f4d88-d38f-49e0-b90d-2389d36e4d50",
                 "026d8187-0e90-4d76-a2e4-3ab5b5463b36",
                 "62ad80e4-03cd-46be-bc97-88dde203d0d1",
-                "fd51e368-47f4-47df-a384-50368708110b"
+                "fd51e368-47f4-47df-a384-50368708110b",
+                "1bb55ada-c38c-4c62-8d02-c9518a1ff4a2",
+                "89caaf64-bd05-4e0d-9fbb-b08da8489416",
+                "090111c0-a756-46bd-b32a-3f8b62ff6cad",
+                "e8cbcb47-c887-48c7-99cc-4c184760cba5",
+                "14252bd6-0755-4540-ac0e-8ed4ad4a955d",
+                "1d8d57f1-919b-4f94-97d9-7cf98f835dd2",
+                "801f4a13-ac2c-4827-bb56-bff915d92506",
+                "e721eeac-d4b3-4322-8f63-3f2a4c18b55a",
+                "ea007cd0-c051-42f1-ab7f-5486a94ed64d",
+                "c7a9494f-2663-4115-b13d-d1bbdbeca0df",
+                "99006daf-5702-4fda-a5f3-759033f7a206",
+                "4f59e1f6-d176-4ebd-8fad-3efa331b51dd",
+                "d2a5fc77-de93-4f5a-b9e0-c9908b3d5c11",
+                "c8e0a813-309a-4efa-a0ed-cbbeb58ae18b",
+                "7b0bb470-4069-4de4-b5b0-cb2b5042e901",
+                "a97c0391-5466-4981-af7a-facd26dbf305",
+                "e6ea3503-b4e0-4c6c-93cc-3380295b8b42",
+                "21aefa43-3217-4faf-ad15-c5fa6a8d38cb",
+                "b0a74889-6510-4ada-a272-41d8e89ab8da",
+                "9ae96540-477b-4beb-8f59-f14dc50b32af",
+                "0c55aba0-9da4-455d-ada4-0626edffe581",
+                "0c250a71-8e47-4103-bd23-00751f14f6a8"
             ]
         }
     ]

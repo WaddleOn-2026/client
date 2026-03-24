@@ -1,6 +1,6 @@
 import RoomScene from '../RoomScene'
 
-import { Button, MoveTo } from '@components/components'
+import { Button, Animation, MoveTo } from '@components/components'
 
 
 /* START OF COMPILED CODE */
@@ -10,6 +10,8 @@ export default class DojoExt extends RoomScene {
     constructor() {
         super("DojoExt");
 
+        /** @type {Phaser.GameObjects.Image} */
+        this.card;
         /** @type {Phaser.GameObjects.Image[]} */
         this.sort;
 
@@ -17,9 +19,8 @@ export default class DojoExt extends RoomScene {
         /* START-USER-CTR-CODE */
 
         this.roomTriggers = {
-            'map': () => this.interface.loadWidget('Map'),
-            'dojo': () => this.triggerRoom(320, 400, 660),
-            'dojohide': null
+            'shack': () => this.triggerRoom(807, 800, 430),
+            'dojo': () => this.triggerRoom(320, 760, 710)
         }
 
         /* END-USER-CTR-CODE */
@@ -35,48 +36,76 @@ export default class DojoExt extends RoomScene {
     _create() {
 
         // bg
-        const bg = this.add.image(-15, -6, "dojoext", "bg");
-        bg.setOrigin(0, 0);
+        this.add.image(758, 450, "dojoext", "bg");
 
-        // trees
-        const trees = this.add.image(1364, 915, "dojoext", "trees");
-        trees.setOrigin(0.518840579710145, 0.8611111111111112);
+        // water
+        const water = this.add.sprite(315, 348.5, "dojoext", "water0001");
 
-        // fence
-        const fence = this.add.image(170, 920, "dojoext", "fence");
-        fence.setOrigin(0.4491315136476427, 0.773109243697479);
+        // bg1
+        this.add.image(853, 535, "dojoext", "bg1");
 
-        // puffles
-        const puffles = this.add.image(786, 823, "dojoext", "puffles");
-        puffles.setOrigin(0.49942196531791905, 0.47202797202797203);
+        // dojo
+        const dojo = this.add.image(776, 501, "dojoext", "dojo");
 
-        // dojo_door
-        const dojo_door = this.add.image(682, 425, "dojoext", "dojo_door");
-        dojo_door.setOrigin(0, 0);
+        // dojo_bg
+        this.add.image(664, 484, "dojoext", "dojo_bg");
 
-        // ninja_door_locked
-        const ninja_door_locked = this.add.image(221, 562, "dojoext", "ninja_door_locked0001");
-        ninja_door_locked.setOrigin(0, 0);
+        // fire
+        const fire = this.add.sprite(66, 135, "dojoext", "fire0001");
 
-        // door_top
-        const door_top = this.add.image(689, 430, "dojoext", "door_top");
-        door_top.setOrigin(0, 0);
+        // tree1
+        const tree1 = this.add.image(1375, 728.4416062577832, "dojoext", "tree1");
+        tree1.setOrigin(0.5, 0.6813014630793642);
 
         // tree
-        const tree = this.add.image(311, 577, "dojoext", "tree");
-        tree.setOrigin(0, 0);
+        const tree = this.add.image(1296, 805.2873441166911, "dojoext", "tree");
+        tree.setOrigin(0.5, 0.6664557401364861);
+
+        // puffle
+        const puffle = this.add.image(462, 807.8215728834756, "dojoext", "puffle");
+        puffle.setOrigin(0.5, 0.3802222847778902);
+
+        // puffle1
+        const puffle1 = this.add.image(1105.0992431640625, 800.9521129208862, "dojoext", "puffle1");
+        puffle1.setOrigin(0.4653668467670159, 0.3739583302707988);
+
+        // fg
+        const fg = this.add.image(1632.5, 980.5, "dojoext", "fg");
+        fg.setOrigin(1, 1);
+
+        // card
+        const card = this.add.image(1632.643602434221, 980.7751017182776, "dojoext", "card");
+        card.setOrigin(1.8678158593235863, 1.444420478718057);
 
         // lists
-        const sort = [puffles, fence, trees];
+        const sort = [puffle1, puffle, tree, tree1, fg, card];
 
-        // dojo_door (components)
-        const dojo_doorButton = new Button(dojo_door);
-        dojo_doorButton.spriteName = "dojo_door";
-        dojo_doorButton.activeFrame = false;
-        const dojo_doorMoveTo = new MoveTo(dojo_door);
-        dojo_doorMoveTo.x = 780;
-        dojo_doorMoveTo.y = 610;
+        // water (components)
+        const waterAnimation = new Animation(water);
+        waterAnimation.key = "water";
+        waterAnimation.end = 24;
 
+        // dojo (components)
+        const dojoButton = new Button(dojo);
+        dojoButton.spriteName = "dojo";
+        dojoButton.activeFrame = false;
+        dojoButton.pixelPerfect = true;
+        const dojoMoveTo = new MoveTo(dojo);
+        dojoMoveTo.x = 776;
+        dojoMoveTo.y = 580;
+
+        // fire (components)
+        const fireAnimation = new Animation(fire);
+        fireAnimation.key = "fire";
+        fireAnimation.end = 96;
+
+        // card (components)
+        const cardButton = new Button(card);
+        cardButton.spriteName = "card";
+        cardButton.activeFrame = false;
+        cardButton.pixelPerfect = true;
+
+        this.card = card;
         this.sort = sort;
 
         this.events.emit("scene-awake");
@@ -84,6 +113,17 @@ export default class DojoExt extends RoomScene {
 
 
     /* START-USER-CODE */
+
+    get userHasDeck() {
+        return this.world.client.inventory.award.includes(821)
+    }
+
+    create() {
+        super.create()
+
+        this.card.visible = this.userHasDeck;
+    }
+
     /* END-USER-CODE */
 }
 

@@ -16,8 +16,8 @@
             "type": "Container",
             "id": "1ea9b4a8-891e-41b1-9e51-dc480b7d635c",
             "label": "container_1",
-            "x": 760,
-            "y": 480,
+            "x": 741.5506441433657,
+            "y": 443.95255769323546,
             "list": [
                 {
                     "type": "Image",
@@ -25,8 +25,10 @@
                     "label": "table",
                     "texture": {
                         "key": "four_tables",
-                        "frame": "table_1"
+                        "frame": "table_four"
                     },
+                    "x": 18.949347855419433,
+                    "y": 37.047441711851945,
                     "originX": 0.7941176470588235,
                     "originY": 0.7920792079207921
                 },
@@ -40,17 +42,18 @@
                         "MoveTo",
                         "ShowHint"
                     ],
-                    "Button.spriteName": "game_1",
+                    "Button.spriteName": "four",
                     "Button.activeFrame": false,
                     "MoveTo.x": "this.x",
                     "MoveTo.y": "this.y",
                     "ShowHint.text": "four_hint",
                     "texture": {
                         "key": "four_tables",
-                        "frame": "game_1"
+                        "frame": "four"
                     },
-                    "x": -36,
-                    "y": -58,
+                    "x": -20.550652144580567,
+                    "y": -40.952558288148055,
+                    "scaleX": -1,
                     "originX": 0.5490196078431373,
                     "originY": 0.4935064935064935
                 },
@@ -62,8 +65,8 @@
                         "y"
                     ],
                     "label": "done2",
-                    "x": -56,
-                    "y": 65
+                    "x": 33.44934785541943,
+                    "y": 67.04744171185195
                 },
                 {
                     "prefabId": "3d402c83-0ef8-4993-bf56-3e076074ec9e",
@@ -73,8 +76,8 @@
                         "y"
                     ],
                     "label": "done1",
-                    "x": 66,
-                    "y": 25
+                    "x": -90.55065214458057,
+                    "y": -54.952558288148055
                 },
                 {
                     "prefabId": "3d402c83-0ef8-4993-bf56-3e076074ec9e",
@@ -89,8 +92,8 @@
                     "scope": "CLASS",
                     "sitFrame": 22,
                     "donePoint": "done2",
-                    "x": -84,
-                    "y": 19
+                    "x": -94.55065214458057,
+                    "y": 35.047441711851945
                 },
                 {
                     "prefabId": "3d402c83-0ef8-4993-bf56-3e076074ec9e",
@@ -105,8 +108,8 @@
                     "scope": "CLASS",
                     "sitFrame": 18,
                     "donePoint": "done1",
-                    "x": 16,
-                    "y": -43
+                    "x": 46.44934785541943,
+                    "y": -40.952558288148055
                 }
             ]
         }

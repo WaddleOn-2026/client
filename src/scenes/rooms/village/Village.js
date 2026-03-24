@@ -1,7 +1,7 @@
 /* START OF COMPILED CODE */
 
 import RoomScene from "../RoomScene";
-import SimpleButton from "../../components/SimpleButton";
+import Animation from "../../components/Animation";
 import Button from "../../components/Button";
 import MoveTo from "../../components/MoveTo";
 /* START-USER-IMPORTS */
@@ -12,15 +12,7 @@ export default class Village extends RoomScene {
     constructor() {
         super("Village");
 
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.rings;
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.chair;
-        /** @type {Phaser.GameObjects.Image} */
-        this.lift;
-        /** @type {Phaser.GameObjects.Image} */
-        this.toursText;
-        /** @type {Array<Phaser.GameObjects.Container|Phaser.GameObjects.Image|Phaser.GameObjects.Sprite>} */
+        /** @type {Phaser.GameObjects.Image[]} */
         this.sort;
 
 
@@ -28,10 +20,11 @@ export default class Village extends RoomScene {
 
         this.roomTriggers = {
             'lodge': () => this.triggerRoom(220, 320, 640),
-            'dock': () => this.triggerRoom(800, 436, 280),
-            'beach': () => this.triggerRoom(400, 920, 360),
+            'dock': () => this.triggerRoom(800, 680, 342),
+            'beach': () => this.triggerRoom(400, 890, 350),
             'mtn': () => this.triggerRoom(230, 840, 320),
-            'sport': () => this.triggerRoom(210, 1000, 560)
+            'epf': () => this.triggerRoom(212, 360, 600),
+            'pufflewild': () => this.triggerRoom(436, 720, 600)
         }
 
         /* END-USER-CTR-CODE */
@@ -46,128 +39,108 @@ export default class Village extends RoomScene {
     /** @returns {void} */
     _create() {
 
-        // rings
-        const rings = this.add.sprite(1377, 584, "village", "rings/rings0001");
-        rings.setInteractive(new Phaser.Geom.Polygon("1455 456 1455 643 1295 643"), Phaser.Geom.Polygon.Contains);
-        rings.setOrigin(0.9297771775827144, 0.906832298136646);
-
         // bg
-        const bg = this.add.image(-26, -12, "village", "bg");
-        bg.setOrigin(0, 0);
+        this.add.image(751, 479, "village", "bg");
 
-        // lodgeFront
-        const lodgeFront = this.add.image(1086, 384, "village", "lodge_front");
-        lodgeFront.setOrigin(0.4789272030651341, 0.5352112676056338);
+        // sleds1
+        const sleds1 = this.add.sprite(152, 303, "village", "sleds1/sleds10001");
 
-        // lodgeSnow
-        const lodgeSnow = this.add.image(1067, 423, "village", "lodge_snow");
-        lodgeSnow.setOrigin(0.46332046332046334, 0.47435897435897434);
+        // sleds
+        const sleds = this.add.sprite(493, 442, "village", "sleds/sleds0001");
 
-        // lodgeStairs
-        const lodgeStairs = this.add.image(931, 459, "village", "lodge_stairs");
-        lodgeStairs.setOrigin(0, 0.7868852459016393);
+        // chairlift_enter
+        const chairlift_enter = this.add.sprite(216, 123, "village", "chairlift_enter/chairlift_enter0001");
 
-        // lodgeDoor
-        const lodgeDoor = this.add.image(1024, 186, "village", "lodge_door");
-        lodgeDoor.setOrigin(0, 0);
+        // bg_front
+        this.add.image(755, 333, "village", "bg_front");
 
-        // smoke
-        const smoke = this.add.sprite(1093, -39, "village", "smoke0001");
-        smoke.setOrigin(0, 0);
-        smoke.play("village/smoke");
+        // belt
+        const belt = this.add.sprite(435, 344, "village", "belt/belt0001");
 
-        // sportShop
-        const sportShop = this.add.container(1185, 428.3932671887646);
+        // lines
+        const lines = this.add.sprite(449, 342, "village", "lines/lines0001");
 
-        // sport
-        const sport = this.add.image(0, -395.3932695094585, "village", "sport");
-        sport.setOrigin(0, 0);
-        sportShop.add(sport);
+        // chairlift_left
+        const chairlift_left = this.add.sprite(196, 159, "village", "chairlift_left/chairlift_left0001");
 
-        // sportDoor
-        const sportDoor = this.add.image(126, -208.3932695094585, "village", "sport_door");
-        sportDoor.setOrigin(0, 0);
-        sportShop.add(sportDoor);
+        // sign
+        const sign = this.add.image(1384, 617, "village", "sign");
 
-        // ring
-        const ring = this.add.image(1468, 566, "village", "ring");
-        ring.setOrigin(0.5, 0.8181818181818182);
+        // epf_sign
+        this.add.image(1332, 262, "village", "epf_sign");
 
-        // sled
-        const sled = this.add.image(1415, 576, "village", "sled");
-        sled.setOrigin(0.49206349206349204, 2);
+        // epf_door
+        const epf_door = this.add.image(1343.5, 432, "village", "epf_door");
 
-        // chairLift
-        const chairLift = this.add.layer();
-
-        // chair
-        const chair = this.add.sprite(-116, -136, "village", "chair/chair0001");
-        chair.setOrigin(0, 0);
-        chair.play("village/chair");
-        chairLift.add(chair);
-
-        // lift
-        const lift = this.add.image(85, -5, "village", "lift");
-        lift.setOrigin(0, 0);
-        chairLift.add(lift);
-
-        // rightSign
-        const rightSign = this.add.image(1465, 667, "village", "right_sign");
-        rightSign.setOrigin(0.4794520547945205, 0.7831325301204819);
-
-        // leftSign
-        const leftSign = this.add.image(139, 675, "village", "left_sign");
-        leftSign.setOrigin(0.4444444444444444, 0.5217391304347826);
-
-        // tourBooth
-        const tourBooth = this.add.container(797, 476);
+        // lodge_door
+        const lodge_door = this.add.image(1016, 352, "village", "lodge_door");
 
         // tours
-        const tours = this.add.image(0, 0, "village", "tours");
-        tours.setOrigin(0.5028901734104047, 0.8894230769230769);
-        tourBooth.add(tours);
+        const tours = this.add.image(257.8154891404748, 648.9863902149439, "village", "tours");
+        tours.setOrigin(0.7450644865329827, 0.7119954089656719);
 
-        // toursText
-        const toursText = this.add.image(3, -144, "village", "tours_text");
-        toursText.setOrigin(0.5034965034965035, 0.5);
-        tourBooth.add(toursText);
+        // fg
+        const fg = this.add.image(1660.5, 1031, "village", "fg");
+        fg.setOrigin(1, 1);
 
         // lists
-        const sort = [tourBooth, leftSign, rightSign, sled, rings, ring, sportShop, lodgeStairs, lodgeSnow, lodgeFront];
+        const sort = [fg, tours, sign];
 
-        // rings (components)
-        const ringsSimpleButton = new SimpleButton(rings);
-        ringsSimpleButton.hoverCallback = () => this.onRingsOver();
+        // sleds1 (components)
+        const sleds1Animation = new Animation(sleds1);
+        sleds1Animation.key = "sleds1/sleds1";
+        sleds1Animation.end = 42;
 
-        // lodgeDoor (components)
-        const lodgeDoorButton = new Button(lodgeDoor);
-        lodgeDoorButton.spriteName = "lodge_door";
-        lodgeDoorButton.activeFrame = false;
-        const lodgeDoorMoveTo = new MoveTo(lodgeDoor);
-        lodgeDoorMoveTo.x = 1000;
-        lodgeDoorMoveTo.y = 400;
+        // sleds (components)
+        const sledsAnimation = new Animation(sleds);
+        sledsAnimation.key = "sleds/sleds";
+        sledsAnimation.end = 42;
 
-        // sportDoor (components)
-        const sportDoorButton = new Button(sportDoor);
-        sportDoorButton.spriteName = "sport_door";
-        sportDoorButton.activeFrame = false;
-        const sportDoorMoveTo = new MoveTo(sportDoor);
-        sportDoorMoveTo.x = 1340;
-        sportDoorMoveTo.y = 480;
+        // chairlift_enter (components)
+        const chairlift_enterAnimation = new Animation(chairlift_enter);
+        chairlift_enterAnimation.key = "chairlift_enter/chairlift_enter";
+        chairlift_enterAnimation.end = 210;
+
+        // belt (components)
+        const beltAnimation = new Animation(belt);
+        beltAnimation.key = "belt/belt";
+        beltAnimation.end = 58;
+
+        // lines (components)
+        const linesAnimation = new Animation(lines);
+        linesAnimation.key = "lines/lines";
+        linesAnimation.end = 45;
+
+        // chairlift_left (components)
+        const chairlift_leftAnimation = new Animation(chairlift_left);
+        chairlift_leftAnimation.key = "chairlift_left/chairlift_left";
+        chairlift_leftAnimation.end = 210;
+
+        // epf_door (components)
+        const epf_doorButton = new Button(epf_door);
+        epf_doorButton.spriteName = "epf_door";
+        epf_doorButton.activeFrame = false;
+        epf_doorButton.pixelPerfect = true;
+        const epf_doorMoveTo = new MoveTo(epf_door);
+        epf_doorMoveTo.x = 1320;
+        epf_doorMoveTo.y = 520;
+
+        // lodge_door (components)
+        const lodge_doorButton = new Button(lodge_door);
+        lodge_doorButton.spriteName = "lodge_door";
+        lodge_doorButton.activeFrame = false;
+        lodge_doorButton.pixelPerfect = true;
+        const lodge_doorMoveTo = new MoveTo(lodge_door);
+        lodge_doorMoveTo.x = 1008;
+        lodge_doorMoveTo.y = 402;
 
         // tours (components)
         const toursButton = new Button(tours);
         toursButton.spriteName = "tours";
-        toursButton.hoverCallback = () => this.onToursOver();
-        toursButton.hoverOutCallback = () => this.onToursOut();
         toursButton.callback = () => this.onToursClick();
         toursButton.activeFrame = false;
         toursButton.pixelPerfect = true;
 
-        this.rings = rings;
-        this.chair = chair;
-        this.lift = lift;
-        this.toursText = toursText;
         this.sort = sort;
 
         this.events.emit("scene-awake");
@@ -175,30 +148,6 @@ export default class Village extends RoomScene {
 
 
     /* START-USER-CODE */
-
-    create() {
-        super.create()
-
-        this.chair.on('animationupdate', this.onChairUpdate, this)
-    }
-
-    onChairUpdate(animation, frame) {
-        this.chair.depth = frame.index > 90 ? 1 : -1
-    }
-
-    onRingsOver() {
-        this.rings.play('village/rings')
-    }
-
-    onToursOver() {
-        this.toursText.setFrame('tours_text_large')
-        this.toursText.y -= 6
-    }
-
-    onToursOut() {
-        this.toursText.setFrame('tours_text')
-        this.toursText.y += 6
-    }
 
     onToursClick() {
         if (this.world.client.isTourGuide) {

@@ -27,33 +27,33 @@ export default class Waddle202 extends BaseContainer {
 
 
         // mat
-        const mat = scene.add.image(0, 0, "dojo", "mat/mat_1");
+        const mat = scene.add.image(0, 0, "dojo", "game1");
         mat.setOrigin(0.5018450184501845, 0.5);
         this.add(mat);
 
         // done1
-        const done1 = new SeatPoint(scene, 69, -78);
+        const done1 = new SeatPoint(scene, 33, 57);
         done1.visible = false;
         this.add(done1);
 
         // done0
-        const done0 = new SeatPoint(scene, -30, -78);
+        const done0 = new SeatPoint(scene, -80, 56);
         done0.visible = false;
         this.add(done0);
 
         // seat1
-        const seat1 = new SeatPoint(scene, 77, -16);
+        const seat1 = new SeatPoint(scene, 64, -12);
         seat1.visible = false;
         this.add(seat1);
 
         // seat0
-        const seat0 = new SeatPoint(scene, -54, -16);
+        const seat0 = new SeatPoint(scene, -58, -12);
         seat0.visible = false;
         this.add(seat0);
 
         // mat (components)
         const matButton = new Button(mat);
-        matButton.spriteName = "mat/mat_1";
+        matButton.spriteName = "game1";
         matButton.activeFrame = false;
         matButton.pixelPerfect = true;
         const matShowHint = new ShowHint(mat);

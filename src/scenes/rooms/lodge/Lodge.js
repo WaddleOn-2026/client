@@ -14,27 +14,28 @@ export default class Lodge extends RoomScene {
     constructor() {
         super("Lodge");
 
+        /** @type {Phaser.GameObjects.Image} */
+        this.hour_hand;
+        /** @type {Phaser.GameObjects.Image} */
+        this.minute_hand;
+        /** @type {Phaser.GameObjects.Sprite} */
+        this.fred;
         /** @type {FourTable2} */
         this.table207;
         /** @type {FourTable1} */
         this.table206;
         /** @type {FourTable3} */
         this.table205;
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.flame;
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.flame_out;
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.fish;
-        /** @type {Array<Phaser.GameObjects.Image|FourTable1|FourTable2|FourTable3>} */
+        /** @type {Array<FourTable1|FourTable2|FourTable3|Phaser.GameObjects.Image|Phaser.GameObjects.Container|Phaser.GameObjects.Sprite>} */
         this.sort;
 
 
         /* START-USER-CTR-CODE */
 
         this.roomTriggers = {
-            'attic': () => this.triggerRoom(221, 966, 560),
-            'village': () => this.triggerRoom(200, 940, 540),
+            'attic': () => this.triggerRoom(221, 1112, 548),
+            'village': () => this.triggerRoom(200, 882, 530),
+            'pufflewild': () => this.triggerRoom(436, 800, 700),
             'fish': () => this.triggerGame(904),
             'table205': () => this.triggerTable('four', 205),
             'table206': () => this.triggerTable('four', 206),
@@ -57,159 +58,194 @@ export default class Lodge extends RoomScene {
     _create() {
 
         // bg
-        const bg = this.add.image(-16, 1, "lodge", "bg");
-        bg.setOrigin(0, 0);
+        this.add.image(745.5, 438, "lodge", "bg");
 
-        // door
-        const door = this.add.image(136, 461, "lodge", "door");
+        // seat3
+        const seat3 = this.add.image(1016.2698740899018, 488.628664967992, "lodge", "seat3");
+        seat3.setOrigin(0.05601792726147587, 0.11552896325950837);
 
-        // footrest
-        const footrest = this.add.image(1275, 750, "lodge", "footrest");
-        footrest.setOrigin(0.49295775, 0.47222222);
+        // seat4
+        const seat4 = this.add.image(863.0202968658497, 553.022943865957, "lodge", "seat4");
+        seat4.setOrigin(0.06330430017449332, 0.13068441724534133);
 
-        // chair
-        const chair = this.add.image(1368, 760, "lodge", "chair");
-        chair.setOrigin(0.5017064846416383, 0.5018450184501845);
+        // seat1
+        const seat1 = this.add.image(675.1949462890625, 738.4526396062325, "lodge", "seat1");
+        seat1.setOrigin(0.37546348406278224, 0.10744956841626553);
+
+        // seat2
+        this.add.image(1299, 825, "lodge", "seat2");
+
+        // fence
+        const fence = this.add.image(539.6346878673569, 713.0331061384178, "lodge", "fence");
+        fence.setOrigin(0.5393238268205625, 0.24317245205932175);
+
+        // fence1
+        const fence1 = this.add.image(572.8526780735381, 487.7956237792969, "lodge", "fence1");
+        fence1.setOrigin(0.20848981720028664, 0.24121447939612597);
+
+        // fence2
+        const fence2 = this.add.image(953.1240844726562, 439.5742875695708, "lodge", "fence2");
+        fence2.setOrigin(0.6847940637533333, 0.2530883338924041);
+
+        // fence3
+        const fence3 = this.add.image(1376, 444, "lodge", "fence3");
+
+        // fence4
+        const fence4 = this.add.image(272.5, 405.2284264941596, "lodge", "fence4");
+        fence4.setOrigin(0.5, 0.5256140976340181);
+
+        // wood
+        const wood = this.add.image(1337.9625244140625, 502.1309947104151, "lodge", "wood");
+        wood.setOrigin(0.463231657710686, 0.38631951875795756);
+
+        // hearth_bottom
+        const hearth_bottom = this.add.image(1264.9010838283032, 518.6113098400932, "lodge", "hearth_bottom");
+        hearth_bottom.setOrigin(-0.10319828483567015, 0.11249254030223671);
 
         // fire
-        const fire = this.add.sprite(1329, 474, "lodge", "fire0001");
-        fire.setOrigin(0.5061728395061729, 0.5);
+        const fire = this.add.sprite(1264.4625244140625, 519.462218231473, "lodge", "fire0001");
+        fire.setOrigin(-0.3784325116736256, 0.1674115525844564);
 
-        // fishing_door
-        const fishing_door = this.add.image(946, 256, "lodge", "fishing_door");
-        fishing_door.setOrigin(0.2916666666666667, 0.3961218836565097);
+        // hearth_top
+        const hearth_top = this.add.image(1264.307373046875, 519.5636592192823, "lodge", "hearth");
+        hearth_top.setOrigin(-0.07253422571270478, 0.7557285376425074);
 
-        // rods
-        this.add.image(816, 335, "lodge", "rods");
+        // clock
+        const clock = this.add.container(1264.459005727886, 520.755615234375);
 
-        // bait
-        const bait = this.add.image(835, 421, "lodge", "bait");
-        bait.setOrigin(0.5060240963855421, 0.5);
+        // hour_hand
+        const hour_hand = this.add.image(177.3795727905033, -165.75554112412067, "lodge", "hour_hand");
+        hour_hand.setOrigin(0.28098041163645193, 0.5);
+        clock.add(hour_hand);
 
-        // catalog_small
-        const catalog_small = this.add.sprite(826, 247, "lodge", "catalog_small0001");
-        catalog_small.setOrigin(0, 0);
+        // minute_hand
+        const minute_hand = this.add.image(176.2057446655033, -166.41520909287067, "lodge", "minute_hand");
+        minute_hand.setOrigin(0.47206283531428045, 0.7641799836009824);
+        clock.add(minute_hand);
 
-        // catalog_small_tape
-        const catalog_small_tape = this.add.image(843, 244, "lodge", "catalog_small_tape");
-        catalog_small_tape.setOrigin(0, 0);
+        // fred
+        const fred = this.add.sprite(72.57293216550329, -172.30125645615192, "lodge", "fred0001");
+        clock.add(fred);
+
+        // village_door
+        const village_door = this.add.image(99, 420, "lodge", "village_door");
+
+        // table
+        const table = this.add.image(244.83546017046393, 673.2070776107581, "lodge", "table");
+        table.setOrigin(0.7430970606412414, 0.4294261148563454);
+
+        // chair
+        const chair = this.add.image(102.45202861165535, 699.4969842656483, "lodge", "chair");
+        chair.setOrigin(0.3367714290560886, 0.8976140493358132);
+
+        // drawers
+        const drawers = this.add.image(31.76174483908818, 750.8867626025259, "lodge", "drawers");
+        drawers.setOrigin(0.8756871674338279, 0.659153445400532);
+
+        // seat
+        const seat = this.add.image(678.4673489934328, 512.9590454101562, "lodge", "seat");
+        seat.setOrigin(0.4419198330288581, 0.4965530619194407);
+
+        // seat_bottom
+        const seat_bottom = this.add.image(666.1655323729168, 607.0640191733505, "lodge", "seat_bottom");
+        seat_bottom.setOrigin(0.600541776893945, 0.629028613680563);
+
+        // fish_door
+        const fish_door = this.add.image(992, 186.5, "lodge", "fish_door");
+
+        // puffle_door
+        const puffle_door = this.add.image(458.5, 206, "lodge", "puffle_door");
+
+        // kit
+        const kit = this.add.image(863, 306, "lodge", "kit");
+
+        // attic
+        const attic = this.add.image(1287, 189, "lodge", "attic");
 
         // table207
-        const table207 = new FourTable2(this, 1020, 814);
+        const table207 = new FourTable2(this, 1091, 689);
         this.add.existing(table207);
 
         // table206
-        const table206 = new FourTable1(this, 620, 794);
+        const table206 = new FourTable1(this, 868, 648);
         this.add.existing(table206);
 
         // table205
-        const table205 = new FourTable3(this, 600, 513);
+        const table205 = new FourTable3(this, 1026, 539);
         this.add.existing(table205);
 
-        // candle
-        const candle = this.add.image(451, 261, "lodge", "candle");
-        candle.setOrigin(0, 0);
+        // fg
+        const fg = this.add.image(1673.5, 994.5, "lodge", "fg");
+        fg.setOrigin(1, 1);
 
-        // flame
-        const flame = this.add.sprite(516, 232, "lodge", "flame0001");
-        flame.setOrigin(0, 0);
-
-        // flame_out
-        const flame_out = this.add.sprite(516, 200, "lodge", "flame_out0001");
-        flame_out.setOrigin(0, 0);
-        flame_out.visible = false;
-
-        // fish
-        const fish = this.add.sprite(1010, 372, "lodge", "fish0001");
-        fish.setOrigin(0, 0);
-        fish.visible = false;
-
-        // zone
-        const zone = this.add.rectangle(1220, 215, 115, 430);
-        zone.alpha = 0.5;
-        zone.isFilled = true;
-        zone.fillColor = 65280;
+        // catalog
+        const catalog = this.add.image(1673.529541015625, 994.6808265901964, "lodge", "catalog");
+        catalog.setOrigin(2.320236309277634, 1.4044517621937334);
 
         // lists
-        const sort = [door, table206, footrest, chair, table207, table205];
-
-        // door (components)
-        const doorButton = new Button(door);
-        doorButton.spriteName = "door";
-        doorButton.activeFrame = false;
-        const doorMoveTo = new MoveTo(door);
-        doorMoveTo.x = 184;
-        doorMoveTo.y = 626;
+        const sort = [table206, table207, table205, fg, catalog, kit, table, chair, drawers, fence4, seat, seat_bottom, fence3, fence2, fence1, fence, seat1, seat4, seat3, wood, hearth_bottom, clock, hearth_top, fire];
 
         // fire (components)
         const fireAnimation = new Animation(fire);
         fireAnimation.key = "fire";
-        fireAnimation.end = 10;
+        fireAnimation.end = 20;
 
-        // fishing_door (components)
-        const fishing_doorButton = new Button(fishing_door);
-        fishing_doorButton.spriteName = "fishing_door";
-        fishing_doorButton.hoverCallback = () => this.onFishOver();
-        fishing_doorButton.hoverOutCallback = () => this.onFishOut();
-        fishing_doorButton.activeFrame = false;
-        const fishing_doorMoveTo = new MoveTo(fishing_door);
-        fishing_doorMoveTo.x = 960;
-        fishing_doorMoveTo.y = 460;
-        const fishing_doorShowHint = new ShowHint(fishing_door);
-        fishing_doorShowHint.text = "fish_hint";
+        // fred (components)
+        const fredAnimation = new Animation(fred);
+        fredAnimation.key = "fred";
+        fredAnimation.end = 24;
+        fredAnimation.repeat = 0;
+        fredAnimation.autoPlay = false;
 
-        // bait (components)
-        const baitButton = new Button(bait);
-        baitButton.spriteName = "bait";
-        baitButton.activeFrame = false;
+        // village_door (components)
+        const village_doorButton = new Button(village_door);
+        village_doorButton.spriteName = "village_door";
+        village_doorButton.activeFrame = false;
+        village_doorButton.pixelPerfect = true;
+        const village_doorMoveTo = new MoveTo(village_door);
+        village_doorMoveTo.x = 120;
+        village_doorMoveTo.y = 470;
 
-        // catalog_small (components)
-        const catalog_smallAnimation = new Animation(catalog_small);
-        catalog_smallAnimation.key = "catalog_small";
-        catalog_smallAnimation.end = 7;
-        catalog_smallAnimation.repeat = 0;
-        catalog_smallAnimation.autoPlay = false;
-        catalog_smallAnimation.onHover = true;
-        const catalog_smallSimpleButton = new SimpleButton(catalog_small);
-        catalog_smallSimpleButton.pixelPerfect = true;
+        // fish_door (components)
+        const fish_doorButton = new Button(fish_door);
+        fish_doorButton.spriteName = "fish_door";
+        fish_doorButton.activeFrame = false;
+        fish_doorButton.pixelPerfect = true;
+        const fish_doorShowHint = new ShowHint(fish_door);
+        fish_doorShowHint.text = "fish_hint";
+        const fish_doorMoveTo = new MoveTo(fish_door);
+        fish_doorMoveTo.x = 1020;
+        fish_doorMoveTo.y = 240;
 
-        // candle (components)
-        const candleSimpleButton = new SimpleButton(candle);
-        candleSimpleButton.hoverCallback = () => this.onCandleOver();
-        candleSimpleButton.pixelPerfect = true;
+        // puffle_door (components)
+        const puffle_doorButton = new Button(puffle_door);
+        puffle_doorButton.spriteName = "puffle_door";
+        puffle_doorButton.activeFrame = false;
+        puffle_doorButton.pixelPerfect = true;
+        const puffle_doorMoveTo = new MoveTo(puffle_door);
+        puffle_doorMoveTo.x = 460;
+        puffle_doorMoveTo.y = 280;
 
-        // flame (components)
-        const flameAnimation = new Animation(flame);
-        flameAnimation.key = "flame";
-        flameAnimation.end = 14;
+        // attic (components)
+        const atticButton = new Button(attic);
+        atticButton.spriteName = "attic";
+        atticButton.activeFrame = false;
+        const atticMoveTo = new MoveTo(attic);
+        atticMoveTo.x = 1300;
+        atticMoveTo.y = 290;
 
-        // flame_out (components)
-        const flame_outAnimation = new Animation(flame_out);
-        flame_outAnimation.key = "flame_out";
-        flame_outAnimation.end = 30;
-        flame_outAnimation.repeat = 0;
-        flame_outAnimation.autoPlay = false;
-        flame_outAnimation.showOnStart = true;
-        flame_outAnimation.hideOnComplete = true;
+        // catalog (components)
+        const catalogButton = new Button(catalog);
+        catalogButton.spriteName = "catalog";
+        catalogButton.activeFrame = false;
+        catalogButton.pixelPerfect = true;
 
-        // fish (components)
-        const fishAnimation = new Animation(fish);
-        fishAnimation.key = "fish";
-        fishAnimation.end = 18;
-        fishAnimation.repeat = 0;
-        fishAnimation.autoPlay = false;
-        fishAnimation.showOnStart = true;
-
-        // zone (components)
-        const zoneZone = new Zone(zone);
-        zoneZone.callback = () => this.onZoneClick();
-
+        this.hour_hand = hour_hand;
+        this.minute_hand = minute_hand;
+        this.fred = fred;
         this.table207 = table207;
         this.table206 = table206;
         this.table205 = table205;
-        this.flame = flame;
-        this.flame_out = flame_out;
-        this.fish = fish;
         this.sort = sort;
 
         this.events.emit("scene-awake");
@@ -221,30 +257,34 @@ export default class Lodge extends RoomScene {
     create() {
         super.create()
 
-        this.flame_out.on('animationcomplete', () => this.onFlameOutComplete())
+        this.setMoveTo(this.table205, 962, 580)
+        this.setMoveTo(this.table206, 758, 728)
+        this.setMoveTo(this.table207, 1112, 738)
+
+        this.time.addEvent({
+            delay: 1000,
+            callback: () => this.updateTime(),
+            loop: true,
+            startAt: 1000
+        })
     }
 
-    onCandleOver() {
-        if (!this.flame.visible) return
-        this.flame.visible = false
-        this.flame_out.__Animation.play()
+    setMoveTo(table, x, y) {
+        table.game.__MoveTo.x = x
+        table.game.__MoveTo.y = y
     }
 
-    onFlameOutComplete() {
-        this.flame.visible = true
-    }
+    updateTime() {
+        const now = this.world.getWorldTime()
+        const hours = now.getHours()
+        const minutes = now.getMinutes()
+        const seconds = now.getSeconds()
 
-    onFishOver() {
-        this.fish.__Animation.play()
-    }
-
-    onFishOut() {
-        this.fish.__Animation.stop()
-        this.fish.visible = false
-    }
-
-    onZoneClick() {
-        this.world.client.sendMove(1210, 460)
+        this.hour_hand.setRotation(Phaser.Math.DegToRad(-((30 * hours) - 90))) // this mf was hard to code
+        this.minute_hand.setRotation(Phaser.Math.DegToRad(-((6 * minutes) - 180))) // this too
+        if ((minutes === 0 || minutes === 30) && seconds === 0) {
+            this.fred.__Animation.play()
+        }
     }
 
     /* END-USER-CODE */

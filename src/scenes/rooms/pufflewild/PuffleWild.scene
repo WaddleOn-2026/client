@@ -1,0 +1,569 @@
+{
+    "id": "ab51a8f6-db09-474e-a5d0-363a9448e4c5",
+    "sceneType": "SCENE",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "superClassName": "RoomScene",
+        "preloadMethodName": "_preload",
+        "preloadPackFiles": [
+            "yukon/assets/media/rooms/pufflewild/pufflewild-pack.json"
+        ],
+        "createMethodName": "_create",
+        "sceneKey": "PuffleWild",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Image",
+            "id": "2402a522-3fd0-4e26-8aaa-ed3dbb0de1ac",
+            "label": "bg",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "bg"
+            },
+            "x": 718,
+            "y": 364.5
+        },
+        {
+            "type": "Image",
+            "id": "1adfed36-8e28-4445-a7b4-d631b03e4b80",
+            "label": "bush2",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "bush2"
+            },
+            "x": 141,
+            "y": 308
+        },
+        {
+            "type": "Image",
+            "id": "a8c139bd-429d-4250-afcf-4779bcab83f9",
+            "label": "bush1",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "bush1"
+            },
+            "x": 1212,
+            "y": 309
+        },
+        {
+            "type": "Image",
+            "id": "45eddad0-55f2-4b02-9cc8-596547b0635f",
+            "label": "light1",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "light1"
+            },
+            "x": 646,
+            "y": 183
+        },
+        {
+            "type": "Image",
+            "id": "ddbd05dc-5ecf-4caa-911b-4fe275271a24",
+            "label": "tree4",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "tree4"
+            },
+            "x": 984,
+            "y": 154
+        },
+        {
+            "type": "Sprite",
+            "id": "94d46634-35c0-4925-a312-6318d10229d2",
+            "label": "fgBushC",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "fgBushC",
+            "Animation.end": 20,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "pufflewild",
+                "frame": "fgBushC0001"
+            },
+            "x": 526,
+            "y": 213
+        },
+        {
+            "type": "Sprite",
+            "id": "38d55117-3784-4f29-85e0-5b7152cf2614",
+            "label": "fgBushI",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "fgBushI",
+            "Animation.end": 12,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "pufflewild",
+                "frame": "fgBushI0001"
+            },
+            "x": 602,
+            "y": 211
+        },
+        {
+            "type": "Sprite",
+            "id": "ac108bd7-b902-4668-9674-c74682f16eeb",
+            "label": "fgBushF",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "fgBushF",
+            "Animation.end": 21,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "pufflewild",
+                "frame": "fgBushF0001"
+            },
+            "x": 976,
+            "y": 258
+        },
+        {
+            "type": "Sprite",
+            "id": "e778b59b-b4b0-4dab-a2ea-502111a39072",
+            "label": "fgBushB",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "fgBushB",
+            "Animation.end": 25,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "pufflewild",
+                "frame": "fgBushB0001"
+            },
+            "x": 783,
+            "y": 238
+        },
+        {
+            "type": "Sprite",
+            "id": "364009e5-a316-42c7-bf43-be656b87ac8a",
+            "label": "fgBushH",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "fgBushH",
+            "Animation.end": 18,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "pufflewild",
+                "frame": "fgBushH0001"
+            },
+            "x": 738,
+            "y": 142
+        },
+        {
+            "type": "Image",
+            "id": "aebe1d4c-20f5-4c14-8931-0006e5247692",
+            "label": "light",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "light"
+            },
+            "x": 434,
+            "y": 226
+        },
+        {
+            "type": "Image",
+            "id": "b2fa85df-8ad6-4a71-b446-16900fd4e1e4",
+            "label": "rock3",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "rock3"
+            },
+            "x": 521.5,
+            "y": 289
+        },
+        {
+            "type": "Image",
+            "id": "6d0c66ab-52dc-40f3-8c31-1d54c3ad76cf",
+            "label": "tree3",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "tree3"
+            },
+            "x": 428,
+            "y": 111
+        },
+        {
+            "type": "Image",
+            "id": "2123544d-6ad2-4769-b9ab-9ffffebee818",
+            "label": "bush3",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "bush3"
+            },
+            "x": 396,
+            "y": 321
+        },
+        {
+            "type": "Sprite",
+            "id": "c4db42fd-2b2d-415e-98ce-9a872f83525b",
+            "label": "fgBushD",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "fgBushD",
+            "Animation.end": 9,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "pufflewild",
+                "frame": "fgBushD0001"
+            },
+            "x": 970,
+            "y": 290
+        },
+        {
+            "type": "Image",
+            "id": "e7141e49-2365-48a6-b266-08dc613375c9",
+            "label": "bush4",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "bush4"
+            },
+            "x": 847,
+            "y": 269
+        },
+        {
+            "type": "Sprite",
+            "id": "bb81e1a6-bf29-4077-bf26-37e05763e1b5",
+            "label": "fgBushE",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "fgBushE",
+            "Animation.end": 14,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "pufflewild",
+                "frame": "fgBushE0001"
+            },
+            "x": 855,
+            "y": 190
+        },
+        {
+            "type": "Sprite",
+            "id": "5027a0e4-439e-40b6-94c8-053769df121c",
+            "label": "sasquatch_hide",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "sasquatch/sasquatch_hide",
+            "Animation.end": 160,
+            "texture": {
+                "key": "pufflewild",
+                "frame": "sasquatch/sasquatch_hide0001"
+            },
+            "x": 857,
+            "y": 234
+        },
+        {
+            "type": "Image",
+            "id": "84122b0a-add6-4005-a79f-b922374bcd80",
+            "label": "wood",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "wood"
+            },
+            "x": 758,
+            "y": 361.5
+        },
+        {
+            "type": "Image",
+            "id": "0853beab-ff4c-46c8-9e08-dc3661f93695",
+            "label": "light2",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "light2"
+            },
+            "x": 963,
+            "y": 228
+        },
+        {
+            "type": "Image",
+            "id": "60b956e3-c532-4f3e-93c8-e815f975a7dc",
+            "label": "rock2",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "rock2"
+            },
+            "x": 1045,
+            "y": 307
+        },
+        {
+            "type": "Image",
+            "id": "d9bddb00-d1fc-4fbd-99c6-06ee4c17f9f3",
+            "label": "bush",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "bush"
+            },
+            "x": 1430,
+            "y": 382
+        },
+        {
+            "type": "Image",
+            "id": "efd71aa4-53c1-4007-8114-5557a672e821",
+            "label": "tree1",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "tree1"
+            },
+            "x": 1521,
+            "y": 377
+        },
+        {
+            "type": "Image",
+            "id": "0822b7a5-c619-426e-9b23-d30922e9ebdb",
+            "label": "tree2",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "tree2"
+            },
+            "x": 1340.482666015625,
+            "y": 625.5802810647057,
+            "originX": 0.4536682630978108,
+            "originY": 0.7879546704100449
+        },
+        {
+            "type": "Image",
+            "id": "94af4af3-1b9b-4de4-8722-571e6e1aac98",
+            "label": "house",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "house"
+            },
+            "x": 1205,
+            "y": 651
+        },
+        {
+            "type": "Image",
+            "id": "94a0fc9c-5f5a-4902-ba84-5ee113ca7e33",
+            "label": "house_top",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "house_top"
+            },
+            "x": 1250.019775390625,
+            "y": 672.5769216278701,
+            "originX": 0.38297204268003027,
+            "originY": 0.9161055830962461
+        },
+        {
+            "type": "Image",
+            "id": "0fee4dc7-c724-4b77-94fb-a24f13775404",
+            "label": "rock",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "rock"
+            },
+            "x": 359.2031555175781,
+            "y": 823.1704774448265,
+            "originX": 0.6016939795901801,
+            "originY": 0.46119581974606144
+        },
+        {
+            "type": "Image",
+            "id": "8206cd57-2b2c-4ad1-ab9a-9a4dcd3f131e",
+            "label": "tree",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "tree"
+            },
+            "x": 484.31672418436995,
+            "y": 889.1682808657289,
+            "originX": 0.5141740090228751,
+            "originY": 0.6313887389139554
+        },
+        {
+            "type": "Image",
+            "id": "d7b4c6ae-5070-4a93-b49b-11609f4a9f14",
+            "label": "sign",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "sign"
+            },
+            "x": 528,
+            "y": 613.5736811110851,
+            "originY": 0.06086741769523222
+        },
+        {
+            "type": "Image",
+            "id": "863bdab5-f184-4446-9fe8-71328c690d39",
+            "label": "rock1",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "rock1"
+            },
+            "x": 118.58831932516341,
+            "y": 633.3470015891068,
+            "originX": 0.6069954617382356,
+            "originY": 0.9804393692832327
+        },
+        {
+            "type": "Sprite",
+            "id": "bc7c9fec-bb6c-4c6a-8c50-99d632a8956d",
+            "label": "deer",
+            "scope": "CLASS",
+            "components": [
+                "Animation",
+                "SimpleButton"
+            ],
+            "Animation.key": "deer/deer_start",
+            "Animation.end": 27,
+            "Animation.repeat": 0,
+            "SimpleButton.pixelPerfect": true,
+            "texture": {
+                "key": "pufflewild",
+                "frame": "deer/deer_start0001"
+            },
+            "x": 555,
+            "y": 78
+        },
+        {
+            "type": "Sprite",
+            "id": "fe76ddff-bd2f-46aa-9add-b16bc01641fb",
+            "label": "raccoon",
+            "scope": "CLASS",
+            "components": [
+                "Animation",
+                "SimpleButton"
+            ],
+            "Animation.key": "raccoon/raccoon_start",
+            "Animation.end": 27,
+            "Animation.repeat": 0,
+            "SimpleButton.pixelPerfect": true,
+            "texture": {
+                "key": "pufflewild",
+                "frame": "raccoon/raccoon_start0001"
+            },
+            "x": 624.5,
+            "y": 52
+        },
+        {
+            "type": "Sprite",
+            "id": "5ac48504-9145-4f21-ad67-9d4bd1df3326",
+            "label": "bunny",
+            "scope": "CLASS",
+            "components": [
+                "Animation",
+                "SimpleButton"
+            ],
+            "Animation.key": "bunny/bunny_start",
+            "Animation.end": 27,
+            "Animation.repeat": 0,
+            "SimpleButton.pixelPerfect": true,
+            "texture": {
+                "key": "pufflewild",
+                "frame": "bunny/bunny_start0001"
+            },
+            "x": 902.5,
+            "y": 51
+        },
+        {
+            "type": "Sprite",
+            "id": "9fbc39a2-2859-4e65-86c6-8c806d7e290e",
+            "label": "unicorn",
+            "scope": "CLASS",
+            "components": [
+                "Animation",
+                "SimpleButton"
+            ],
+            "Animation.key": "unicorn/unicorn_start",
+            "Animation.end": 27,
+            "Animation.repeat": 0,
+            "SimpleButton.pixelPerfect": true,
+            "texture": {
+                "key": "pufflewild",
+                "frame": "unicorn/unicorn_start0001"
+            },
+            "x": 977,
+            "y": 82
+        },
+        {
+            "type": "Sprite",
+            "id": "ebe9fb8a-eebd-46fd-985a-ede0f368644f",
+            "label": "sasquatch",
+            "scope": "CLASS",
+            "components": [
+                "Animation",
+                "SimpleButton"
+            ],
+            "Animation.key": "sasquatch/sasquatch_start",
+            "Animation.end": 27,
+            "Animation.repeat": 0,
+            "SimpleButton.pixelPerfect": true,
+            "texture": {
+                "key": "pufflewild",
+                "frame": "sasquatch/sasquatch_start0001"
+            },
+            "x": 769.5,
+            "y": 37
+        },
+        {
+            "type": "Image",
+            "id": "c13ab1d9-0e4a-4cfb-9106-ab3846e50f09",
+            "label": "cutlery",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "cutlery"
+            },
+            "x": 760.5,
+            "y": 341.5
+        },
+        {
+            "type": "Image",
+            "id": "a33442f8-230c-4a22-9145-acb8a82409fc",
+            "label": "fg",
+            "texture": {
+                "key": "pufflewild",
+                "frame": "fg"
+            },
+            "x": 1626.5,
+            "y": 1010.5,
+            "originX": 1,
+            "originY": 1
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "lists": [
+        {
+            "id": "3c8bd62d-b53c-4510-ab54-e9ccd7bbaf43",
+            "label": "sort",
+            "objectIds": [
+                "a33442f8-230c-4a22-9145-acb8a82409fc",
+                "863bdab5-f184-4446-9fe8-71328c690d39",
+                "0fee4dc7-c724-4b77-94fb-a24f13775404",
+                "8206cd57-2b2c-4ad1-ab9a-9a4dcd3f131e",
+                "0822b7a5-c619-426e-9b23-d30922e9ebdb",
+                "94a0fc9c-5f5a-4902-ba84-5ee113ca7e33",
+                "d7b4c6ae-5070-4a93-b49b-11609f4a9f14"
+            ]
+        }
+    ]
+}

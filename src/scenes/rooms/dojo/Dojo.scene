@@ -19,129 +19,422 @@
     "displayList": [
         {
             "type": "Image",
-            "id": "cdad28c5-a6ef-4041-b7a2-d1b67c1d0477",
+            "id": "adf05a5e-dde0-49df-96dc-412825b6b430",
             "label": "bg",
             "texture": {
                 "key": "dojo",
                 "frame": "bg"
             },
-            "x": -4,
-            "y": -2,
-            "originX": 0,
-            "originY": 0
+            "x": 760,
+            "y": 480
         },
         {
             "type": "Image",
-            "id": "33712c63-4115-4d75-9703-cdd091474e6f",
-            "label": "door",
+            "id": "ed975980-9ac1-4fc2-9c59-0f13abf4e5b3",
+            "label": "exit",
+            "scope": "CLASS",
+            "texture": {
+                "key": "dojo",
+                "frame": "exit"
+            },
+            "x": 758,
+            "y": 879,
+            "visible": false
+        },
+        {
+            "type": "Sprite",
+            "id": "a6380b08-e9dc-429e-b12c-ccba7b69fdd4",
+            "label": "ninjas",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "ninjas/ninjas",
+            "Animation.end": 68,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "dojo",
+                "frame": "ninjas/ninjas0001"
+            },
+            "x": 577,
+            "y": -49
+        },
+        {
+            "type": "Sprite",
+            "id": "f86c94c3-f178-4db2-8e6f-5b5f629be33f",
+            "label": "ninjas1",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "ninjas1/ninjas1",
+            "Animation.end": 85,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "dojo",
+                "frame": "ninjas1/ninjas10001"
+            },
+            "x": 579,
+            "y": -52
+        },
+        {
+            "type": "Sprite",
+            "id": "3e26b412-004f-49d1-9867-81950660841b",
+            "label": "ninjas2",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "ninjas2/ninjas2",
+            "Animation.end": 85,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "dojo",
+                "frame": "ninjas2/ninjas20001"
+            },
+            "x": 583,
+            "y": -51
+        },
+        {
+            "type": "Sprite",
+            "id": "b18418c1-2e42-4b86-9d9a-9f71bc58e708",
+            "label": "ninjas3",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "ninjas3/ninjas3",
+            "Animation.end": 68,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "dojo",
+                "frame": "ninjas3/ninjas30001"
+            },
+            "x": 581,
+            "y": -48
+        },
+        {
+            "type": "Sprite",
+            "id": "df689425-db7f-4621-88c6-2f63f274f9f2",
+            "label": "ninjas4",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "ninjas4/ninjas4",
+            "Animation.end": 68,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "dojo",
+                "frame": "ninjas4/ninjas40001"
+            },
+            "x": 933,
+            "y": -48
+        },
+        {
+            "type": "Sprite",
+            "id": "d21636d8-a6c9-4ca0-b2cf-5cc654cb328a",
+            "label": "ninjas5",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "ninjas5/ninjas5",
+            "Animation.end": 85,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "dojo",
+                "frame": "ninjas5/ninjas50001"
+            },
+            "x": 932,
+            "y": -52
+        },
+        {
+            "type": "Sprite",
+            "id": "af961cd2-f1cf-4d7f-8796-cf42f0b86635",
+            "label": "ninjas6",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "ninjas6/ninjas6",
+            "Animation.end": 85,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "dojo",
+                "frame": "ninjas6/ninjas60001"
+            },
+            "x": 937,
+            "y": -52
+        },
+        {
+            "type": "Sprite",
+            "id": "7d544515-46ee-4133-a87f-f9d8ff3b41b3",
+            "label": "ninjas7",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "ninjas7/ninjas7",
+            "Animation.end": 68,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "dojo",
+                "frame": "ninjas7/ninjas70001"
+            },
+            "x": 936,
+            "y": -49
+        },
+        {
+            "type": "Image",
+            "id": "0276d70b-e7b0-4397-9a71-510a0148bb22",
+            "label": "fire",
             "components": [
                 "Button",
                 "MoveTo"
             ],
-            "Button.spriteName": "door",
+            "Button.spriteName": "fire",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
-            "MoveTo.x": "400",
-            "MoveTo.y": "570",
+            "MoveTo.x": "188",
+            "MoveTo.y": "470",
             "texture": {
                 "key": "dojo",
-                "frame": "door"
+                "frame": "fire"
             },
-            "x": 358,
-            "y": 421,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Sprite",
-            "id": "779d8848-0d5a-4c38-93b2-1a51b4c294ed",
-            "label": "sensei",
-            "scope": "CLASS",
-            "texture": {
-                "key": "dojo",
-                "frame": "sensei/sensei0001"
-            },
-            "x": 973,
-            "y": 372,
-            "originX": 0,
-            "originY": 0
+            "x": 193.5,
+            "y": 374
         },
         {
             "type": "Image",
-            "id": "11187da2-2046-47b4-8601-6631421f43ee",
-            "label": "tree",
-            "texture": {
-                "key": "dojo",
-                "frame": "tree"
-            },
-            "x": 1198,
-            "y": 451,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Image",
-            "id": "cd9d3eb7-a7fe-4f75-9077-53b8c1a6eae5",
-            "label": "instructionsPoster",
+            "id": "ea6096eb-389a-4419-9ae2-6791458252c0",
+            "label": "snow",
             "components": [
-                "Button"
+                "Button",
+                "MoveTo"
             ],
-            "Button.spriteName": "instructions_poster",
-            "Button.callback": "() => this.interface.loadWidget('NinjaInstructions')",
+            "Button.spriteName": "snow",
             "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "MoveTo.x": "1330",
+            "MoveTo.y": "462",
             "texture": {
                 "key": "dojo",
-                "frame": "instructions_poster"
+                "frame": "snow"
             },
-            "x": 631,
-            "y": 375,
-            "originX": 0,
-            "originY": 0
+            "x": 1336,
+            "y": 371
         },
         {
             "type": "Image",
-            "id": "88e43778-3321-4a69-98e8-eadd7d082a6c",
+            "id": "9d8ca3f7-0b3d-4f57-af86-958c6eccef78",
+            "label": "water",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "water",
+            "Button.activeFrame": false,
+            "MoveTo.x": "760",
+            "MoveTo.y": "324",
+            "texture": {
+                "key": "dojo",
+                "frame": "water"
+            },
+            "x": 758,
+            "y": 243
+        },
+        {
+            "type": "Image",
+            "id": "3263dfdc-52e8-4295-9e83-676f8516769b",
+            "label": "dojo_top",
+            "texture": {
+                "key": "dojo",
+                "frame": "dojo_top"
+            },
+            "x": 760,
+            "y": 338
+        },
+        {
+            "type": "Container",
+            "id": "51ef365c-1008-4525-98a4-48fafa701254",
             "label": "instructions",
-            "texture": {
-                "key": "dojo",
-                "frame": "instructions"
-            },
-            "x": 647,
-            "y": 381,
-            "originX": 0,
-            "originY": 0
+            "x": 1062.5460272805599,
+            "y": 394.7279968261719,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "4604527d-3e96-498a-af43-063dd20761ef",
+                    "label": "pillar1",
+                    "texture": {
+                        "key": "dojo",
+                        "frame": "pillar1"
+                    },
+                    "x": 15.453901714922722,
+                    "y": -131.7280223421049
+                },
+                {
+                    "type": "Image",
+                    "id": "8653509a-4bb9-4cc9-bba8-3a981336ddae",
+                    "label": "instructions_poster",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "instructions",
+                    "Button.callback": "() => this.interface.loadWidget('NinjaInstructions')",
+                    "Button.activeFrame": false,
+                    "Button.pixelPerfect": true,
+                    "texture": {
+                        "key": "dojo",
+                        "frame": "instructions"
+                    },
+                    "x": -4.546098285077278,
+                    "y": -151.7280223421049
+                }
+            ]
+        },
+        {
+            "type": "Container",
+            "id": "bbf2b3f6-0277-4ffb-abf0-f573f124cf61",
+            "label": "belts",
+            "x": 453.9778747558594,
+            "y": 395.0383905880492,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "b74aa5df-093d-44c4-a6fd-2b01e9915999",
+                    "label": "pillar",
+                    "texture": {
+                        "key": "dojo",
+                        "frame": "pillar"
+                    },
+                    "x": -12.977878469568452,
+                    "y": -133.0383971822526
+                },
+                {
+                    "type": "Image",
+                    "id": "3e9e01e9-0888-48a5-8792-8255530b9b9d",
+                    "label": "poster",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "poster",
+                    "Button.callback": "() => this.interface.loadWidget('NinjaBelts')",
+                    "Button.activeFrame": false,
+                    "Button.pixelPerfect": true,
+                    "texture": {
+                        "key": "dojo",
+                        "frame": "poster"
+                    },
+                    "x": 7.022121530431548,
+                    "y": -152.0383971822526
+                }
+            ]
+        },
+        {
+            "type": "Container",
+            "id": "22b96c47-2149-40a2-b62d-a1c9776c2e1d",
+            "label": "sensei",
+            "x": 762,
+            "y": 549.0036186622356,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "59cc94c9-1e67-47c6-80b6-36766af49445",
+                    "label": "sensei_fill",
+                    "components": [
+                        "Button",
+                        "MoveTo"
+                    ],
+                    "Button.spriteName": "sensei",
+                    "Button.activeFrame": false,
+                    "MoveTo.x": "760",
+                    "MoveTo.y": "620",
+                    "texture": {
+                        "key": "dojo",
+                        "frame": "sensei"
+                    },
+                    "y": -48.00361866223557
+                },
+                {
+                    "type": "Image",
+                    "id": "9aff592f-92dc-48a6-a1b5-ce248beb4c4a",
+                    "label": "card_jitsu",
+                    "texture": {
+                        "key": "dojo",
+                        "frame": "card_jitsu"
+                    },
+                    "y": -48.00361866223557
+                }
+            ]
         },
         {
             "type": "Image",
-            "id": "6532e5fe-0d2d-483d-9631-2f8abf2f93e1",
-            "label": "legendPoster",
-            "components": [
-                "Button"
-            ],
-            "Button.spriteName": "legend_poster",
-            "Button.callback": "() => this.interface.loadWidget('NinjaBelts')",
-            "Button.activeFrame": false,
+            "id": "eae926a0-531f-4579-8f3f-86a00c0a050d",
+            "label": "plant",
             "texture": {
                 "key": "dojo",
-                "frame": "legend_poster"
+                "frame": "plant"
             },
-            "x": 512,
-            "y": 375,
-            "originX": 0,
-            "originY": 0
+            "x": 920.8442993164062,
+            "y": 557.0743924667412,
+            "originX": 0.44503842889331324,
+            "originY": 0.7467262754781123
         },
         {
-            "type": "Image",
-            "id": "89add8ea-3226-4101-914b-de9e1f6c0d4f",
-            "label": "legend",
-            "texture": {
-                "key": "dojo",
-                "frame": "legend"
-            },
-            "x": 534,
-            "y": 382,
-            "originX": 0,
-            "originY": 0
+            "type": "Container",
+            "id": "85a18083-3117-4181-b8b9-215745dbde71",
+            "label": "thing",
+            "x": 611.3391723632812,
+            "y": 558.1734641164597,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "741d2a07-e354-4db0-8999-d50b9d90e4ec",
+                    "label": "thing_back",
+                    "texture": {
+                        "key": "dojo",
+                        "frame": "thing_back"
+                    },
+                    "x": 0.6608436086848997,
+                    "y": -0.17345325066821715
+                },
+                {
+                    "type": "Sprite",
+                    "id": "303d7a10-2579-4890-bf0b-597abf44d722",
+                    "label": "effect",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "effect/effect",
+                    "Animation.end": 1200,
+                    "texture": {
+                        "key": "dojo",
+                        "frame": "effect/effect0001"
+                    },
+                    "x": 0.7,
+                    "y": -60.5
+                },
+                {
+                    "type": "Image",
+                    "id": "102a1a16-7eb0-4dbd-9d96-1d2652b6027d",
+                    "label": "thing_top",
+                    "texture": {
+                        "key": "dojo",
+                        "frame": "thing_top"
+                    },
+                    "x": 0.6608436086848997,
+                    "y": 2.826546749331783
+                }
+            ]
         },
         {
             "prefabId": "d60128ff-4079-4464-b688-dbdea3c52e20",
@@ -154,10 +447,10 @@
             ],
             "label": "waddle203",
             "scope": "CLASS",
-            "moveToX": 1160,
-            "moveToY": 750,
-            "x": 1188,
-            "y": 813
+            "moveToX": 1100,
+            "moveToY": 748,
+            "x": 1098,
+            "y": 755
         },
         {
             "prefabId": "d6d50181-a9a9-48b9-b4a2-6096b1ad8542",
@@ -170,10 +463,10 @@
             ],
             "label": "waddle202",
             "scope": "CLASS",
-            "moveToX": 380,
-            "moveToY": 750,
-            "x": 358,
-            "y": 813
+            "moveToX": 416,
+            "moveToY": 748,
+            "x": 418,
+            "y": 755
         },
         {
             "prefabId": "7554bcf3-656c-48ed-97c0-e431350f8ba5",
@@ -186,10 +479,10 @@
             ],
             "label": "waddle201",
             "scope": "CLASS",
-            "moveToX": 920,
-            "moveToY": 650,
-            "x": 930,
-            "y": 706
+            "moveToX": 1064,
+            "moveToY": 660,
+            "x": 1064,
+            "y": 666
         },
         {
             "prefabId": "20915166-b810-4ea6-b9c1-62e694ee975c",
@@ -202,97 +495,122 @@
             ],
             "label": "waddle200",
             "scope": "CLASS",
-            "moveToX": 620,
-            "moveToY": 650,
-            "x": 616,
-            "y": 706
+            "moveToX": 448,
+            "moveToY": 660,
+            "x": 452,
+            "y": 666
+        },
+        {
+            "type": "Image",
+            "id": "ccdb82a2-63ae-4827-be12-da668592e729",
+            "label": "fg",
+            "texture": {
+                "key": "dojo",
+                "frame": "fg"
+            },
+            "x": 1654,
+            "y": 1003,
+            "originX": 1,
+            "originY": 1
+        },
+        {
+            "type": "Image",
+            "id": "5382dd12-e6a3-401a-8d93-429b8a932450",
+            "label": "light",
+            "texture": {
+                "key": "dojo",
+                "frame": "light"
+            },
+            "x": 598,
+            "y": 801,
+            "originY": 1
+        },
+        {
+            "type": "Container",
+            "id": "6f3eac8c-470f-4b8b-ad97-656d8cafa413",
+            "label": "interface_catalogs",
+            "x": 1656.9924462890406,
+            "y": 1004.6818567475759,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "f8368dcf-c97e-4fd6-8b91-a1e62e7bd9c1",
+                    "label": "cards",
+                    "scope": "CLASS",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "cards",
+                    "Button.callback": "() => this.interface.loadWidget('NinjaProgress')",
+                    "Button.activeFrame": false,
+                    "Button.pixelPerfect": true,
+                    "texture": {
+                        "key": "dojo",
+                        "frame": "cards"
+                    },
+                    "x": -314.99245933478915,
+                    "y": -185.68187785545172,
+                    "originX": 0,
+                    "originY": 0
+                },
+                {
+                    "type": "Image",
+                    "id": "bafc4874-c411-4c3e-9a1f-bd7e88b10713",
+                    "label": "ninja",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "ninja",
+                    "Button.activeFrame": false,
+                    "Button.pixelPerfect": true,
+                    "texture": {
+                        "key": "dojo",
+                        "frame": "ninja"
+                    },
+                    "x": -250.99245933478915,
+                    "y": -258.6818778554517
+                }
+            ]
         },
         {
             "type": "Rectangle",
-            "id": "ddcfe359-2530-437e-8de5-d24516fa0c13",
-            "label": "zone",
+            "id": "bc904fc0-2a27-4cf4-8ba1-e210673c00ae",
+            "label": "exit_hit",
             "components": [
-                "Zone",
-                "MoveTo"
+                "Zone"
             ],
-            "Zone.hoverCallback": "() => this.onSenseiOver()",
-            "Zone.hoverOutCallback": "() => this.onSenseiOut()",
-            "MoveTo.x": "1096",
-            "MoveTo.y": "640",
-            "x": 1096,
-            "y": 490,
-            "alpha": 0.5,
+            "Zone.hoverCallback": "() => this.exit.visible = true",
+            "Zone.hoverOutCallback": "() => this.exit.visible = false",
+            "Zone.callback": "() => this.world.client.sendMove(760, 930)",
+            "x": 758,
+            "y": 908,
             "isFilled": true,
-            "fillColor": "#00ff00",
-            "width": 246,
-            "height": 217
-        },
-        {
-            "type": "Image",
-            "id": "f8368dcf-c97e-4fd6-8b91-a1e62e7bd9c1",
-            "label": "cards",
-            "scope": "CLASS",
-            "components": [
-                "Button"
-            ],
-            "Button.spriteName": "cards",
-            "Button.callback": "() => this.interface.loadWidget('NinjaProgress')",
-            "Button.activeFrame": false,
-            "Button.pixelPerfect": true,
-            "texture": {
-                "key": "dojo",
-                "frame": "cards"
-            },
-            "x": 1342,
-            "y": 819,
-            "originX": 0,
-            "originY": 0,
-            "visible": false
-        },
-        {
-            "type": "Image",
-            "id": "f254b723-f462-4cbf-b100-dadcf1b8e2a0",
-            "label": "cauldronBack",
-            "texture": {
-                "key": "dojo",
-                "frame": "cauldron/back"
-            },
-            "x": 918,
-            "y": 540,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Sprite",
-            "id": "af14ada9-4962-47b2-a360-9f49189a5894",
-            "label": "cauldronSmoke",
-            "scope": "CLASS",
-            "texture": {
-                "key": "dojo",
-                "frame": "cauldron/smoke/smoke0001"
-            },
-            "x": 954,
-            "y": 511
-        },
-        {
-            "type": "Image",
-            "id": "cb465f3b-f7c4-491c-9b8b-035cccf288c1",
-            "label": "cauldronFront",
-            "texture": {
-                "key": "dojo",
-                "frame": "cauldron/front"
-            },
-            "x": 926,
-            "y": 550,
-            "originX": 0,
-            "originY": 0
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "width": 650,
+            "height": 175
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 4
-    }
+        "version": 5
+    },
+    "lists": [
+        {
+            "id": "d6b738d6-ecb8-4527-8b5e-26a3e781d521",
+            "label": "sort",
+            "objectIds": [
+                "ccdb82a2-63ae-4827-be12-da668592e729",
+                "5382dd12-e6a3-401a-8d93-429b8a932450",
+                "85a18083-3117-4181-b8b9-215745dbde71",
+                "eae926a0-531f-4579-8f3f-86a00c0a050d",
+                "22b96c47-2149-40a2-b62d-a1c9776c2e1d",
+                "51ef365c-1008-4525-98a4-48fafa701254",
+                "bbf2b3f6-0277-4ffb-abf0-f573f124cf61"
+            ]
+        }
+    ]
 }

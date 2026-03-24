@@ -8,7 +8,7 @@ import SeatPoint from '@scenes/shared_prefabs/seat/SeatPoint'
 export default class FourTable1 extends Phaser.GameObjects.Container {
 
     constructor(scene, x, y) {
-        super(scene, x ?? 760, y ?? 480);
+        super(scene, x ?? 741.5506441433657, y ?? 443.95255769323546);
 
         /** @type {Phaser.GameObjects.Image} */
         this.game;
@@ -19,34 +19,35 @@ export default class FourTable1 extends Phaser.GameObjects.Container {
 
 
         // table
-        const table = scene.add.image(0, 0, "four_tables", "table_1");
+        const table = scene.add.image(18.949347855419433, 37.047441711851945, "four_tables", "table_four");
         table.setOrigin(0.7941176470588235, 0.7920792079207921);
         this.add(table);
 
         // game
-        const game = scene.add.image(-36, -58, "four_tables", "game_1");
+        const game = scene.add.image(-20.550652144580567, -40.952558288148055, "four_tables", "four");
+        game.scaleX = -1;
         game.setOrigin(0.5490196078431373, 0.4935064935064935);
         this.add(game);
 
         // done2
-        const done2 = new SeatPoint(scene, -56, 65);
+        const done2 = new SeatPoint(scene, 33.44934785541943, 67.04744171185195);
         this.add(done2);
 
         // done1
-        const done1 = new SeatPoint(scene, 66, 25);
+        const done1 = new SeatPoint(scene, -90.55065214458057, -54.952558288148055);
         this.add(done1);
 
         // seat2
-        const seat2 = new SeatPoint(scene, -84, 19);
+        const seat2 = new SeatPoint(scene, -94.55065214458057, 35.047441711851945);
         this.add(seat2);
 
         // seat1
-        const seat1 = new SeatPoint(scene, 16, -43);
+        const seat1 = new SeatPoint(scene, 46.44934785541943, -40.952558288148055);
         this.add(seat1);
 
         // game (components)
         const gameButton = new Button(game);
-        gameButton.spriteName = "game_1";
+        gameButton.spriteName = "four";
         gameButton.activeFrame = false;
         const gameMoveTo = new MoveTo(game);
         gameMoveTo.x = this.x;

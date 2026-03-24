@@ -19,303 +19,469 @@
     "displayList": [
         {
             "type": "Image",
-            "id": "76eaef0a-15dc-43f1-9bc8-5622f0ec228e",
+            "id": "afb58dcd-a95d-4e68-96fd-dcae45426d6d",
             "label": "bg",
             "texture": {
                 "key": "lodge",
                 "frame": "bg"
             },
-            "x": -16,
-            "y": 1,
-            "originX": 0,
-            "originY": 0
+            "x": 745.5,
+            "y": 438
         },
         {
             "type": "Image",
-            "id": "88448b99-23ca-4433-82a8-40b75fe91423",
-            "label": "door",
-            "components": [
-                "Button",
-                "MoveTo"
-            ],
-            "Button.spriteName": "door",
-            "Button.activeFrame": false,
-            "MoveTo.x": 184,
-            "MoveTo.y": 626,
+            "id": "bb7b2edf-ad3a-4ebd-9bff-875996748127",
+            "label": "seat3",
             "texture": {
                 "key": "lodge",
-                "frame": "door"
+                "frame": "seat3"
             },
-            "x": 136,
-            "y": 461
+            "x": 1016.2698740899018,
+            "y": 488.628664967992,
+            "originX": 0.05601792726147587,
+            "originY": 0.11552896325950837
         },
         {
             "type": "Image",
-            "id": "53e3dc25-0ed5-456d-ab6b-fcf13df0fceb",
-            "label": "footrest",
+            "id": "d7d803af-f378-4f0a-b46d-3a8f4e228a28",
+            "label": "seat4",
             "texture": {
                 "key": "lodge",
-                "frame": "footrest"
+                "frame": "seat4"
             },
-            "x": 1275,
-            "y": 750,
-            "originX": 0.49295775,
-            "originY": 0.47222222
+            "x": 863.0202968658497,
+            "y": 553.022943865957,
+            "originX": 0.06330430017449332,
+            "originY": 0.13068441724534133
         },
         {
             "type": "Image",
-            "id": "c015247e-c4dd-45b4-a287-6530da7dbc01",
-            "label": "chair",
+            "id": "6bcccec3-24b7-490a-bf85-269fe6d6dcdc",
+            "label": "seat1",
             "texture": {
                 "key": "lodge",
-                "frame": "chair"
+                "frame": "seat1"
             },
-            "x": 1368,
-            "y": 760,
-            "originX": 0.5017064846416383,
-            "originY": 0.5018450184501845
+            "x": 675.1949462890625,
+            "y": 738.4526396062325,
+            "originX": 0.37546348406278224,
+            "originY": 0.10744956841626553
+        },
+        {
+            "type": "Image",
+            "id": "d68736a0-dd27-46ea-9f96-44160fe9b466",
+            "label": "seat2",
+            "texture": {
+                "key": "lodge",
+                "frame": "seat2"
+            },
+            "x": 1299,
+            "y": 825
+        },
+        {
+            "type": "Image",
+            "id": "25d8870a-f1ef-49b1-9774-b7bdb4ca42c4",
+            "label": "fence",
+            "texture": {
+                "key": "lodge",
+                "frame": "fence"
+            },
+            "x": 539.6346878673569,
+            "y": 713.0331061384178,
+            "originX": 0.5393238268205625,
+            "originY": 0.24317245205932175
+        },
+        {
+            "type": "Image",
+            "id": "6edb3ff2-9032-45be-b80d-e9bbabc46b26",
+            "label": "fence1",
+            "texture": {
+                "key": "lodge",
+                "frame": "fence1"
+            },
+            "x": 572.8526780735381,
+            "y": 487.7956237792969,
+            "originX": 0.20848981720028664,
+            "originY": 0.24121447939612597
+        },
+        {
+            "type": "Image",
+            "id": "88f33746-b999-4e68-97c6-ccf242ab60ff",
+            "label": "fence2",
+            "texture": {
+                "key": "lodge",
+                "frame": "fence2"
+            },
+            "x": 953.1240844726562,
+            "y": 439.5742875695708,
+            "originX": 0.6847940637533333,
+            "originY": 0.2530883338924041
+        },
+        {
+            "type": "Image",
+            "id": "45d5ed05-c0e9-4318-9a84-c56c07dba957",
+            "label": "fence3",
+            "texture": {
+                "key": "lodge",
+                "frame": "fence3"
+            },
+            "x": 1376,
+            "y": 444
+        },
+        {
+            "type": "Image",
+            "id": "a52f8f75-bdc3-4faa-942b-2977d3212626",
+            "label": "fence4",
+            "texture": {
+                "key": "lodge",
+                "frame": "fence4"
+            },
+            "x": 272.5,
+            "y": 405.2284264941596,
+            "originY": 0.5256140976340181
+        },
+        {
+            "type": "Image",
+            "id": "e2a8f34e-7111-489d-85c9-e7f53f6b8f56",
+            "label": "wood",
+            "texture": {
+                "key": "lodge",
+                "frame": "wood"
+            },
+            "x": 1337.9625244140625,
+            "y": 502.1309947104151,
+            "originX": 0.463231657710686,
+            "originY": 0.38631951875795756
+        },
+        {
+            "type": "Image",
+            "id": "7cc982b0-abe2-4897-94c7-f71f2749096c",
+            "label": "hearth_bottom",
+            "texture": {
+                "key": "lodge",
+                "frame": "hearth_bottom"
+            },
+            "x": 1264.9010838283032,
+            "y": 518.6113098400932,
+            "originX": -0.10319828483567015,
+            "originY": 0.11249254030223671
         },
         {
             "type": "Sprite",
-            "id": "043cb8a8-f3ae-44fd-ad07-20c2ca07c4a2",
+            "id": "821f1d09-296e-4c20-97a1-0f285dc7e251",
             "label": "fire",
             "components": [
                 "Animation"
             ],
             "Animation.key": "fire",
-            "Animation.end": 10,
+            "Animation.end": 20,
             "texture": {
                 "key": "lodge",
                 "frame": "fire0001"
             },
-            "x": 1329,
-            "y": 474,
-            "originX": 0.5061728395061729
+            "x": 1264.4625244140625,
+            "y": 519.462218231473,
+            "originX": -0.3784325116736256,
+            "originY": 0.1674115525844564
         },
         {
             "type": "Image",
-            "id": "a63ca841-5066-4bac-9805-f6730b8850a4",
-            "label": "fishing_door",
+            "id": "56182945-6fed-4d47-8335-c75741b96473",
+            "label": "hearth_top",
+            "texture": {
+                "key": "lodge",
+                "frame": "hearth"
+            },
+            "x": 1264.307373046875,
+            "y": 519.5636592192823,
+            "originX": -0.07253422571270478,
+            "originY": 0.7557285376425074
+        },
+        {
+            "type": "Container",
+            "id": "87e92c2f-d681-4d72-bd3f-29f68844d23c",
+            "label": "clock",
+            "x": 1264.459005727886,
+            "y": 520.755615234375,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "36b6e4db-808f-4871-94d8-90ce6cd5cb3c",
+                    "label": "hour_hand",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lodge",
+                        "frame": "hour_hand"
+                    },
+                    "x": 177.3795727905033,
+                    "y": -165.75554112412067,
+                    "originX": 0.28098041163645193
+                },
+                {
+                    "type": "Image",
+                    "id": "539f0be3-f1c2-4f8a-8906-a0f136ad38c5",
+                    "label": "minute_hand",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lodge",
+                        "frame": "minute_hand"
+                    },
+                    "x": 176.2057446655033,
+                    "y": -166.41520909287067,
+                    "originX": 0.47206283531428045,
+                    "originY": 0.7641799836009824
+                },
+                {
+                    "type": "Sprite",
+                    "id": "a2c0992c-b923-4c4e-aa02-1e2a6f057270",
+                    "label": "fred",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "fred",
+                    "Animation.end": 24,
+                    "Animation.repeat": 0,
+                    "Animation.autoPlay": false,
+                    "texture": {
+                        "key": "lodge",
+                        "frame": "fred0001"
+                    },
+                    "x": 72.57293216550329,
+                    "y": -172.30125645615192
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "id": "4b118fe4-a3c7-4baf-b128-599669df9365",
+            "label": "village_door",
             "components": [
                 "Button",
-                "MoveTo",
-                "ShowHint"
+                "MoveTo"
             ],
-            "Button.spriteName": "fishing_door",
-            "Button.hoverCallback": "() => this.onFishOver()",
-            "Button.hoverOutCallback": "() => this.onFishOut()",
+            "Button.spriteName": "village_door",
             "Button.activeFrame": false,
-            "MoveTo.x": 960,
-            "MoveTo.y": 460,
+            "Button.pixelPerfect": true,
+            "MoveTo.x": "120",
+            "MoveTo.y": "470",
+            "texture": {
+                "key": "lodge",
+                "frame": "village_door"
+            },
+            "x": 99,
+            "y": 420
+        },
+        {
+            "type": "Image",
+            "id": "d3af8ed6-dec6-400b-9220-5f4f5dade374",
+            "label": "table",
+            "texture": {
+                "key": "lodge",
+                "frame": "table"
+            },
+            "x": 244.83546017046393,
+            "y": 673.2070776107581,
+            "originX": 0.7430970606412414,
+            "originY": 0.4294261148563454
+        },
+        {
+            "type": "Image",
+            "id": "2569d075-a38c-464e-ac8d-8584ab1a0163",
+            "label": "chair",
+            "texture": {
+                "key": "lodge",
+                "frame": "chair"
+            },
+            "x": 102.45202861165535,
+            "y": 699.4969842656483,
+            "originX": 0.3367714290560886,
+            "originY": 0.8976140493358132
+        },
+        {
+            "type": "Image",
+            "id": "7d53a466-5eb2-4df9-9044-f9b3cb9bca43",
+            "label": "drawers",
+            "texture": {
+                "key": "lodge",
+                "frame": "drawers"
+            },
+            "x": 31.76174483908818,
+            "y": 750.8867626025259,
+            "originX": 0.8756871674338279,
+            "originY": 0.659153445400532
+        },
+        {
+            "type": "Image",
+            "id": "55124e39-96ea-47bf-8334-60aa633bf290",
+            "label": "seat",
+            "texture": {
+                "key": "lodge",
+                "frame": "seat"
+            },
+            "x": 678.4673489934328,
+            "y": 512.9590454101562,
+            "originX": 0.4419198330288581,
+            "originY": 0.4965530619194407
+        },
+        {
+            "type": "Image",
+            "id": "72a20719-ccb6-4e21-a0e2-40015ed8ff23",
+            "label": "seat_bottom",
+            "texture": {
+                "key": "lodge",
+                "frame": "seat_bottom"
+            },
+            "x": 666.1655323729168,
+            "y": 607.0640191733505,
+            "originX": 0.600541776893945,
+            "originY": 0.629028613680563
+        },
+        {
+            "type": "Image",
+            "id": "9f90c674-6f1e-433e-b667-b57f1c4c36e2",
+            "label": "fish_door",
+            "components": [
+                "Button",
+                "ShowHint",
+                "MoveTo"
+            ],
+            "Button.spriteName": "fish_door",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
             "ShowHint.text": "fish_hint",
+            "MoveTo.x": "1020",
+            "MoveTo.y": "240",
             "texture": {
                 "key": "lodge",
-                "frame": "fishing_door"
+                "frame": "fish_door"
             },
-            "x": 946,
-            "y": 256,
-            "originX": 0.2916666666666667,
-            "originY": 0.3961218836565097
+            "x": 992,
+            "y": 186.5
         },
         {
             "type": "Image",
-            "id": "77cd1882-69fd-448c-979f-f284c45113b8",
-            "label": "rods",
-            "texture": {
-                "key": "lodge",
-                "frame": "rods"
-            },
-            "x": 816,
-            "y": 335
-        },
-        {
-            "type": "Image",
-            "id": "62189c22-d3e4-4dbd-9c11-3402e58a1215",
-            "label": "bait",
+            "id": "c5faf458-be37-4cf2-bb15-c4472d3cf816",
+            "label": "puffle_door",
             "components": [
-                "Button"
+                "Button",
+                "MoveTo"
             ],
-            "Button.spriteName": "bait",
+            "Button.spriteName": "puffle_door",
             "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
+            "MoveTo.x": "460",
+            "MoveTo.y": "280",
             "texture": {
                 "key": "lodge",
-                "frame": "bait"
+                "frame": "puffle_door"
             },
-            "x": 835,
-            "y": 421,
-            "originX": 0.5060240963855421
-        },
-        {
-            "type": "Sprite",
-            "id": "1bcadf52-0e40-4659-a7fd-d782d5681eda",
-            "label": "catalog_small",
-            "components": [
-                "Animation",
-                "SimpleButton"
-            ],
-            "Animation.key": "catalog_small",
-            "Animation.end": 7,
-            "Animation.repeat": 0,
-            "Animation.autoPlay": false,
-            "Animation.onHover": true,
-            "SimpleButton.pixelPerfect": true,
-            "texture": {
-                "key": "lodge",
-                "frame": "catalog_small0001"
-            },
-            "x": 826,
-            "y": 247,
-            "originX": 0,
-            "originY": 0
+            "x": 458.5,
+            "y": 206
         },
         {
             "type": "Image",
-            "id": "74960a23-c275-47bd-89f3-9f7d6f6e3cd1",
-            "label": "catalog_small_tape",
+            "id": "1ab9a922-9258-416e-b6f4-ace18528ac83",
+            "label": "kit",
             "texture": {
                 "key": "lodge",
-                "frame": "catalog_small_tape"
+                "frame": "kit"
             },
-            "x": 843,
-            "y": 244,
-            "originX": 0,
-            "originY": 0
+            "x": 863,
+            "y": 306
+        },
+        {
+            "type": "Image",
+            "id": "bc695dd3-2b26-4901-bf50-3a05da93204b",
+            "label": "attic",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "attic",
+            "Button.activeFrame": false,
+            "MoveTo.x": "1300",
+            "MoveTo.y": "290",
+            "texture": {
+                "key": "lodge",
+                "frame": "attic"
+            },
+            "x": 1287,
+            "y": 189
         },
         {
             "prefabId": "d3866883-7507-4f66-a7e3-bc9a896c4a22",
             "id": "72dd394b-dd12-4039-b0b9-aa2e0b014f29",
             "unlock": [
                 "x",
-                "y"
+                "y",
+                "x_mt",
+                "y_mt"
             ],
             "label": "table207",
             "scope": "CLASS",
-            "x": 1020,
-            "y": 814
+            "x": 1091,
+            "y": 689
         },
         {
             "prefabId": "8163f2e4-12be-4ba3-9eb1-464060e5ecd3",
             "id": "116a3627-102f-4436-ade3-2a3a1d84b925",
             "unlock": [
                 "x",
-                "y"
+                "y",
+                "x_mt",
+                "y_mt"
             ],
             "label": "table206",
             "scope": "CLASS",
-            "x": 620,
-            "y": 794
+            "x": 868,
+            "y": 648
         },
         {
             "prefabId": "a6e91d83-75ce-421c-94ea-d375188195eb",
             "id": "5efa3090-313c-4ccb-9847-5d666c8fe7e3",
             "unlock": [
                 "x",
-                "y"
+                "y",
+                "y_mt",
+                "x_mt"
             ],
             "label": "table205",
             "scope": "CLASS",
-            "x": 600,
-            "y": 513
+            "x": 1026,
+            "y": 539
         },
         {
             "type": "Image",
-            "id": "0503fb33-c16c-42c7-8a78-de9df070e30f",
-            "label": "candle",
-            "components": [
-                "SimpleButton"
-            ],
-            "SimpleButton.hoverCallback": "() => this.onCandleOver()",
-            "SimpleButton.pixelPerfect": true,
+            "id": "d86282b7-fe15-45c8-abb3-dff86e56e602",
+            "label": "fg",
             "texture": {
                 "key": "lodge",
-                "frame": "candle"
+                "frame": "fg"
             },
-            "x": 451,
-            "y": 261,
-            "originX": 0,
-            "originY": 0
+            "x": 1673.5,
+            "y": 994.5,
+            "originX": 1,
+            "originY": 1
         },
         {
-            "type": "Sprite",
-            "id": "e8d1f6c0-99c5-4d3b-b85e-7caa97bdc37b",
-            "label": "flame",
-            "scope": "CLASS",
+            "type": "Image",
+            "id": "048c7acc-8806-4f8f-a787-98ea97a6f7c2",
+            "label": "catalog",
             "components": [
-                "Animation"
+                "Button"
             ],
-            "Animation.key": "flame",
-            "Animation.end": 14,
+            "Button.spriteName": "catalog",
+            "Button.activeFrame": false,
+            "Button.pixelPerfect": true,
             "texture": {
                 "key": "lodge",
-                "frame": "flame0001"
+                "frame": "catalog"
             },
-            "x": 516,
-            "y": 232,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Sprite",
-            "id": "4c73c395-fe4c-4c5e-bf81-76e1385e4876",
-            "label": "flame_out",
-            "scope": "CLASS",
-            "components": [
-                "Animation"
-            ],
-            "Animation.key": "flame_out",
-            "Animation.end": 30,
-            "Animation.repeat": 0,
-            "Animation.autoPlay": false,
-            "Animation.showOnStart": true,
-            "Animation.hideOnComplete": true,
-            "texture": {
-                "key": "lodge",
-                "frame": "flame_out0001"
-            },
-            "x": 516,
-            "y": 200,
-            "originX": 0,
-            "originY": 0,
-            "visible": false
-        },
-        {
-            "type": "Sprite",
-            "id": "d96d756f-7e3a-4a54-ba16-adf5fd7580d7",
-            "label": "fish",
-            "scope": "CLASS",
-            "components": [
-                "Animation"
-            ],
-            "Animation.key": "fish",
-            "Animation.end": 18,
-            "Animation.repeat": 0,
-            "Animation.autoPlay": false,
-            "Animation.showOnStart": true,
-            "texture": {
-                "key": "lodge",
-                "frame": "fish0001"
-            },
-            "x": 1010,
-            "y": 372,
-            "originX": 0,
-            "originY": 0,
-            "visible": false
-        },
-        {
-            "type": "Rectangle",
-            "id": "5769c896-bdcb-4fa6-b7e7-e2d1871577be",
-            "label": "zone",
-            "components": [
-                "Zone"
-            ],
-            "Zone.callback": "() => this.onZoneClick()",
-            "x": 1220,
-            "y": 215,
-            "alpha": 0.5,
-            "isFilled": true,
-            "fillColor": "#00ff00",
-            "width": 115,
-            "height": 430
+            "x": 1673.529541015625,
+            "y": 994.6808265901964,
+            "originX": 2.320236309277634,
+            "originY": 1.4044517621937334
         }
     ],
     "plainObjects": [],
@@ -330,12 +496,30 @@
             "id": "c17b59e1-6b76-4fd3-8fcf-ba6c957a2587",
             "label": "sort",
             "objectIds": [
-                "88448b99-23ca-4433-82a8-40b75fe91423",
                 "116a3627-102f-4436-ade3-2a3a1d84b925",
-                "53e3dc25-0ed5-456d-ab6b-fcf13df0fceb",
-                "c015247e-c4dd-45b4-a287-6530da7dbc01",
                 "72dd394b-dd12-4039-b0b9-aa2e0b014f29",
-                "5efa3090-313c-4ccb-9847-5d666c8fe7e3"
+                "5efa3090-313c-4ccb-9847-5d666c8fe7e3",
+                "d86282b7-fe15-45c8-abb3-dff86e56e602",
+                "048c7acc-8806-4f8f-a787-98ea97a6f7c2",
+                "1ab9a922-9258-416e-b6f4-ace18528ac83",
+                "d3af8ed6-dec6-400b-9220-5f4f5dade374",
+                "2569d075-a38c-464e-ac8d-8584ab1a0163",
+                "7d53a466-5eb2-4df9-9044-f9b3cb9bca43",
+                "a52f8f75-bdc3-4faa-942b-2977d3212626",
+                "55124e39-96ea-47bf-8334-60aa633bf290",
+                "72a20719-ccb6-4e21-a0e2-40015ed8ff23",
+                "45d5ed05-c0e9-4318-9a84-c56c07dba957",
+                "88f33746-b999-4e68-97c6-ccf242ab60ff",
+                "6edb3ff2-9032-45be-b80d-e9bbabc46b26",
+                "25d8870a-f1ef-49b1-9774-b7bdb4ca42c4",
+                "6bcccec3-24b7-490a-bf85-269fe6d6dcdc",
+                "d7d803af-f378-4f0a-b46d-3a8f4e228a28",
+                "bb7b2edf-ad3a-4ebd-9bff-875996748127",
+                "e2a8f34e-7111-489d-85c9-e7f53f6b8f56",
+                "7cc982b0-abe2-4897-94c7-f71f2749096c",
+                "87e92c2f-d681-4d72-bd3f-29f68844d23c",
+                "56182945-6fed-4d47-8335-c75741b96473",
+                "821f1d09-296e-4c20-97a1-0f285dc7e251"
             ]
         }
     ]

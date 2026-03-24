@@ -19,34 +19,36 @@ export default class MancalaTable extends Phaser.GameObjects.Container {
 
 
         // table
-        const table = scene.add.image(0, 0, "book", "table/table");
+        const table = scene.add.image(0, 0, "book", "mancala_table");
+        table.scaleX = -1;
         table.setOrigin(0.5043478260869565, 0.4838709677419355);
         this.add(table);
 
         // game
-        const game = scene.add.image(-2, -29, "book", "table/game");
+        const game = scene.add.image(0, -29, "book", "game");
+        game.scaleX = -1;
         game.setOrigin(0.5046728971962616, 0.5102040816326531);
         this.add(game);
 
         // done2
-        const done2 = new SeatPoint(scene, -8, 89);
+        const done2 = new SeatPoint(scene, -19, 93);
         this.add(done2);
 
         // done1
-        const done1 = new SeatPoint(scene, -114, 47);
+        const done1 = new SeatPoint(scene, -99, 41);
         this.add(done1);
 
         // seat2
-        const seat2 = new SeatPoint(scene, 73, 22);
+        const seat2 = new SeatPoint(scene, 61, 33);
         this.add(seat2);
 
         // seat1
-        const seat1 = new SeatPoint(scene, -66, -29);
+        const seat1 = new SeatPoint(scene, -59, -39);
         this.add(seat1);
 
         // game (components)
         const gameButton = new Button(game);
-        gameButton.spriteName = "table/game";
+        gameButton.spriteName = "game";
         gameButton.activeFrame = false;
         const gameMoveTo = new MoveTo(game);
         gameMoveTo.x = this.x;

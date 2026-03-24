@@ -1,6 +1,6 @@
 import RoomScene from '../RoomScene'
 
-import { Animation, Button } from '@components/components'
+import { Animation, Zone } from '@components/components'
 
 
 /* START OF COMPILED CODE */
@@ -12,17 +12,17 @@ export default class Forts extends RoomScene {
 
         /** @type {Phaser.GameObjects.Sprite} */
         this.tower;
-        /** @type {Phaser.GameObjects.Rectangle} */
-        this.hitbox;
+        /** @type {Phaser.GameObjects.Sprite} */
+        this.target;
         /** @type {Phaser.GameObjects.Text} */
         this.dayText;
         /** @type {Phaser.GameObjects.Text} */
         this.ampmText;
         /** @type {Phaser.GameObjects.Text} */
         this.timeText;
-        /** @type {Phaser.GameObjects.Text} */
-        this.clockText;
-        /** @type {Array<Phaser.GameObjects.Sprite|Phaser.GameObjects.Image>} */
+        /** @type {Phaser.GameObjects.Ellipse} */
+        this.hitbox;
+        /** @type {Array<Phaser.GameObjects.Image|Phaser.GameObjects.Sprite>} */
         this.sort;
 
 
@@ -46,126 +46,127 @@ export default class Forts extends RoomScene {
     /** @returns {void} */
     _create() {
 
-        // bg
-        const bg = this.add.image(-35, -18, "forts", "bg");
-        bg.setOrigin(0, 0);
+        // background
+        this.add.image(742, 449, "forts", "background");
 
-        // red_fort
-        const red_fort = this.add.image(603, 655, "forts", "red_fort");
-        red_fort.setOrigin(0.5, 0.65116279);
+        // fort_top2
+        const fort_top2 = this.add.image(874, 409.5010881800033, "forts", "fort_top2");
+        fort_top2.setOrigin(0.5, 0.7436178658924542);
 
-        // red_pole
-        const red_pole = this.add.image(662, 657, "forts", "red_pole");
-        red_pole.setOrigin(0.47058824, 1);
+        // fort_top5
+        const fort_top5 = this.add.image(1199, 522.414962577877, "forts", "fort_top5");
+        fort_top5.setOrigin(0.5, 0.3326741285106741);
 
-        // red_fort_front
-        const red_fort_front = this.add.image(703, 702, "forts", "red_fort_front");
-        red_fort_front.setOrigin(0.5, 0.6473684210526316);
+        // fort_top4
+        const fort_top4 = this.add.image(1063, 437.58959449041544, "forts", "fort_top4");
+        fort_top4.setOrigin(0.5, 0.5699954447565345);
 
-        // blue_pole
-        const blue_pole = this.add.image(993, 424, "forts", "blue_pole");
-        blue_pole.setOrigin(0.5, 1);
+        // fort_top1
+        const fort_top1 = this.add.image(758, 438.41081944821707, "forts", "fort_top1");
+        fort_top1.setOrigin(0.5, 0.3718032753465234);
 
-        // blue_fort
-        const blue_fort = this.add.image(1023, 477, "forts", "blue_fort");
-        blue_fort.setOrigin(0.49803922, 0.81818182);
+        // fort_top
+        const fort_top = this.add.image(841.5, 496.3867033239624, "forts", "fort_top");
+        fort_top.setOrigin(0.5, 0.7391951039801383);
 
-        // tower_shadow
-        const tower_shadow = this.add.image(1065, 304, "forts", "tower_shadow");
-        tower_shadow.setOrigin(0, 0);
+        // fort_top3
+        const fort_top3 = this.add.image(1069, 556.0626146698722, "forts", "fort_top3");
+        fort_top3.setOrigin(0.5, 0.6924267693857681);
+
+        // flag1
+        const flag1 = this.add.sprite(784.5, 496.52751728625987, "forts", "flag10001");
+        flag1.setOrigin(0.5, 3.6042931808082086);
+
+        // fort_bottom
+        const fort_bottom = this.add.image(482, 661.0419685574317, "forts", "fort_bottom");
+        fort_bottom.setOrigin(0.5, 0.5635490743634805);
+
+        // fort_bottom1
+        const fort_bottom1 = this.add.image(550.5, 761.7877707337826, "forts", "fort_bottom1");
+        fort_bottom1.setOrigin(0.5, 0.6360398362248488);
+
+        // fort_bottom3
+        const fort_bottom3 = this.add.image(866, 662.6984564263854, "forts", "fort_bottom3");
+        fort_bottom3.setOrigin(0.5, 0.3902976048335081);
+
+        // fort_bottom2
+        const fort_bottom2 = this.add.image(766, 702.6882025201354, "forts", "fort_bottom2");
+        fort_bottom2.setOrigin(0.5, 0.5447202830266281);
+
+        // flag
+        const flag = this.add.sprite(439, 665.5951815254772, "forts", "flag0001");
+        flag.setOrigin(0.5, 3.5822819125761547);
 
         // tower
-        const tower = this.add.sprite(1046, -13, "forts", "tower0001");
-        tower.setOrigin(0, 0);
+        const tower = this.add.sprite(1193.5, 201, "forts", "tower0001");
 
-        // clock
-        const clock = this.add.image(1082, 104, "forts", "clock");
-        clock.setOrigin(0, 0);
+        // clock_text_en
+        this.add.image(1104, 80, "forts", "clock_text-en");
 
-        // secret_message
-        const secret_message = this.add.image(1252, 327, "forts", "secret_message");
-        secret_message.setOrigin(0, 0);
+        // snowpuffle
+        const snowpuffle = this.add.image(1377.5, 769.1753149268709, "forts", "snowpuffle");
+        snowpuffle.setOrigin(0.5, 0.8623898875279506);
 
-        // sign
-        const sign = this.add.image(1390, 291, "forts", "sign");
-        sign.setOrigin(0, 0);
-
-        // snowballs
-        const snowballs = this.add.image(676, 786, "forts", "snowballs");
-        snowballs.setOrigin(0.49230769, 0.57777778);
-
-        // blue_flag
-        const blue_flag = this.add.sprite(966, 334, "forts", "blue_flag0001");
-        blue_flag.setOrigin(0.5, 1.85185185);
-
-        // red_flag
-        const red_flag = this.add.sprite(626, 524, "forts", "red_flag0001");
-        red_flag.setOrigin(0.5, 1.73913043);
-
-        // hitbox
-        const hitbox = this.add.rectangle(1347, 156, 70, 75);
-        hitbox.visible = false;
+        // target
+        const target = this.add.sprite(1297, 183, "forts", "target0001");
 
         // dayText
-        const dayText = this.add.text(1161, 221, "", {});
-        dayText.scaleX = 0.9;
+        const dayText = this.add.text(1111, 235, "", {});
+        dayText.scaleX = 1.0226119696890932;
         dayText.angle = 4;
         dayText.setOrigin(0.5, 0.5);
-        dayText.setStyle({ "align": "center", "color": "#000", "fixedWidth":200,"fontFamily": "CCComiccrazy", "fontSize": "22px", "fontStyle": "italic" });
+        dayText.setStyle({ "align": "center", "fixedWidth": 200, "fontFamily": "CCComiccrazy", "fontStyle": "italic" });
 
         // ampmText
-        const ampmText = this.add.text(1217, 133, "", {});
+        const ampmText = this.add.text(1177, 157, "", {});
         ampmText.angle = -1;
         ampmText.setOrigin(0.5, 0.5);
-        ampmText.setStyle({ "align": "center", "fixedWidth":50,"fontFamily": "CPLCD", "fontSize": "36px" });
+        ampmText.setStyle({ "align": "center", "color": "#DBEDF0", "fixedWidth": 50, "fontFamily": "CPLCD", "fontSize": "36px" });
 
         // timeText
-        const timeText = this.add.text(1144, 150, "", {});
+        const timeText = this.add.text(1098.5, 174, "", {});
         timeText.scaleX = 0.65;
-        timeText.angle = -1;
         timeText.setOrigin(0.5, 0.5);
-        timeText.setStyle({ "align": "center", "fixedWidth":200,"fontFamily": "CPLCD", "fontSize": "86px" });
+        timeText.setStyle({ "align": "center", "color": "#DBEDF0", "fixedWidth": 200, "fontFamily": "CPLCD", "fontSize": "85px" });
 
-        // clockText
-        const clockText = this.add.text(1159, 75, "", {});
-        clockText.scaleX = 0.76;
-        clockText.angle = -3.33;
-        clockText.setOrigin(0.5, 0.5);
-        clockText.text = "CLUB PENGUIN\nTIME ZONE";
-        clockText.setStyle({ "align": "center", "color": "#000", "fixedWidth":250,"fontFamily": "CCComiccrazy", "fontSize": "24px" });
-        clockText.setLineSpacing(2);
+        // hitbox
+        const hitbox = this.add.ellipse(1302, 150, 54, 60);
+        hitbox.fillColor = 1690752;
+        hitbox.fillAlpha = 0.5;
 
         // lists
-        const sort = [red_flag, red_pole, blue_pole, blue_flag, blue_fort, red_fort_front, red_fort, snowballs];
+        const sort = [snowpuffle, fort_top5, fort_top4, fort_top3, fort_top, flag1, fort_top1, fort_top2, fort_bottom1, fort_bottom2, fort_bottom3, fort_bottom, flag];
+
+        // flag1 (components)
+        const flag1Animation = new Animation(flag1);
+        flag1Animation.key = "flag1";
+        flag1Animation.end = 16;
+
+        // flag (components)
+        const flagAnimation = new Animation(flag);
+        flagAnimation.key = "flag";
+        flagAnimation.end = 16;
 
         // tower (components)
         const towerAnimation = new Animation(tower);
         towerAnimation.key = "tower";
-        towerAnimation.end = 24;
+        towerAnimation.end = 12;
         towerAnimation.repeat = 0;
         towerAnimation.autoPlay = false;
 
-        // sign (components)
-        const signButton = new Button(sign);
-        signButton.spriteName = "sign";
-        signButton.activeFrame = false;
-
-        // blue_flag (components)
-        const blue_flagAnimation = new Animation(blue_flag);
-        blue_flagAnimation.key = "blue_flag";
-        blue_flagAnimation.end = 16;
-
-        // red_flag (components)
-        const red_flagAnimation = new Animation(red_flag);
-        red_flagAnimation.key = "red_flag";
-        red_flagAnimation.end = 16;
+        // target (components)
+        const targetAnimation = new Animation(target);
+        targetAnimation.key = "target";
+        targetAnimation.end = 12;
+        targetAnimation.repeat = 0;
+        targetAnimation.autoPlay = false;
 
         this.tower = tower;
-        this.hitbox = hitbox;
+        this.target = target;
         this.dayText = dayText;
         this.ampmText = ampmText;
         this.timeText = timeText;
-        this.clockText = clockText;
+        this.hitbox = hitbox;
         this.sort = sort;
 
         this.events.emit("scene-awake");
@@ -177,7 +178,6 @@ export default class Forts extends RoomScene {
     create() {
         super.create()
 
-        this.clockText.setResolution(2)
         this.dayText.setResolution(2)
 
         this.bounds = this.hitbox.getBounds()
@@ -193,12 +193,14 @@ export default class Forts extends RoomScene {
 
     onSnowballComplete(x, y) {
         if (this.bounds.contains(x, y)) {
+            this.target.__Animation.play()
             this.tower.__Animation.play()
         }
     }
 
     onTowerAnimComplete() {
-        this.tower.setFrame('tower0001')
+        this.tower.__Animation.stop();
+        this.target.__Animation.stop();
     }
 
     updateTime() {

@@ -17,63 +17,40 @@
     },
     "displayList": [
         {
-            "type": "Image",
-            "id": "21bbb0a2-0327-46f9-8472-29a729848d75",
-            "label": "bg",
-            "components": [],
+            "type": "Sprite",
+            "id": "883363e3-e753-4d9d-8f0e-6e2438eedf32",
+            "label": "dance_door",
+            "scope": "CLASS",
+            "components": [
+                "SimpleButton",
+                "MoveTo"
+            ],
+            "SimpleButton.hoverCallback": "() => this.onDanceDoorOver()",
+            "SimpleButton.hoverOutCallback": "() => this.onDanceDoorOut()",
+            "SimpleButton.pixelPerfect": true,
+            "MoveTo.x": "850",
+            "MoveTo.y": "440",
             "texture": {
                 "key": "town",
-                "frame": "bg"
+                "frame": "dance_door0001"
             },
-            "x": -10,
-            "originX": 0,
-            "originY": 0
+            "x": 840,
+            "y": 310
         },
         {
             "type": "Image",
-            "id": "79ce3240-4965-41fc-a51b-a2b6ec9c624d",
-            "label": "fg",
-            "components": [],
+            "id": "fbbb3101-092f-44dc-b8ba-cd2fd9399a68",
+            "label": "background",
             "texture": {
                 "key": "town",
-                "frame": "fg"
+                "frame": "background"
             },
-            "x": -63,
-            "y": 976,
-            "originX": 0,
-            "originY": 1
+            "x": 766,
+            "y": 461
         },
         {
             "type": "Image",
-            "id": "ee943a05-82e6-40f3-b909-728c73d766d2",
-            "label": "left_sign",
-            "components": [],
-            "texture": {
-                "key": "town",
-                "frame": "left_sign"
-            },
-            "x": 179,
-            "y": 450,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Image",
-            "id": "51de414e-abf0-47b2-ba0b-07aa8057153f",
-            "label": "right_sign",
-            "components": [],
-            "texture": {
-                "key": "town",
-                "frame": "right_sign"
-            },
-            "x": 1286,
-            "y": 465,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Image",
-            "id": "b0692d84-8da0-4b15-bbb2-751704bee709",
+            "id": "62b676eb-fc5e-4325-9540-9abaf6e6f4e6",
             "label": "coffee_door",
             "components": [
                 "Button",
@@ -82,275 +59,326 @@
             "Button.spriteName": "coffee_door",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
-            "MoveTo.x": 550,
-            "MoveTo.y": 450,
+            "MoveTo.x": "430",
+            "MoveTo.y": "470",
             "texture": {
                 "key": "town",
                 "frame": "coffee_door"
             },
-            "x": 449,
-            "y": 305,
-            "originX": 0,
-            "originY": 0
+            "x": 414,
+            "y": 422
         },
         {
             "type": "Image",
-            "id": "5c2f7dd4-607f-4d1d-afcd-cb7b37bdbe0f",
-            "label": "gift_door",
+            "id": "258d278c-2307-4a63-8c7b-b2a5c21f232c",
+            "label": "clothes_door",
             "components": [
                 "Button",
                 "MoveTo"
             ],
-            "Button.spriteName": "gift_door",
+            "Button.spriteName": "clothes_door",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
-            "MoveTo.x": 1010,
-            "MoveTo.y": 466,
+            "MoveTo.x": "1090",
+            "MoveTo.y": "460",
             "texture": {
                 "key": "town",
-                "frame": "gift_door"
+                "frame": "clothes_door"
             },
-            "x": 995,
-            "y": 294,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Image",
-            "id": "bfabdf1f-c4c7-4ece-8599-ca93c8326447",
-            "label": "canopy",
-            "components": [
-                "SimpleButton",
-                "MoveTo"
-            ],
-            "SimpleButton.hoverCallback": "() => this.onCanopyOver()",
-            "SimpleButton.hoverOutCallback": "() => this.onCanopyOut()",
-            "MoveTo.x": 684,
-            "MoveTo.y": 410,
-            "texture": {
-                "key": "town",
-                "frame": "canopy"
-            },
-            "x": 692,
-            "y": 464,
-            "originX": 0.49606299212598426,
-            "originY": 0.9403669724770642
+            "x": 1108,
+            "y": 375
         },
         {
             "type": "Sprite",
-            "id": "45fa492b-a213-4d30-acbe-ebe11fa805c1",
-            "label": "canopy_lights",
-            "scope": "CLASS",
-            "components": [
-                "Animation"
-            ],
-            "Animation.key": "canopy_lights",
-            "Animation.end": 57,
-            "Animation.autoPlay": false,
-            "Animation.showOnStart": true,
-            "Animation.hideOnComplete": true,
-            "texture": {
-                "key": "town",
-                "frame": "canopy_lights0001"
-            },
-            "x": 648,
-            "y": 548,
-            "originX": 0,
-            "originY": 7.142857142857143,
-            "visible": false
-        },
-        {
-            "type": "Image",
-            "id": "cae986f7-795f-4d18-9618-d35f387c2e18",
-            "label": "canopy_stars",
-            "components": [],
-            "texture": {
-                "key": "town",
-                "frame": "canopy_stars"
-            },
-            "x": 647,
-            "y": 548,
-            "originX": 0,
-            "originY": 7.142857142857143
-        },
-        {
-            "type": "Sprite",
-            "id": "b0d00512-60c5-428b-b7ad-5146af3ba382",
-            "label": "disco_lights",
-            "scope": "CLASS",
-            "components": [
-                "Animation"
-            ],
-            "Animation.key": "disco_lights",
-            "Animation.end": 57,
-            "Animation.autoPlay": false,
-            "Animation.showOnStart": true,
-            "Animation.hideOnComplete": true,
-            "texture": {
-                "key": "town",
-                "frame": "disco_lights0007"
-            },
-            "x": 766,
-            "y": 332,
-            "originX": 0,
-            "originY": 0,
-            "visible": false
-        },
-        {
-            "type": "Image",
-            "id": "c71b8a27-c71e-4eab-81e9-86a8b3bf87c1",
-            "label": "disco",
-            "scope": "CLASS",
-            "components": [],
-            "texture": {
-                "key": "town",
-                "frame": "disco"
-            },
-            "x": 648,
-            "y": 229,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Sprite",
-            "id": "c7026824-f8f6-4305-8fe6-dc81d73f5d02",
+            "id": "787afdfc-1805-4aeb-8320-c867ff1bfee7",
             "label": "lights",
             "components": [
                 "Animation"
             ],
             "Animation.key": "lights",
-            "Animation.end": 69,
-            "Animation.repeatDelay": 1,
+            "Animation.end": 48,
             "texture": {
                 "key": "town",
                 "frame": "lights0001"
             },
-            "x": 518,
-            "y": -75,
-            "originX": 0,
-            "originY": 0
+            "x": 834,
+            "y": 43
+        },
+        {
+            "type": "Sprite",
+            "id": "8dc2be5a-8571-4364-a844-646ec525873d",
+            "label": "town_lights",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "town_lights",
+            "Animation.end": 170,
+            "texture": {
+                "key": "town",
+                "frame": "town_lights0001"
+            },
+            "x": 837,
+            "y": 104
+        },
+        {
+            "type": "Sprite",
+            "id": "b52067b0-641d-421f-9c37-a47189a30575",
+            "label": "audio",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "audio",
+            "Animation.end": 12,
+            "texture": {
+                "key": "town",
+                "frame": "audio0001"
+            },
+            "x": 840,
+            "y": 321
         },
         {
             "type": "Image",
-            "id": "d2f7523e-4ee3-4112-afea-1031b0bde58e",
-            "label": "box_1",
-            "components": [],
+            "id": "f4efa14e-e4c7-4771-b0b8-2073bcf51449",
+            "label": "places_top",
             "texture": {
                 "key": "town",
-                "frame": "box_1"
+                "frame": "places_top"
             },
-            "x": 973,
-            "y": 432,
-            "originX": 0.49382716049382713,
-            "originY": 0.6268656716417911
+            "x": 837,
+            "y": 300
         },
         {
             "type": "Image",
-            "id": "0c94c016-2a42-4413-bfc0-abe028143024",
-            "label": "box_2",
-            "components": [],
+            "id": "c9ef0651-049b-4436-9483-7d482f3a1c21",
+            "label": "signs",
             "texture": {
                 "key": "town",
-                "frame": "box_2"
+                "frame": "signs"
             },
-            "x": 954,
-            "y": 483,
-            "originX": 0.49504950495049505,
-            "originY": 0.6736842105263158
+            "x": 761,
+            "y": 286
         },
         {
             "type": "Image",
-            "id": "40a013ea-83e9-4eff-8634-46134d60d75a",
-            "label": "box_3",
-            "components": [],
+            "id": "cdadf0b2-c009-472a-a9c5-f83278c95498",
+            "label": "gift",
             "texture": {
                 "key": "town",
-                "frame": "box_3"
+                "frame": "gift"
             },
-            "x": 1148,
-            "y": 581,
-            "originX": 0.4943820224719101,
-            "originY": 0.5569620253164557
+            "x": 1067,
+            "y": 177.5
         },
         {
             "type": "Image",
-            "id": "97ca136f-d936-4bb2-8db1-381245bfaa5b",
-            "label": "chair_2",
-            "components": [],
+            "id": "cd5fc787-3514-4064-99ec-9075956b5f4e",
+            "label": "chair",
             "texture": {
                 "key": "town",
-                "frame": "chair_2"
+                "frame": "chair"
             },
-            "x": 436,
-            "y": 462,
-            "originX": 0.49382716049382713,
-            "originY": 0.27358490566037735
+            "x": 542,
+            "y": 455.06994634463103,
+            "originY": 0.38614520890595116
         },
         {
             "type": "Image",
-            "id": "52130162-4cfc-4f67-b4b2-fa16fd824ee2",
-            "label": "table_2",
-            "components": [],
+            "id": "54c3a5ff-430e-49b4-a7e9-0e0b37ea9065",
+            "label": "chair1",
             "texture": {
                 "key": "town",
-                "frame": "table_2"
+                "frame": "chair1"
             },
-            "x": 485,
-            "y": 523,
-            "originY": 0.7864077669902912
+            "x": 696,
+            "y": 446.42839443989897,
+            "originY": 0.40881275389315147
         },
         {
             "type": "Image",
-            "id": "da800ad3-3d6f-4c6b-be77-696bbf7e30b5",
-            "label": "chair_1",
-            "components": [],
+            "id": "c1f2a80b-3ace-4ef3-a697-df1627541add",
+            "label": "table",
             "texture": {
                 "key": "town",
-                "frame": "chair_1"
+                "frame": "table"
             },
-            "x": 402,
-            "y": 511,
-            "originX": 0.49411764705882355,
-            "originY": 0.2857142857142857
+            "x": 620,
+            "y": 495.1636787290502,
+            "originY": 0.7064055445205555
         },
         {
             "type": "Image",
-            "id": "dafb207c-e4d9-4941-83f8-9351f393e0a0",
-            "label": "table_1",
-            "components": [],
+            "id": "8a53fb18-eacd-4bec-9978-53547006688e",
+            "label": "clothes",
             "texture": {
                 "key": "town",
-                "frame": "table_1"
+                "frame": "clothes"
             },
-            "x": 455,
-            "y": 575,
-            "originX": 0.49572649572649574,
-            "originY": 0.7830188679245284
+            "x": 1199,
+            "y": 484.0495073644264,
+            "originY": 0.6134740141640513
+        },
+        {
+            "type": "Image",
+            "id": "ee69685f-6217-47ee-9838-58f1d675fd0c",
+            "label": "table_top",
+            "texture": {
+                "key": "town",
+                "frame": "table_top"
+            },
+            "x": 257,
+            "y": 544.561774596373,
+            "originY": 0.7336563484864924
+        },
+        {
+            "type": "Image",
+            "id": "59c5cff1-7771-4f3e-932f-71b586c67b13",
+            "label": "dance_awning",
+            "texture": {
+                "key": "town",
+                "frame": "dance_awning"
+            },
+            "x": 846,
+            "y": 443.1631167600251,
+            "originY": 0.9174662301134887
+        },
+        {
+            "type": "Sprite",
+            "id": "4df399a0-57d5-4c86-8512-9a3673d1ff29",
+            "label": "stars_light",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "stars_light",
+            "Animation.end": 118,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "town",
+                "frame": "stars_light0001"
+            },
+            "x": 845,
+            "y": 443.87874766489557,
+            "originY": 2.9784374559983604,
+            "visible": false
+        },
+        {
+            "type": "Image",
+            "id": "1ae1954b-cece-494e-a97a-711d0fdda522",
+            "label": "stars",
+            "texture": {
+                "key": "town",
+                "frame": "stars"
+            },
+            "x": 846,
+            "y": 444.4060755243094,
+            "originY": 3.3131758304922005
+        },
+        {
+            "type": "Image",
+            "id": "0478860f-d269-4fa1-8dcc-bd32c8a0dd98",
+            "label": "dance_pass",
+            "texture": {
+                "key": "town",
+                "frame": "dance_pass"
+            },
+            "x": 944,
+            "y": 446.7476288557743,
+            "originY": 0.585173076669211
+        },
+        {
+            "type": "Image",
+            "id": "59196882-5958-464d-81e8-2681bfab096c",
+            "label": "bottom_left",
+            "texture": {
+                "key": "town",
+                "frame": "bottom_left"
+            },
+            "x": 203,
+            "y": 693.7814852479618,
+            "originY": 0.34547459508524264
+        },
+        {
+            "type": "Image",
+            "id": "070345eb-4a3e-4623-a2a0-69beefb6c7ee",
+            "label": "bottom_right",
+            "texture": {
+                "key": "town",
+                "frame": "bottom_right"
+            },
+            "x": 1506,
+            "y": 625
+        },
+        {
+            "type": "Image",
+            "id": "ffac39b8-f650-4fa8-9df4-2f05b1abce26",
+            "label": "fg",
+            "texture": {
+                "key": "town",
+                "frame": "foreground"
+            },
+            "x": 1638,
+            "y": 986.5,
+            "originX": 1,
+            "originY": 1
+        },
+        {
+            "type": "Ellipse",
+            "id": "5d16f7cb-3485-4d93-827e-24792a5e2444",
+            "label": "seat1_hitbox",
+            "scope": "CLASS",
+            "components": [
+                "Zone"
+            ],
+            "Zone.callback": "() => this.world.client.sendMove(694, 464)",
+            "Zone.useHandCursor": false,
+            "x": 692,
+            "y": 469,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "width": 90,
+            "height": 70
+        },
+        {
+            "type": "Ellipse",
+            "id": "236fddfa-02b7-496a-b320-af8d2a498209",
+            "label": "seat_hitbox",
+            "components": [
+                "Zone"
+            ],
+            "Zone.callback": "() => this.world.client.sendMove(544, 468)",
+            "Zone.useHandCursor": false,
+            "x": 549,
+            "y": 484,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "width": 90,
+            "height": 70
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     },
     "lists": [
         {
             "id": "b1ee46a5-a8cc-4134-84ca-72009a3f91e3",
             "label": "sort",
             "objectIds": [
-                "79ce3240-4965-41fc-a51b-a2b6ec9c624d",
-                "0c94c016-2a42-4413-bfc0-abe028143024",
-                "d2f7523e-4ee3-4112-afea-1031b0bde58e",
-                "40a013ea-83e9-4eff-8634-46134d60d75a",
-                "97ca136f-d936-4bb2-8db1-381245bfaa5b",
-                "da800ad3-3d6f-4c6b-be77-696bbf7e30b5",
-                "dafb207c-e4d9-4941-83f8-9351f393e0a0",
-                "52130162-4cfc-4f67-b4b2-fa16fd824ee2",
-                "bfabdf1f-c4c7-4ece-8599-ca93c8326447",
-                "cae986f7-795f-4d18-9618-d35f387c2e18",
-                "45fa492b-a213-4d30-acbe-ebe11fa805c1"
+                "ee69685f-6217-47ee-9838-58f1d675fd0c",
+                "cd5fc787-3514-4064-99ec-9075956b5f4e",
+                "c1f2a80b-3ace-4ef3-a697-df1627541add",
+                "54c3a5ff-430e-49b4-a7e9-0e0b37ea9065",
+                "59c5cff1-7771-4f3e-932f-71b586c67b13",
+                "59196882-5958-464d-81e8-2681bfab096c",
+                "070345eb-4a3e-4623-a2a0-69beefb6c7ee",
+                "4df399a0-57d5-4c86-8512-9a3673d1ff29",
+                "1ae1954b-cece-494e-a97a-711d0fdda522",
+                "ffac39b8-f650-4fa8-9df4-2f05b1abce26"
             ]
         }
     ]

@@ -28,13 +28,13 @@
                         "Button",
                         "ShowHint"
                     ],
-                    "Button.spriteName": "mat/mat_2",
+                    "Button.spriteName": "game",
                     "Button.activeFrame": false,
                     "Button.pixelPerfect": true,
                     "ShowHint.text": "card_hint",
                     "texture": {
                         "key": "dojo",
-                        "frame": "mat/mat_2"
+                        "frame": "game"
                     },
                     "originX": 0.5018450184501845
                 },
@@ -48,8 +48,8 @@
                     ],
                     "label": "done1",
                     "scope": "CLASS",
-                    "x": -49,
-                    "y": -70,
+                    "x": 67,
+                    "y": -59,
                     "visible": false
                 },
                 {
@@ -62,8 +62,8 @@
                     ],
                     "label": "done0",
                     "scope": "CLASS",
-                    "x": 51,
-                    "y": -70,
+                    "x": -18,
+                    "y": -61,
                     "visible": false
                 },
                 {
@@ -80,8 +80,8 @@
                     "scope": "CLASS",
                     "sitFrame": 7,
                     "donePoint": "done0",
-                    "x": -60,
-                    "y": -15,
+                    "x": 63,
+                    "y": -11,
                     "visible": false
                 },
                 {
@@ -98,8 +98,8 @@
                     "scope": "CLASS",
                     "sitFrame": 7,
                     "donePoint": "done1",
-                    "x": 71,
-                    "y": -15,
+                    "x": -59,
+                    "y": -12,
                     "visible": false
                 }
             ]
@@ -107,10 +107,10 @@
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 4
+        "version": 5
     },
     "prefabProperties": [
         {

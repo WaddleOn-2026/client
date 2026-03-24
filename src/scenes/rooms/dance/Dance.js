@@ -1,6 +1,6 @@
 import RoomScene from '../RoomScene'
 
-import { Animation, Button, MoveTo, SimpleButton, Zone } from '@components/components'
+import { Animation, Button, MoveTo, SimpleButton, Zone, ShowHint } from '@components/components'
 
 
 /* START OF COMPILED CODE */
@@ -10,41 +10,26 @@ export default class Dance extends RoomScene {
     constructor() {
         super("Dance");
 
+        /** @type {Phaser.GameObjects.Image} */
+        this.boiler;
+        /** @type {Phaser.GameObjects.Sprite} */
+        this.audio3;
         /** @type {Phaser.GameObjects.Sprite} */
         this.puffle;
         /** @type {Phaser.GameObjects.Sprite} */
-        this.dj_speaker_sound;
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.dj_mixer_wave;
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.dj_mixer_tables_under;
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.dj_mixer_tables;
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.dj_mixer_lights;
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.dj_mixer_slider;
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.dj_box_headphones_back;
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.dj_box_sliders;
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.dj_box_lights;
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.dj_box_headphones_front;
-        /** @type {Array<Phaser.GameObjects.Image|Phaser.GameObjects.Sprite|Phaser.GameObjects.Container>} */
+        this.dancetable;
+        /** @type {Array<Phaser.GameObjects.Container|Phaser.GameObjects.Image>} */
         this.sort;
-        /** @type {Phaser.GameObjects.Sprite[]} */
-        this.animate;
 
 
         /* START-USER-CTR-CODE */
 
         this.roomTriggers = {
-            'town': () => this.triggerRoom(100, 680, 520),
-            'boiler': null,
-            'lounge': () => this.triggerRoom(121, 1200, 760),
-            'mix': null
+            'town': () => this.triggerRoom(100, 850, 500),
+            'boiler': () => this.triggerRoom(804, 1120, 640),
+            'lounge': () => this.triggerRoom(121, 1130, 610),
+            'mix': null,
+            'dance': null
         }
 
         this.music = '5'
@@ -61,338 +46,267 @@ export default class Dance extends RoomScene {
     /** @returns {void} */
     _create() {
 
-        // bg
-        this.add.image(760, 480, "dance", "bg");
-
-        // wire
-        const wire = this.add.image(1284, 726, "dance", "wire");
-        wire.setOrigin(0.5, 0.5070422535211268);
-
-        // floor_frame
-        const floor_frame = this.add.image(646, 696, "dance", "floor/frame");
-        floor_frame.setOrigin(0.5006273525721455, 0.5);
-
-        // floor
-        const floor = this.add.sprite(646, 693, "dance", "floor/floor0001");
-
-        // stage
-        const stage = this.add.image(660, 388, "dance", "stage");
-        stage.setOrigin(0.5008576329331046, 0.5028248587570622);
-
-        // fg_wire
-        const fg_wire = this.add.image(217, 32, "dance", "fg/fg_wire");
-        fg_wire.setOrigin(0.5106382978723404, 0.5063291139240507);
-
-        // fg_speaker_1
-        const fg_speaker_1 = this.add.sprite(268, 151, "dance", "fg/fg_speaker_10001");
-
-        // fg_speaker_2
-        const fg_speaker_2 = this.add.sprite(170, 131, "dance", "fg/fg_speaker_20001");
-        fg_speaker_2.setOrigin(0.503448275862069, 0.5026455026455027);
-
-        // fg_wire_1
-        const fg_wire_1 = this.add.image(1130, 32, "dance", "fg/fg_wire");
-        fg_wire_1.setOrigin(0.5106382978723404, 0.5063291139240507);
-        fg_wire_1.flipX = true;
-
-        // fg_speaker_1_1
-        const fg_speaker_1_1 = this.add.sprite(1080, 151, "dance", "fg/fg_speaker_10001");
-        fg_speaker_1_1.flipX = true;
-
-        // speaker_3
-        const speaker_3 = this.add.image(119, 827, "dance", "speaker_3");
-        speaker_3.setOrigin(0.5297297297297298, 0.8456140350877193);
-
-        // fg_speaker_2_1
-        const fg_speaker_2_1 = this.add.sprite(1178, 131, "dance", "fg/fg_speaker_20001");
-        fg_speaker_2_1.setOrigin(0.503448275862069, 0.5026455026455027);
-        fg_speaker_2_1.flipX = true;
-
-        // speaker_1
-        const speaker_1 = this.add.sprite(350, 424, "dance", "speaker_10001");
-        speaker_1.setOrigin(0.5655737704918032, 0.770949720670391);
-
-        // lamp
-        const lamp = this.add.image(1457, 227, "dance", "lamp");
-        lamp.setOrigin(0.5045045045045045, 0.5);
-
-        // door_behind
-        this.add.image(154, 434, "dance", "door/behind");
+        // door_back
+        this.add.image(174, 379, "dance", "door_back");
 
         // door
-        const door = this.add.sprite(154, 440, "dance", "door/door0001");
-        door.setOrigin(0.5, 0.5016722408026756);
+        const door = this.add.sprite(147.5, 268, "dance", "door0001");
 
-        // door_frame
-        const door_frame = this.add.image(152, 437, "dance", "door/frame");
-        door_frame.setOrigin(0.5031446540880503, 0.5);
+        // floor
+        const floor = this.add.sprite(712, 658, "dance", "floor0001");
 
-        // lights
-        const lights = this.add.sprite(666, 94, "dance", "lights/lights0001");
+        // bg
+        this.add.image(757.5, 480, "dance", "bg");
 
-        // stairs
-        const stairs = this.add.image(1361, 433, "dance", "stairs");
-        stairs.setOrigin(0.5026455026455027, 0.5010141987829615);
+        // audio1
+        const audio1 = this.add.sprite(296, 69, "dance", "audio10001");
 
-        // puffle_speaker
-        const puffle_speaker = this.add.container(1164, 735.5295257801258);
-
-        // speaker_4
-        const speaker_4 = this.add.image(2, 1.4705234832657652, "dance", "speaker_4");
-        speaker_4.setOrigin(0.45918367346938777, 0.8421052631578947);
-        puffle_speaker.add(speaker_4);
-
-        // puffle
-        const puffle = this.add.sprite(0, -199.52947651673423, "dance", "puffle/puffle0001");
-        puffle.setOrigin(0.5, 0.7933884297520661);
-        puffle_speaker.add(puffle);
-
-        // boiler
-        const boiler = this.add.container(979.3584381110322, 418.96573398979467);
-
-        // speaker_1_1
-        const speaker_1_1 = this.add.sprite(0.6415522983123765, -0.9657361633013579, "dance", "speaker_10001");
-        speaker_1_1.setOrigin(0.5655737704918032, 0.770949720670391);
-        speaker_1_1.flipX = true;
-        boiler.add(speaker_1_1);
-
-        // boiler_door
-        const boiler_door = this.add.image(25.641552298312376, -51.96573616330136, "dance", "boiler");
-        boiler_door.setOrigin(0.5, 0.4236453201970443);
-        boiler_door.flipX = true;
-        boiler.add(boiler_door);
-
-        // dj_speaker
-        const dj_speaker = this.add.container(790.7929422877853, 305.10866987575673);
-
-        // dj_speaker_speaker
-        const dj_speaker_speaker = this.add.image(1.2070577122146915, -0.10866987575673193, "dance", "dj/speaker");
-        dj_speaker_speaker.setOrigin(0.4, 0.6923076923076923);
-        dj_speaker.add(dj_speaker_speaker);
-
-        // dj_speaker_sound
-        const dj_speaker_sound = this.add.sprite(6.2070577122146915, -39.10866987575673, "dance", "dj/speaker_sound0001");
-        dj_speaker_sound.setOrigin(0.5, 0.5061728395061729);
-        dj_speaker.add(dj_speaker_sound);
-
-        // mixer
-        const mixer = this.add.container(656.758588457557, 340.0371580227643);
-
-        // dj_mixer_wave_green
-        const dj_mixer_wave_green = this.add.image(0, 12, "dance", "dj/mixer/wave/green");
-        mixer.add(dj_mixer_wave_green);
-
-        // dj_mixer_wave
-        const dj_mixer_wave = this.add.sprite(0, 12, "dance", "dj/mixer/wave/wave0001");
-        mixer.add(dj_mixer_wave);
-
-        // dj_mixer
-        const dj_mixer = this.add.image(0.24141154244296104, 2.962841977235712, "dance", "dj/mixer/mixer");
-        mixer.add(dj_mixer);
-
-        // dj_mixer_tables_under
-        const dj_mixer_tables_under = this.add.sprite(1.241411542442961, -4.037158022764288, "dance", "dj/mixer/tables/tables_under0001");
-        dj_mixer_tables_under.setOrigin(0.5027027027027027, 0.5128205128205128);
-        mixer.add(dj_mixer_tables_under);
-
-        // dj_mixer_tables
-        const dj_mixer_tables = this.add.sprite(0.24141154244296104, -7.037158022764288, "dance", "dj/mixer/tables/tables0001");
-        dj_mixer_tables.setOrigin(0.5, 0.5161290322580645);
-        mixer.add(dj_mixer_tables);
-
-        // dj_mixer_lights
-        const dj_mixer_lights = this.add.sprite(0.24141154244296104, -20.037158022764288, "dance", "dj/mixer/lights/lights0001");
-        mixer.add(dj_mixer_lights);
-
-        // dj_mixer_slider
-        const dj_mixer_slider = this.add.sprite(0.24141154244296104, -20.037158022764288, "dance", "dj/mixer/slider/slider0001");
-        mixer.add(dj_mixer_slider);
-
-        // dj_wires
-        const dj_wires = this.add.image(5.241411542442961, 29.962841977235712, "dance", "dj/wires");
-        dj_wires.setOrigin(0.5014836795252225, 0.5050505050505051);
-        mixer.add(dj_wires);
+        // fence2
+        const fence2 = this.add.image(415, 304.79535733841647, "dance", "fence2");
+        fence2.setOrigin(0.5, 0.2895349722751715);
 
         // box
-        const box = this.add.container(520.6001395292443, 310.6122881275866);
+        const box = this.add.container(344, 373.6261003642283);
 
-        // dj_box_headphones_back
-        const dj_box_headphones_back = this.add.sprite(-52.600168515674795, -58.61229112964787, "dance", "dj/box/headphones/back0001");
-        dj_box_headphones_back.setOrigin(0.5135135135135135, 0.5);
-        box.add(dj_box_headphones_back);
+        // box_audio
+        const box_audio = this.add.image(0, -40.626082300026326, "dance", "box");
+        box.add(box_audio);
 
-        // dj_box
-        const dj_box = this.add.image(1.3998314843252047, 2.387708870352128, "dance", "dj/box/box");
-        dj_box.setOrigin(0.5, 0.75);
-        box.add(dj_box);
+        // audio4
+        const audio4 = this.add.sprite(11, -30.626082300026326, "dance", "audio30001");
+        audio4.scaleX = -1;
+        box.add(audio4);
 
-        // dj_box_sliders
-        const dj_box_sliders = this.add.sprite(30.399831484325205, 2.387708870352128, "dance", "dj/box/sliders/sliders0001");
-        dj_box_sliders.setOrigin(0.5, 0.5151515151515151);
-        box.add(dj_box_sliders);
+        // fence1
+        const fence1 = this.add.image(277.4068137241016, 428.09320068359375, "dance", "fence1");
+        fence1.setOrigin(0.4874346405069149, 0.5145758170119787);
 
-        // dj_box_lights
-        const dj_box_lights = this.add.sprite(43.399831484325205, -44.61229112964787, "dance", "dj/box/lights/lights0001");
-        dj_box_lights.setOrigin(0.5, 0.5072463768115942);
-        box.add(dj_box_lights);
+        // fence
+        const fence = this.add.image(159.99999357534614, 576.9910800330523, "dance", "fence");
+        fence.setOrigin(0.5, 0.670304147747069);
 
-        // dj_box_headphones_front
-        const dj_box_headphones_front = this.add.sprite(-26.600168515674795, -70.61229112964787, "dance", "dj/box/headphones/front0001");
-        dj_box_headphones_front.setOrigin(0.5, 0.509090909090909);
-        box.add(dj_box_headphones_front);
+        // seat
+        const seat = this.add.image(116, 606.4162612701764, "dance", "seat");
+        seat.setOrigin(0.5, 0.12890190413365643);
+
+        // seat1
+        const seat1 = this.add.image(1342.3587390483412, 804.6985268535022, "dance", "seat1");
+        seat1.setOrigin(0.39120316867608645, 0.09356453863984124);
+
+        // seat1_top
+        const seat1_top = this.add.image(1304.1287517775631, 873.3150634765625, "dance", "seat1_top");
+        seat1_top.setOrigin(0.42916264578868846, 0.6068287213696675);
+
+        // seat3
+        const seat3 = this.add.image(1505.563219062152, 775.5865059395885, "dance", "seat3");
+        seat3.setOrigin(0.20123612010279363, 0.24884059232814262);
+
+        // seat2
+        const seat2 = this.add.image(1448, 685.908313717351, "dance", "seat2");
+        seat2.setOrigin(0.5, 0.4785301060938849);
+
+        // table
+        const table = this.add.image(1428, 771.4641761258459, "dance", "table");
+        table.setOrigin(0.5, 0.40422002085332454);
+
+        // audio2
+        const audio2 = this.add.sprite(1088, 53, "dance", "audio20001");
+
+        // fence3
+        const fence3 = this.add.image(966, 308.9697186946349, "dance", "fence3");
+        fence3.setOrigin(0.5, 0.29135118795444664);
+
+        // corner
+        const corner = this.add.container(1226.8259175804944, 373.3445886724015);
+
+        // boiler
+        const boiler = this.add.image(-217.82583729745943, -57.34458277257875, "dance", "boiler");
+        corner.add(boiler);
+
+        // audio3
+        const audio3 = this.add.sprite(-198.82583729745943, -53.34458277257875, "dance", "audio30001");
+        corner.add(audio3);
+
+        // puffle
+        const puffle = this.add.sprite(-177.82583729745943, -188.34458277257875, "dance", "puffle/puffle0001");
+        corner.add(puffle);
+
+        // dance
+        const dance = this.add.image(-70.82583729745943, -66.34458277257875, "dance", "dance");
+        corner.add(dance);
+
+        // dancetable
+        const dancetable = this.add.sprite(-92.32583729745943, 7.655417227421253, "dance", "dancetable0001");
+        dancetable.visible = false;
+        corner.add(dancetable);
+
+        // lounge
+        const lounge = this.add.image(135.17416270254057, -42.34458277257875, "dance", "lounge");
+        corner.add(lounge);
+
+        // corner_top
+        const corner_top = this.add.image(79.67416270254057, -137.34458277257875, "dance", "corner");
+        corner.add(corner_top);
+
+        // penguin
+        const penguin = this.add.sprite(-87.82583729745943, -268.34458277257875, "dance", "penguin0001");
+        corner.add(penguin);
+
+        // fence4
+        const fence4 = this.add.image(1178, 478.58379970841924, "dance", "fence4");
+        fence4.setOrigin(0.5, 0.4157249966865822);
+
+        // soundstudio
+        const soundstudio = this.add.image(699, 357.11644648638105, "dance", "soundstudio");
+        soundstudio.setOrigin(0.5, 0.35389375528049866);
+
+        // foreground
+        const foreground = this.add.container(1664.1993824267024, 1007.6077143923916);
+
+        // fg
+        const fg = this.add.image(-935.6993999696685, -531.6077016005369, "dance", "fg");
+        foreground.add(fg);
+
+        // audio
+        const audio = this.add.sprite(-1172.1993999696685, -885.6077016005369, "dance", "audio0001");
+        foreground.add(audio);
+
+        // audio5
+        const audio5 = this.add.sprite(-752.1993999696685, -885.6077016005369, "dance", "audio0001");
+        audio5.scaleX = -1;
+        foreground.add(audio5);
 
         // zone
-        const zone = this.add.rectangle(1164, 537, 60, 50);
-        zone.alpha = 0.5;
+        const zone = this.add.ellipse(1046, 220, 64, 63);
         zone.isFilled = true;
-        zone.fillColor = 65280;
+        zone.fillColor = 1690752;
+        zone.fillAlpha = 0.5;
+
+        // zone_boiler
+        const zone_boiler = this.add.rectangle(1025, 321, 80, 126);
+        zone_boiler.angle = 8;
+        zone_boiler.isFilled = true;
+        zone_boiler.fillColor = 1690752;
+        zone_boiler.fillAlpha = 0.5;
 
         // lists
-        const sort = [speaker_3, speaker_1, boiler, box, dj_speaker, mixer, puffle_speaker];
-        const animate = [dj_box_headphones_front, dj_box_lights, dj_mixer_slider, dj_mixer_lights, dj_mixer_tables, dj_mixer_tables_under, dj_speaker_sound, dj_box_headphones_back];
-
-        // floor (components)
-        const floorAnimation = new Animation(floor);
-        floorAnimation.key = "floor/floor";
-        floorAnimation.end = 60;
-
-        // fg_speaker_1 (components)
-        const fg_speaker_1Animation = new Animation(fg_speaker_1);
-        fg_speaker_1Animation.key = "fg/fg_speaker_1";
-        fg_speaker_1Animation.end = 10;
-
-        // fg_speaker_2 (components)
-        const fg_speaker_2Animation = new Animation(fg_speaker_2);
-        fg_speaker_2Animation.key = "fg/fg_speaker_2";
-        fg_speaker_2Animation.end = 10;
-
-        // fg_speaker_1_1 (components)
-        const fg_speaker_1_1Animation = new Animation(fg_speaker_1_1);
-        fg_speaker_1_1Animation.key = "fg/fg_speaker_1";
-        fg_speaker_1_1Animation.end = 10;
-
-        // fg_speaker_2_1 (components)
-        const fg_speaker_2_1Animation = new Animation(fg_speaker_2_1);
-        fg_speaker_2_1Animation.key = "fg/fg_speaker_2";
-        fg_speaker_2_1Animation.end = 10;
-
-        // speaker_1 (components)
-        const speaker_1Animation = new Animation(speaker_1);
-        speaker_1Animation.key = "speaker_1";
-        speaker_1Animation.end = 10;
+        const sort = [foreground, soundstudio, fence3, fence2, fence1, fence, seat, seat2, seat1_top, seat1, table, seat3, corner, fence4, box];
 
         // door (components)
-        new SimpleButton(door);
         const doorAnimation = new Animation(door);
-        doorAnimation.key = "door/door";
-        doorAnimation.end = 5;
+        doorAnimation.key = "door";
+        doorAnimation.end = 15;
         doorAnimation.repeat = 0;
         doorAnimation.autoPlay = false;
         doorAnimation.onHover = true;
+        new SimpleButton(door);
         const doorMoveTo = new MoveTo(door);
         doorMoveTo.x = 220;
-        doorMoveTo.y = 540;
+        doorMoveTo.y = 490;
 
-        // lights (components)
-        const lightsAnimation = new Animation(lights);
-        lightsAnimation.key = "lights/lights";
-        lightsAnimation.end = 80;
+        // floor (components)
+        const floorAnimation = new Animation(floor);
+        floorAnimation.key = "floor";
+        floorAnimation.end = 36;
 
-        // stairs (components)
-        const stairsButton = new Button(stairs);
-        stairsButton.spriteName = "stairs";
-        stairsButton.activeFrame = false;
-        const stairsMoveTo = new MoveTo(stairs);
-        stairsMoveTo.x = 1324;
-        stairsMoveTo.y = 769;
+        // audio1 (components)
+        const audio1Animation = new Animation(audio1);
+        audio1Animation.key = "audio1";
+        audio1Animation.end = 12;
 
-        // speaker_1_1 (components)
-        const speaker_1_1Animation = new Animation(speaker_1_1);
-        speaker_1_1Animation.key = "speaker_1";
-        speaker_1_1Animation.end = 10;
+        // audio4 (components)
+        const audio4Animation = new Animation(audio4);
+        audio4Animation.key = "audio3";
+        audio4Animation.end = 12;
 
-        // boiler_door (components)
-        const boiler_doorButton = new Button(boiler_door);
-        boiler_doorButton.spriteName = "boiler";
-        boiler_doorButton.activeFrame = false;
-        const boiler_doorMoveTo = new MoveTo(boiler_door);
-        boiler_doorMoveTo.x = 960;
-        boiler_doorMoveTo.y = 420;
+        // audio2 (components)
+        const audio2Animation = new Animation(audio2);
+        audio2Animation.key = "audio2";
+        audio2Animation.end = 12;
 
-        // dj_speaker_sound (components)
-        const dj_speaker_soundAnimation = new Animation(dj_speaker_sound);
-        dj_speaker_soundAnimation.key = "dj/speaker_sound";
-        dj_speaker_soundAnimation.end = 2;
-        dj_speaker_soundAnimation.repeatDelay = 250;
-        dj_speaker_soundAnimation.autoPlay = false;
+        // audio3 (components)
+        const audio3Animation = new Animation(audio3);
+        audio3Animation.key = "audio3";
+        audio3Animation.end = 12;
 
-        // dj_mixer_tables_under (components)
-        const dj_mixer_tables_underAnimation = new Animation(dj_mixer_tables_under);
-        dj_mixer_tables_underAnimation.key = "dj/mixer/tables/tables_under";
-        dj_mixer_tables_underAnimation.end = 23;
-        dj_mixer_tables_underAnimation.autoPlay = false;
+        // puffle (components)
+        const puffleAnimation = new Animation(puffle);
+        puffleAnimation.key = "puffle/puffle";
+        puffleAnimation.end = 186;
 
-        // dj_mixer_tables (components)
-        const dj_mixer_tablesAnimation = new Animation(dj_mixer_tables);
-        dj_mixer_tablesAnimation.key = "dj/mixer/tables/tables";
-        dj_mixer_tablesAnimation.end = 6;
-        dj_mixer_tablesAnimation.autoPlay = false;
+        // dance (components)
+        const danceButton = new Button(dance);
+        danceButton.spriteName = "dance";
+        danceButton.hoverCallback = () => this.onDanceOver();
+        danceButton.hoverOutCallback = () => this.onDanceOut();
+        danceButton.activeFrame = false;
+        danceButton.pixelPerfect = true;
+        const danceMoveTo = new MoveTo(dance);
+        danceMoveTo.x = 1090;
+        danceMoveTo.y = 440;
+        const danceShowHint = new ShowHint(dance);
+        danceShowHint.text = "dancing_hint";
 
-        // dj_mixer_lights (components)
-        const dj_mixer_lightsAnimation = new Animation(dj_mixer_lights);
-        dj_mixer_lightsAnimation.key = "dj/mixer/lights/lights";
-        dj_mixer_lightsAnimation.end = 23;
-        dj_mixer_lightsAnimation.autoPlay = false;
+        // dancetable (components)
+        const dancetableAnimation = new Animation(dancetable);
+        dancetableAnimation.key = "dancetable";
+        dancetableAnimation.end = 55;
+        dancetableAnimation.repeat = 0;
+        dancetableAnimation.autoPlay = false;
 
-        // dj_mixer_slider (components)
-        const dj_mixer_sliderAnimation = new Animation(dj_mixer_slider);
-        dj_mixer_sliderAnimation.key = "dj/mixer/slider/slider";
-        dj_mixer_sliderAnimation.end = 23;
-        dj_mixer_sliderAnimation.autoPlay = false;
+        // lounge (components)
+        const loungeButton = new Button(lounge);
+        loungeButton.spriteName = "lounge";
+        loungeButton.activeFrame = false;
+        loungeButton.pixelPerfect = true;
+        const loungeMoveTo = new MoveTo(lounge);
+        loungeMoveTo.x = 1350;
+        loungeMoveTo.y = 510;
 
-        // dj_box_headphones_back (components)
-        const dj_box_headphones_backAnimation = new Animation(dj_box_headphones_back);
-        dj_box_headphones_backAnimation.key = "dj/box/headphones/back";
-        dj_box_headphones_backAnimation.end = 30;
-        dj_box_headphones_backAnimation.autoPlay = false;
+        // penguin (components)
+        const penguinAnimation = new Animation(penguin);
+        penguinAnimation.key = "penguin";
+        penguinAnimation.end = 24;
 
-        // dj_box (components)
-        const dj_boxSimpleButton = new SimpleButton(dj_box);
-        dj_boxSimpleButton.hoverCallback = () => this.onBoxOver();
-        dj_boxSimpleButton.hoverOutCallback = () => this.onBoxOut();
-        const dj_boxMoveTo = new MoveTo(dj_box);
-        dj_boxMoveTo.x = 520;
-        dj_boxMoveTo.y = 300;
+        // soundstudio (components)
+        const soundstudioButton = new Button(soundstudio);
+        soundstudioButton.spriteName = "soundstudio";
+        soundstudioButton.activeFrame = false;
+        soundstudioButton.pixelPerfect = true;
+        const soundstudioShowHint = new ShowHint(soundstudio);
+        soundstudioShowHint.text = "mixmaster_hint";
+        const soundstudioMoveTo = new MoveTo(soundstudio);
+        soundstudioMoveTo.x = 700;
+        soundstudioMoveTo.y = 330;
 
-        // dj_box_lights (components)
-        const dj_box_lightsAnimation = new Animation(dj_box_lights);
-        dj_box_lightsAnimation.key = "dj/box/lights/lights";
-        dj_box_lightsAnimation.end = 30;
-        dj_box_lightsAnimation.autoPlay = false;
+        // audio (components)
+        const audioAnimation = new Animation(audio);
+        audioAnimation.key = "audio";
+        audioAnimation.end = 12;
 
-        // dj_box_headphones_front (components)
-        const dj_box_headphones_frontAnimation = new Animation(dj_box_headphones_front);
-        dj_box_headphones_frontAnimation.key = "dj/box/headphones/front";
-        dj_box_headphones_frontAnimation.end = 30;
-        dj_box_headphones_frontAnimation.autoPlay = false;
+        // audio5 (components)
+        const audio5Animation = new Animation(audio5);
+        audio5Animation.key = "audio";
+        audio5Animation.end = 12;
 
         // zone (components)
         const zoneZone = new Zone(zone);
         zoneZone.hoverCallback = () => this.onPuffleOver();
+        zoneZone.useHandCursor = false;
 
+        // zone_boiler (components)
+        const zone_boilerZone = new Zone(zone_boiler);
+        zone_boilerZone.hoverCallback = () => this.onBoilerOver();
+        zone_boilerZone.hoverOutCallback = () => this.onBoilerOut();
+        const zone_boilerMoveTo = new MoveTo(zone_boiler);
+        zone_boilerMoveTo.x = 1010;
+        zone_boilerMoveTo.y = 380;
+
+        this.boiler = boiler;
+        this.audio3 = audio3;
         this.puffle = puffle;
-        this.dj_speaker_sound = dj_speaker_sound;
-        this.dj_mixer_wave = dj_mixer_wave;
-        this.dj_mixer_tables_under = dj_mixer_tables_under;
-        this.dj_mixer_tables = dj_mixer_tables;
-        this.dj_mixer_lights = dj_mixer_lights;
-        this.dj_mixer_slider = dj_mixer_slider;
-        this.dj_box_headphones_back = dj_box_headphones_back;
-        this.dj_box_sliders = dj_box_sliders;
-        this.dj_box_lights = dj_box_lights;
-        this.dj_box_headphones_front = dj_box_headphones_front;
+        this.dancetable = dancetable;
         this.sort = sort;
-        this.animate = animate;
 
         this.events.emit("scene-awake");
     }
@@ -400,51 +314,31 @@ export default class Dance extends RoomScene {
 
     /* START-USER-CODE */
 
-    create() {
-        super.create()
-
-        this.puffle.on('animationcomplete', () => this.onPuffleAnimComplete())
-        this.dj_box_sliders.on('animationcomplete', () => this.onSlidersAnimComplete())
-        this.dj_mixer_wave.on('animationcomplete', () => this.onWaveAnimComplete())
-
-        this.puffle.play('dj_puffle_idle')
+    onDanceOver() {
+        this.dancetable.visible = true;
+        this.dancetable.__Animation.play();
     }
 
-    onPuffleAnimComplete() {
-        this.puffle.play('dj_puffle_idle')
+    onDanceOut() {
+        this.dancetable.__Animation.stop();
+        this.dancetable.visible = false;
     }
 
-    onSlidersAnimComplete() {
-        this.dj_box_sliders.play('dj_sliders_move')
+    onBoilerOver() {
+        this.audio3.visible = false;
+        this.boiler.setFrame('boiler-hover');
     }
 
-    onWaveAnimComplete() {
-        this.dj_mixer_wave.play('dj_wave_move')
+    onBoilerOut() {
+        this.audio3.visible = true;
+        this.boiler.setFrame('boiler');
     }
 
     onPuffleOver() {
-        this.puffle.play('dj_puffle_jump')
-    }
-
-    onBoxOver() {
-        for (let sprite of this.animate) {
-            sprite.__Animation.play()
-        }
-
-        this.dj_box_sliders.play('dj_sliders_on')
-        this.dj_mixer_wave.play('dj_wave_on')
-    }
-
-    onBoxOut() {
-        for (let sprite of this.animate) {
-            sprite.__Animation.stop()
-        }
-
-        this.dj_box_sliders.stop()
-        this.dj_mixer_wave.stop()
-
-        this.dj_box_sliders.setFrame('dj/box/sliders/sliders0001')
-        this.dj_mixer_wave.setFrame('dj/mixer/wave/wave0001')
+        this.puffle.play('puffle_over');
+        this.puffle.once('animationcomplete-puffle_over', () => {
+            this.puffle.__Animation.play();
+        });
     }
 
     /* END-USER-CODE */

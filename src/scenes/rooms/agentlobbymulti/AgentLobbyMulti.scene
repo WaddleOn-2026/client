@@ -1,0 +1,1125 @@
+{
+    "id": "471bf64b-45b1-41d0-a16c-d143bcabe5f0",
+    "sceneType": "SCENE",
+    "settings": {
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "superClassName": "RoomScene",
+        "preloadMethodName": "_preload",
+        "preloadPackFiles": [
+            "yukon/assets/media/rooms/agentlobbymulti/agentlobbymulti-pack.json"
+        ],
+        "createMethodName": "_create",
+        "sceneKey": "AgentLobbyMulti",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Image",
+            "id": "af0c684b-1e35-4aca-882b-5837ea295fdd",
+            "label": "phone3_back",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "phone3_back"
+            },
+            "x": 760.5,
+            "y": 171.5
+        },
+        {
+            "type": "Container",
+            "id": "7e8928a3-37cd-4274-9818-89f4f7170fbd",
+            "label": "dots",
+            "x": 610,
+            "y": 147,
+            "list": [
+                {
+                    "type": "Sprite",
+                    "id": "061b1bb3-27f8-4c96-bdee-fbba9a0a5305",
+                    "label": "dot",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "dot/dot0001"
+                    },
+                    "y": 4
+                },
+                {
+                    "type": "Sprite",
+                    "id": "c4f90744-d113-4d87-917f-8fb6ad7ccc71",
+                    "label": "dot_1",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "dot/dot0001"
+                    },
+                    "x": 25,
+                    "y": 9
+                },
+                {
+                    "type": "Sprite",
+                    "id": "942c0649-c79f-4b08-acec-cd8a7c0ab2b3",
+                    "label": "dot_2",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "dot/dot0001"
+                    },
+                    "x": 50,
+                    "y": 12
+                },
+                {
+                    "type": "Sprite",
+                    "id": "0cf02731-245a-4cfa-adbe-7d427a4fb6b4",
+                    "label": "dot_3",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "dot/dot0001"
+                    },
+                    "x": 75,
+                    "y": 14
+                },
+                {
+                    "type": "Sprite",
+                    "id": "6b2f81ab-7a7d-4a8a-8f67-97dc94a155a9",
+                    "label": "dot_4",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "dot/dot0001"
+                    },
+                    "x": 100,
+                    "y": 16
+                },
+                {
+                    "type": "Sprite",
+                    "id": "a34364f1-dd1e-45f5-9d38-37161a519492",
+                    "label": "dot_5",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "dot/dot0001"
+                    },
+                    "x": 125,
+                    "y": 17
+                },
+                {
+                    "type": "Sprite",
+                    "id": "a44744d8-80e1-4624-97a3-67649b3f6aab",
+                    "label": "dot_6",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "dot/dot0001"
+                    },
+                    "x": 150,
+                    "y": 18
+                },
+                {
+                    "type": "Sprite",
+                    "id": "455ebfbd-d483-4af0-9628-33664517236c",
+                    "label": "dot_7",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "dot/dot0001"
+                    },
+                    "x": 175,
+                    "y": 17
+                },
+                {
+                    "type": "Sprite",
+                    "id": "d31f4c02-b091-4e66-bb6f-c3fec891a234",
+                    "label": "dot_8",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "dot/dot0001"
+                    },
+                    "x": 200,
+                    "y": 16
+                },
+                {
+                    "type": "Sprite",
+                    "id": "a3fcb42e-eaa5-407a-914a-eea1909723db",
+                    "label": "dot_9",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "dot/dot0001"
+                    },
+                    "x": 225,
+                    "y": 14
+                },
+                {
+                    "type": "Sprite",
+                    "id": "9a99fdeb-ede3-4d76-9a41-561ec77a578e",
+                    "label": "dot_10",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "dot/dot0001"
+                    },
+                    "x": 250,
+                    "y": 12
+                },
+                {
+                    "type": "Sprite",
+                    "id": "f71dbb3e-1eed-4847-8e60-c9e08eaa4527",
+                    "label": "dot_11",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "dot/dot0001"
+                    },
+                    "x": 275,
+                    "y": 9
+                },
+                {
+                    "type": "Sprite",
+                    "id": "7396d51e-5c9b-4109-97d0-0d082055b18c",
+                    "label": "dot_12",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "dot/dot0001"
+                    },
+                    "x": 300,
+                    "y": 4
+                },
+                {
+                    "type": "Sprite",
+                    "id": "27395e32-170c-4e3f-ad56-194c523a6750",
+                    "label": "dot_13",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "dot/dot0001"
+                    },
+                    "x": 325,
+                    "y": -1
+                }
+            ]
+        },
+        {
+            "type": "Sprite",
+            "id": "1ea786ae-ebc2-487d-9311-cc08e730f077",
+            "label": "water",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water",
+            "Animation.end": 6,
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "water/water0001"
+            },
+            "x": 760,
+            "y": 166
+        },
+        {
+            "type": "Sprite",
+            "id": "f2297dfe-bfb7-4684-afc7-d62f64416e1a",
+            "label": "phone3_middle",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "phone3_middle/phone3_middle",
+            "Animation.start": 11,
+            "Animation.end": 75,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "phone3_middle/phone3_middle0001"
+            },
+            "x": 761,
+            "y": 174
+        },
+        {
+            "type": "Sprite",
+            "id": "2ee1de16-c595-4adf-a66e-1f0d84b1830a",
+            "label": "phone3_middle_overlay",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "phone3_middle_overlay/phone3_middle_overlay",
+            "Animation.start": 11,
+            "Animation.end": 75,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "phone3_middle_overlay/phone3_middle_overlay0001"
+            },
+            "x": 761,
+            "y": 174
+        },
+        {
+            "type": "Sprite",
+            "id": "59f5f1cd-82dc-4ef0-9d0e-54bf3b982fe2",
+            "label": "phone3_top",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "phone3_top/phone3_top",
+            "Animation.start": 11,
+            "Animation.end": 75,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "phone3_top/phone3_top0001"
+            },
+            "x": 760.5,
+            "y": 105.8
+        },
+        {
+            "type": "Sprite",
+            "id": "d4a2aa02-7030-4b5d-b2fb-5b70042d20ad",
+            "label": "wall",
+            "scope": "CLASS",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "wall/wall0001"
+            },
+            "x": 1083,
+            "y": 100
+        },
+        {
+            "type": "Image",
+            "id": "7c46724c-fe18-46a9-8abe-9ef606d44092",
+            "label": "bg",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "bg"
+            },
+            "x": 755,
+            "y": 480
+        },
+        {
+            "type": "Sprite",
+            "id": "6d48cc4d-2167-4630-a201-74af4c9ae164",
+            "label": "phone1",
+            "scope": "CLASS",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "phone1/phone10001"
+            },
+            "x": 1076,
+            "y": 273
+        },
+        {
+            "type": "Text",
+            "id": "35de4628-2430-47cc-8743-f65939355105",
+            "label": "phone_text",
+            "scope": "CLASS",
+            "x": 1054,
+            "y": 165,
+            "text": "PHONE",
+            "fontFamily": "Burbank Big Regular",
+            "fontSize": "26px",
+            "fontStyle": "bold",
+            "color": "#585A3F"
+        },
+        {
+            "type": "Image",
+            "id": "4a972119-451b-4ccf-9398-83507772d39c",
+            "label": "phone1_overlay",
+            "scope": "CLASS",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "phone1/phone10001"
+            },
+            "x": 1076,
+            "y": 273,
+            "visible": false,
+            "alpha": 0.15,
+            "alphaTopLeft": 0.15,
+            "alphaTopRight": 0.15,
+            "alphaBottomLeft": 0.15,
+            "alphaBottomRight": 0.15,
+            "tintTopLeft": "#ffffe6",
+            "tintTopRight": "#ffffe6",
+            "tintBottomLeft": "#ffffe6",
+            "tintBottomRight": "#ffffe6",
+            "tintFill": true
+        },
+        {
+            "type": "Sprite",
+            "id": "364c50ee-d215-4170-bda1-e7c921cd344a",
+            "label": "phone2",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "phone2/phone2",
+            "Animation.start": 11,
+            "Animation.end": 75,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "phone2/phone20001"
+            },
+            "x": 761.5,
+            "y": 270
+        },
+        {
+            "type": "Sprite",
+            "id": "746f1a77-3e12-4d8e-a137-6620ba63957b",
+            "label": "phone",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "phone/phone",
+            "Animation.start": 11,
+            "Animation.end": 45,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "phone/phone0001"
+            },
+            "x": 1121,
+            "y": 267
+        },
+        {
+            "type": "Sprite",
+            "id": "6eabc84c-9b61-4f2b-8a3d-3766159e7ede",
+            "label": "phone_overlay",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "phone/phone",
+            "Animation.start": 11,
+            "Animation.end": 45,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "phone/phone0001"
+            },
+            "x": 1121,
+            "y": 267,
+            "visible": false,
+            "alpha": 0.15,
+            "alphaTopLeft": 0.15,
+            "alphaTopRight": 0.15,
+            "alphaBottomLeft": 0.15,
+            "alphaBottomRight": 0.15,
+            "tintTopLeft": "#ffffe6",
+            "tintTopRight": "#ffffe6",
+            "tintBottomLeft": "#ffffe6",
+            "tintBottomRight": "#ffffe6",
+            "tintFill": true
+        },
+        {
+            "type": "Container",
+            "id": "32927610-0ead-442a-965d-5fa66c1e8d2a",
+            "label": "stairs",
+            "x": 260.518310546875,
+            "y": 400.66873419639984,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "9263061b-b82f-489f-a6f3-1e055fdace7b",
+                    "label": "exit",
+                    "components": [
+                        "Button",
+                        "MoveTo"
+                    ],
+                    "Button.spriteName": "exit",
+                    "Button.activeFrame": false,
+                    "Button.pixelPerfect": true,
+                    "MoveTo.x": "160",
+                    "MoveTo.y": "460",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "exit"
+                    },
+                    "x": -152.51829648818148,
+                    "y": -72.66871429177473
+                },
+                {
+                    "type": "Image",
+                    "id": "5951135c-2a0b-46ea-a614-d1c588efc5ca",
+                    "label": "exit_front",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "exit_front"
+                    },
+                    "x": 5.981703511818523,
+                    "y": -40.668714291774734
+                }
+            ]
+        },
+        {
+            "type": "Container",
+            "id": "b61422ae-3bdc-4da3-a135-daf13b1c0ab2",
+            "label": "fish",
+            "x": 487.6095305743785,
+            "y": 714.2042846679688,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "3e5dbd7a-582d-4a05-9873-3188b791b772",
+                    "label": "fish_back",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "fish_back"
+                    },
+                    "x": -2.109530574378482,
+                    "y": -59.20425841500776
+                },
+                {
+                    "type": "Sprite",
+                    "id": "255eaa5a-9c74-4742-b631-b3910342dcd5",
+                    "label": "fish_anim",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "fish/fish",
+                    "Animation.end": 361,
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "fish/fish0001"
+                    },
+                    "x": -1.109530574378482,
+                    "y": -86.20425841500776
+                },
+                {
+                    "type": "Image",
+                    "id": "afc6803e-4180-43f8-a795-38506706ab62",
+                    "label": "fish_front",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "fish_front"
+                    },
+                    "x": -7.609530574378482,
+                    "y": -103.20425841500776
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "id": "a454589e-165a-444a-b5ee-6e930e18cbb6",
+            "label": "table",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "table"
+            },
+            "x": 260,
+            "y": 667.2177804699862,
+            "originY": 0.30276676397565266
+        },
+        {
+            "type": "Image",
+            "id": "30f67d7a-7bc5-4f83-abfa-66b8d55ccc6d",
+            "label": "fence",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "fence"
+            },
+            "x": 145.5,
+            "y": 555.7936409692933,
+            "originY": 0.8612387544967752
+        },
+        {
+            "type": "Image",
+            "id": "9bf2250d-db25-4c5f-b22f-f482442200b6",
+            "label": "plant",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "plant"
+            },
+            "x": 158,
+            "y": 612.2258264356726,
+            "originY": 0.8633485630619213
+        },
+        {
+            "type": "Image",
+            "id": "d8b42d56-ada3-4fb1-a37a-3f73bcd274d5",
+            "label": "coffee",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "coffee"
+            },
+            "x": 10.5,
+            "y": 632.57276854743,
+            "originY": 0.6865613293732444
+        },
+        {
+            "type": "Image",
+            "id": "9df92dca-4991-4e62-bbf0-e43415e74244",
+            "label": "seat",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "seat"
+            },
+            "x": 1379.5,
+            "y": 447.12048062379006,
+            "originY": 0.5489186773764793
+        },
+        {
+            "type": "Image",
+            "id": "6b2a0369-d483-494f-8808-bc1807c9ac8c",
+            "label": "seat_top",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "seat_top"
+            },
+            "x": 1436,
+            "y": 511.18954803153724,
+            "originY": 0.9197840503958925
+        },
+        {
+            "type": "Image",
+            "id": "39cbcd55-c370-4f1c-8386-196b1d46e775",
+            "label": "desk1",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "desk1"
+            },
+            "x": 1172.5,
+            "y": 489.82055166010326,
+            "originY": 0.5768560444461966
+        },
+        {
+            "type": "Image",
+            "id": "fa2c219d-c0fe-4ebb-ae92-f4d99b7311a7",
+            "label": "desk1_top",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "desk1_top"
+            },
+            "x": 1345,
+            "y": 556.5
+        },
+        {
+            "type": "Image",
+            "id": "0bdd6f28-aa68-41b0-a45a-da04e267beed",
+            "label": "seat8_top",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "seat8_top"
+            },
+            "x": 1161.5,
+            "y": 572.9527222830113,
+            "originY": 0.0902948014296469
+        },
+        {
+            "type": "Image",
+            "id": "e4803dca-6d97-4af7-a7a0-96d558288a38",
+            "label": "seat8",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "seat8"
+            },
+            "x": 1125,
+            "y": 607.833334452406,
+            "originY": 0.5523416311516701
+        },
+        {
+            "type": "Image",
+            "id": "61c49558-ec33-40b6-9904-4c99c2c0d06f",
+            "label": "seat1",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "seat1"
+            },
+            "x": 611.5,
+            "y": 356.7908108880471,
+            "originY": 0.4484238701786839
+        },
+        {
+            "type": "Image",
+            "id": "d42ff9b2-d587-4b6a-8035-5aae04b38fa2",
+            "label": "seat2",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "seat2"
+            },
+            "x": 767.5,
+            "y": 370.4019468753411,
+            "originY": 0.4553584268479515
+        },
+        {
+            "type": "Image",
+            "id": "431e6cdf-eea3-4512-b947-a82ec86737ba",
+            "label": "desk",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "desk"
+            },
+            "x": 515.5,
+            "y": 389.3242763306175,
+            "originY": 0.5493682662031298
+        },
+        {
+            "type": "Image",
+            "id": "2af0cce1-30c2-4442-8515-cba92af27f9f",
+            "label": "desk_top",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "desk_top"
+            },
+            "x": 736,
+            "y": 458.1626358394139,
+            "originY": 0.651250933667943
+        },
+        {
+            "type": "Image",
+            "id": "29d31539-22eb-41f3-ba57-d15eaa645e36",
+            "label": "seat3",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "seat3"
+            },
+            "x": 682,
+            "y": 687.559059666942,
+            "originY": 0.3550287573085678
+        },
+        {
+            "type": "Image",
+            "id": "4a4f979a-a0aa-4ec4-bc25-35606296391c",
+            "label": "seat4",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "seat4"
+            },
+            "x": 752,
+            "y": 756.5
+        },
+        {
+            "type": "Image",
+            "id": "481fd04a-3e5f-4211-8b30-4818ee4b9910",
+            "label": "seat5",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "seat5"
+            },
+            "x": 853.5,
+            "y": 689.0979912709336,
+            "originY": 0.35940554020727417
+        },
+        {
+            "type": "Image",
+            "id": "06807691-5ec2-4f6d-8623-94224adb17ee",
+            "label": "seat7",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "seat7"
+            },
+            "x": 1190.5,
+            "y": 697.2063561769298,
+            "originY": 0.36060814209105513
+        },
+        {
+            "type": "Image",
+            "id": "6788f1b1-7847-42ca-bd6e-6e291d4bc5f5",
+            "label": "seat6",
+            "texture": {
+                "key": "agentlobbymulti",
+                "frame": "seat6"
+            },
+            "x": 1118,
+            "y": 734.8198886848644,
+            "originY": 0.4222892128185289
+        },
+        {
+            "type": "Container",
+            "id": "6b687d22-5367-4647-974a-14545e6afc8f",
+            "label": "workers",
+            "x": 762.1880058613922,
+            "y": 729.246290888335,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "3bdf19f7-b604-4b3f-8526-43ae347054e8",
+                    "label": "workers_back",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "workers"
+                    },
+                    "x": 137.8119558838813,
+                    "y": -21.746301014917435
+                },
+                {
+                    "type": "Sprite",
+                    "id": "fa3f5bfa-2e0a-4ae0-b891-6fd28101d56c",
+                    "label": "eyes",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "puffle/eyes",
+                    "Animation.end": 25,
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "puffle/eyes0001"
+                    },
+                    "x": 647.8119558838813,
+                    "y": -67.24630101491744
+                },
+                {
+                    "type": "Image",
+                    "id": "f8d7795b-16d7-4e91-a28d-afe87c06c423",
+                    "label": "puffle_clock",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "puffle/clock"
+                    },
+                    "x": 627.8119558838813,
+                    "y": -28.246301014917435
+                },
+                {
+                    "type": "Image",
+                    "id": "04f4cd95-17b6-40a5-ab8a-1858e2a6334d",
+                    "label": "hourHand",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "puffle/hourHand0001"
+                    },
+                    "x": 627.8119558838813,
+                    "y": -29.246301014917435
+                },
+                {
+                    "type": "Image",
+                    "id": "70b98ca8-b252-49ed-9ddf-a62d64fa23a0",
+                    "label": "minuteHand",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "puffle/minuteHand0001"
+                    },
+                    "x": 627.5,
+                    "y": -29.5
+                },
+                {
+                    "type": "Image",
+                    "id": "837e864f-3d27-4633-b866-b67d1cbc3936",
+                    "label": "clock_point",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "puffle/clock_point"
+                    },
+                    "x": 627.8119558838813,
+                    "y": -29.246301014917435
+                }
+            ]
+        },
+        {
+            "type": "Container",
+            "id": "9b17dde1-63b1-49e2-ab34-945256f2aca6",
+            "label": "foreground",
+            "x": 1648.4980364225573,
+            "y": 982.498035377313,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "ea23d589-4d4a-4424-af1b-8d8565945e4b",
+                    "label": "fg",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "fg"
+                    },
+                    "x": -885.4980391969136,
+                    "y": -502.49802542892087
+                },
+                {
+                    "type": "Sprite",
+                    "id": "88bbe2ef-e6f4-4f65-8327-109f8cfe35ae",
+                    "label": "tv",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.changeTv()",
+                    "SimpleButton.pixelPerfect": true,
+                    "SimpleButton.useHandCursor": false,
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "tv/tv-island"
+                    },
+                    "x": -1180.9980391969136,
+                    "y": -852.4980254289209
+                },
+                {
+                    "type": "Image",
+                    "id": "3e769133-08d2-4add-91e0-c29a3f5de2aa",
+                    "label": "tv_front",
+                    "texture": {
+                        "key": "agentlobbymulti",
+                        "frame": "tv/tv-front"
+                    },
+                    "x": -1169.4980391969136,
+                    "y": -894.4980254289209
+                }
+            ]
+        },
+        {
+            "type": "Container",
+            "id": "33f5599d-2913-4f38-88df-0cc6414638ef",
+            "label": "seats_hit",
+            "x": 604,
+            "y": 385,
+            "list": [
+                {
+                    "type": "Ellipse",
+                    "id": "0198de6b-bf06-451f-bbf4-8d8133013e5b",
+                    "label": "seat_hitbox",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(670, 716)",
+                    "Zone.useHandCursor": false,
+                    "x": 66,
+                    "y": 327,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 90,
+                    "height": 60
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "b1948b96-8c9c-4196-b0cc-4f8cffe09153",
+                    "label": "seat_hitbox_1",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(754, 772)",
+                    "Zone.useHandCursor": false,
+                    "x": 150,
+                    "y": 389,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 90,
+                    "height": 60
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "430f7a4a-daa0-4885-90c8-c9a09bb81bdc",
+                    "label": "seat_hitbox_2",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(862, 720)",
+                    "Zone.useHandCursor": false,
+                    "x": 257,
+                    "y": 333,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 90,
+                    "height": 60
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "e2b55496-affb-4702-b3e0-f93196ac6588",
+                    "label": "seat_hitbox_3",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(1120, 760)",
+                    "Zone.useHandCursor": false,
+                    "x": 512,
+                    "y": 375,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 90,
+                    "height": 60
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "1b1a0041-3ec8-4bba-80c7-a15247c6c3b1",
+                    "label": "seat_hitbox_4",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(1206, 722)",
+                    "Zone.useHandCursor": false,
+                    "x": 602,
+                    "y": 337,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 90,
+                    "height": 60
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "42ff3d77-d6fd-4d6c-a4f6-342762105ce0",
+                    "label": "seat_hitbox_5",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(1154, 592)",
+                    "Zone.useHandCursor": false,
+                    "x": 552,
+                    "y": 212,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 100,
+                    "height": 60
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "88526d5b-3290-4325-b0a9-55c40a9e62d5",
+                    "label": "seat_hitbox_6",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(1112, 504)",
+                    "Zone.useHandCursor": false,
+                    "x": 510,
+                    "y": 127,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 100,
+                    "height": 60
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "d6c85b1a-8bae-4439-af66-f658047768b2",
+                    "label": "seat_hitbox_7",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(604, 380)",
+                    "Zone.useHandCursor": false,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 80,
+                    "height": 60
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "9bd8db19-2f15-479f-b741-0a906fe230cb",
+                    "label": "seat_hitbox_8",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(766, 396)",
+                    "Zone.useHandCursor": false,
+                    "x": 160,
+                    "y": 13,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 80,
+                    "height": 60
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "2cd953b7-e7e6-4d18-926d-779581afa634",
+                    "label": "seat_hitbox_9",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(1376, 480)",
+                    "Zone.useHandCursor": false,
+                    "x": 754,
+                    "y": 98,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 120,
+                    "height": 60
+                }
+            ]
+        },
+        {
+            "type": "Polygon",
+            "id": "13dd45c0-25a0-4a4c-9a82-60d124d3a47a",
+            "label": "phone_hit",
+            "scope": "CLASS",
+            "components": [
+                "Zone",
+                "MoveTo"
+            ],
+            "Zone.hoverCallback": "() => this.onPhoneOver()",
+            "Zone.hoverOutCallback": "() => this.onPhoneOut()",
+            "Zone.isPolygon": true,
+            "MoveTo.x": "1080",
+            "MoveTo.y": "410",
+            "x": 1088,
+            "y": 401,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "points": "9.727104101992154 195.33573308679564 -12.494299542670433 159.06641223963516 -5.147681751012101 21.796650473290356 -5.161925614922609 -93.92172289441586 32.371608921987814 -94.28926708098825 32.85557790465731 -100.73875136818904 40.51434049570838 -108.39751395923989 48.17310308675923 -126.13359574904203 97.20036499820594 -127.10781854446425 106.62155443951605 -124.5212246772418 109.04011104721639 -119.28101869389118 111.05557488696644 -107.18823565538978 117.14630445194592 -102.97254549808721 118.31124471006746 -98.72328752843876 119.30452676960948 -93.08069320879557 135.31134229228127 -92.72098948918497 170.371997556295 -77.02415499964118 169.23027804754662 -40.48578406904642 165.99559840678813 -39.98771149533911 165.20915963361568 15.377307694390652 162.55041280963843 79.40315685959376 159.46851557975089 141.53159321938563 154.99244232311958 188.81810649268678"
+        },
+        {
+            "type": "Polygon",
+            "id": "c3ca40fe-13ce-4b8b-b6b8-72cbacd29df3",
+            "label": "epf_hit",
+            "scope": "CLASS",
+            "components": [
+                "Zone",
+                "MoveTo"
+            ],
+            "Zone.hoverCallback": "() => this.onEPFOver()",
+            "Zone.hoverOutCallback": "() => this.onEPFOut()",
+            "Zone.isPolygon": true,
+            "MoveTo.x": "760",
+            "MoveTo.y": "340",
+            "x": 843,
+            "y": 156,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "points": "-75.0167648458102 241.85580252508583 -84.01360953008779 6.565492274096613 352.66874286825896 9.511213103591857 345.596474617194 242.52491422891944"
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "lists": [
+        {
+            "id": "a7ef7e22-d62d-4051-8683-b6a67ebaab81",
+            "label": "sort",
+            "objectIds": [
+                "9b17dde1-63b1-49e2-ab34-945256f2aca6",
+                "32927610-0ead-442a-965d-5fa66c1e8d2a",
+                "b61422ae-3bdc-4da3-a135-daf13b1c0ab2",
+                "a454589e-165a-444a-b5ee-6e930e18cbb6",
+                "30f67d7a-7bc5-4f83-abfa-66b8d55ccc6d",
+                "9bf2250d-db25-4c5f-b22f-f482442200b6",
+                "d8b42d56-ada3-4fb1-a37a-3f73bcd274d5",
+                "9df92dca-4991-4e62-bbf0-e43415e74244",
+                "6b2a0369-d483-494f-8808-bc1807c9ac8c",
+                "39cbcd55-c370-4f1c-8386-196b1d46e775",
+                "fa2c219d-c0fe-4ebb-ae92-f4d99b7311a7",
+                "6b687d22-5367-4647-974a-14545e6afc8f",
+                "61c49558-ec33-40b6-9904-4c99c2c0d06f",
+                "d42ff9b2-d587-4b6a-8035-5aae04b38fa2",
+                "431e6cdf-eea3-4512-b947-a82ec86737ba",
+                "2af0cce1-30c2-4442-8515-cba92af27f9f",
+                "29d31539-22eb-41f3-ba57-d15eaa645e36",
+                "4a4f979a-a0aa-4ec4-bc25-35606296391c",
+                "481fd04a-3e5f-4211-8b30-4818ee4b9910",
+                "06807691-5ec2-4f6d-8623-94224adb17ee",
+                "6788f1b1-7847-42ca-bd6e-6e291d4bc5f5",
+                "0bdd6f28-aa68-41b0-a45a-da04e267beed",
+                "e4803dca-6d97-4af7-a7a0-96d558288a38"
+            ]
+        }
+    ]
+}

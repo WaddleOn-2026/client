@@ -20,7 +20,6 @@
             "type": "Image",
             "id": "2f1d38fc-4f8c-4b05-8c62-8b07cab9c125",
             "label": "window",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "window"
@@ -31,10 +30,156 @@
             "originY": 0
         },
         {
+            "type": "Sprite",
+            "id": "1666ffbc-f9f9-4e3e-b9bd-000cd0c381dc",
+            "label": "fish",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "fish/fish",
+            "Animation.end": 140,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "cave",
+                "frame": "fish/fish0001"
+            },
+            "x": 789,
+            "y": 379
+        },
+        {
+            "type": "Sprite",
+            "id": "ced8f95e-0a4a-4ebb-bf55-b781797c4ab6",
+            "label": "fish2",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "fish/fish",
+            "Animation.end": 140,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "cave",
+                "frame": "fish/fish0001"
+            },
+            "x": 850,
+            "y": 310,
+            "scaleX": -1
+        },
+        {
+            "type": "Sprite",
+            "id": "114915cc-68a5-42a0-b988-f35d9f10bfb3",
+            "label": "crab",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "crab/crab",
+            "Animation.end": 234,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "cave",
+                "frame": "crab/crab0001"
+            },
+            "x": 368,
+            "y": 210,
+            "originX": 0,
+            "originY": 0
+        },
+        {
+            "type": "Sprite",
+            "id": "e5908187-e7a1-46ce-854f-64305ccdfe16",
+            "label": "bubbles",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "bubbles/bubbles",
+            "Animation.end": 56,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "cave",
+                "frame": "bubbles/bubbles0001"
+            },
+            "x": 562,
+            "y": 228,
+            "originX": 0,
+            "originY": 0
+        },
+        {
+            "type": "Sprite",
+            "id": "918b4286-c05a-4b30-a5af-f5183a932aa3",
+            "label": "bubbles2",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "bubbles/bubbles",
+            "Animation.end": 56,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "cave",
+                "frame": "bubbles/bubbles0001"
+            },
+            "x": 844,
+            "y": 228,
+            "scaleX": -1,
+            "originX": 0,
+            "originY": 0
+        },
+        {
+            "type": "Sprite",
+            "id": "20b68ca6-725c-41c6-a4db-32863276d012",
+            "label": "bubbles3",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "bubbles/bubbles",
+            "Animation.end": 56,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "cave",
+                "frame": "bubbles/bubbles0001"
+            },
+            "x": 1038,
+            "y": 228,
+            "originX": 0,
+            "originY": 0
+        },
+        {
+            "type": "Sprite",
+            "id": "8d1ba9ef-75f4-4d91-a3f3-7350b6c14b69",
+            "label": "crab2",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "crab/crab",
+            "Animation.end": 234,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "cave",
+                "frame": "crab/crab0001"
+            },
+            "x": 1274,
+            "y": 481,
+            "scaleX": -1,
+            "scaleY": -1,
+            "originX": 0,
+            "originY": 0
+        },
+        {
             "type": "Image",
             "id": "4ee4b639-a483-4ac4-aacc-86ea78353d62",
             "label": "bg",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "bg"
@@ -47,7 +192,6 @@
             "type": "Image",
             "id": "fdefcf39-9eb7-4760-9f83-fec3e2efa502",
             "label": "ceiling",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "ceiling"
@@ -61,7 +205,6 @@
             "type": "Image",
             "id": "f2c508bd-8ced-400f-97d9-b45f944a94ff",
             "label": "fg_1",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "fg_1"
@@ -75,7 +218,6 @@
             "type": "Image",
             "id": "1e6d8587-7ad0-4a0f-9e5e-4e89a967e609",
             "label": "fg_2",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "fg_2"
@@ -89,7 +231,6 @@
             "type": "Image",
             "id": "212e8496-11a4-430b-8277-c1b9280cc8a9",
             "label": "fg_3",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "fg_3"
@@ -102,7 +243,6 @@
             "type": "Image",
             "id": "55662aab-8c39-4d23-90bc-5cf40da532ad",
             "label": "chair_back",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "chair_back"
@@ -116,7 +256,6 @@
             "type": "Image",
             "id": "995ccf4e-8213-468d-8848-73eec0c97a61",
             "label": "chair_front",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "chair_front"
@@ -151,7 +290,6 @@
             "type": "Image",
             "id": "784439f5-e25a-4faf-96a2-e73025935b3b",
             "label": "ring",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "ring"
@@ -165,7 +303,6 @@
             "type": "Image",
             "id": "cc86f8ce-09af-45bd-a4ed-fc84ddd23b41",
             "label": "board_1",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "board_1"
@@ -179,7 +316,6 @@
             "type": "Image",
             "id": "67ded887-65de-4815-b18d-08fbcf274901",
             "label": "board_1_1",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "board_1"
@@ -194,7 +330,6 @@
             "type": "Image",
             "id": "5d51e4e8-155e-41c7-a435-947683e75091",
             "label": "board_2",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "board_2"
@@ -208,7 +343,6 @@
             "type": "Image",
             "id": "d4f581e9-923d-4c75-84ca-ae1c781dfdf2",
             "label": "ladder_back",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "ladder_back"
@@ -221,7 +355,6 @@
             "type": "Image",
             "id": "0b399561-3d4c-4e20-b531-9f65bacd684d",
             "label": "ladder_front",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "ladder_front"
@@ -233,7 +366,6 @@
             "type": "Image",
             "id": "9523692e-5de3-4993-a63e-0297db8e3442",
             "label": "water_water_1",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "water/water_1"
@@ -246,7 +378,6 @@
             "type": "Image",
             "id": "a7cc954f-3dc3-406a-9cdf-bdc3eb257d00",
             "label": "water_water_2",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "water/water_2"
@@ -259,7 +390,6 @@
             "type": "Image",
             "id": "a91c7eb1-2c89-4e38-8bd1-41cd1230de1c",
             "label": "water_water_3",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "water/water_3"
@@ -272,7 +402,6 @@
             "type": "Image",
             "id": "ada5841d-5766-4a75-a59b-68795c95de2a",
             "label": "water_water_4",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "water/water_4"
@@ -286,7 +415,6 @@
             "type": "Image",
             "id": "378602d1-8d9f-4367-988c-f0c78d105ee5",
             "label": "water_water_5",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "water/water_5"
@@ -300,7 +428,6 @@
             "type": "Image",
             "id": "4b0e9270-91a0-4d18-becb-b4fa95f9d9a0",
             "label": "water_water_6",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "water/water_6"
@@ -313,7 +440,6 @@
             "type": "Image",
             "id": "92d47b04-1c95-4370-ba03-39104c3d4bcf",
             "label": "water_water_7",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "water/water_7"
@@ -326,7 +452,6 @@
             "type": "Image",
             "id": "b1af1383-4603-45d9-9c28-2c2646358cff",
             "label": "water_water_8",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "water/water_8"
@@ -339,7 +464,6 @@
             "type": "Image",
             "id": "851a99c8-0ee0-41ea-b554-fd45b2c46d0b",
             "label": "water_water_9",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "water/water_9"
@@ -352,7 +476,6 @@
             "type": "Image",
             "id": "181f1c94-1b16-47e4-8073-2a064477f73a",
             "label": "water_water_10",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "water/water_10"
@@ -366,7 +489,6 @@
             "type": "Image",
             "id": "b809ca01-3422-407f-8a06-e2b5d91e2e2a",
             "label": "water_water_11",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "water/water_11"
@@ -379,7 +501,6 @@
             "type": "Image",
             "id": "54a82951-5365-406b-91f1-74dfa87934da",
             "label": "line",
-            "components": [],
             "texture": {
                 "key": "cave",
                 "frame": "line"
@@ -397,21 +518,21 @@
                 "Zone"
             ],
             "Zone.callback": "() => this.onZoneClick()",
-            "x": 1319,
-            "y": 295,
+            "x": 1322,
+            "y": 190,
             "alpha": 0.5,
             "isFilled": true,
             "fillColor": "#00ff00",
             "width": 115,
-            "height": 400
+            "height": 150
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     },
     "lists": [
         {

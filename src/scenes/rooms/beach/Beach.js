@@ -1,6 +1,6 @@
 import RoomScene from '../RoomScene'
 
-import { Button, MoveTo, SimpleButton } from '@components/components'
+import { Button, MoveTo, SimpleButton, Animation } from '@components/components'
 
 
 /* START OF COMPILED CODE */
@@ -19,9 +19,9 @@ export default class Beach extends RoomScene {
         /* START-USER-CTR-CODE */
 
         this.roomTriggers = {
-            'village': () => this.triggerRoom(200, 450, 750),
-            'dock': () => this.triggerRoom(800, 240, 420),
-            'lighthouse': null,
+            'village': () => this.triggerRoom(200, 320, 790),
+            'dock': () => this.triggerRoom(800, 460, 360),
+            'lighthouse': () => this.triggerRoom(410, 600, 550),
             'ship': null
         }
 
@@ -37,77 +37,81 @@ export default class Beach extends RoomScene {
     /** @returns {void} */
     _create() {
 
-        // bg
-        const bg = this.add.image(-20, -20, "beach", "bg");
-        bg.setOrigin(0, 0);
+        // background
+        this.add.image(719, 444, "beach", "background");
 
-        // lighthouse_door
-        const lighthouse_door = this.add.image(388, 216, "beach", "lighthouse_door");
-        lighthouse_door.setOrigin(0, 0);
+        // ship
+        const ship = this.add.sprite(430, 178, "beach", "ship/ship0001");
+        ship.visible = false;
 
-        // cage
-        const cage = this.add.image(232, 352, "beach", "cage");
-        cage.setOrigin(0.4935064935064935, 0.5);
+        // floor
+        this.add.image(802, 441.5, "beach", "floor");
 
-        // buoy
-        const buoy = this.add.image(194, 428, "beach", "buoy");
-        buoy.setOrigin(0.5185185185185185, 0.4965034965034965);
+        // light
+        const light = this.add.image(387.5, 299, "beach", "light");
 
-        // fish
-        const fish = this.add.image(297, 392, "beach", "fish");
-        fish.setOrigin(0.4782608695652174, 0.4956521739130435);
+        // trees
+        const trees = this.add.image(1373, 471.29121022718437, "beach", "trees");
+        trees.setOrigin(0.5, 0.6171256312403698);
 
-        // net
-        const net = this.add.image(290, 465, "beach", "net");
-        net.setOrigin(0.49767441860465117, 0.5);
+        // fence
+        const fence = this.add.image(1341, 632.1693475930812, "beach", "fence");
+        fence.setOrigin(0.5, 0.679134113841442);
 
-        // fg
-        const fg = this.add.image(1217, 293, "beach", "fg");
-        fg.setOrigin(0, 0);
+        // fence2
+        const fence2 = this.add.image(239, 593.4314491434974, "beach", "fence2");
+        fence2.setOrigin(0.5, 0.30806808764227334);
 
-        // sign
-        const sign = this.add.image(1146, 323, "beach", "sign");
-        sign.setOrigin(0, 0);
+        // fence1
+        const fence1 = this.add.image(153, 530.4650602782189, "beach", "fence1");
+        fence1.setOrigin(0.5, 0.7268190980918928);
 
-        // chair_ground
-        const chair_ground = this.add.image(906, 524, "beach", "chair_ground");
-        chair_ground.setOrigin(0, 0);
+        // light_front
+        const light_front = this.add.image(374, 393.80781244708857, "beach", "light_front");
+        light_front.setOrigin(0.5, 0.35228712541183466);
 
-        // chair_2
-        const chair_2 = this.add.image(1060, 501, "beach", "chair_2");
-        chair_2.setOrigin(0.5185185185185185, 0.6060606060606061);
+        // seat1
+        const seat1 = this.add.image(999, 509.49611215294556, "beach", "seat1");
+        seat1.setOrigin(0.5, 0.7656047886691733);
 
-        // chair_2_front
-        const chair_2_front = this.add.image(1053, 522, "beach", "chair_2_front");
-        chair_2_front.setOrigin(0.5, 0.6764705882352942);
+        // seat
+        const seat = this.add.image(836.5, 533.0985731395742, "beach", "seat");
+        seat.setOrigin(0.5, 0.4527887878357715);
 
-        // chair_1
-        const chair_1 = this.add.image(961, 526, "beach", "chair_1");
-        chair_1.setOrigin(0.5, 0.58778626);
-
-        // chair_1_front
-        const chair_1_front = this.add.image(943, 542, "beach", "chair_1_front");
-        chair_1_front.setOrigin(0.4, 0.67054264);
+        // seat1_front
+        const seat1_front = this.add.image(932, 544.2467321668045, "beach", "seat1_front");
+        seat1_front.setOrigin(0.5, 0.7974676605341722);
 
         // bucket
-        const bucket = this.add.sprite(1078, 612, "beach", "bucket/bucket0001");
-        bucket.setOrigin(0.8863109, 0.94611727);
+        const bucket = this.add.sprite(992, 630.453857421875, "beach", "bucket/bucket0001");
+        bucket.setOrigin(0.8863109, 0.951590907498914);
+
+        // igloo
+        const igloo = this.add.image(768, 665.0674964897102, "beach", "igloo");
+        igloo.setOrigin(0.5, 0.3553831434859284);
 
         // lists
-        const sort = [bucket, chair_1_front, chair_1, chair_2_front, chair_2, net, fish, buoy, cage];
+        const sort = [bucket, seat, seat1_front, seat1, light_front, fence1, fence2, fence, trees, igloo];
 
-        // lighthouse_door (components)
-        const lighthouse_doorButton = new Button(lighthouse_door);
-        lighthouse_doorButton.spriteName = "lighthouse_door";
-        lighthouse_doorButton.activeFrame = false;
-        const lighthouse_doorMoveTo = new MoveTo(lighthouse_door);
-        lighthouse_doorMoveTo.x = 480;
-        lighthouse_doorMoveTo.y = 400;
+        // ship (components)
+        const shipAnimation = new Animation(ship);
+        shipAnimation.key = "ship/ship";
+        shipAnimation.end = 100;
+
+        // light (components)
+        const lightButton = new Button(light);
+        lightButton.spriteName = "light";
+        lightButton.activeFrame = false;
+        lightButton.pixelPerfect = true;
+        const lightMoveTo = new MoveTo(light);
+        lightMoveTo.x = 440;
+        lightMoveTo.y = 400;
 
         // bucket (components)
         const bucketSimpleButton = new SimpleButton(bucket);
         bucketSimpleButton.hoverCallback = () => this.onBucketOver();
         bucketSimpleButton.pixelPerfect = true;
+        bucketSimpleButton.useHandCursor = false;
 
         this.bucket = bucket;
         this.sort = sort;

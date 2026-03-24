@@ -1,8 +1,8 @@
 /* START OF COMPILED CODE */
 
 import BaseContainer from "../../../base/BaseContainer";
+import MtnSeat from "../seats/MtnSeat";
 import SeatPoint from "../../../shared_prefabs/seat/SeatPoint";
-import MtnSeat from "../MtnSeat";
 import Zone from "../../../components/Zone";
 import ShowHint from "../../../components/ShowHint";
 import MoveTo from "../../../components/MoveTo";
@@ -12,16 +12,8 @@ import MoveTo from "../../../components/MoveTo";
 export default class Waddle100 extends BaseContainer {
 
     constructor(scene, x, y) {
-        super(scene, x ?? 0, y ?? 0);
+        super(scene, x ?? 0, y ?? -12.97106893489309);
 
-        /** @type {SeatPoint} */
-        this.done3;
-        /** @type {SeatPoint} */
-        this.done2;
-        /** @type {SeatPoint} */
-        this.done1;
-        /** @type {SeatPoint} */
-        this.done0;
         /** @type {MtnSeat} */
         this.seat0;
         /** @type {MtnSeat} */
@@ -30,66 +22,74 @@ export default class Waddle100 extends BaseContainer {
         this.seat2;
         /** @type {MtnSeat} */
         this.seat3;
+        /** @type {SeatPoint} */
+        this.done3;
+        /** @type {SeatPoint} */
+        this.done2;
+        /** @type {SeatPoint} */
+        this.done1;
+        /** @type {SeatPoint} */
+        this.done0;
 
 
-        // barrier3
-        const barrier3 = scene.add.image(146, 101, "mtn", "barrier_1");
-        barrier3.setOrigin(0.5, 0.45901639344262296);
-        this.add(barrier3);
-
-        // barrier2
-        const barrier2 = scene.add.image(86, 63, "mtn", "barrier_1");
-        barrier2.setOrigin(0.5, 0.45901639344262296);
-        this.add(barrier2);
+        // seat0
+        const seat0 = new MtnSeat(scene, 1.5, 12.97106893489309);
+        seat0.visible = false;
+        this.add(seat0);
 
         // barrier1
-        const barrier1 = scene.add.image(26, 25, "mtn", "barrier_1");
+        const barrier1 = scene.add.image(20, 46.97106893489309, "mtn", "barrier");
         barrier1.setOrigin(0.5, 0.45901639344262296);
         this.add(barrier1);
 
+        // seat1
+        const seat1 = new MtnSeat(scene, 60, 62.97106893489309);
+        seat1.visible = false;
+        this.add(seat1);
+
+        // barrier2
+        const barrier2 = scene.add.image(88, 87.97106893489308, "mtn", "barrier1");
+        barrier2.setOrigin(0.5, 0.45901639344262296);
+        this.add(barrier2);
+
+        // seat2
+        const seat2 = new MtnSeat(scene, 126, 104.97106893489308);
+        seat2.visible = false;
+        this.add(seat2);
+
+        // barrier3
+        const barrier3 = scene.add.image(146, 132.97106893489308, "mtn", "barrier2");
+        barrier3.setOrigin(0.5, 0.45901639344262296);
+        this.add(barrier3);
+
+        // seat3
+        const seat3 = new MtnSeat(scene, 201.5, 134.97106893489308);
+        seat3.visible = false;
+        this.add(seat3);
+
         // done3
-        const done3 = new SeatPoint(scene, 272, -6);
+        const done3 = new SeatPoint(scene, 276, 51.97106893489309);
         done3.visible = false;
         this.add(done3);
 
         // done2
-        const done2 = new SeatPoint(scene, 212, -26);
+        const done2 = new SeatPoint(scene, 216, 11.97106893489309);
         done2.visible = false;
         this.add(done2);
 
         // done1
-        const done1 = new SeatPoint(scene, 152, -46);
+        const done1 = new SeatPoint(scene, 156, -20.02893106510691);
         done1.visible = false;
         this.add(done1);
 
         // done0
-        const done0 = new SeatPoint(scene, 92, -66);
+        const done0 = new SeatPoint(scene, 96, -40.02893106510691);
         done0.visible = false;
         this.add(done0);
 
-        // seat0
-        const seat0 = new MtnSeat(scene, 0, 0);
-        seat0.visible = false;
-        this.add(seat0);
-
-        // seat1
-        const seat1 = new MtnSeat(scene, 57, 30);
-        seat1.visible = false;
-        this.add(seat1);
-
-        // seat2
-        const seat2 = new MtnSeat(scene, 113, 68);
-        seat2.visible = false;
-        this.add(seat2);
-
-        // seat3
-        const seat3 = new MtnSeat(scene, 173, 90);
-        seat3.visible = false;
-        this.add(seat3);
-
         // zone
-        const zone = scene.add.rectangle(78, 53, 210, 95);
-        zone.angle = 33;
+        const zone = scene.add.rectangle(115, 87.97106893489308, 250, 95);
+        zone.angle = 28;
         zone.visible = false;
         zone.alpha = 0.5;
         zone.isFilled = true;
@@ -97,7 +97,6 @@ export default class Waddle100 extends BaseContainer {
         this.add(zone);
 
         // seat0 (prefab fields)
-        seat0.sitFrame = 18;
         seat0.donePoint = done0;
 
         // seat1 (prefab fields)
@@ -117,17 +116,17 @@ export default class Waddle100 extends BaseContainer {
         const zoneShowHint = new ShowHint(zone);
         zoneShowHint.text = "sled_hint";
         const zoneMoveTo = new MoveTo(zone);
-        zoneMoveTo.x = 404;
-        zoneMoveTo.y = 506;
+        zoneMoveTo.x = 304;
+        zoneMoveTo.y = 540;
 
-        this.done3 = done3;
-        this.done2 = done2;
-        this.done1 = done1;
-        this.done0 = done0;
         this.seat0 = seat0;
         this.seat1 = seat1;
         this.seat2 = seat2;
         this.seat3 = seat3;
+        this.done3 = done3;
+        this.done2 = done2;
+        this.done1 = done1;
+        this.done0 = done0;
 
         /* START-USER-CTR-CODE */
         /* END-USER-CTR-CODE */

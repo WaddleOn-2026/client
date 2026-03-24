@@ -18,75 +18,9 @@
             "type": "Container",
             "id": "75e1c9ae-2674-4eef-b3ad-c814b6e5b13f",
             "label": "container_1",
+            "x": 94.98018646240234,
+            "y": -25.545282300207898,
             "list": [
-                {
-                    "type": "Image",
-                    "id": "8bb07154-a913-424d-aea5-bf2b4d7daf96",
-                    "label": "barrier2",
-                    "texture": {
-                        "key": "mtn",
-                        "frame": "barrier_2"
-                    },
-                    "x": 87,
-                    "y": 48,
-                    "originX": 0.48,
-                    "originY": 0.47761194029850745
-                },
-                {
-                    "type": "Image",
-                    "id": "a6b39d38-faa3-4a40-9c30-50a44f34e6a9",
-                    "label": "barrier1",
-                    "texture": {
-                        "key": "mtn",
-                        "frame": "barrier_1"
-                    },
-                    "x": 23,
-                    "y": 36,
-                    "angle": -14.999999999999998,
-                    "originY": 0.45901639344262296
-                },
-                {
-                    "prefabId": "3d402c83-0ef8-4993-bf56-3e076074ec9e",
-                    "id": "53a5c9a8-0fc5-4ccd-b02b-30172928cfa0",
-                    "unlock": [
-                        "x",
-                        "y",
-                        "visible"
-                    ],
-                    "label": "done2",
-                    "scope": "CLASS",
-                    "x": 177,
-                    "y": -58,
-                    "visible": false
-                },
-                {
-                    "prefabId": "3d402c83-0ef8-4993-bf56-3e076074ec9e",
-                    "id": "e2679429-273c-4ab9-83be-534c9cc9a4cd",
-                    "unlock": [
-                        "x",
-                        "y",
-                        "visible"
-                    ],
-                    "label": "done1",
-                    "scope": "CLASS",
-                    "x": 109,
-                    "y": -74,
-                    "visible": false
-                },
-                {
-                    "prefabId": "3d402c83-0ef8-4993-bf56-3e076074ec9e",
-                    "id": "a6c6a7b1-58e3-4423-a8b5-0c65024c0c41",
-                    "unlock": [
-                        "x",
-                        "y",
-                        "visible"
-                    ],
-                    "label": "done0",
-                    "scope": "CLASS",
-                    "x": 45,
-                    "y": -86,
-                    "visible": false
-                },
                 {
                     "prefabId": "70bb238e-a4a2-4e0d-befb-3abd3b04f9ec",
                     "id": "519102f1-ac89-4148-9362-a95ae4c411e7",
@@ -101,44 +35,107 @@
                     "scope": "CLASS",
                     "sitFrame": 18,
                     "donePoint": "done0",
-                    "x": 0,
-                    "y": 0,
+                    "x": -94.98018784549956,
+                    "y": 25.54528203483173,
                     "visible": false
                 },
                 {
-                    "prefabId": "70bb238e-a4a2-4e0d-befb-3abd3b04f9ec",
-                    "id": "f581f70e-a888-4dda-befd-5622d8b2a7f7",
+                    "type": "Image",
+                    "id": "a6b39d38-faa3-4a40-9c30-50a44f34e6a9",
+                    "label": "barrier1",
+                    "texture": {
+                        "key": "mtn",
+                        "frame": "barrier3"
+                    },
+                    "x": -52.98018784549956,
+                    "y": 40.54528203483173,
+                    "originY": 0.45901639344262296
+                },
+                {
+                    "prefabId": "39cc78da-c050-4f28-bd1e-1f5bc6510fb4",
+                    "id": "5e21e51c-83c0-421c-8231-4f74a75bbf9f",
                     "unlock": [
                         "x",
                         "y",
                         "visible",
-                        "sitFrame",
-                        "donePoint"
-                    ],
-                    "label": "seat2",
-                    "scope": "CLASS",
-                    "sitFrame": 18,
-                    "donePoint": "done2",
-                    "x": 142,
-                    "y": 36,
-                    "visible": false
-                },
-                {
-                    "prefabId": "70bb238e-a4a2-4e0d-befb-3abd3b04f9ec",
-                    "id": "0f933f73-8b90-477e-b279-bbe355a2e16b",
-                    "unlock": [
-                        "x",
-                        "y",
-                        "visible",
-                        "sitFrame",
                         "donePoint"
                     ],
                     "label": "seat1",
                     "scope": "CLASS",
-                    "sitFrame": 18,
                     "donePoint": "done1",
-                    "x": 53,
-                    "y": 38,
+                    "x": -0.9801878454995574,
+                    "y": 37.54528203483173,
+                    "visible": false
+                },
+                {
+                    "prefabId": "39cc78da-c050-4f28-bd1e-1f5bc6510fb4",
+                    "id": "3642b988-99f3-47d4-b7e8-14dfbcc72f70",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "visible",
+                        "donePoint"
+                    ],
+                    "label": "seat2",
+                    "scope": "CLASS",
+                    "donePoint": "done2",
+                    "x": 92.01981215450044,
+                    "y": 39.54528203483173,
+                    "visible": false
+                },
+                {
+                    "type": "Image",
+                    "id": "8bb07154-a913-424d-aea5-bf2b4d7daf96",
+                    "label": "barrier2",
+                    "texture": {
+                        "key": "mtn",
+                        "frame": "barrier4"
+                    },
+                    "x": 47.01981215450044,
+                    "y": 46.54528203483173,
+                    "originX": 0.48,
+                    "originY": 0.47761194029850745
+                },
+                {
+                    "prefabId": "3d402c83-0ef8-4993-bf56-3e076074ec9e",
+                    "id": "53a5c9a8-0fc5-4ccd-b02b-30172928cfa0",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "visible"
+                    ],
+                    "label": "done2",
+                    "scope": "CLASS",
+                    "x": 113.01981215450044,
+                    "y": -91.45471796516826,
+                    "visible": false
+                },
+                {
+                    "prefabId": "3d402c83-0ef8-4993-bf56-3e076074ec9e",
+                    "id": "e2679429-273c-4ab9-83be-534c9cc9a4cd",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "visible"
+                    ],
+                    "label": "done1",
+                    "scope": "CLASS",
+                    "x": 31.019812154500443,
+                    "y": -109.45471796516826,
+                    "visible": false
+                },
+                {
+                    "prefabId": "3d402c83-0ef8-4993-bf56-3e076074ec9e",
+                    "id": "a6c6a7b1-58e3-4423-a8b5-0c65024c0c41",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "visible"
+                    ],
+                    "label": "done0",
+                    "scope": "CLASS",
+                    "x": -52.98018784549956,
+                    "y": -115.45471796516826,
                     "visible": false
                 },
                 {
@@ -151,16 +148,16 @@
                         "MoveTo"
                     ],
                     "ShowHint.text": "sled_hint",
-                    "MoveTo.x": "646",
-                    "MoveTo.y": "630",
-                    "x": 54,
-                    "y": 45,
-                    "angle": 11,
+                    "MoveTo.x": "644",
+                    "MoveTo.y": "628",
+                    "x": -0.9801878454995574,
+                    "y": 32.54528203483173,
+                    "angle": 6,
                     "visible": false,
                     "alpha": 0.5,
                     "isFilled": true,
                     "fillColor": "#00ff00",
-                    "width": 200,
+                    "width": 280,
                     "height": 90
                 }
             ]
@@ -168,9 +165,9 @@
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 4
+        "version": 5
     }
 }

@@ -18,253 +18,98 @@
     "displayList": [
         {
             "type": "Image",
-            "id": "e7ab62b8-6032-4b57-b05e-00934179e5c3",
-            "label": "bg",
-            "components": [],
+            "id": "dfb49919-3d4f-4170-9917-952f2d401f1a",
+            "label": "background",
             "texture": {
                 "key": "coffee",
-                "frame": "bg"
+                "frame": "background"
             },
-            "y": -7,
-            "originX": 0,
-            "originY": 0
+            "x": 730,
+            "y": 460
         },
         {
             "type": "Image",
-            "id": "acd6c4d4-4d4d-4825-b2bf-b4f31174a258",
-            "label": "lamp",
-            "components": [],
+            "id": "59f5be0a-053f-4888-9ab9-1301a621af3b",
+            "label": "stair",
             "texture": {
                 "key": "coffee",
-                "frame": "lamp"
+                "frame": "stair"
             },
-            "x": 172,
-            "y": -11,
-            "originX": 0,
-            "originY": 0
+            "x": 1302,
+            "y": 351.5
         },
         {
             "type": "Image",
-            "id": "5beaef60-3e4f-40a3-9fb3-01dc145bfeda",
-            "label": "table",
-            "components": [],
-            "texture": {
-                "key": "coffee",
-                "frame": "table"
-            },
-            "x": 414,
-            "y": 499,
-            "originX": 0.5217391304347826,
-            "originY": 0.5368421052631579
-        },
-        {
-            "type": "Image",
-            "id": "07c938ab-f75d-4718-bf8b-cf3a5b619d64",
-            "label": "counter_back",
-            "components": [],
-            "texture": {
-                "key": "coffee",
-                "frame": "counter_back"
-            },
-            "x": 850,
-            "y": 458,
-            "originX": 0.27906976744186046,
-            "originY": 0.8363636363636363
-        },
-        {
-            "type": "Image",
-            "id": "4025e1a5-f97d-4dba-87dd-4633cf3557bf",
-            "label": "counter_front",
-            "components": [],
-            "texture": {
-                "key": "coffee",
-                "frame": "counter_front"
-            },
-            "x": 808,
-            "y": 621,
-            "originX": 0.2864583333333333,
-            "originY": 0.8710801393728222
-        },
-        {
-            "type": "Sprite",
-            "id": "298ec922-280d-4b53-b5fd-1bcf3ab5e7e6",
-            "label": "smoke",
-            "components": [
-                "Animation"
-            ],
-            "Animation.key": "smoke",
-            "Animation.end": 5,
-            "texture": {
-                "key": "coffee",
-                "frame": "smoke0001"
-            },
-            "x": 903,
-            "y": 180,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Image",
-            "id": "9783525f-a865-4877-9de4-bf83985dcb6b",
-            "label": "sign_back",
-            "components": [],
-            "texture": {
-                "key": "coffee",
-                "frame": "sign_back"
-            },
-            "x": 903,
-            "y": 632,
-            "originY": 0.4789915966386555
-        },
-        {
-            "type": "Image",
-            "id": "2af1eeae-7993-4b46-98c7-a63e57822b27",
-            "label": "sign_front",
-            "components": [],
-            "texture": {
-                "key": "coffee",
-                "frame": "sign_front"
-            },
-            "x": 880,
-            "y": 695,
-            "originX": 0.5190839694656488,
-            "originY": 0.8827586206896552
-        },
-        {
-            "type": "Sprite",
-            "id": "d978b25f-26ad-465e-993e-ef17d62727a8",
-            "label": "board",
-            "scope": "CLASS",
-            "components": [
-                "SimpleButton"
-            ],
-            "SimpleButton.callback": "() => this.onBoardClick()",
-            "SimpleButton.pixelPerfect": true,
-            "texture": {
-                "key": "coffee",
-                "frame": "board0001"
-            },
-            "x": 947,
-            "y": 146,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Image",
-            "id": "495e8163-ee24-4674-bfaf-3b1ab8d91de8",
-            "label": "machine_1",
-            "components": [],
-            "texture": {
-                "key": "coffee",
-                "frame": "machine_1"
-            },
-            "x": 952,
-            "y": 468,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Image",
-            "id": "188af677-d3b9-4bd5-a1e4-dfe2ce005467",
-            "label": "machine_2",
-            "components": [],
-            "texture": {
-                "key": "coffee",
-                "frame": "machine_2"
-            },
-            "x": 960,
-            "y": 314,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Image",
-            "id": "8a605348-9b6d-46e6-8e9a-a85c0ee0353d",
-            "label": "machine_3",
-            "components": [],
-            "texture": {
-                "key": "coffee",
-                "frame": "machine_3"
-            },
-            "x": 1017,
-            "y": 406,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Image",
-            "id": "86a80e93-528d-45f0-baa2-6392cf65d675",
-            "label": "bag",
-            "components": [],
-            "texture": {
-                "key": "coffee",
-                "frame": "bag"
-            },
-            "x": 1073,
-            "y": 646,
-            "originX": 0.4430379746835443,
-            "originY": 0.5060240963855421
-        },
-        {
-            "type": "Image",
-            "id": "86153e9a-e9e2-4608-b038-65a44c58761b",
-            "label": "beans",
-            "components": [
-                "Button",
-                "MoveTo",
-                "ShowHint"
-            ],
-            "Button.spriteName": "beans",
-            "Button.activeFrame": false,
-            "Button.pixelPerfect": true,
-            "ShowHint.text": "beans_hint",
-            "texture": {
-                "key": "coffee",
-                "frame": "beans"
-            },
-            "x": 1012,
-            "y": 643,
-            "originX": 0.3411764705882353,
-            "originY": 0.5528455284552846
-        },
-        {
-            "type": "Image",
-            "id": "1bedd6e8-3870-49d0-9854-fbd028b74996",
-            "label": "lamp_2",
-            "components": [],
-            "texture": {
-                "key": "coffee",
-                "frame": "lamp_2"
-            },
-            "x": 988,
-            "y": 151,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Image",
-            "id": "5afcfbce-8f15-4ada-aff4-39125bf912ce",
-            "label": "stairs",
+            "id": "36532f51-932e-47c0-b421-dbbf5381a3ab",
+            "label": "stair_door",
             "components": [
                 "Button",
                 "MoveTo"
             ],
-            "Button.spriteName": "stairs",
+            "Button.spriteName": "stair_door",
             "Button.activeFrame": false,
-            "MoveTo.x": 1255,
-            "MoveTo.y": 820,
+            "MoveTo.x": "1310",
+            "MoveTo.y": "510",
             "texture": {
                 "key": "coffee",
-                "frame": "stairs"
+                "frame": "stair_door"
             },
-            "x": 1203,
-            "y": 328,
-            "originX": 0,
-            "originY": 0
+            "x": 1311,
+            "y": 377
         },
         {
             "type": "Image",
-            "id": "9b4e2c94-5e99-439a-a672-13d8b51d7614",
+            "id": "9de99fde-64d7-4cec-817e-703c67b95691",
+            "label": "times_title",
+            "texture": {
+                "key": "coffee",
+                "frame": "times_title"
+            },
+            "x": 1311,
+            "y": 200
+        },
+        {
+            "type": "Image",
+            "id": "95c15e98-9503-4267-a6e1-2979f99d4f53",
+            "label": "bulb",
+            "texture": {
+                "key": "coffee",
+                "frame": "bulb"
+            },
+            "x": 1345,
+            "y": 108
+        },
+        {
+            "type": "Sprite",
+            "id": "9aed3e3f-22b4-4c76-bef6-89399a1ff705",
+            "label": "beans",
+            "components": [
+                "Animation",
+                "SimpleButton",
+                "ShowHint",
+                "MoveTo"
+            ],
+            "Animation.key": "beans/beans",
+            "Animation.end": 35,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "Animation.onHover": true,
+            "SimpleButton.pixelPerfect": true,
+            "ShowHint.text": "beans_hint",
+            "MoveTo.x": "1380",
+            "MoveTo.y": "650",
+            "texture": {
+                "key": "coffee",
+                "frame": "beans/beans0001"
+            },
+            "x": 1351.0478187760016,
+            "y": 766.0652465820312,
+            "originX": 0.4720215750056586,
+            "originY": 0.5475988199154013
+        },
+        {
+            "type": "Image",
+            "id": "4da6e3a5-38bb-4a9e-b676-a465390f3986",
             "label": "door",
             "components": [
                 "Button",
@@ -273,37 +118,452 @@
             "Button.spriteName": "door",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
-            "MoveTo.x": 750,
-            "MoveTo.y": 392,
+            "MoveTo.x": "710",
+            "MoveTo.y": "300",
             "texture": {
                 "key": "coffee",
                 "frame": "door"
             },
-            "x": 724,
-            "y": 135,
+            "x": 709,
+            "y": 233
+        },
+        {
+            "type": "Image",
+            "id": "683e73db-a3d2-4d4a-8187-1f4a446be4b8",
+            "label": "seat1",
+            "texture": {
+                "key": "coffee",
+                "frame": "seat1"
+            },
+            "x": 184.5,
+            "y": 436.93992692753056,
             "originX": 0,
-            "originY": 0
+            "originY": 0.2609168765577761
+        },
+        {
+            "type": "Image",
+            "id": "ff84d833-1def-42f6-9b06-e66066b3b147",
+            "label": "seat1_top",
+            "texture": {
+                "key": "coffee",
+                "frame": "seat1_top"
+            },
+            "x": 166,
+            "y": 395.7655952031463,
+            "originX": 0,
+            "originY": 0.6011508520685803
+        },
+        {
+            "type": "Image",
+            "id": "c20c4c7f-cc1e-41d6-bb2d-b12347ad6e84",
+            "label": "seat",
+            "texture": {
+                "key": "coffee",
+                "frame": "seat"
+            },
+            "x": 463.5,
+            "y": 265
+        },
+        {
+            "type": "Image",
+            "id": "7e0301d3-5cad-45eb-b4fb-c2262cb6618c",
+            "label": "table",
+            "texture": {
+                "key": "coffee",
+                "frame": "table"
+            },
+            "x": 373.5,
+            "y": 395.19080352675275,
+            "originX": 0,
+            "originY": 0.5322369502057903
+        },
+        {
+            "type": "Image",
+            "id": "04b9e9b9-d6a7-4935-9f48-eea3af0fc5d2",
+            "label": "table_cash",
+            "texture": {
+                "key": "coffee",
+                "frame": "table_cash"
+            },
+            "x": 782.5,
+            "y": 369.15732362713277,
+            "originX": 0,
+            "originY": 0.44653114429776963
+        },
+        {
+            "type": "Sprite",
+            "id": "0aa2642e-4473-490a-b5cf-fce5a6ce4700",
+            "label": "cash",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "cash/cash",
+            "Animation.end": 53,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "coffee",
+                "frame": "cash/cash0001"
+            },
+            "x": 844,
+            "y": 443.8994957005458,
+            "originX": 0,
+            "originY": 0.6533291308378817
+        },
+        {
+            "type": "Image",
+            "id": "57a0420f-8a4c-482b-ae3f-ead0ec6897c0",
+            "label": "bars",
+            "texture": {
+                "key": "coffee",
+                "frame": "bars"
+            },
+            "x": 235.791748046875,
+            "y": 507.1856282127975,
+            "originX": 0.12573039027511662,
+            "originY": 0.42215547713384094
+        },
+        {
+            "type": "Image",
+            "id": "8e0c2fb9-58a0-416d-b967-1f8e62343029",
+            "label": "seat3",
+            "texture": {
+                "key": "coffee",
+                "frame": "seat3"
+            },
+            "x": 1004,
+            "y": 657.5866175442499,
+            "originX": 0,
+            "originY": 0.04395120229340674
+        },
+        {
+            "type": "Image",
+            "id": "d36854a4-240f-4be9-9a18-f531c750de49",
+            "label": "seat3_top",
+            "texture": {
+                "key": "coffee",
+                "frame": "seat3_top"
+            },
+            "x": 1203,
+            "y": 691.3031866933403,
+            "originY": 0.24934840563098085
+        },
+        {
+            "type": "Image",
+            "id": "907cf55d-02b2-4372-ac96-278b9b3253db",
+            "label": "bean",
+            "texture": {
+                "key": "coffee",
+                "frame": "bean"
+            },
+            "x": 1202.4207763671875,
+            "y": 694.6262163100128,
+            "originX": 0.46514511452704865,
+            "originY": 0.25942206084908453
+        },
+        {
+            "type": "Image",
+            "id": "c5d47065-b4d3-47be-aa21-96627c7c440f",
+            "label": "seat2",
+            "texture": {
+                "key": "coffee",
+                "frame": "seat2"
+            },
+            "x": 711.5,
+            "y": 774
+        },
+        {
+            "type": "Image",
+            "id": "fe1c92ec-0ac2-4cb3-a6e5-236e91e053a3",
+            "label": "seat2_top",
+            "texture": {
+                "key": "coffee",
+                "frame": "seat2_top"
+            },
+            "x": 624.5,
+            "y": 686.4787587304966,
+            "originX": 0,
+            "originY": 0.2197075011201663
+        },
+        {
+            "type": "Image",
+            "id": "1a3e43ae-50b2-46b6-a6a0-35fb664d424e",
+            "label": "seat2_top1",
+            "texture": {
+                "key": "coffee",
+                "frame": "seat2_top1"
+            },
+            "x": 638.5,
+            "y": 758.6833104264408,
+            "originX": 0,
+            "originY": 0.2894605290876033
+        },
+        {
+            "type": "Image",
+            "id": "898aeda0-8870-41ee-9847-a2b69f3991c4",
+            "label": "table1",
+            "texture": {
+                "key": "coffee",
+                "frame": "table1"
+            },
+            "x": 827.5,
+            "y": 767.448842766603,
+            "originX": 0,
+            "originY": 0.6137358203529704
+        },
+        {
+            "type": "Image",
+            "id": "406d9d6b-95f8-4949-aad9-41f6f25d1a07",
+            "label": "seat5",
+            "texture": {
+                "key": "coffee",
+                "frame": "seat5"
+            },
+            "x": 373.7064498201415,
+            "y": 773.3377203518476,
+            "originX": 0.05984419897917983,
+            "originY": 0.19397923262021094
+        },
+        {
+            "type": "Image",
+            "id": "4c580152-bca5-4cc0-b352-6faf52d996ae",
+            "label": "seat4",
+            "texture": {
+                "key": "coffee",
+                "frame": "seat4"
+            },
+            "x": 397.9209136677793,
+            "y": 659.9732360269649,
+            "originX": 0.08529794217599633,
+            "originY": 0.18157502749862509
+        },
+        {
+            "type": "Image",
+            "id": "18fca5f4-25fb-48fa-8f8d-f1b0da992fb0",
+            "label": "smoothie_bottom",
+            "texture": {
+                "key": "coffee",
+                "frame": "smoothie_bottom"
+            },
+            "x": 56.29037887806908,
+            "y": 539.0231798541784,
+            "originX": 0.36129939797436317,
+            "originY": 0.32228674656231343
+        },
+        {
+            "type": "Container",
+            "id": "85f450cf-2afe-4216-b572-58e4b96cbbd5",
+            "label": "table_smoothie",
+            "x": 260.16718008252894,
+            "y": 708.4959202236516,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "5b343f74-0850-43ae-9b88-6e3152ed6961",
+                    "label": "smoothie_table",
+                    "texture": {
+                        "key": "coffee",
+                        "frame": "smoothie_table"
+                    },
+                    "x": -103.66719553381355,
+                    "y": 82.50412357696848
+                },
+                {
+                    "type": "Sprite",
+                    "id": "b60c88ab-00ec-430f-bbd6-513f445f578e",
+                    "label": "cash1",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "cash1/cash1",
+                    "Animation.end": 39,
+                    "Animation.repeat": 0,
+                    "Animation.autoPlay": false,
+                    "texture": {
+                        "key": "coffee",
+                        "frame": "cash1/cash10001"
+                    },
+                    "x": 20.332804466186445,
+                    "y": -107.49587642303152
+                }
+            ]
+        },
+        {
+            "type": "Sprite",
+            "id": "6d17e55c-c1e2-4d80-89d0-385e04335910",
+            "label": "fruit",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "fruit/fruit",
+            "Animation.start": 2,
+            "Animation.end": 60,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "coffee",
+                "frame": "fruit/fruit0001"
+            },
+            "x": 108,
+            "y": 784.5598281323524,
+            "originY": 0.6959683523648397
+        },
+        {
+            "type": "Container",
+            "id": "811b7737-b747-40b3-b27d-27b480ed515b",
+            "label": "smoothie_smash_top",
+            "x": 49,
+            "y": 828.3266768312959,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "0c32bfa0-b39f-4528-adc3-ea2573fe192b",
+                    "label": "smoothie_light",
+                    "components": [
+                        "ShowHint",
+                        "Button",
+                        "MoveTo"
+                    ],
+                    "ShowHint.text": "smoothie_hint",
+                    "Button.spriteName": "smoothie_light",
+                    "Button.hoverCallback": "() => this.onSmoothieHover()",
+                    "Button.hoverOutCallback": "() => this.onSmoothieOut()",
+                    "Button.activeFrame": false,
+                    "MoveTo.x": "136",
+                    "MoveTo.y": "650",
+                    "texture": {
+                        "key": "coffee",
+                        "frame": "smoothie_light"
+                    },
+                    "y": -308.32666842645165
+                },
+                {
+                    "type": "Image",
+                    "id": "e5eb1666-4a61-433c-a91c-dbad9c132788",
+                    "label": "smoothie_top",
+                    "texture": {
+                        "key": "coffee",
+                        "frame": "smoothie_top"
+                    },
+                    "x": 1,
+                    "y": -474.82666842645165
+                }
+            ]
+        },
+        {
+            "type": "Container",
+            "id": "67d2942e-28fd-4cf6-838a-bcbed3f39424",
+            "label": "smoothie_smash",
+            "x": 142.9291615940566,
+            "y": 859.5477173670739,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "64fe306c-5214-4579-8628-e165646fc253",
+                    "label": "smoothie_sign",
+                    "texture": {
+                        "key": "coffee",
+                        "frame": "smoothie_sign"
+                    },
+                    "x": -68.92916579287785,
+                    "y": -478.54773462971355
+                },
+                {
+                    "type": "Image",
+                    "id": "2c89ce59-b2ae-4749-ab34-d2617b6f63e1",
+                    "label": "smoothie_title",
+                    "texture": {
+                        "key": "coffee",
+                        "frame": "smoothie_title"
+                    },
+                    "x": -59.92916579287785,
+                    "y": -482.54773462971355
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "id": "7adc2ba1-cf42-4cab-8357-ac3c54128f62",
+            "label": "foreground",
+            "texture": {
+                "key": "coffee",
+                "frame": "foreground"
+            },
+            "x": 1588,
+            "y": 985.5,
+            "originX": 1,
+            "originY": 1
+        },
+        {
+            "type": "Rectangle",
+            "id": "87bd6707-35da-4436-b400-50fbfc74b81c",
+            "label": "cash_hit",
+            "components": [
+                "Zone"
+            ],
+            "Zone.hoverCallback": "() => this.onRegisterOver(this.cash)",
+            "Zone.useHandCursor": false,
+            "x": 898,
+            "y": 448,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "width": 84,
+            "height": 60
+        },
+        {
+            "type": "Rectangle",
+            "id": "0fa7a368-9099-485d-9dd5-3be65a95e1a4",
+            "label": "cash1_hit",
+            "components": [
+                "Zone"
+            ],
+            "Zone.hoverCallback": "() => this.onRegisterOver(this.cash1)",
+            "Zone.useHandCursor": false,
+            "x": 292,
+            "y": 620,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "width": 80,
+            "height": 72
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     },
     "lists": [
         {
             "id": "d8014338-e465-4139-bd11-d2d330aded64",
             "label": "sort",
             "objectIds": [
-                "86153e9a-e9e2-4608-b038-65a44c58761b",
-                "86a80e93-528d-45f0-baa2-6392cf65d675",
-                "2af1eeae-7993-4b46-98c7-a63e57822b27",
-                "9783525f-a865-4877-9de4-bf83985dcb6b",
-                "4025e1a5-f97d-4dba-87dd-4633cf3557bf",
-                "07c938ab-f75d-4718-bf8b-cf3a5b619d64",
-                "5beaef60-3e4f-40a3-9fb3-01dc145bfeda"
+                "7adc2ba1-cf42-4cab-8357-ac3c54128f62",
+                "d36854a4-240f-4be9-9a18-f531c750de49",
+                "8e0c2fb9-58a0-416d-b967-1f8e62343029",
+                "907cf55d-02b2-4372-ac96-278b9b3253db",
+                "898aeda0-8870-41ee-9847-a2b69f3991c4",
+                "fe1c92ec-0ac2-4cb3-a6e5-236e91e053a3",
+                "1a3e43ae-50b2-46b6-a6a0-35fb664d424e",
+                "9aed3e3f-22b4-4c76-bef6-89399a1ff705",
+                "85f450cf-2afe-4216-b572-58e4b96cbbd5",
+                "6d17e55c-c1e2-4d80-89d0-385e04335910",
+                "67d2942e-28fd-4cf6-838a-bcbed3f39424",
+                "811b7737-b747-40b3-b27d-27b480ed515b",
+                "18fca5f4-25fb-48fa-8f8d-f1b0da992fb0",
+                "57a0420f-8a4c-482b-ae3f-ead0ec6897c0",
+                "7e0301d3-5cad-45eb-b4fb-c2262cb6618c",
+                "683e73db-a3d2-4d4a-8187-1f4a446be4b8",
+                "406d9d6b-95f8-4949-aad9-41f6f25d1a07",
+                "4c580152-bca5-4cc0-b352-6faf52d996ae",
+                "0aa2642e-4473-490a-b5cf-fce5a6ce4700",
+                "04b9e9b9-d6a7-4935-9f48-eea3af0fc5d2",
+                "ff84d833-1def-42f6-9b06-e66066b3b147"
             ]
         }
     ]

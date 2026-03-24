@@ -1,0 +1,678 @@
+{
+    "id": "83a6c646-1b01-4a78-a68f-09f27fe03158",
+    "sceneType": "SCENE",
+    "settings": {
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "superClassName": "RoomScene",
+        "preloadMethodName": "_preload",
+        "preloadPackFiles": [
+            "yukon/assets/media/rooms/pizza/pizza-pack.json"
+        ],
+        "createMethodName": "_create",
+        "sceneKey": "Pizza",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Image",
+            "id": "313b6068-56bd-4674-ad3b-c5ce71b497a8",
+            "label": "bg",
+            "texture": {
+                "key": "pizza",
+                "frame": "bg"
+            },
+            "x": 684.5,
+            "y": 480
+        },
+        {
+            "type": "Sprite",
+            "id": "5a2b4fa9-359b-424d-be82-044551277010",
+            "label": "care",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "care/care",
+            "Animation.end": 10,
+            "texture": {
+                "key": "pizza",
+                "frame": "care/care0001"
+            },
+            "x": 1122,
+            "y": 235.5
+        },
+        {
+            "type": "Sprite",
+            "id": "f8b2a8a8-7a22-4766-a06e-b498e4c3850b",
+            "label": "care_overlay",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "care/care",
+            "Animation.end": 10,
+            "texture": {
+                "key": "pizza",
+                "frame": "care/care0001"
+            },
+            "x": 1122,
+            "y": 235.5,
+            "visible": false,
+            "alpha": 0.15,
+            "alphaTopLeft": 0.15,
+            "alphaTopRight": 0.15,
+            "alphaBottomLeft": 0.15,
+            "alphaBottomRight": 0.15,
+            "tintTopLeft": "#FFFFE6",
+            "tintTopRight": "#FFFFE6",
+            "tintBottomLeft": "#FFFFE6",
+            "tintBottomRight": "#FFFFE6",
+            "tintFill": true
+        },
+        {
+            "type": "Sprite",
+            "id": "e100996e-561c-4966-acee-232cd6343be1",
+            "label": "spout",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "spout",
+            "Animation.end": 11,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "pizza",
+                "frame": "spout/spout0001"
+            },
+            "x": 1191.5,
+            "y": 380.5
+        },
+        {
+            "type": "Sprite",
+            "id": "17598a16-1242-40ce-81d8-136c5b243b3c",
+            "label": "spout_overlay",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "spout",
+            "Animation.end": 11,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "pizza",
+                "frame": "spout/spout0001"
+            },
+            "x": 1191.5,
+            "y": 380.5,
+            "visible": false,
+            "alpha": 0.15,
+            "alphaTopLeft": 0.15,
+            "alphaTopRight": 0.15,
+            "alphaBottomLeft": 0.15,
+            "alphaBottomRight": 0.15,
+            "tintTopLeft": "#FFFFE6",
+            "tintTopRight": "#FFFFE6",
+            "tintBottomLeft": "#FFFFE6",
+            "tintBottomRight": "#FFFFE6",
+            "tintFill": true
+        },
+        {
+            "type": "Sprite",
+            "id": "cd412bf1-e4e6-43c3-9c60-a91a62e1048c",
+            "label": "flying_pizza",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "flying_pizza/flying_pizza",
+            "Animation.end": 61,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "pizza",
+                "frame": "flying_pizza/flying_pizza0001"
+            },
+            "x": 1276,
+            "y": 201
+        },
+        {
+            "type": "Polygon",
+            "id": "15e8a6c2-2aa7-45c4-82b6-a665b951682a",
+            "label": "care_hit",
+            "components": [
+                "Zone",
+                "MoveTo"
+            ],
+            "Zone.hoverCallback": "() => this.onMachineOver()",
+            "Zone.hoverOutCallback": "() => this.onMachineOut()",
+            "Zone.isPolygon": true,
+            "MoveTo.x": "976",
+            "MoveTo.y": "356",
+            "x": 1122,
+            "y": 336,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "points": "-15.781753507584938 225.68602531231522 -6.024861374029513 -43.199281301068226 27.602737202399567 -102.95834171620282 262.8373232086831 -103.96059413407369 325.8198033127859 -57.32541798523607 333.5387107527674 210.90534702349748 242.07592547134914 280.75326833298993 12.181641786335717 256.4454081225039"
+        },
+        {
+            "type": "Image",
+            "id": "c4ee998b-9938-4f41-bbf5-771f8d8d3fdf",
+            "label": "plaza",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "plaza",
+            "Button.activeFrame": false,
+            "MoveTo.x": "760",
+            "MoveTo.y": "310",
+            "texture": {
+                "key": "pizza",
+                "frame": "plaza"
+            },
+            "x": 758.5,
+            "y": 182.5
+        },
+        {
+            "type": "Image",
+            "id": "151041f8-a23d-4234-a7c7-e55106804b85",
+            "label": "pizzatron",
+            "components": [
+                "Button",
+                "ShowHint",
+                "MoveTo"
+            ],
+            "Button.spriteName": "pizzatron",
+            "Button.activeFrame": false,
+            "ShowHint.text": "pizzatron_hint",
+            "MoveTo.x": "330",
+            "MoveTo.y": "310",
+            "texture": {
+                "key": "pizza",
+                "frame": "pizzatron"
+            },
+            "x": 335,
+            "y": 223
+        },
+        {
+            "type": "Image",
+            "id": "4011c28c-cd45-4a6f-975b-13a891360cfa",
+            "label": "kitchen_sign",
+            "texture": {
+                "key": "pizza",
+                "frame": "kitchen_sign"
+            },
+            "x": 319,
+            "y": 92.5
+        },
+        {
+            "type": "Image",
+            "id": "058e2f82-3a2e-495d-9f68-ded378fb6af5",
+            "label": "bg_top",
+            "texture": {
+                "key": "pizza",
+                "frame": "bg_top"
+            },
+            "x": 780,
+            "y": 315.5
+        },
+        {
+            "type": "Image",
+            "id": "95d27ecc-405d-4145-ac0d-d0fc3ce2af38",
+            "label": "counter",
+            "texture": {
+                "key": "pizza",
+                "frame": "counter"
+            },
+            "x": 536.736328125,
+            "y": 342.39326086626767,
+            "originX": 0.4744103799339154,
+            "originY": 0.7747132674262517
+        },
+        {
+            "type": "Image",
+            "id": "71a29e79-c79e-44b5-a1ba-b64a075a7ccf",
+            "label": "fence",
+            "texture": {
+                "key": "pizza",
+                "frame": "fence"
+            },
+            "x": 935.5928955078125,
+            "y": 343.0638699160457,
+            "originX": 1.0023819327928043,
+            "originY": 0.8486652197981803
+        },
+        {
+            "type": "Image",
+            "id": "13a5dd17-3a1b-4dc2-8b79-7b2635a37a6a",
+            "label": "seat3",
+            "texture": {
+                "key": "pizza",
+                "frame": "seat3"
+            },
+            "x": 901.172119140625,
+            "y": 590.9996948242188,
+            "originX": 0.49693571452814495,
+            "originY": 0.43864849302209724
+        },
+        {
+            "type": "Image",
+            "id": "b40cc027-c99d-4208-a30a-364a5fcd6ac4",
+            "label": "seat4",
+            "texture": {
+                "key": "pizza",
+                "frame": "seat4"
+            },
+            "x": 1025,
+            "y": 478.09355048985185,
+            "originY": 0.4456923811351899
+        },
+        {
+            "type": "Image",
+            "id": "d7c4d263-efa5-4798-807e-635a8f80784b",
+            "label": "table2",
+            "texture": {
+                "key": "pizza",
+                "frame": "table2"
+            },
+            "x": 1039,
+            "y": 630.2025460373151,
+            "originY": 0.7511776817298954
+        },
+        {
+            "type": "Image",
+            "id": "78cfad33-71f7-4e53-98b0-e50e754660ab",
+            "label": "seat1",
+            "texture": {
+                "key": "pizza",
+                "frame": "seat1"
+            },
+            "x": 669,
+            "y": 457.08709927980306,
+            "originY": 0.43580650799508946
+        },
+        {
+            "type": "Image",
+            "id": "db0c1c21-54b6-42b7-9f2e-0be8cc5675aa",
+            "label": "seat2",
+            "texture": {
+                "key": "pizza",
+                "frame": "seat2"
+            },
+            "x": 813.29345703125,
+            "y": 419.7937276738901,
+            "originX": 0.49793483533265087,
+            "originY": 0.44290427096152396
+        },
+        {
+            "type": "Image",
+            "id": "bc649bbe-fec9-420f-912b-f06fc4c42dab",
+            "label": "table1",
+            "texture": {
+                "key": "pizza",
+                "frame": "table1"
+            },
+            "x": 757,
+            "y": 572.0905441920972,
+            "originY": 0.7667868081503476
+        },
+        {
+            "type": "Image",
+            "id": "dae4b04a-c48e-4ce8-99ab-18744e0a8c7b",
+            "label": "microphone",
+            "texture": {
+                "key": "pizza",
+                "frame": "microphone"
+            },
+            "x": 1313.5,
+            "y": 546
+        },
+        {
+            "type": "Image",
+            "id": "4a22c3a0-ca14-4bf8-ab2f-d91cbe110f0f",
+            "label": "piano",
+            "texture": {
+                "key": "pizza",
+                "frame": "piano"
+            },
+            "x": 1373,
+            "y": 428.07596112969276,
+            "originY": 0.8525747032193288
+        },
+        {
+            "type": "Image",
+            "id": "b145eaab-7cd4-4434-b765-5b26f713fb80",
+            "label": "seat5",
+            "texture": {
+                "key": "pizza",
+                "frame": "seat5"
+            },
+            "x": 1278,
+            "y": 441.2780203492165,
+            "originY": 0.09704060698740856
+        },
+        {
+            "type": "Image",
+            "id": "4d095c21-d559-4244-b5d4-cae437a5b9d5",
+            "label": "cable",
+            "texture": {
+                "key": "pizza",
+                "frame": "cable"
+            },
+            "x": 1459.2607421875,
+            "y": 562.9763025966669,
+            "originX": 0.5266776092290097,
+            "originY": 0.3608600010358137
+        },
+        {
+            "type": "Image",
+            "id": "cebc8829-a0ef-482b-a0bb-82043332c0ed",
+            "label": "piano_top",
+            "texture": {
+                "key": "pizza",
+                "frame": "piano_top"
+            },
+            "x": 1356.5,
+            "y": 589.0844116210938,
+            "originY": 0.8941017275077608
+        },
+        {
+            "type": "Container",
+            "id": "b82987ba-388f-43bd-b10e-6ecbff521952",
+            "label": "table",
+            "x": 363.8219909667969,
+            "y": 443.4971792214378,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "66ce884a-25e2-4887-9273-f9214c8b39ee",
+                    "label": "table_asset",
+                    "texture": {
+                        "key": "pizza",
+                        "frame": "table"
+                    },
+                    "x": 0.17800626849913215,
+                    "y": 29.50280896541858
+                },
+                {
+                    "type": "Sprite",
+                    "id": "6333d442-4907-40a8-913d-fb8bac30a901",
+                    "label": "register",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.hoverCallback": "() => this.onRegisterOver()",
+                    "SimpleButton.pixelPerfect": true,
+                    "SimpleButton.useHandCursor": false,
+                    "texture": {
+                        "key": "pizza",
+                        "frame": "cash/cash0001"
+                    },
+                    "x": -18.821993731500868,
+                    "y": -104.49719103458142
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "id": "9a0d1980-d714-4438-a1f2-76cffe2f810f",
+            "label": "seat",
+            "texture": {
+                "key": "pizza",
+                "frame": "seat"
+            },
+            "x": 497,
+            "y": 410.01648244986114,
+            "originY": 0.10210177135787518
+        },
+        {
+            "type": "Image",
+            "id": "ab7ac15c-e724-4773-bd5c-93489e9f2d01",
+            "label": "seat6",
+            "texture": {
+                "key": "pizza",
+                "frame": "seat"
+            },
+            "x": 500,
+            "y": 494.61068855888533,
+            "originY": 0.11757930348010708
+        },
+        {
+            "type": "Image",
+            "id": "e08977d6-5640-4956-816f-4b7289167877",
+            "label": "table_top",
+            "texture": {
+                "key": "pizza",
+                "frame": "table_top"
+            },
+            "x": 323.5,
+            "y": 570.3386740826743,
+            "originY": 0.6368073924050502
+        },
+        {
+            "type": "Image",
+            "id": "29d7feba-69fd-4d1d-be8c-934c16049a1b",
+            "label": "seats",
+            "texture": {
+                "key": "pizza",
+                "frame": "seats"
+            },
+            "x": 705.5,
+            "y": 791.5489931747186,
+            "originY": 0.7288506174351177
+        },
+        {
+            "type": "Image",
+            "id": "c2f229c9-8b94-47a8-8b3d-a0b7cc170f9c",
+            "label": "fg",
+            "texture": {
+                "key": "pizza",
+                "frame": "fg"
+            },
+            "x": 1595,
+            "y": 974,
+            "originX": 1,
+            "originY": 1
+        },
+        {
+            "type": "Container",
+            "id": "7b591c7f-18a9-4c80-9534-dda203fbfe27",
+            "label": "sit_hits",
+            "x": 443,
+            "y": 322,
+            "list": [
+                {
+                    "type": "Ellipse",
+                    "id": "0645db3d-8045-4871-8ee9-7a8bd37c831e",
+                    "label": "sit_hit",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(494, 426)",
+                    "Zone.useHandCursor": false,
+                    "x": 54,
+                    "y": 111,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 72,
+                    "height": 64
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "049475a2-322c-4a38-834c-96e2640e3bb0",
+                    "label": "sit_hit_1",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(498, 510)",
+                    "Zone.useHandCursor": false,
+                    "x": 57,
+                    "y": 193,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 72,
+                    "height": 64
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "485a58ce-9b74-455f-92f0-1e6212355402",
+                    "label": "sit_hit_2",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(438, 586)",
+                    "Zone.useHandCursor": false,
+                    "y": 269,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 72,
+                    "height": 64
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "7daaad9c-1eee-4add-8b6a-ee072d7b0a97",
+                    "label": "sit_hit_3",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(1280, 456)",
+                    "Zone.useHandCursor": false,
+                    "x": 836,
+                    "y": 143,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 72,
+                    "height": 64
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "dc120bc7-be50-4b3c-a315-0a5c04d1057d",
+                    "label": "sit_hit_4",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(670, 480)",
+                    "Zone.useHandCursor": false,
+                    "x": 230,
+                    "y": 167,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 80,
+                    "height": 68
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "3ae97879-464a-4e7c-93c2-deeb4696feea",
+                    "label": "sit_hit_5",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(810, 444)",
+                    "Zone.useHandCursor": false,
+                    "x": 366,
+                    "y": 125,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 80,
+                    "height": 68
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "7121350b-48f4-4040-86c3-4282751b7255",
+                    "label": "sit_hit_6",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(912, 612)",
+                    "Zone.useHandCursor": false,
+                    "x": 466,
+                    "y": 295,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 80,
+                    "height": 68
+                },
+                {
+                    "type": "Ellipse",
+                    "id": "798167aa-295c-4965-997c-163de0f9177f",
+                    "label": "sit_hit_7",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(1028, 506)",
+                    "Zone.useHandCursor": false,
+                    "x": 584,
+                    "y": 189,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 80,
+                    "height": 68
+                },
+                {
+                    "type": "Rectangle",
+                    "id": "7702d95e-02b2-45ab-80a8-9f57f2b43d2d",
+                    "label": "sit_hit_8",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.callback": "() => this.world.client.sendMove(492, 312)",
+                    "Zone.useHandCursor": false,
+                    "x": 57,
+                    "isFilled": true,
+                    "fillColor": "#19cc80",
+                    "fillAlpha": 0.5,
+                    "width": 80,
+                    "height": 64
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "lists": [
+        {
+            "id": "c20ccbae-ea16-4f66-986d-e6cd505b89b2",
+            "label": "sort",
+            "objectIds": [
+                "c2f229c9-8b94-47a8-8b3d-a0b7cc170f9c",
+                "29d7feba-69fd-4d1d-be8c-934c16049a1b",
+                "b82987ba-388f-43bd-b10e-6ecbff521952",
+                "ab7ac15c-e724-4773-bd5c-93489e9f2d01",
+                "9a0d1980-d714-4438-a1f2-76cffe2f810f",
+                "e08977d6-5640-4956-816f-4b7289167877",
+                "cebc8829-a0ef-482b-a0bb-82043332c0ed",
+                "4d095c21-d559-4244-b5d4-cae437a5b9d5",
+                "b145eaab-7cd4-4434-b765-5b26f713fb80",
+                "dae4b04a-c48e-4ce8-99ab-18744e0a8c7b",
+                "4a22c3a0-ca14-4bf8-ab2f-d91cbe110f0f",
+                "bc649bbe-fec9-420f-912b-f06fc4c42dab",
+                "db0c1c21-54b6-42b7-9f2e-0be8cc5675aa",
+                "78cfad33-71f7-4e53-98b0-e50e754660ab",
+                "d7c4d263-efa5-4798-807e-635a8f80784b",
+                "b40cc027-c99d-4208-a30a-364a5fcd6ac4",
+                "13a5dd17-3a1b-4dc2-8b79-7b2635a37a6a",
+                "71a29e79-c79e-44b5-a1ba-b64a075a7ccf",
+                "95d27ecc-405d-4145-ac0d-d0fc3ce2af38"
+            ]
+        }
+    ]
+}

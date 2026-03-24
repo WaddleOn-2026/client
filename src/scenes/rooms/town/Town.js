@@ -1,6 +1,6 @@
 import RoomScene from '../RoomScene'
 
-import { Animation, Button, MoveTo, SimpleButton } from '@components/components'
+import { Animation, Button, MoveTo, SimpleButton, Zone } from '@components/components'
 
 
 /* START OF COMPILED CODE */
@@ -11,11 +11,11 @@ export default class Town extends RoomScene {
         super("Town");
 
         /** @type {Phaser.GameObjects.Sprite} */
-        this.canopy_lights;
+        this.dance_door;
         /** @type {Phaser.GameObjects.Sprite} */
-        this.disco_lights;
-        /** @type {Phaser.GameObjects.Image} */
-        this.disco;
+        this.stars_light;
+        /** @type {Phaser.GameObjects.Ellipse} */
+        this.seat1_hitbox;
         /** @type {Array<Phaser.GameObjects.Image|Phaser.GameObjects.Sprite>} */
         this.sort;
 
@@ -23,11 +23,11 @@ export default class Town extends RoomScene {
         /* START-USER-CTR-CODE */
 
         this.roomTriggers = {
-            'dock': () => this.triggerRoom(800, 1200, 400),
-            'forts': () => this.triggerRoom(801, 360, 520),
-            'coffee': () => this.triggerRoom(110, 700, 450),
-            'dance': () => this.triggerRoom(120, 300, 560),
-            'gift': () => this.triggerRoom(130, 1036, 520),
+            'dock': () => this.triggerRoom(800, 1270, 390),
+            'forts': () => this.triggerRoom(801, 220, 520),
+            'coffee': () => this.triggerRoom(110, 710, 400),
+            'dance': () => this.triggerRoom(120, 340, 540),
+            'gift': () => this.triggerRoom(130, 1110, 420),
         }
 
         /* END-USER-CTR-CODE */
@@ -42,86 +42,107 @@ export default class Town extends RoomScene {
     /** @returns {void} */
     _create() {
 
-        // bg
-        const bg = this.add.image(-10, 0, "town", "bg");
-        bg.setOrigin(0, 0);
+        // dance_door
+        const dance_door = this.add.sprite(840, 310, "town", "dance_door0001");
 
-        // fg
-        const fg = this.add.image(-63, 976, "town", "fg");
-        fg.setOrigin(0, 1);
-
-        // left_sign
-        const left_sign = this.add.image(179, 450, "town", "left_sign");
-        left_sign.setOrigin(0, 0);
-
-        // right_sign
-        const right_sign = this.add.image(1286, 465, "town", "right_sign");
-        right_sign.setOrigin(0, 0);
+        // background
+        this.add.image(766, 461, "town", "background");
 
         // coffee_door
-        const coffee_door = this.add.image(449, 305, "town", "coffee_door");
-        coffee_door.setOrigin(0, 0);
+        const coffee_door = this.add.image(414, 422, "town", "coffee_door");
 
-        // gift_door
-        const gift_door = this.add.image(995, 294, "town", "gift_door");
-        gift_door.setOrigin(0, 0);
-
-        // canopy
-        const canopy = this.add.image(692, 464, "town", "canopy");
-        canopy.setOrigin(0.49606299212598426, 0.9403669724770642);
-
-        // canopy_lights
-        const canopy_lights = this.add.sprite(648, 548, "town", "canopy_lights0001");
-        canopy_lights.setOrigin(0, 7.142857142857143);
-        canopy_lights.visible = false;
-
-        // canopy_stars
-        const canopy_stars = this.add.image(647, 548, "town", "canopy_stars");
-        canopy_stars.setOrigin(0, 7.142857142857143);
-
-        // disco_lights
-        const disco_lights = this.add.sprite(766, 332, "town", "disco_lights0007");
-        disco_lights.setOrigin(0, 0);
-        disco_lights.visible = false;
-
-        // disco
-        const disco = this.add.image(648, 229, "town", "disco");
-        disco.setOrigin(0, 0);
+        // clothes_door
+        const clothes_door = this.add.image(1108, 375, "town", "clothes_door");
 
         // lights
-        const lights = this.add.sprite(518, -75, "town", "lights0001");
-        lights.setOrigin(0, 0);
+        const lights = this.add.sprite(834, 43, "town", "lights0001");
 
-        // box_1
-        const box_1 = this.add.image(973, 432, "town", "box_1");
-        box_1.setOrigin(0.49382716049382713, 0.6268656716417911);
+        // town_lights
+        const town_lights = this.add.sprite(837, 104, "town", "town_lights0001");
 
-        // box_2
-        const box_2 = this.add.image(954, 483, "town", "box_2");
-        box_2.setOrigin(0.49504950495049505, 0.6736842105263158);
+        // audio
+        const audio = this.add.sprite(840, 321, "town", "audio0001");
 
-        // box_3
-        const box_3 = this.add.image(1148, 581, "town", "box_3");
-        box_3.setOrigin(0.4943820224719101, 0.5569620253164557);
+        // places_top
+        this.add.image(837, 300, "town", "places_top");
 
-        // chair_2
-        const chair_2 = this.add.image(436, 462, "town", "chair_2");
-        chair_2.setOrigin(0.49382716049382713, 0.27358490566037735);
+        // signs
+        this.add.image(761, 286, "town", "signs");
 
-        // table_2
-        const table_2 = this.add.image(485, 523, "town", "table_2");
-        table_2.setOrigin(0.5, 0.7864077669902912);
+        // gift
+        this.add.image(1067, 177.5, "town", "gift");
 
-        // chair_1
-        const chair_1 = this.add.image(402, 511, "town", "chair_1");
-        chair_1.setOrigin(0.49411764705882355, 0.2857142857142857);
+        // chair
+        const chair = this.add.image(542, 455.06994634463103, "town", "chair");
+        chair.setOrigin(0.5, 0.38614520890595116);
 
-        // table_1
-        const table_1 = this.add.image(455, 575, "town", "table_1");
-        table_1.setOrigin(0.49572649572649574, 0.7830188679245284);
+        // chair1
+        const chair1 = this.add.image(696, 446.42839443989897, "town", "chair1");
+        chair1.setOrigin(0.5, 0.40881275389315147);
+
+        // table
+        const table = this.add.image(620, 495.1636787290502, "town", "table");
+        table.setOrigin(0.5, 0.7064055445205555);
+
+        // clothes
+        const clothes = this.add.image(1199, 484.0495073644264, "town", "clothes");
+        clothes.setOrigin(0.5, 0.6134740141640513);
+
+        // table_top
+        const table_top = this.add.image(257, 544.561774596373, "town", "table_top");
+        table_top.setOrigin(0.5, 0.7336563484864924);
+
+        // dance_awning
+        const dance_awning = this.add.image(846, 443.1631167600251, "town", "dance_awning");
+        dance_awning.setOrigin(0.5, 0.9174662301134887);
+
+        // stars_light
+        const stars_light = this.add.sprite(845, 443.87874766489557, "town", "stars_light0001");
+        stars_light.setOrigin(0.5, 2.9784374559983604);
+        stars_light.visible = false;
+
+        // stars
+        const stars = this.add.image(846, 444.4060755243094, "town", "stars");
+        stars.setOrigin(0.5, 3.3131758304922005);
+
+        // dance_pass
+        const dance_pass = this.add.image(944, 446.7476288557743, "town", "dance_pass");
+        dance_pass.setOrigin(0.5, 0.585173076669211);
+
+        // bottom_left
+        const bottom_left = this.add.image(203, 693.7814852479618, "town", "bottom_left");
+        bottom_left.setOrigin(0.5, 0.34547459508524264);
+
+        // bottom_right
+        const bottom_right = this.add.image(1506, 625, "town", "bottom_right");
+
+        // fg
+        const fg = this.add.image(1638, 986.5, "town", "foreground");
+        fg.setOrigin(1, 1);
+
+        // seat1_hitbox
+        const seat1_hitbox = this.add.ellipse(692, 469, 90, 70);
+        seat1_hitbox.isFilled = true;
+        seat1_hitbox.fillColor = 1690752;
+        seat1_hitbox.fillAlpha = 0.5;
+
+        // seat_hitbox
+        const seat_hitbox = this.add.ellipse(549, 484, 90, 70);
+        seat_hitbox.isFilled = true;
+        seat_hitbox.fillColor = 1690752;
+        seat_hitbox.fillAlpha = 0.5;
 
         // lists
-        const sort = [fg, box_2, box_1, box_3, chair_2, chair_1, table_1, table_2, canopy, canopy_stars, canopy_lights];
+        const sort = [table_top, chair, table, chair1, dance_awning, bottom_left, bottom_right, stars_light, stars, fg];
+
+        // dance_door (components)
+        const dance_doorSimpleButton = new SimpleButton(dance_door);
+        dance_doorSimpleButton.hoverCallback = () => this.onDanceDoorOver();
+        dance_doorSimpleButton.hoverOutCallback = () => this.onDanceDoorOut();
+        dance_doorSimpleButton.pixelPerfect = true;
+        const dance_doorMoveTo = new MoveTo(dance_door);
+        dance_doorMoveTo.x = 850;
+        dance_doorMoveTo.y = 440;
 
         // coffee_door (components)
         const coffee_doorButton = new Button(coffee_door);
@@ -129,51 +150,52 @@ export default class Town extends RoomScene {
         coffee_doorButton.activeFrame = false;
         coffee_doorButton.pixelPerfect = true;
         const coffee_doorMoveTo = new MoveTo(coffee_door);
-        coffee_doorMoveTo.x = 550;
-        coffee_doorMoveTo.y = 450;
+        coffee_doorMoveTo.x = 430;
+        coffee_doorMoveTo.y = 470;
 
-        // gift_door (components)
-        const gift_doorButton = new Button(gift_door);
-        gift_doorButton.spriteName = "gift_door";
-        gift_doorButton.activeFrame = false;
-        gift_doorButton.pixelPerfect = true;
-        const gift_doorMoveTo = new MoveTo(gift_door);
-        gift_doorMoveTo.x = 1010;
-        gift_doorMoveTo.y = 466;
-
-        // canopy (components)
-        const canopySimpleButton = new SimpleButton(canopy);
-        canopySimpleButton.hoverCallback = () => this.onCanopyOver();
-        canopySimpleButton.hoverOutCallback = () => this.onCanopyOut();
-        const canopyMoveTo = new MoveTo(canopy);
-        canopyMoveTo.x = 684;
-        canopyMoveTo.y = 410;
-
-        // canopy_lights (components)
-        const canopy_lightsAnimation = new Animation(canopy_lights);
-        canopy_lightsAnimation.key = "canopy_lights";
-        canopy_lightsAnimation.end = 57;
-        canopy_lightsAnimation.autoPlay = false;
-        canopy_lightsAnimation.showOnStart = true;
-        canopy_lightsAnimation.hideOnComplete = true;
-
-        // disco_lights (components)
-        const disco_lightsAnimation = new Animation(disco_lights);
-        disco_lightsAnimation.key = "disco_lights";
-        disco_lightsAnimation.end = 57;
-        disco_lightsAnimation.autoPlay = false;
-        disco_lightsAnimation.showOnStart = true;
-        disco_lightsAnimation.hideOnComplete = true;
+        // clothes_door (components)
+        const clothes_doorButton = new Button(clothes_door);
+        clothes_doorButton.spriteName = "clothes_door";
+        clothes_doorButton.activeFrame = false;
+        clothes_doorButton.pixelPerfect = true;
+        const clothes_doorMoveTo = new MoveTo(clothes_door);
+        clothes_doorMoveTo.x = 1090;
+        clothes_doorMoveTo.y = 460;
 
         // lights (components)
         const lightsAnimation = new Animation(lights);
         lightsAnimation.key = "lights";
-        lightsAnimation.end = 69;
-        lightsAnimation.repeatDelay = 1;
+        lightsAnimation.end = 48;
 
-        this.canopy_lights = canopy_lights;
-        this.disco_lights = disco_lights;
-        this.disco = disco;
+        // town_lights (components)
+        const town_lightsAnimation = new Animation(town_lights);
+        town_lightsAnimation.key = "town_lights";
+        town_lightsAnimation.end = 170;
+
+        // audio (components)
+        const audioAnimation = new Animation(audio);
+        audioAnimation.key = "audio";
+        audioAnimation.end = 12;
+
+        // stars_light (components)
+        const stars_lightAnimation = new Animation(stars_light);
+        stars_lightAnimation.key = "stars_light";
+        stars_lightAnimation.end = 118;
+        stars_lightAnimation.autoPlay = false;
+
+        // seat1_hitbox (components)
+        const seat1_hitboxZone = new Zone(seat1_hitbox);
+        seat1_hitboxZone.callback = () => this.world.client.sendMove(694, 464);
+        seat1_hitboxZone.useHandCursor = false;
+
+        // seat_hitbox (components)
+        const seat_hitboxZone = new Zone(seat_hitbox);
+        seat_hitboxZone.callback = () => this.world.client.sendMove(544, 468);
+        seat_hitboxZone.useHandCursor = false;
+
+        this.dance_door = dance_door;
+        this.stars_light = stars_light;
+        this.seat1_hitbox = seat1_hitbox;
         this.sort = sort;
 
         this.events.emit("scene-awake");
@@ -182,16 +204,16 @@ export default class Town extends RoomScene {
 
     /* START-USER-CODE */
 
-    onCanopyOver() {
-        this.disco.setFrame('disco-hover')
-        this.canopy_lights.__Animation.play()
-        this.disco_lights.__Animation.play()
+    onDanceDoorOver() {
+        this.dance_door.play("dance_open");
+        this.stars_light.visible = true;
+        this.stars_light.__Animation.play();
     }
 
-    onCanopyOut() {
-        this.disco.setFrame('disco')
-        this.canopy_lights.__Animation.stop()
-        this.disco_lights.__Animation.stop()
+    onDanceDoorOut() {
+        this.dance_door.play("dance_close");
+        this.stars_light.visible = false;
+        this.stars_light.__Animation.stop();
     }
 
     /* END-USER-CODE */

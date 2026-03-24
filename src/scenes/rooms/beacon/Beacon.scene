@@ -1,0 +1,205 @@
+{
+    "id": "0b9a6ddc-1414-4c71-b567-c12326da1722",
+    "sceneType": "SCENE",
+    "settings": {
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "superClassName": "RoomScene",
+        "preloadMethodName": "_preload",
+        "preloadPackFiles": [
+            "yukon/assets/media/rooms/beacon/beacon-pack.json"
+        ],
+        "createMethodName": "_create",
+        "sceneKey": "Beacon",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Image",
+            "id": "34763451-abfd-4df8-9845-bfd20e6cbe1f",
+            "label": "bg",
+            "scope": "CLASS",
+            "texture": {
+                "key": "beacon",
+                "frame": "bg"
+            },
+            "x": 731,
+            "y": 450
+        },
+        {
+            "type": "Image",
+            "id": "52719624-6921-43e4-8c14-9998c19ef353",
+            "label": "fence",
+            "texture": {
+                "key": "beacon",
+                "frame": "fence"
+            },
+            "x": 170.65515078920563,
+            "y": 562.7136840820312,
+            "originX": 0.4489941027028169,
+            "originY": 0.33021956598163776
+        },
+        {
+            "type": "Image",
+            "id": "347b9b4d-8b2b-423f-9890-1c9a81ecb33a",
+            "label": "jetpack",
+            "components": [
+                "Button",
+                "ShowHint",
+                "MoveTo"
+            ],
+            "Button.spriteName": "jetpack",
+            "Button.activeFrame": false,
+            "ShowHint.text": "jetpack_hint",
+            "MoveTo.x": "1300",
+            "MoveTo.y": "620",
+            "texture": {
+                "key": "beacon",
+                "frame": "jetpack"
+            },
+            "x": 1322,
+            "y": 570.5
+        },
+        {
+            "type": "Container",
+            "id": "895a6c6f-9d2b-4705-bfc1-69a623e6a02e",
+            "label": "light",
+            "x": 709.4080313472564,
+            "y": 533.380897754706,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "47de9cdf-a885-4bc6-844c-753ac3c4b977",
+                    "label": "light_on",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "beacon",
+                        "frame": "light_on"
+                    },
+                    "x": -11.408063346455947,
+                    "y": -155.38087123692003
+                },
+                {
+                    "type": "Sprite",
+                    "id": "bf559228-5e5d-4753-bf9a-8a97ae398449",
+                    "label": "light_off",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "light_off/light_off",
+                    "Animation.end": 25,
+                    "Animation.repeat": 0,
+                    "Animation.autoPlay": false,
+                    "texture": {
+                        "key": "beacon",
+                        "frame": "light_off/light_off0001"
+                    },
+                    "x": -13.408063346455947,
+                    "y": -122.38087123692003,
+                    "visible": false
+                },
+                {
+                    "type": "Image",
+                    "id": "9a07e8df-90fa-456d-9807-b0aee418bc55",
+                    "label": "light_front",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "beacon",
+                        "frame": "light_front"
+                    },
+                    "x": -11.408063346455947,
+                    "y": -146.38087123692003,
+                    "visible": false
+                },
+                {
+                    "type": "Sprite",
+                    "id": "e5049180-5d12-4f37-b7f8-63cc855cc466",
+                    "label": "switch_light",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.changeSwitch()",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "beacon",
+                        "frame": "switch/switch0001"
+                    },
+                    "x": -233.40806334645595,
+                    "y": -44.38087123692003
+                },
+                {
+                    "type": "Image",
+                    "id": "9937dd63-c60c-494e-b0dd-d5a0e774d592",
+                    "label": "light_front_on",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "beacon",
+                        "frame": "light_front_on"
+                    },
+                    "x": -10.408063346455947,
+                    "y": -108.38087123692003
+                },
+                {
+                    "type": "Image",
+                    "id": "b2e099c4-2f5d-4223-be75-f5b48de04971",
+                    "label": "light_front_top",
+                    "texture": {
+                        "key": "beacon",
+                        "frame": "light_front_top"
+                    },
+                    "x": 7.591936653544053,
+                    "y": -436.38087123692003
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "id": "00218762-7089-41fd-9a09-e48d96bbd8e4",
+            "label": "telescope",
+            "components": [
+                "SimpleButton"
+            ],
+            "SimpleButton.pixelPerfect": true,
+            "texture": {
+                "key": "beacon",
+                "frame": "telescope"
+            },
+            "x": 249,
+            "y": 295
+        },
+        {
+            "type": "Image",
+            "id": "d06f4f2a-d22e-491c-bca3-761cdf196a07",
+            "label": "fg",
+            "texture": {
+                "key": "beacon",
+                "frame": "fg"
+            },
+            "x": 40.623130798339844,
+            "y": 870.3776509727397,
+            "originX": 0.015647292313353846,
+            "originY": 0.8180850492548262
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "lists": [
+        {
+            "id": "c534e92b-677e-437a-aaf0-df9234ab1403",
+            "label": "sort",
+            "objectIds": [
+                "d06f4f2a-d22e-491c-bca3-761cdf196a07",
+                "52719624-6921-43e4-8c14-9998c19ef353",
+                "895a6c6f-9d2b-4705-bfc1-69a623e6a02e"
+            ]
+        }
+    ]
+}
