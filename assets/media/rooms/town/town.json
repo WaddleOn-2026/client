@@ -1,0 +1,7519 @@
+{
+	"textures": [
+		{
+			"image": "town-0.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2048,
+				"h": 2048
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "background",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1745,
+						"h": 1082
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1745,
+						"h": 1082
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 1745,
+						"h": 1082
+					}
+				},
+				{
+					"filename": "bottom_right",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 264,
+						"h": 494
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 264,
+						"h": 494
+					},
+					"frame": {
+						"x": 1748,
+						"y": 1,
+						"w": 264,
+						"h": 494
+					}
+				},
+				{
+					"filename": "town_lights0123",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 115,
+						"y": 13,
+						"w": 298,
+						"h": 232
+					},
+					"frame": {
+						"x": 1748,
+						"y": 497,
+						"w": 298,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0054",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 117,
+						"y": 13,
+						"w": 296,
+						"h": 232
+					},
+					"frame": {
+						"x": 1748,
+						"y": 731,
+						"w": 296,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0122",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 118,
+						"y": 13,
+						"w": 295,
+						"h": 232
+					},
+					"frame": {
+						"x": 1748,
+						"y": 965,
+						"w": 295,
+						"h": 232
+					}
+				},
+				{
+					"filename": "foreground",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1744,
+						"h": 249
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1744,
+						"h": 249
+					},
+					"frame": {
+						"x": 1,
+						"y": 1085,
+						"w": 1744,
+						"h": 249
+					}
+				},
+				{
+					"filename": "town_lights0053",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 114,
+						"y": 13,
+						"w": 300,
+						"h": 232
+					},
+					"frame": {
+						"x": 1747,
+						"y": 1199,
+						"w": 300,
+						"h": 232
+					}
+				},
+				{
+					"filename": "signs-es",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1128,
+						"h": 264
+					},
+					"spriteSourceSize": {
+						"x": 15,
+						"y": 0,
+						"w": 1108,
+						"h": 264
+					},
+					"frame": {
+						"x": 1,
+						"y": 1336,
+						"w": 1108,
+						"h": 264
+					}
+				},
+				{
+					"filename": "bottom_left",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 618,
+						"h": 435
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 618,
+						"h": 435
+					},
+					"frame": {
+						"x": 1111,
+						"y": 1336,
+						"w": 618,
+						"h": 435
+					}
+				},
+				{
+					"filename": "town_lights0051",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 107,
+						"y": 13,
+						"w": 313,
+						"h": 231
+					},
+					"frame": {
+						"x": 1731,
+						"y": 1433,
+						"w": 313,
+						"h": 231
+					}
+				},
+				{
+					"filename": "town_lights0125",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 108,
+						"y": 13,
+						"w": 310,
+						"h": 232
+					},
+					"frame": {
+						"x": 1731,
+						"y": 1666,
+						"w": 310,
+						"h": 232
+					}
+				},
+				{
+					"filename": "signs",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1128,
+						"h": 264
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 1,
+						"w": 1122,
+						"h": 259
+					},
+					"frame": {
+						"x": 1,
+						"y": 1773,
+						"w": 1122,
+						"h": 259
+					}
+				},
+				{
+					"filename": "town_lights0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1125,
+						"y": 1773,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1125,
+						"y": 1773,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1125,
+						"y": 1773,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1125,
+						"y": 1773,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1125,
+						"y": 1773,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1125,
+						"y": 1773,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1125,
+						"y": 1773,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1125,
+						"y": 1773,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1125,
+						"y": 1773,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "clothes_door-hover",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 83,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 0,
+						"w": 78,
+						"h": 160
+					},
+					"frame": {
+						"x": 1651,
+						"y": 1773,
+						"w": 78,
+						"h": 160
+					}
+				},
+				{
+					"filename": "audio0001",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 348,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 348,
+						"h": 64
+					},
+					"frame": {
+						"x": 1651,
+						"y": 1935,
+						"w": 348,
+						"h": 64
+					}
+				},
+				{
+					"filename": "audio0002",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 348,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 348,
+						"h": 64
+					},
+					"frame": {
+						"x": 1651,
+						"y": 1935,
+						"w": 348,
+						"h": 64
+					}
+				},
+				{
+					"filename": "stars_light0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 12,
+						"w": 44,
+						"h": 39
+					},
+					"frame": {
+						"x": 2001,
+						"y": 1900,
+						"w": 44,
+						"h": 39
+					}
+				},
+				{
+					"filename": "stars_light0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 12,
+						"w": 44,
+						"h": 39
+					},
+					"frame": {
+						"x": 2001,
+						"y": 1941,
+						"w": 44,
+						"h": 39
+					}
+				},
+				{
+					"filename": "stars_light0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 12,
+						"w": 44,
+						"h": 39
+					},
+					"frame": {
+						"x": 2001,
+						"y": 1941,
+						"w": 44,
+						"h": 39
+					}
+				},
+				{
+					"filename": "stars_light0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 12,
+						"w": 44,
+						"h": 39
+					},
+					"frame": {
+						"x": 2001,
+						"y": 1941,
+						"w": 44,
+						"h": 39
+					}
+				},
+				{
+					"filename": "stars_light0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 12,
+						"w": 44,
+						"h": 39
+					},
+					"frame": {
+						"x": 2001,
+						"y": 1941,
+						"w": 44,
+						"h": 39
+					}
+				},
+				{
+					"filename": "stars_light0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 12,
+						"w": 44,
+						"h": 39
+					},
+					"frame": {
+						"x": 2001,
+						"y": 1941,
+						"w": 44,
+						"h": 39
+					}
+				},
+				{
+					"filename": "stars_light0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 12,
+						"w": 44,
+						"h": 39
+					},
+					"frame": {
+						"x": 2001,
+						"y": 1941,
+						"w": 44,
+						"h": 39
+					}
+				},
+				{
+					"filename": "stars_light0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 12,
+						"w": 44,
+						"h": 39
+					},
+					"frame": {
+						"x": 2001,
+						"y": 1941,
+						"w": 44,
+						"h": 39
+					}
+				},
+				{
+					"filename": "stars_light0065",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 85,
+						"y": 10,
+						"w": 41,
+						"h": 40
+					},
+					"frame": {
+						"x": 2001,
+						"y": 1982,
+						"w": 41,
+						"h": 40
+					}
+				},
+				{
+					"filename": "stars",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 118,
+						"h": 46
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 118,
+						"h": 46
+					},
+					"frame": {
+						"x": 1651,
+						"y": 2001,
+						"w": 118,
+						"h": 46
+					}
+				},
+				{
+					"filename": "dance_pass",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 70,
+						"h": 44
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 70,
+						"h": 44
+					},
+					"frame": {
+						"x": 1771,
+						"y": 2001,
+						"w": 70,
+						"h": 44
+					}
+				},
+				{
+					"filename": "stars_light0066",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 85,
+						"y": 10,
+						"w": 41,
+						"h": 40
+					},
+					"frame": {
+						"x": 1843,
+						"y": 2001,
+						"w": 41,
+						"h": 40
+					}
+				},
+				{
+					"filename": "stars_light0067",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 85,
+						"y": 10,
+						"w": 41,
+						"h": 40
+					},
+					"frame": {
+						"x": 1843,
+						"y": 2001,
+						"w": 41,
+						"h": 40
+					}
+				},
+				{
+					"filename": "stars_light0068",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 85,
+						"y": 10,
+						"w": 41,
+						"h": 40
+					},
+					"frame": {
+						"x": 1843,
+						"y": 2001,
+						"w": 41,
+						"h": 40
+					}
+				},
+				{
+					"filename": "stars_light0069",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 85,
+						"y": 10,
+						"w": 41,
+						"h": 40
+					},
+					"frame": {
+						"x": 1843,
+						"y": 2001,
+						"w": 41,
+						"h": 40
+					}
+				},
+				{
+					"filename": "stars_light0070",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 85,
+						"y": 10,
+						"w": 41,
+						"h": 40
+					},
+					"frame": {
+						"x": 1843,
+						"y": 2001,
+						"w": 41,
+						"h": 40
+					}
+				},
+				{
+					"filename": "stars_light0071",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 85,
+						"y": 10,
+						"w": 41,
+						"h": 40
+					},
+					"frame": {
+						"x": 1843,
+						"y": 2001,
+						"w": 41,
+						"h": 40
+					}
+				},
+				{
+					"filename": "stars_light0072",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 85,
+						"y": 10,
+						"w": 41,
+						"h": 40
+					},
+					"frame": {
+						"x": 1843,
+						"y": 2001,
+						"w": 41,
+						"h": 40
+					}
+				},
+				{
+					"filename": "audio0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 348,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 2,
+						"w": 346,
+						"h": 61
+					},
+					"frame": {
+						"x": 1,
+						"y": 1602,
+						"w": 346,
+						"h": 61
+					}
+				},
+				{
+					"filename": "audio0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 348,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 2,
+						"w": 346,
+						"h": 61
+					},
+					"frame": {
+						"x": 1,
+						"y": 1602,
+						"w": 346,
+						"h": 61
+					}
+				},
+				{
+					"filename": "audio0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 348,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 2,
+						"w": 346,
+						"h": 61
+					},
+					"frame": {
+						"x": 1,
+						"y": 1602,
+						"w": 346,
+						"h": 61
+					}
+				},
+				{
+					"filename": "audio0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 348,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 2,
+						"w": 346,
+						"h": 61
+					},
+					"frame": {
+						"x": 1,
+						"y": 1602,
+						"w": 346,
+						"h": 61
+					}
+				},
+				{
+					"filename": "audio0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 348,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 2,
+						"w": 346,
+						"h": 61
+					},
+					"frame": {
+						"x": 1,
+						"y": 1602,
+						"w": 346,
+						"h": 61
+					}
+				},
+				{
+					"filename": "audio0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 348,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 2,
+						"w": 346,
+						"h": 61
+					},
+					"frame": {
+						"x": 1,
+						"y": 1602,
+						"w": 346,
+						"h": 61
+					}
+				},
+				{
+					"filename": "audio0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 348,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 2,
+						"w": 346,
+						"h": 61
+					},
+					"frame": {
+						"x": 1,
+						"y": 1602,
+						"w": 346,
+						"h": 61
+					}
+				},
+				{
+					"filename": "audio0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 348,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 2,
+						"w": 346,
+						"h": 61
+					},
+					"frame": {
+						"x": 1,
+						"y": 1602,
+						"w": 346,
+						"h": 61
+					}
+				},
+				{
+					"filename": "audio0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 348,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 2,
+						"w": 346,
+						"h": 61
+					},
+					"frame": {
+						"x": 1,
+						"y": 1602,
+						"w": 346,
+						"h": 61
+					}
+				},
+				{
+					"filename": "audio0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 348,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 2,
+						"w": 346,
+						"h": 61
+					},
+					"frame": {
+						"x": 1,
+						"y": 1602,
+						"w": 346,
+						"h": 61
+					}
+				},
+				{
+					"filename": "table",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 106,
+						"h": 88
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 106,
+						"h": 88
+					},
+					"frame": {
+						"x": 1,
+						"y": 1665,
+						"w": 106,
+						"h": 88
+					}
+				},
+				{
+					"filename": "dance_door0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 89,
+						"w": 87,
+						"h": 105
+					},
+					"frame": {
+						"x": 109,
+						"y": 1665,
+						"w": 87,
+						"h": 105
+					}
+				},
+				{
+					"filename": "dance_door0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 90,
+						"w": 87,
+						"h": 104
+					},
+					"frame": {
+						"x": 198,
+						"y": 1665,
+						"w": 87,
+						"h": 104
+					}
+				},
+				{
+					"filename": "dance_door0015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 92,
+						"w": 86,
+						"h": 104
+					},
+					"frame": {
+						"x": 287,
+						"y": 1665,
+						"w": 86,
+						"h": 104
+					}
+				},
+				{
+					"filename": "stars_light0017",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 349,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "clothes",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 113,
+						"h": 115
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 113,
+						"h": 115
+					},
+					"frame": {
+						"x": 375,
+						"y": 1656,
+						"w": 113,
+						"h": 115
+					}
+				},
+				{
+					"filename": "stars_light0018",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0019",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0020",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0021",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0022",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0023",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0024",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0034",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0035",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0036",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0042",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0043",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0044",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0050",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0051",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0052",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0082",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0083",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0084",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0085",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0086",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0087",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0088",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0098",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0099",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0100",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0106",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0107",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0108",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0114",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0115",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0116",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 477,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "dance_door0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 81,
+						"w": 88,
+						"h": 113
+					},
+					"frame": {
+						"x": 490,
+						"y": 1656,
+						"w": 88,
+						"h": 113
+					}
+				},
+				{
+					"filename": "dance_door0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 82,
+						"w": 88,
+						"h": 112
+					},
+					"frame": {
+						"x": 580,
+						"y": 1656,
+						"w": 88,
+						"h": 112
+					}
+				},
+				{
+					"filename": "stars_light0025",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 605,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0033",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 605,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0037",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 605,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0041",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 605,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0045",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 605,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0049",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 605,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0053",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 605,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0089",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 605,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0097",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 605,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0101",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 605,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0109",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 605,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0113",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 605,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0117",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 605,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "dance_door0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 92,
+						"w": 86,
+						"h": 103
+					},
+					"frame": {
+						"x": 670,
+						"y": 1656,
+						"w": 86,
+						"h": 103
+					}
+				},
+				{
+					"filename": "dance_door0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 93,
+						"w": 86,
+						"h": 103
+					},
+					"frame": {
+						"x": 670,
+						"y": 1656,
+						"w": 86,
+						"h": 103
+					}
+				},
+				{
+					"filename": "dance_door0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 92,
+						"w": 86,
+						"h": 103
+					},
+					"frame": {
+						"x": 670,
+						"y": 1656,
+						"w": 86,
+						"h": 103
+					}
+				},
+				{
+					"filename": "stars_light0026",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 733,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0038",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 733,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0046",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 733,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0054",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 733,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0090",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 733,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0102",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 733,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0105",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 733,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0110",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 733,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0118",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 733,
+						"y": 1602,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "dance_door0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 28,
+						"w": 94,
+						"h": 166
+					},
+					"frame": {
+						"x": 861,
+						"y": 1602,
+						"w": 94,
+						"h": 166
+					}
+				},
+				{
+					"filename": "gift",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 109
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 109
+					},
+					"frame": {
+						"x": 758,
+						"y": 1656,
+						"w": 76,
+						"h": 109
+					}
+				},
+				{
+					"filename": "dance_door0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 28,
+						"w": 94,
+						"h": 166
+					},
+					"frame": {
+						"x": 957,
+						"y": 1602,
+						"w": 94,
+						"h": 166
+					}
+				}
+			]
+		},
+		{
+			"image": "town-1.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2048,
+				"h": 1930
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "signs-pt",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1128,
+						"h": 264
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 7,
+						"w": 1122,
+						"h": 257
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 1122,
+						"h": 257
+					}
+				},
+				{
+					"filename": "town_lights0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1125,
+						"y": 1,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0041",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 65,
+						"y": 13,
+						"w": 396,
+						"h": 232
+					},
+					"frame": {
+						"x": 1651,
+						"y": 1,
+						"w": 396,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0135",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 67,
+						"y": 13,
+						"w": 390,
+						"h": 232
+					},
+					"frame": {
+						"x": 1651,
+						"y": 235,
+						"w": 390,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1125,
+						"y": 238,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0042",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 70,
+						"y": 13,
+						"w": 387,
+						"h": 232
+					},
+					"frame": {
+						"x": 1651,
+						"y": 469,
+						"w": 387,
+						"h": 232
+					}
+				},
+				{
+					"filename": "places_top",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1008,
+						"h": 185
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1008,
+						"h": 185
+					},
+					"frame": {
+						"x": 1,
+						"y": 260,
+						"w": 1008,
+						"h": 185
+					}
+				},
+				{
+					"filename": "dance_door0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 97,
+						"h": 194
+					},
+					"frame": {
+						"x": 1011,
+						"y": 260,
+						"w": 97,
+						"h": 194
+					}
+				},
+				{
+					"filename": "dance_door0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 97,
+						"h": 194
+					},
+					"frame": {
+						"x": 1011,
+						"y": 260,
+						"w": 97,
+						"h": 194
+					}
+				},
+				{
+					"filename": "town_lights0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 447,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0147",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 21,
+						"y": 13,
+						"w": 481,
+						"h": 235
+					},
+					"frame": {
+						"x": 527,
+						"y": 447,
+						"w": 481,
+						"h": 235
+					}
+				},
+				{
+					"filename": "dance_door0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 4,
+						"y": 51,
+						"w": 91,
+						"h": 143
+					},
+					"frame": {
+						"x": 1010,
+						"y": 456,
+						"w": 91,
+						"h": 143
+					}
+				},
+				{
+					"filename": "town_lights0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1103,
+						"y": 475,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "dance_door0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 4,
+						"y": 51,
+						"w": 91,
+						"h": 143
+					},
+					"frame": {
+						"x": 1010,
+						"y": 601,
+						"w": 91,
+						"h": 143
+					}
+				},
+				{
+					"filename": "town_lights0138",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 54,
+						"y": 13,
+						"w": 416,
+						"h": 233
+					},
+					"frame": {
+						"x": 1629,
+						"y": 703,
+						"w": 416,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1103,
+						"y": 712,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0039",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 56,
+						"y": 13,
+						"w": 414,
+						"h": 232
+					},
+					"frame": {
+						"x": 1629,
+						"y": 938,
+						"w": 414,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0161",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 684,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0030",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 13,
+						"w": 476,
+						"h": 234
+					},
+					"frame": {
+						"x": 527,
+						"y": 684,
+						"w": 476,
+						"h": 234
+					}
+				},
+				{
+					"filename": "coffee_door-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 142
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 142
+					},
+					"frame": {
+						"x": 1005,
+						"y": 746,
+						"w": 80,
+						"h": 142
+					}
+				},
+				{
+					"filename": "dance_door0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 69,
+						"w": 89,
+						"h": 125
+					},
+					"frame": {
+						"x": 1005,
+						"y": 890,
+						"w": 89,
+						"h": 125
+					}
+				},
+				{
+					"filename": "town_lights0146",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 13,
+						"w": 475,
+						"h": 234
+					},
+					"frame": {
+						"x": 527,
+						"y": 920,
+						"w": 475,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0162",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1096,
+						"y": 949,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "dance_door0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 97,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 69,
+						"w": 89,
+						"h": 125
+					},
+					"frame": {
+						"x": 1004,
+						"y": 1017,
+						"w": 89,
+						"h": 125
+					}
+				},
+				{
+					"filename": "clothes_door",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 83,
+						"h": 160
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 1,
+						"w": 78,
+						"h": 136
+					},
+					"frame": {
+						"x": 1004,
+						"y": 1144,
+						"w": 78,
+						"h": 136
+					}
+				},
+				{
+					"filename": "town_lights0139",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 13,
+						"w": 425,
+						"h": 233
+					},
+					"frame": {
+						"x": 1622,
+						"y": 1172,
+						"w": 425,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0163",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1084,
+						"y": 1186,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0036",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 45,
+						"y": 13,
+						"w": 436,
+						"h": 233
+					},
+					"frame": {
+						"x": 1610,
+						"y": 1407,
+						"w": 436,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0164",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 921,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0031",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 26,
+						"y": 13,
+						"w": 472,
+						"h": 234
+					},
+					"frame": {
+						"x": 527,
+						"y": 1156,
+						"w": 472,
+						"h": 234
+					}
+				},
+				{
+					"filename": "coffee_door",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 80,
+						"h": 142
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 123
+					},
+					"frame": {
+						"x": 1001,
+						"y": 1282,
+						"w": 80,
+						"h": 123
+					}
+				},
+				{
+					"filename": "town_lights0165",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 1158,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0166",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 1158,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0167",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 1158,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0168",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 1158,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0169",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 1158,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0170",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 13,
+						"w": 524,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 1158,
+						"w": 524,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0145",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 27,
+						"y": 13,
+						"w": 469,
+						"h": 234
+					},
+					"frame": {
+						"x": 527,
+						"y": 1392,
+						"w": 469,
+						"h": 234
+					}
+				},
+				{
+					"filename": "chair",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 81,
+						"h": 96
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 81,
+						"h": 96
+					},
+					"frame": {
+						"x": 998,
+						"y": 1407,
+						"w": 81,
+						"h": 96
+					}
+				},
+				{
+					"filename": "town_lights0015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 13,
+						"w": 522,
+						"h": 235
+					},
+					"frame": {
+						"x": 1081,
+						"y": 1423,
+						"w": 522,
+						"h": 235
+					}
+				},
+				{
+					"filename": "chair1",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 70,
+						"h": 94
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 70,
+						"h": 94
+					},
+					"frame": {
+						"x": 998,
+						"y": 1505,
+						"w": 70,
+						"h": 94
+					}
+				},
+				{
+					"filename": "table_top",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 68,
+						"h": 88
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 68,
+						"h": 88
+					},
+					"frame": {
+						"x": 998,
+						"y": 1601,
+						"w": 68,
+						"h": 88
+					}
+				},
+				{
+					"filename": "town_lights0141",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 41,
+						"y": 13,
+						"w": 441,
+						"h": 233
+					},
+					"frame": {
+						"x": 1605,
+						"y": 1642,
+						"w": 441,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 13,
+						"w": 522,
+						"h": 235
+					},
+					"frame": {
+						"x": 1068,
+						"y": 1660,
+						"w": 522,
+						"h": 235
+					}
+				},
+				{
+					"filename": "stars_light0081",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 52
+					},
+					"frame": {
+						"x": 1592,
+						"y": 1877,
+						"w": 126,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 91,
+						"h": 52
+					},
+					"frame": {
+						"x": 1720,
+						"y": 1877,
+						"w": 91,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 91,
+						"h": 52
+					},
+					"frame": {
+						"x": 1813,
+						"y": 1877,
+						"w": 91,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 91,
+						"h": 52
+					},
+					"frame": {
+						"x": 1813,
+						"y": 1877,
+						"w": 91,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 91,
+						"h": 52
+					},
+					"frame": {
+						"x": 1813,
+						"y": 1877,
+						"w": 91,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 91,
+						"h": 52
+					},
+					"frame": {
+						"x": 1813,
+						"y": 1877,
+						"w": 91,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 91,
+						"h": 52
+					},
+					"frame": {
+						"x": 1813,
+						"y": 1877,
+						"w": 91,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 91,
+						"h": 52
+					},
+					"frame": {
+						"x": 1813,
+						"y": 1877,
+						"w": 91,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 91,
+						"h": 52
+					},
+					"frame": {
+						"x": 1813,
+						"y": 1877,
+						"w": 91,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0073",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 0,
+						"w": 89,
+						"h": 52
+					},
+					"frame": {
+						"x": 1906,
+						"y": 1877,
+						"w": 89,
+						"h": 52
+					}
+				},
+				{
+					"filename": "town_lights0159",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 13,
+						"w": 522,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 1395,
+						"w": 522,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0032",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 30,
+						"y": 13,
+						"w": 465,
+						"h": 234
+					},
+					"frame": {
+						"x": 525,
+						"y": 1628,
+						"w": 465,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0160",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 13,
+						"w": 522,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 1632,
+						"w": 522,
+						"h": 235
+					}
+				},
+				{
+					"filename": "stars_light0074",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 0,
+						"w": 89,
+						"h": 52
+					},
+					"frame": {
+						"x": 525,
+						"y": 1864,
+						"w": 89,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0075",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 0,
+						"w": 89,
+						"h": 52
+					},
+					"frame": {
+						"x": 525,
+						"y": 1864,
+						"w": 89,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0076",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 0,
+						"w": 89,
+						"h": 52
+					},
+					"frame": {
+						"x": 525,
+						"y": 1864,
+						"w": 89,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0077",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 0,
+						"w": 89,
+						"h": 52
+					},
+					"frame": {
+						"x": 525,
+						"y": 1864,
+						"w": 89,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0078",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 0,
+						"w": 89,
+						"h": 52
+					},
+					"frame": {
+						"x": 525,
+						"y": 1864,
+						"w": 89,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0079",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 0,
+						"w": 89,
+						"h": 52
+					},
+					"frame": {
+						"x": 525,
+						"y": 1864,
+						"w": 89,
+						"h": 52
+					}
+				},
+				{
+					"filename": "stars_light0080",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 126,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 0,
+						"w": 89,
+						"h": 52
+					},
+					"frame": {
+						"x": 525,
+						"y": 1864,
+						"w": 89,
+						"h": 52
+					}
+				}
+			]
+		},
+		{
+			"image": "town-2.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2041,
+				"h": 1892
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "town_lights0017",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 13,
+						"w": 520,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 520,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0018",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 13,
+						"w": 520,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 238,
+						"w": 520,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0158",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 13,
+						"w": 520,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 475,
+						"w": 520,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0019",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 3,
+						"y": 13,
+						"w": 518,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 712,
+						"w": 518,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0157",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 3,
+						"y": 13,
+						"w": 518,
+						"h": 235
+					},
+					"frame": {
+						"x": 521,
+						"y": 712,
+						"w": 518,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0156",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 3,
+						"y": 13,
+						"w": 517,
+						"h": 235
+					},
+					"frame": {
+						"x": 523,
+						"y": 1,
+						"w": 517,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0020",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 4,
+						"y": 13,
+						"w": 516,
+						"h": 235
+					},
+					"frame": {
+						"x": 523,
+						"y": 238,
+						"w": 516,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0021",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 13,
+						"w": 514,
+						"h": 235
+					},
+					"frame": {
+						"x": 523,
+						"y": 475,
+						"w": 514,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0155",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 13,
+						"w": 514,
+						"h": 235
+					},
+					"frame": {
+						"x": 1039,
+						"y": 475,
+						"w": 514,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0022",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 13,
+						"w": 512,
+						"h": 235
+					},
+					"frame": {
+						"x": 1042,
+						"y": 1,
+						"w": 512,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0154",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 13,
+						"w": 512,
+						"h": 235
+					},
+					"frame": {
+						"x": 1041,
+						"y": 238,
+						"w": 512,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0023",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 13,
+						"w": 510,
+						"h": 235
+					},
+					"frame": {
+						"x": 1041,
+						"y": 712,
+						"w": 510,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0148",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 18,
+						"y": 13,
+						"w": 487,
+						"h": 235
+					},
+					"frame": {
+						"x": 1553,
+						"y": 712,
+						"w": 487,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0029",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 21,
+						"y": 13,
+						"w": 483,
+						"h": 234
+					},
+					"frame": {
+						"x": 1555,
+						"y": 238,
+						"w": 483,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0144",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 30,
+						"y": 13,
+						"w": 463,
+						"h": 234
+					},
+					"frame": {
+						"x": 1556,
+						"y": 1,
+						"w": 463,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0033",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 34,
+						"y": 13,
+						"w": 458,
+						"h": 233
+					},
+					"frame": {
+						"x": 1555,
+						"y": 474,
+						"w": 458,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0153",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 13,
+						"w": 510,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 949,
+						"w": 510,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0152",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 8,
+						"y": 13,
+						"w": 506,
+						"h": 235
+					},
+					"frame": {
+						"x": 513,
+						"y": 949,
+						"w": 506,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0024",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 13,
+						"w": 505,
+						"h": 235
+					},
+					"frame": {
+						"x": 1021,
+						"y": 949,
+						"w": 505,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0025",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 13,
+						"w": 502,
+						"h": 235
+					},
+					"frame": {
+						"x": 1528,
+						"y": 949,
+						"w": 502,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0151",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 13,
+						"w": 502,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 1186,
+						"w": 502,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0026",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 13,
+						"y": 13,
+						"w": 497,
+						"h": 235
+					},
+					"frame": {
+						"x": 505,
+						"y": 1186,
+						"w": 497,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0150",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 13,
+						"y": 13,
+						"w": 497,
+						"h": 235
+					},
+					"frame": {
+						"x": 1004,
+						"y": 1186,
+						"w": 497,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0027",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 16,
+						"y": 13,
+						"w": 493,
+						"h": 235
+					},
+					"frame": {
+						"x": 1503,
+						"y": 1186,
+						"w": 493,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0149",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 15,
+						"y": 13,
+						"w": 493,
+						"h": 235
+					},
+					"frame": {
+						"x": 1,
+						"y": 1423,
+						"w": 493,
+						"h": 235
+					}
+				},
+				{
+					"filename": "town_lights0028",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 13,
+						"w": 487,
+						"h": 234
+					},
+					"frame": {
+						"x": 496,
+						"y": 1423,
+						"w": 487,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0143",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 34,
+						"y": 13,
+						"w": 455,
+						"h": 233
+					},
+					"frame": {
+						"x": 985,
+						"y": 1423,
+						"w": 455,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0034",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 13,
+						"w": 451,
+						"h": 233
+					},
+					"frame": {
+						"x": 1442,
+						"y": 1423,
+						"w": 451,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0137",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 58,
+						"y": 13,
+						"w": 408,
+						"h": 232
+					},
+					"frame": {
+						"x": 985,
+						"y": 1658,
+						"w": 408,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0040",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 13,
+						"w": 404,
+						"h": 232
+					},
+					"frame": {
+						"x": 496,
+						"y": 1659,
+						"w": 404,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0052",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 111,
+						"y": 13,
+						"w": 306,
+						"h": 231
+					},
+					"frame": {
+						"x": 1,
+						"y": 1660,
+						"w": 306,
+						"h": 231
+					}
+				},
+				{
+					"filename": "dance_awning",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 156,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 156,
+						"h": 204
+					},
+					"frame": {
+						"x": 309,
+						"y": 1660,
+						"w": 156,
+						"h": 204
+					}
+				},
+				{
+					"filename": "town_lights0124",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 112,
+						"y": 13,
+						"w": 302,
+						"h": 232
+					},
+					"frame": {
+						"x": 1395,
+						"y": 1658,
+						"w": 302,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0055",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 121,
+						"y": 13,
+						"w": 292,
+						"h": 232
+					},
+					"frame": {
+						"x": 1699,
+						"y": 1658,
+						"w": 292,
+						"h": 232
+					}
+				}
+			]
+		},
+		{
+			"image": "town-3.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2034,
+				"h": 1862
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "lights0025",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 207
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 377,
+						"h": 207
+					}
+				},
+				{
+					"filename": "lights0026",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 207
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 377,
+						"h": 207
+					}
+				},
+				{
+					"filename": "lights0027",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 207
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 377,
+						"h": 207
+					}
+				},
+				{
+					"filename": "lights0028",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 207
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 377,
+						"h": 207
+					}
+				},
+				{
+					"filename": "lights0029",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 207
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 377,
+						"h": 207
+					}
+				},
+				{
+					"filename": "lights0030",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 207
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 377,
+						"h": 207
+					}
+				},
+				{
+					"filename": "lights0031",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 207
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 377,
+						"h": 207
+					}
+				},
+				{
+					"filename": "lights0032",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 207
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 377,
+						"h": 207
+					}
+				},
+				{
+					"filename": "lights0033",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 207
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 377,
+						"h": 207
+					}
+				},
+				{
+					"filename": "lights0034",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 207
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 377,
+						"h": 207
+					}
+				},
+				{
+					"filename": "lights0035",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 207
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 377,
+						"h": 207
+					}
+				},
+				{
+					"filename": "lights0036",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 207
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 377,
+						"h": 207
+					}
+				},
+				{
+					"filename": "lights0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 8,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 380,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 8,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 380,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 8,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 380,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 8,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 380,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 8,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 380,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 8,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 380,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 8,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 380,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 8,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 380,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 8,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 380,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 8,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 380,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 8,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 380,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 8,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 380,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0037",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 759,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0038",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 759,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0039",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 759,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0040",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 759,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0041",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 759,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0042",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 759,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0043",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 759,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0044",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 759,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0045",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 759,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0046",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 759,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0047",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 759,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0048",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 216
+					},
+					"frame": {
+						"x": 759,
+						"y": 1,
+						"w": 377,
+						"h": 216
+					}
+				},
+				{
+					"filename": "lights0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 221
+					},
+					"frame": {
+						"x": 1138,
+						"y": 1,
+						"w": 377,
+						"h": 221
+					}
+				},
+				{
+					"filename": "lights0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 221
+					},
+					"frame": {
+						"x": 1138,
+						"y": 1,
+						"w": 377,
+						"h": 221
+					}
+				},
+				{
+					"filename": "lights0015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 221
+					},
+					"frame": {
+						"x": 1138,
+						"y": 1,
+						"w": 377,
+						"h": 221
+					}
+				},
+				{
+					"filename": "lights0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 221
+					},
+					"frame": {
+						"x": 1138,
+						"y": 1,
+						"w": 377,
+						"h": 221
+					}
+				},
+				{
+					"filename": "lights0017",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 221
+					},
+					"frame": {
+						"x": 1138,
+						"y": 1,
+						"w": 377,
+						"h": 221
+					}
+				},
+				{
+					"filename": "lights0018",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 221
+					},
+					"frame": {
+						"x": 1138,
+						"y": 1,
+						"w": 377,
+						"h": 221
+					}
+				},
+				{
+					"filename": "lights0019",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 221
+					},
+					"frame": {
+						"x": 1138,
+						"y": 1,
+						"w": 377,
+						"h": 221
+					}
+				},
+				{
+					"filename": "lights0020",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 221
+					},
+					"frame": {
+						"x": 1138,
+						"y": 1,
+						"w": 377,
+						"h": 221
+					}
+				},
+				{
+					"filename": "lights0021",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 221
+					},
+					"frame": {
+						"x": 1138,
+						"y": 1,
+						"w": 377,
+						"h": 221
+					}
+				},
+				{
+					"filename": "lights0022",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 221
+					},
+					"frame": {
+						"x": 1138,
+						"y": 1,
+						"w": 377,
+						"h": 221
+					}
+				},
+				{
+					"filename": "lights0023",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 221
+					},
+					"frame": {
+						"x": 1138,
+						"y": 1,
+						"w": 377,
+						"h": 221
+					}
+				},
+				{
+					"filename": "lights0024",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 378,
+						"h": 226
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 3,
+						"w": 377,
+						"h": 221
+					},
+					"frame": {
+						"x": 1138,
+						"y": 1,
+						"w": 377,
+						"h": 221
+					}
+				},
+				{
+					"filename": "town_lights0044",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 78,
+						"y": 13,
+						"w": 370,
+						"h": 231
+					},
+					"frame": {
+						"x": 1517,
+						"y": 1,
+						"w": 370,
+						"h": 231
+					}
+				},
+				{
+					"filename": "town_lights0045",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 83,
+						"y": 13,
+						"w": 362,
+						"h": 231
+					},
+					"frame": {
+						"x": 1,
+						"y": 210,
+						"w": 362,
+						"h": 231
+					}
+				},
+				{
+					"filename": "town_lights0046",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 87,
+						"y": 13,
+						"w": 353,
+						"h": 231
+					},
+					"frame": {
+						"x": 365,
+						"y": 219,
+						"w": 353,
+						"h": 231
+					}
+				},
+				{
+					"filename": "town_lights0047",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 91,
+						"y": 13,
+						"w": 345,
+						"h": 231
+					},
+					"frame": {
+						"x": 720,
+						"y": 219,
+						"w": 345,
+						"h": 231
+					}
+				},
+				{
+					"filename": "town_lights0129",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 92,
+						"y": 13,
+						"w": 340,
+						"h": 231
+					},
+					"frame": {
+						"x": 1067,
+						"y": 224,
+						"w": 340,
+						"h": 231
+					}
+				},
+				{
+					"filename": "town_lights0048",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 95,
+						"y": 13,
+						"w": 337,
+						"h": 231
+					},
+					"frame": {
+						"x": 1409,
+						"y": 234,
+						"w": 337,
+						"h": 231
+					}
+				},
+				{
+					"filename": "town_lights0060",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 126,
+						"y": 13,
+						"w": 285,
+						"h": 232
+					},
+					"frame": {
+						"x": 1748,
+						"y": 234,
+						"w": 285,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0049",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 99,
+						"y": 13,
+						"w": 329,
+						"h": 231
+					},
+					"frame": {
+						"x": 1,
+						"y": 443,
+						"w": 329,
+						"h": 231
+					}
+				},
+				{
+					"filename": "town_lights0050",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 103,
+						"y": 13,
+						"w": 321,
+						"h": 231
+					},
+					"frame": {
+						"x": 332,
+						"y": 452,
+						"w": 321,
+						"h": 231
+					}
+				},
+				{
+					"filename": "town_lights0136",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 62,
+						"y": 13,
+						"w": 400,
+						"h": 232
+					},
+					"frame": {
+						"x": 655,
+						"y": 452,
+						"w": 400,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0130",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 89,
+						"y": 13,
+						"w": 347,
+						"h": 232
+					},
+					"frame": {
+						"x": 1057,
+						"y": 457,
+						"w": 347,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0128",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 96,
+						"y": 13,
+						"w": 332,
+						"h": 232
+					},
+					"frame": {
+						"x": 1406,
+						"y": 467,
+						"w": 332,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0121",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 121,
+						"y": 13,
+						"w": 291,
+						"h": 232
+					},
+					"frame": {
+						"x": 1740,
+						"y": 468,
+						"w": 291,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0127",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 101,
+						"y": 13,
+						"w": 324,
+						"h": 232
+					},
+					"frame": {
+						"x": 1,
+						"y": 676,
+						"w": 324,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0126",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 104,
+						"y": 13,
+						"w": 318,
+						"h": 232
+					},
+					"frame": {
+						"x": 327,
+						"y": 685,
+						"w": 318,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0134",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 71,
+						"y": 13,
+						"w": 382,
+						"h": 232
+					},
+					"frame": {
+						"x": 647,
+						"y": 686,
+						"w": 382,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0132",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 81,
+						"y": 13,
+						"w": 363,
+						"h": 232
+					},
+					"frame": {
+						"x": 1031,
+						"y": 691,
+						"w": 363,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0056",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 124,
+						"y": 13,
+						"w": 288,
+						"h": 232
+					},
+					"frame": {
+						"x": 1396,
+						"y": 701,
+						"w": 288,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0120",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 124,
+						"y": 13,
+						"w": 288,
+						"h": 232
+					},
+					"frame": {
+						"x": 1686,
+						"y": 702,
+						"w": 288,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0057",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 125,
+						"y": 13,
+						"w": 287,
+						"h": 232
+					},
+					"frame": {
+						"x": 1,
+						"y": 910,
+						"w": 287,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0131",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 85,
+						"y": 13,
+						"w": 355,
+						"h": 232
+					},
+					"frame": {
+						"x": 290,
+						"y": 919,
+						"w": 355,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0043",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 74,
+						"y": 13,
+						"w": 378,
+						"h": 232
+					},
+					"frame": {
+						"x": 647,
+						"y": 920,
+						"w": 378,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0119",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 125,
+						"y": 13,
+						"w": 287,
+						"h": 232
+					},
+					"frame": {
+						"x": 1027,
+						"y": 925,
+						"w": 287,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0058",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 125,
+						"y": 13,
+						"w": 286,
+						"h": 232
+					},
+					"frame": {
+						"x": 1316,
+						"y": 935,
+						"w": 286,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0133",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 75,
+						"y": 13,
+						"w": 374,
+						"h": 232
+					},
+					"frame": {
+						"x": 1604,
+						"y": 936,
+						"w": 374,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0059",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 125,
+						"y": 13,
+						"w": 286,
+						"h": 232
+					},
+					"frame": {
+						"x": 1,
+						"y": 1144,
+						"w": 286,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0118",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 125,
+						"y": 13,
+						"w": 286,
+						"h": 232
+					},
+					"frame": {
+						"x": 289,
+						"y": 1153,
+						"w": 286,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0061",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 126,
+						"y": 13,
+						"w": 285,
+						"h": 232
+					},
+					"frame": {
+						"x": 577,
+						"y": 1154,
+						"w": 285,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0117",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 126,
+						"y": 13,
+						"w": 285,
+						"h": 232
+					},
+					"frame": {
+						"x": 864,
+						"y": 1159,
+						"w": 285,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0142",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 13,
+						"w": 449,
+						"h": 233
+					},
+					"frame": {
+						"x": 1151,
+						"y": 1169,
+						"w": 449,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0037",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 48,
+						"y": 13,
+						"w": 430,
+						"h": 233
+					},
+					"frame": {
+						"x": 1602,
+						"y": 1170,
+						"w": 430,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0065",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 128,
+						"y": 13,
+						"w": 282,
+						"h": 233
+					},
+					"frame": {
+						"x": 1,
+						"y": 1378,
+						"w": 282,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0116",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 126,
+						"y": 13,
+						"w": 285,
+						"h": 233
+					},
+					"frame": {
+						"x": 285,
+						"y": 1387,
+						"w": 285,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0062",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 126,
+						"y": 13,
+						"w": 284,
+						"h": 233
+					},
+					"frame": {
+						"x": 572,
+						"y": 1388,
+						"w": 284,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0115",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 127,
+						"y": 13,
+						"w": 284,
+						"h": 233
+					},
+					"frame": {
+						"x": 858,
+						"y": 1393,
+						"w": 284,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0035",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 41,
+						"y": 13,
+						"w": 444,
+						"h": 233
+					},
+					"frame": {
+						"x": 1144,
+						"y": 1404,
+						"w": 444,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0140",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 46,
+						"y": 13,
+						"w": 433,
+						"h": 233
+					},
+					"frame": {
+						"x": 1590,
+						"y": 1405,
+						"w": 433,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0038",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 53,
+						"y": 13,
+						"w": 420,
+						"h": 233
+					},
+					"frame": {
+						"x": 1,
+						"y": 1622,
+						"w": 420,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0064",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 127,
+						"y": 13,
+						"w": 283,
+						"h": 233
+					},
+					"frame": {
+						"x": 423,
+						"y": 1623,
+						"w": 283,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0111",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 127,
+						"y": 13,
+						"w": 283,
+						"h": 233
+					},
+					"frame": {
+						"x": 708,
+						"y": 1628,
+						"w": 283,
+						"h": 233
+					}
+				}
+			]
+		},
+		{
+			"image": "town-4.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1980,
+				"h": 1177
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "town_lights0063",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 127,
+						"y": 13,
+						"w": 283,
+						"h": 232
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 283,
+						"h": 232
+					}
+				},
+				{
+					"filename": "town_lights0112",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 127,
+						"y": 13,
+						"w": 283,
+						"h": 233
+					},
+					"frame": {
+						"x": 286,
+						"y": 1,
+						"w": 283,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0113",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 127,
+						"y": 13,
+						"w": 283,
+						"h": 233
+					},
+					"frame": {
+						"x": 571,
+						"y": 1,
+						"w": 283,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0114",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 127,
+						"y": 13,
+						"w": 283,
+						"h": 233
+					},
+					"frame": {
+						"x": 856,
+						"y": 1,
+						"w": 283,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0066",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 128,
+						"y": 13,
+						"w": 282,
+						"h": 233
+					},
+					"frame": {
+						"x": 1141,
+						"y": 1,
+						"w": 282,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0067",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 128,
+						"y": 13,
+						"w": 281,
+						"h": 233
+					},
+					"frame": {
+						"x": 1425,
+						"y": 1,
+						"w": 281,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0068",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 128,
+						"y": 13,
+						"w": 281,
+						"h": 233
+					},
+					"frame": {
+						"x": 1,
+						"y": 235,
+						"w": 281,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0069",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 128,
+						"y": 13,
+						"w": 281,
+						"h": 233
+					},
+					"frame": {
+						"x": 284,
+						"y": 236,
+						"w": 281,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0070",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 128,
+						"y": 13,
+						"w": 281,
+						"h": 233
+					},
+					"frame": {
+						"x": 567,
+						"y": 236,
+						"w": 281,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0071",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 128,
+						"y": 13,
+						"w": 281,
+						"h": 233
+					},
+					"frame": {
+						"x": 850,
+						"y": 236,
+						"w": 281,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0072",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 128,
+						"y": 13,
+						"w": 281,
+						"h": 233
+					},
+					"frame": {
+						"x": 1133,
+						"y": 236,
+						"w": 281,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0105",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 128,
+						"y": 13,
+						"w": 281,
+						"h": 233
+					},
+					"frame": {
+						"x": 1416,
+						"y": 236,
+						"w": 281,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0073",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 280,
+						"h": 233
+					},
+					"frame": {
+						"x": 1699,
+						"y": 236,
+						"w": 280,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0106",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 128,
+						"y": 13,
+						"w": 281,
+						"h": 233
+					},
+					"frame": {
+						"x": 1,
+						"y": 470,
+						"w": 281,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0107",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 128,
+						"y": 13,
+						"w": 281,
+						"h": 233
+					},
+					"frame": {
+						"x": 284,
+						"y": 471,
+						"w": 281,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0108",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 128,
+						"y": 13,
+						"w": 281,
+						"h": 233
+					},
+					"frame": {
+						"x": 567,
+						"y": 471,
+						"w": 281,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0109",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 128,
+						"y": 13,
+						"w": 281,
+						"h": 233
+					},
+					"frame": {
+						"x": 850,
+						"y": 471,
+						"w": 281,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0110",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 128,
+						"y": 13,
+						"w": 281,
+						"h": 233
+					},
+					"frame": {
+						"x": 1133,
+						"y": 471,
+						"w": 281,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0074",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 280,
+						"h": 233
+					},
+					"frame": {
+						"x": 1416,
+						"y": 471,
+						"w": 280,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0075",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 280,
+						"h": 233
+					},
+					"frame": {
+						"x": 1698,
+						"y": 471,
+						"w": 280,
+						"h": 233
+					}
+				},
+				{
+					"filename": "town_lights0101",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 280,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 705,
+						"w": 280,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0103",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 280,
+						"h": 234
+					},
+					"frame": {
+						"x": 283,
+						"y": 706,
+						"w": 280,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0104",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 280,
+						"h": 234
+					},
+					"frame": {
+						"x": 565,
+						"y": 706,
+						"w": 280,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0076",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 847,
+						"y": 706,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0077",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1128,
+						"y": 706,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0078",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1409,
+						"y": 706,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0079",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1690,
+						"y": 706,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0080",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0081",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0082",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0083",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0084",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0085",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0086",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0087",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0088",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0089",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0090",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0091",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0092",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0093",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0094",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0095",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1,
+						"y": 941,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0096",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 282,
+						"y": 942,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0097",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 563,
+						"y": 942,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0098",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 844,
+						"y": 942,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0099",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1125,
+						"y": 942,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0100",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1406,
+						"y": 942,
+						"w": 279,
+						"h": 234
+					}
+				},
+				{
+					"filename": "town_lights0102",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 524,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 129,
+						"y": 13,
+						"w": 279,
+						"h": 234
+					},
+					"frame": {
+						"x": 1687,
+						"y": 942,
+						"w": 279,
+						"h": 234
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:2ec7aa79c5891a7bea35e550ed933ad2:c2b1f70406fe07e99e76559e7ffd0875:0ee10d707012d70c830714ade468343f$"
+	}
+}

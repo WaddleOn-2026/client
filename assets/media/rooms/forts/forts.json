@@ -1,0 +1,1511 @@
+{
+	"textures": [
+		{
+			"image": "forts.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2008,
+				"h": 1926
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "background",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1765,
+						"h": 1058
+					},
+					"spriteSourceSize": {
+						"x": 10,
+						"y": 0,
+						"w": 1754,
+						"h": 1058
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 1754,
+						"h": 1058
+					}
+				},
+				{
+					"filename": "tower0001",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 475,
+						"h": 431
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 475,
+						"h": 431
+					},
+					"frame": {
+						"x": 1,
+						"y": 1061,
+						"w": 475,
+						"h": 431
+					}
+				},
+				{
+					"filename": "tower0007",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 475,
+						"h": 431
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 475,
+						"h": 431
+					},
+					"frame": {
+						"x": 1,
+						"y": 1061,
+						"w": 475,
+						"h": 431
+					}
+				},
+				{
+					"filename": "tower0002",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 475,
+						"h": 431
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 475,
+						"h": 431
+					},
+					"frame": {
+						"x": 478,
+						"y": 1061,
+						"w": 475,
+						"h": 431
+					}
+				},
+				{
+					"filename": "tower0008",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 475,
+						"h": 431
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 475,
+						"h": 431
+					},
+					"frame": {
+						"x": 478,
+						"y": 1061,
+						"w": 475,
+						"h": 431
+					}
+				},
+				{
+					"filename": "tower0003",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 475,
+						"h": 431
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 475,
+						"h": 431
+					},
+					"frame": {
+						"x": 955,
+						"y": 1061,
+						"w": 475,
+						"h": 431
+					}
+				},
+				{
+					"filename": "tower0009",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 475,
+						"h": 431
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 475,
+						"h": 431
+					},
+					"frame": {
+						"x": 955,
+						"y": 1061,
+						"w": 475,
+						"h": 431
+					}
+				},
+				{
+					"filename": "fort_bottom",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 375,
+						"h": 457
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 375,
+						"h": 457
+					},
+					"frame": {
+						"x": 1432,
+						"y": 1061,
+						"w": 375,
+						"h": 457
+					}
+				},
+				{
+					"filename": "snowpuffle",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 186,
+						"h": 224
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 186,
+						"h": 224
+					},
+					"frame": {
+						"x": 1757,
+						"y": 1,
+						"w": 186,
+						"h": 224
+					}
+				},
+				{
+					"filename": "fort_top3",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 206,
+						"h": 203
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 206,
+						"h": 203
+					},
+					"frame": {
+						"x": 1757,
+						"y": 227,
+						"w": 206,
+						"h": 203
+					}
+				},
+				{
+					"filename": "flag10009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 21,
+						"y": 0,
+						"w": 54,
+						"h": 53
+					},
+					"frame": {
+						"x": 1945,
+						"y": 1,
+						"w": 54,
+						"h": 53
+					}
+				},
+				{
+					"filename": "flag10008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 15,
+						"y": 2,
+						"w": 60,
+						"h": 48
+					},
+					"frame": {
+						"x": 1945,
+						"y": 56,
+						"w": 60,
+						"h": 48
+					}
+				},
+				{
+					"filename": "target0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 87,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 41,
+						"w": 60,
+						"h": 48
+					},
+					"frame": {
+						"x": 1945,
+						"y": 106,
+						"w": 60,
+						"h": 48
+					}
+				},
+				{
+					"filename": "flag10010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 17,
+						"y": 6,
+						"w": 58,
+						"h": 45
+					},
+					"frame": {
+						"x": 1945,
+						"y": 156,
+						"w": 58,
+						"h": 45
+					}
+				},
+				{
+					"filename": "fort_top5",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 110,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 110,
+						"h": 129
+					},
+					"frame": {
+						"x": 1757,
+						"y": 432,
+						"w": 110,
+						"h": 129
+					}
+				},
+				{
+					"filename": "fort_bottom1",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 69,
+						"h": 94
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 69,
+						"h": 94
+					},
+					"frame": {
+						"x": 1757,
+						"y": 563,
+						"w": 69,
+						"h": 94
+					}
+				},
+				{
+					"filename": "target0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 87,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 73,
+						"h": 90
+					},
+					"frame": {
+						"x": 1757,
+						"y": 659,
+						"w": 73,
+						"h": 90
+					}
+				},
+				{
+					"filename": "clock_text-es",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 176,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 4,
+						"w": 171,
+						"h": 48
+					},
+					"frame": {
+						"x": 1828,
+						"y": 563,
+						"w": 171,
+						"h": 48
+					}
+				},
+				{
+					"filename": "target0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 87,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 20,
+						"w": 83,
+						"h": 70
+					},
+					"frame": {
+						"x": 1869,
+						"y": 432,
+						"w": 83,
+						"h": 70
+					}
+				},
+				{
+					"filename": "flag0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 0,
+						"w": 96,
+						"h": 57
+					},
+					"frame": {
+						"x": 1869,
+						"y": 504,
+						"w": 96,
+						"h": 57
+					}
+				},
+				{
+					"filename": "fort_top2",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 47,
+						"h": 39
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 47,
+						"h": 39
+					},
+					"frame": {
+						"x": 1954,
+						"y": 432,
+						"w": 47,
+						"h": 39
+					}
+				},
+				{
+					"filename": "target0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 87,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 52,
+						"w": 87,
+						"h": 38
+					},
+					"frame": {
+						"x": 1828,
+						"y": 613,
+						"w": 87,
+						"h": 38
+					}
+				},
+				{
+					"filename": "fort_top4",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 73,
+						"h": 87
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 73,
+						"h": 87
+					},
+					"frame": {
+						"x": 1757,
+						"y": 751,
+						"w": 73,
+						"h": 87
+					}
+				},
+				{
+					"filename": "flag0015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 4,
+						"y": 0,
+						"w": 98,
+						"h": 68
+					},
+					"frame": {
+						"x": 1757,
+						"y": 840,
+						"w": 98,
+						"h": 68
+					}
+				},
+				{
+					"filename": "clock_text-pt",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 176,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 5,
+						"w": 171,
+						"h": 47
+					},
+					"frame": {
+						"x": 1757,
+						"y": 910,
+						"w": 171,
+						"h": 47
+					}
+				},
+				{
+					"filename": "clock_text-en",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 176,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 4,
+						"y": 4,
+						"w": 164,
+						"h": 47
+					},
+					"frame": {
+						"x": 1757,
+						"y": 959,
+						"w": 164,
+						"h": 47
+					}
+				},
+				{
+					"filename": "target0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 87,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 10,
+						"w": 67,
+						"h": 75
+					},
+					"frame": {
+						"x": 1832,
+						"y": 653,
+						"w": 67,
+						"h": 75
+					}
+				},
+				{
+					"filename": "fort_bottom3",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 105,
+						"h": 62
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 105,
+						"h": 62
+					},
+					"frame": {
+						"x": 1832,
+						"y": 730,
+						"w": 105,
+						"h": 62
+					}
+				},
+				{
+					"filename": "flag0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 102,
+						"h": 63
+					},
+					"frame": {
+						"x": 1901,
+						"y": 653,
+						"w": 102,
+						"h": 63
+					}
+				},
+				{
+					"filename": "flag10014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 8,
+						"w": 75,
+						"h": 37
+					},
+					"frame": {
+						"x": 1917,
+						"y": 613,
+						"w": 75,
+						"h": 37
+					}
+				},
+				{
+					"filename": "flag0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 4,
+						"y": 0,
+						"w": 98,
+						"h": 63
+					},
+					"frame": {
+						"x": 1857,
+						"y": 794,
+						"w": 98,
+						"h": 63
+					}
+				},
+				{
+					"filename": "target0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 87,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 17,
+						"w": 64,
+						"h": 68
+					},
+					"frame": {
+						"x": 1939,
+						"y": 718,
+						"w": 64,
+						"h": 68
+					}
+				},
+				{
+					"filename": "target0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 87,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 43,
+						"w": 87,
+						"h": 47
+					},
+					"frame": {
+						"x": 1857,
+						"y": 859,
+						"w": 87,
+						"h": 47
+					}
+				},
+				{
+					"filename": "target0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 87,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 58,
+						"w": 79,
+						"h": 39
+					},
+					"frame": {
+						"x": 1757,
+						"y": 1008,
+						"w": 79,
+						"h": 39
+					}
+				},
+				{
+					"filename": "flag0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 21,
+						"y": 0,
+						"w": 81,
+						"h": 68
+					},
+					"frame": {
+						"x": 1809,
+						"y": 1049,
+						"w": 81,
+						"h": 68
+					}
+				},
+				{
+					"filename": "flag10015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 3,
+						"y": 8,
+						"w": 72,
+						"h": 37
+					},
+					"frame": {
+						"x": 1838,
+						"y": 1008,
+						"w": 72,
+						"h": 37
+					}
+				},
+				{
+					"filename": "fort_top1",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 83,
+						"h": 67
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 83,
+						"h": 67
+					},
+					"frame": {
+						"x": 1809,
+						"y": 1119,
+						"w": 83,
+						"h": 67
+					}
+				},
+				{
+					"filename": "flag0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 0,
+						"w": 97,
+						"h": 62
+					},
+					"frame": {
+						"x": 1892,
+						"y": 1047,
+						"w": 97,
+						"h": 62
+					}
+				},
+				{
+					"filename": "flag0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 18,
+						"y": 0,
+						"w": 84,
+						"h": 65
+					},
+					"frame": {
+						"x": 1923,
+						"y": 959,
+						"w": 84,
+						"h": 65
+					}
+				},
+				{
+					"filename": "flag10007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 8,
+						"y": 5,
+						"w": 67,
+						"h": 43
+					},
+					"frame": {
+						"x": 1930,
+						"y": 908,
+						"w": 67,
+						"h": 43
+					}
+				},
+				{
+					"filename": "flag10011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 17,
+						"y": 8,
+						"w": 58,
+						"h": 41
+					},
+					"frame": {
+						"x": 1946,
+						"y": 859,
+						"w": 58,
+						"h": 41
+					}
+				},
+				{
+					"filename": "flag0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 18,
+						"y": 0,
+						"w": 84,
+						"h": 64
+					},
+					"frame": {
+						"x": 1809,
+						"y": 1188,
+						"w": 84,
+						"h": 64
+					}
+				},
+				{
+					"filename": "flag0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 0,
+						"w": 95,
+						"h": 58
+					},
+					"frame": {
+						"x": 1894,
+						"y": 1111,
+						"w": 95,
+						"h": 58
+					}
+				},
+				{
+					"filename": "flag0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 14,
+						"y": 0,
+						"w": 88,
+						"h": 63
+					},
+					"frame": {
+						"x": 1809,
+						"y": 1254,
+						"w": 88,
+						"h": 63
+					}
+				},
+				{
+					"filename": "flag0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 0,
+						"w": 93,
+						"h": 60
+					},
+					"frame": {
+						"x": 1895,
+						"y": 1171,
+						"w": 93,
+						"h": 60
+					}
+				},
+				{
+					"filename": "flag0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 15,
+						"y": 0,
+						"w": 87,
+						"h": 63
+					},
+					"frame": {
+						"x": 1809,
+						"y": 1319,
+						"w": 87,
+						"h": 63
+					}
+				},
+				{
+					"filename": "target0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 87,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 27,
+						"w": 87,
+						"h": 61
+					},
+					"frame": {
+						"x": 1809,
+						"y": 1384,
+						"w": 87,
+						"h": 61
+					}
+				},
+				{
+					"filename": "target0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 87,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 64,
+						"w": 74,
+						"h": 58
+					},
+					"frame": {
+						"x": 1809,
+						"y": 1447,
+						"w": 74,
+						"h": 58
+					}
+				},
+				{
+					"filename": "flag0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 0,
+						"w": 95,
+						"h": 57
+					},
+					"frame": {
+						"x": 1809,
+						"y": 1507,
+						"w": 95,
+						"h": 57
+					}
+				},
+				{
+					"filename": "flag0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 0,
+						"w": 96,
+						"h": 55
+					},
+					"frame": {
+						"x": 1885,
+						"y": 1447,
+						"w": 96,
+						"h": 55
+					}
+				},
+				{
+					"filename": "flag0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 0,
+						"w": 96,
+						"h": 54
+					},
+					"frame": {
+						"x": 1898,
+						"y": 1319,
+						"w": 96,
+						"h": 54
+					}
+				},
+				{
+					"filename": "flag0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 68
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 0,
+						"w": 96,
+						"h": 54
+					},
+					"frame": {
+						"x": 1898,
+						"y": 1375,
+						"w": 96,
+						"h": 54
+					}
+				},
+				{
+					"filename": "target0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 87,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 60,
+						"w": 67,
+						"h": 40
+					},
+					"frame": {
+						"x": 1899,
+						"y": 1233,
+						"w": 67,
+						"h": 40
+					}
+				},
+				{
+					"filename": "flag10016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 3,
+						"y": 8,
+						"w": 72,
+						"h": 37
+					},
+					"frame": {
+						"x": 1899,
+						"y": 1275,
+						"w": 72,
+						"h": 37
+					}
+				},
+				{
+					"filename": "flag10012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 14,
+						"y": 8,
+						"w": 61,
+						"h": 40
+					},
+					"frame": {
+						"x": 1906,
+						"y": 1504,
+						"w": 61,
+						"h": 40
+					}
+				},
+				{
+					"filename": "flag10013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 8,
+						"w": 70,
+						"h": 38
+					},
+					"frame": {
+						"x": 1906,
+						"y": 1546,
+						"w": 70,
+						"h": 38
+					}
+				},
+				{
+					"filename": "tower0004",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 475,
+						"h": 431
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 475,
+						"h": 431
+					},
+					"frame": {
+						"x": 1,
+						"y": 1494,
+						"w": 475,
+						"h": 431
+					}
+				},
+				{
+					"filename": "tower0010",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 475,
+						"h": 431
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 475,
+						"h": 431
+					},
+					"frame": {
+						"x": 1,
+						"y": 1494,
+						"w": 475,
+						"h": 431
+					}
+				},
+				{
+					"filename": "tower0005",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 475,
+						"h": 431
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 475,
+						"h": 431
+					},
+					"frame": {
+						"x": 478,
+						"y": 1494,
+						"w": 475,
+						"h": 431
+					}
+				},
+				{
+					"filename": "tower0011",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 475,
+						"h": 431
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 475,
+						"h": 431
+					},
+					"frame": {
+						"x": 478,
+						"y": 1494,
+						"w": 475,
+						"h": 431
+					}
+				},
+				{
+					"filename": "tower0006",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 475,
+						"h": 431
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 475,
+						"h": 431
+					},
+					"frame": {
+						"x": 955,
+						"y": 1494,
+						"w": 475,
+						"h": 431
+					}
+				},
+				{
+					"filename": "tower0012",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 475,
+						"h": 431
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 475,
+						"h": 431
+					},
+					"frame": {
+						"x": 955,
+						"y": 1494,
+						"w": 475,
+						"h": 431
+					}
+				},
+				{
+					"filename": "fort_top",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 269,
+						"h": 265
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 269,
+						"h": 265
+					},
+					"frame": {
+						"x": 1432,
+						"y": 1520,
+						"w": 269,
+						"h": 265
+					}
+				},
+				{
+					"filename": "fort_bottom2",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 304,
+						"h": 239
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 304,
+						"h": 239
+					},
+					"frame": {
+						"x": 1703,
+						"y": 1586,
+						"w": 304,
+						"h": 239
+					}
+				},
+				{
+					"filename": "flag10001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 8,
+						"w": 69,
+						"h": 37
+					},
+					"frame": {
+						"x": 1703,
+						"y": 1520,
+						"w": 69,
+						"h": 37
+					}
+				},
+				{
+					"filename": "flag10002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 8,
+						"w": 69,
+						"h": 37
+					},
+					"frame": {
+						"x": 1432,
+						"y": 1787,
+						"w": 69,
+						"h": 37
+					}
+				},
+				{
+					"filename": "flag10003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 8,
+						"w": 69,
+						"h": 37
+					},
+					"frame": {
+						"x": 1503,
+						"y": 1787,
+						"w": 69,
+						"h": 37
+					}
+				},
+				{
+					"filename": "flag10006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 8,
+						"w": 68,
+						"h": 38
+					},
+					"frame": {
+						"x": 1574,
+						"y": 1787,
+						"w": 68,
+						"h": 38
+					}
+				},
+				{
+					"filename": "flag10004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 8,
+						"w": 69,
+						"h": 37
+					},
+					"frame": {
+						"x": 1432,
+						"y": 1826,
+						"w": 69,
+						"h": 37
+					}
+				},
+				{
+					"filename": "flag10005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 75,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 8,
+						"w": 69,
+						"h": 37
+					},
+					"frame": {
+						"x": 1503,
+						"y": 1826,
+						"w": 69,
+						"h": 37
+					}
+				},
+				{
+					"filename": "target0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 87,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 52,
+						"w": 60,
+						"h": 35
+					},
+					"frame": {
+						"x": 1574,
+						"y": 1827,
+						"w": 60,
+						"h": 35
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:1e1567d2177ddb031a9d91c6ed31332a:eaa7f1bffa6d71e97bc5628a82c74f16:a3afedfbe468d3d293bc854ecc506f24$"
+	}
+}

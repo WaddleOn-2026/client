@@ -1,0 +1,128 @@
+{
+    "anims": [
+        {
+            "key": "dance_open",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "town",
+                    "frame": "dance_door0001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "town",
+                    "frame": "dance_door0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "town",
+                    "frame": "dance_door0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "town",
+                    "frame": "dance_door0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "town",
+                    "frame": "dance_door0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "town",
+                    "frame": "dance_door0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "town",
+                    "frame": "dance_door0007",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "dance_close",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "town",
+                    "frame": "dance_door0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "town",
+                    "frame": "dance_door0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "town",
+                    "frame": "dance_door0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "town",
+                    "frame": "dance_door0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "town",
+                    "frame": "dance_door0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "town",
+                    "frame": "dance_door0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "town",
+                    "frame": "dance_door0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "town",
+                    "frame": "dance_door0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "town",
+                    "frame": "dance_door0016",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        }
+    ],
+    "globalTimeScale": 1,
+    "meta": {
+        "app": "Phaser Editor 2D v3",
+        "contentType": "Phaser v3 Animations"
+    },
+    "settings": {
+        "sourceLang": "JAVA_SCRIPT",
+        "esModule": false,
+        "generateCode": false
+    }
+}

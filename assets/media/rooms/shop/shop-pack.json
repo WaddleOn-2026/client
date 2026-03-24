@@ -1,0 +1,30 @@
+{
+    "section1": {
+        "files": [
+            {
+                "type": "multiatlas",
+                "url": "assets/media/rooms/shop/shop.json",
+                "path": "assets/media/rooms/shop/",
+                "key": "shop"
+            },
+            {
+                "url": "assets/media/rooms/shop/shop-anims.json",
+                "type": "animation",
+                "key": "shop-anims"
+            },
+            {
+                "url": "assets/media/rooms/shop/shop-physics.json",
+                "type": "json",
+                "key": "shop-physics"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}
