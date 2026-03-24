@@ -2,8 +2,11 @@
     "components": [
         {
             "name": "Animation",
+            "displayName": "",
+            "objectDisplayFormat": "",
             "baseClass": "EventComponent",
             "gameObjectType": "Phaser.GameObjects.Sprite",
+            "generateGameObjectField": true,
             "properties": [
                 {
                     "name": "key",
@@ -119,8 +122,11 @@
         },
         {
             "name": "Button",
+            "displayName": "",
+            "objectDisplayFormat": "",
             "baseClass": "SimpleButton",
             "gameObjectType": "Phaser.GameObjects.Sprite",
+            "generateGameObjectField": true,
             "properties": [
                 {
                     "name": "spriteName",
@@ -189,8 +195,11 @@
         },
         {
             "name": "SimpleButton",
+            "displayName": "",
+            "objectDisplayFormat": "",
             "baseClass": "EventComponent",
             "gameObjectType": "Phaser.GameObjects.Sprite",
+            "generateGameObjectField": true,
             "properties": [
                 {
                     "name": "hoverCallback",
@@ -234,25 +243,44 @@
                     "type": {
                         "id": "boolean"
                     }
+                },
+                {
+                    "name": "useHandCursor",
+                    "label": "Use Hand Cursor",
+                    "tooltip": "Use Hand Cursor",
+                    "defValue": true,
+                    "customDefinition": false,
+                    "type": {
+                        "id": "boolean"
+                    }
                 }
             ]
         },
         {
             "name": "Interactive",
+            "displayName": "",
+            "objectDisplayFormat": "",
             "baseClass": "",
             "gameObjectType": "Phaser.GameObjects.Image",
+            "generateGameObjectField": true,
             "properties": []
         },
         {
             "name": "Draggable",
+            "displayName": "",
+            "objectDisplayFormat": "",
             "baseClass": "EventComponent",
             "gameObjectType": "Phaser.GameObjects.GameObject",
+            "generateGameObjectField": true,
             "properties": []
         },
         {
             "name": "DraggableContainer",
+            "displayName": "",
+            "objectDisplayFormat": "",
             "baseClass": "EventComponent",
             "gameObjectType": "Phaser.GameObjects.Container",
+            "generateGameObjectField": true,
             "properties": [
                 {
                     "name": "handle",
@@ -269,8 +297,11 @@
         },
         {
             "name": "ShowHint",
+            "displayName": "",
+            "objectDisplayFormat": "",
             "baseClass": "EventComponent",
             "gameObjectType": "Phaser.GameObjects.GameObject",
+            "generateGameObjectField": true,
             "properties": [
                 {
                     "name": "text",
@@ -286,8 +317,11 @@
         },
         {
             "name": "NineSlice",
+            "displayName": "",
+            "objectDisplayFormat": "",
             "baseClass": "EventComponent",
             "gameObjectType": "Phaser.GameObjects.GameObject",
+            "generateGameObjectField": true,
             "properties": [
                 {
                     "name": "texture",
@@ -313,8 +347,11 @@
         },
         {
             "name": "MoveTo",
+            "displayName": "",
+            "objectDisplayFormat": "",
             "baseClass": "EventComponent",
             "gameObjectType": "Phaser.GameObjects.GameObject",
+            "generateGameObjectField": true,
             "properties": [
                 {
                     "name": "x",
@@ -342,8 +379,11 @@
         },
         {
             "name": "Zone",
+            "displayName": "",
+            "objectDisplayFormat": "",
             "baseClass": "SimpleButton",
             "gameObjectType": "Phaser.GameObjects.Rectangle",
+            "generateGameObjectField": true,
             "properties": [
                 {
                     "name": "hoverCallback",
@@ -377,14 +417,34 @@
                         "id": "expression",
                         "expressionType": "any"
                     }
+                },
+                {
+                    "name": "useHandCursor",
+                    "label": "Use Hand Cursor",
+                    "tooltip": "Use Hand Cursor",
+                    "defValue": true,
+                    "customDefinition": false,
+                    "type": {
+                        "id": "boolean"
+                    }
+                },
+                {
+                    "name": "isPolygon",
+                    "label": "Polygon",
+                    "tooltip": "Polygon",
+                    "defValue": false,
+                    "customDefinition": false,
+                    "type": {
+                        "id": "boolean"
+                    }
                 }
             ]
         }
     ],
     "meta": {
-        "app": "Phaser Editor 2D - Object Script Editor",
+        "app": "Phaser Editor 2D - User Components Editor",
         "url": "https://phasereditor2d.com",
-        "contentType": "phasereditor2d.core.scene.SceneContentType"
+        "contentType": "phasereditor2d.core.scene.UserComponents"
     },
     "javaScriptInitFieldsInConstructor": true,
     "insertSpaces": true,

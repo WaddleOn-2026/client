@@ -19,6 +19,10 @@ export default class Zone extends SimpleButton {
         this.hoverOutCallback = null;
         /** @type {any} */
         this.callback = () => {};
+        /** @type {boolean} */
+        this.useHandCursor = true;
+        /** @type {boolean} */
+        this.isPolygon = false;
 
 
         this.gameObject = gameObject;
@@ -37,7 +41,19 @@ export default class Zone extends SimpleButton {
     /* START-USER-CODE */
 
     start() {
-        this.gameObject.visible = false
+        this.isPolygon ? this.gameObject.isFilled = false : this.gameObject.visible = false
+
+        if (this.isPolygon) {
+            this.gameObject.setInteractive(new Phaser.Geom.Polygon(this.gameObject.geom.points), Phaser.Geom.Polygon.Contains)
+            this.gameObject.input.cursor = this.useHandCursor ? 'pointer' : 'default'
+
+            this.gameObject.on('pointerover', () => this.onOver())
+            this.gameObject.on('pointerout', () => this.onOut())
+            this.gameObject.on('pointerup', (pointer) => this.onUp(pointer))
+            this.gameObject.zone = this.gameObject
+
+            return
+        }
 
         const zone = this.scene.add.zone(this.gameObject.x, this.gameObject.y, this.gameObject.width, this.gameObject.height)
 
@@ -51,7 +67,7 @@ export default class Zone extends SimpleButton {
         zone.setOrigin(this.gameObject.originX, this.gameObject.originY)
 
         zone.setInteractive({
-            cursor: 'pointer'
+            cursor: this.useHandCursor ? 'pointer' : 'default'
         })
 
         zone.on('pointerover', () => this.onOver())
