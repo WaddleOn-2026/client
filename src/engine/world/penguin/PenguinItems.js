@@ -4,7 +4,7 @@ export default class PenguinItems {
         this.penguin = penguin
 
         // Slots ordered by depth
-        this.slots = ['photo', 'flag', 'color', 'feet', 'body', 'neck', 'hand', 'face', 'head']
+        this.slots = ['photo', 'flag', 'color', 'feet', 'body', 'neck', 'hand', 'puffle', 'face', 'head']
         // All items
         this.all = this.setAll()
     }

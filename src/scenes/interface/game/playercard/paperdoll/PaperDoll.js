@@ -3,7 +3,7 @@ import BaseContainer from '@scenes/base/BaseContainer'
 import TintedImage from '@engine/utils/tint/TintedImage'
 
 // Slots ordered by depth
-const slots = ['photo', 'color', 'feet', 'body', 'neck', 'face', 'head', 'hand', 'flag']
+const slots = ['photo', 'color', 'feet', 'body', 'neck', 'face', 'head', 'hand', 'puffle', 'flag']
 
 const flagX = -153
 const flagY = -120
@@ -204,6 +204,11 @@ export default class PaperDoll extends BaseContainer {
     }
 
     onSpriteClick(slot) {
+        if (slot === 'puffle') {
+            this.network.send('pet_stop_walk')
+            return
+        }
+
         this.network.send('remove_item', { type: slot })
     }
 
