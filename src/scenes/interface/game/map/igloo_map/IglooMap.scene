@@ -19,7 +19,6 @@
             "type": "Container",
             "id": "e1cfcd6e-44aa-4018-8bcb-60881317fada",
             "label": "container",
-            "components": [],
             "x": 760,
             "y": 480,
             "list": [
@@ -40,13 +39,12 @@
                     "type": "Image",
                     "id": "8cee385b-9867-477b-a47c-4807e40b7441",
                     "label": "igloo_bg",
-                    "components": [],
                     "texture": {
                         "key": "map",
                         "frame": "igloo/bg"
                     },
-                    "x": -11,
-                    "y": -44
+                    "x": -118,
+                    "y": -4
                 },
                 {
                     "prefabId": "db5f353b-acdc-4124-a0f5-f96981200c80",
@@ -60,9 +58,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_27",
-                    "components": [],
-                    "x": -336,
-                    "y": -50,
+                    "x": -417,
+                    "y": 22,
                     "scaleX": 0.9,
                     "scaleY": 0.9,
                     "flipX": false,
@@ -80,9 +77,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_22",
-                    "components": [],
-                    "x": -277,
-                    "y": -30,
+                    "x": -353,
+                    "y": 43,
                     "scaleX": 0.9,
                     "scaleY": 0.9,
                     "flipX": false,
@@ -100,9 +96,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_21",
-                    "components": [],
-                    "x": -216,
-                    "y": -10,
+                    "x": -289,
+                    "y": 65,
                     "scaleX": 0.9,
                     "scaleY": 0.9,
                     "flipX": false,
@@ -120,9 +115,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_9",
-                    "components": [],
-                    "x": -156,
-                    "y": 9,
+                    "x": -225,
+                    "y": 86,
                     "scaleX": 0.9,
                     "scaleY": 0.9,
                     "flipX": false,
@@ -140,9 +134,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_5",
-                    "components": [],
-                    "x": -107,
-                    "y": 61,
+                    "x": -175,
+                    "y": 138,
                     "scaleX": 1,
                     "scaleY": 1,
                     "flipX": false,
@@ -157,14 +150,15 @@
                         "scaleX",
                         "scaleY",
                         "flipX",
-                        "flipY"
+                        "flipY",
+                        "angle"
                     ],
                     "label": "igloo_igloo_16",
-                    "components": [],
-                    "x": -224,
-                    "y": 88,
+                    "x": -294,
+                    "y": 169,
                     "scaleX": 1,
                     "scaleY": 1,
+                    "angle": 10,
                     "flipX": true,
                     "flipY": false
                 },
@@ -180,9 +174,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_20",
-                    "components": [],
-                    "x": -150,
-                    "y": 119,
+                    "x": -219,
+                    "y": 202,
                     "scaleX": 1,
                     "scaleY": 1,
                     "flipX": false,
@@ -200,9 +193,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_19",
-                    "components": [],
-                    "x": -89,
-                    "y": 140,
+                    "x": -154,
+                    "y": 224,
                     "scaleX": 1,
                     "scaleY": 1,
                     "flipX": false,
@@ -217,14 +209,15 @@
                         "scaleX",
                         "scaleY",
                         "flipX",
-                        "flipY"
+                        "flipY",
+                        "angle"
                     ],
                     "label": "igloo_igloo_29",
-                    "components": [],
-                    "x": -439,
-                    "y": -16,
+                    "x": -523,
+                    "y": 57,
                     "scaleX": 0.9,
                     "scaleY": 0.9,
+                    "angle": 11,
                     "flipX": true,
                     "flipY": false
                 },
@@ -240,9 +233,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_28",
-                    "components": [],
-                    "x": -382,
-                    "y": 36,
+                    "x": -465,
+                    "y": 114,
                     "scaleX": 1,
                     "scaleY": 1,
                     "flipX": false,
@@ -260,9 +252,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_18",
-                    "components": [],
-                    "x": -323,
-                    "y": 57,
+                    "x": -402,
+                    "y": 135,
                     "scaleX": 1,
                     "scaleY": 1,
                     "flipX": false,
@@ -277,14 +268,15 @@
                         "scaleX",
                         "scaleY",
                         "flipX",
-                        "flipY"
+                        "flipY",
+                        "angle"
                     ],
                     "label": "igloo_igloo_17",
-                    "components": [],
-                    "x": -286,
-                    "y": 116,
+                    "x": -362,
+                    "y": 200,
                     "scaleX": 1,
                     "scaleY": 1,
+                    "angle": 7,
                     "flipX": true,
                     "flipY": false
                 },
@@ -300,9 +292,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_10",
-                    "components": [],
-                    "x": 108,
-                    "y": 67,
+                    "x": 57,
+                    "y": 145,
                     "scaleX": 1,
                     "scaleY": 1,
                     "flipX": true,
@@ -320,9 +311,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_6",
-                    "components": [],
-                    "x": 81,
-                    "y": 117,
+                    "x": 28,
+                    "y": 199,
                     "scaleX": 1,
                     "scaleY": 1,
                     "flipX": true,
@@ -340,9 +330,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_8",
-                    "components": [],
-                    "x": 188,
-                    "y": 101,
+                    "x": 143,
+                    "y": 183,
                     "scaleX": 1,
                     "scaleY": 1,
                     "flipX": true,
@@ -360,9 +349,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_13",
-                    "components": [],
-                    "x": -121,
-                    "y": -144,
+                    "x": -188,
+                    "y": -78,
                     "scaleX": 0.8,
                     "scaleY": 0.8,
                     "flipX": false,
@@ -380,9 +368,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_12",
-                    "components": [],
-                    "x": -76,
-                    "y": -108,
+                    "x": -139,
+                    "y": -39,
                     "scaleX": 0.8,
                     "scaleY": 0.8,
                     "flipX": false,
@@ -400,9 +387,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_25",
-                    "components": [],
-                    "x": -35,
-                    "y": -67,
+                    "x": -97,
+                    "y": 3,
                     "scaleX": 0.8,
                     "scaleY": 0.8,
                     "flipX": false,
@@ -420,9 +406,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_2",
-                    "components": [],
-                    "x": -46,
-                    "y": -7,
+                    "x": -108,
+                    "y": 67,
                     "scaleX": 0.9,
                     "scaleY": 0.9,
                     "flipX": false,
@@ -440,9 +425,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_14",
-                    "components": [],
-                    "x": 135,
-                    "y": -49,
+                    "x": 89,
+                    "y": 21,
                     "scaleX": 0.9,
                     "scaleY": 0.9,
                     "flipX": true,
@@ -457,14 +441,15 @@
                         "scaleX",
                         "scaleY",
                         "flipX",
-                        "flipY"
+                        "flipY",
+                        "angle"
                     ],
                     "label": "igloo_igloo_3",
-                    "components": [],
-                    "x": 95,
-                    "y": -28,
+                    "x": 44,
+                    "y": 45,
                     "scaleX": 0.9,
                     "scaleY": 0.9,
+                    "angle": 7,
                     "flipX": true,
                     "flipY": false
                 },
@@ -477,14 +462,15 @@
                         "scaleX",
                         "scaleY",
                         "flipX",
-                        "flipY"
+                        "flipY",
+                        "angle"
                     ],
                     "label": "igloo_igloo_1",
-                    "components": [],
-                    "x": 44,
-                    "y": 6,
+                    "x": -10,
+                    "y": 81,
                     "scaleX": 0.9,
                     "scaleY": 0.9,
+                    "angle": 7,
                     "flipX": true,
                     "flipY": false
                 },
@@ -500,9 +486,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_0",
-                    "components": [],
-                    "x": -5,
-                    "y": 40,
+                    "x": -65,
+                    "y": 117,
                     "scaleX": 0.9,
                     "scaleY": 0.9,
                     "flipX": false,
@@ -520,9 +505,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_15",
-                    "components": [],
-                    "x": 191,
-                    "y": -14,
+                    "x": 142,
+                    "y": 60,
                     "scaleX": 0.9,
                     "scaleY": 0.9,
                     "flipX": false,
@@ -537,14 +521,15 @@
                         "scaleX",
                         "scaleY",
                         "flipX",
-                        "flipY"
+                        "flipY",
+                        "angle"
                     ],
                     "label": "igloo_igloo_23",
-                    "components": [],
-                    "x": -136,
-                    "y": -73,
+                    "x": -203,
+                    "y": -5,
                     "scaleX": 0.8,
                     "scaleY": 0.8,
+                    "angle": 7,
                     "flipX": true,
                     "flipY": false
                 },
@@ -557,14 +542,15 @@
                         "scaleX",
                         "scaleY",
                         "flipX",
-                        "flipY"
+                        "flipY",
+                        "angle"
                     ],
                     "label": "igloo_igloo_24",
-                    "components": [],
-                    "x": -189,
-                    "y": -75,
+                    "x": -258,
+                    "y": -7,
                     "scaleX": 0.8,
                     "scaleY": 0.8,
+                    "angle": 10,
                     "flipX": true,
                     "flipY": false
                 },
@@ -580,9 +566,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_26",
-                    "components": [],
-                    "x": -31,
-                    "y": -180,
+                    "x": -92,
+                    "y": -117,
                     "scaleX": 0.8,
                     "scaleY": 0.8,
                     "flipX": false,
@@ -600,9 +585,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_7",
-                    "components": [],
-                    "x": 10,
-                    "y": -156,
+                    "x": -49,
+                    "y": -91,
                     "scaleX": 0.8,
                     "scaleY": 0.8,
                     "flipX": false,
@@ -617,14 +601,15 @@
                         "scaleX",
                         "scaleY",
                         "flipX",
-                        "flipY"
+                        "flipY",
+                        "angle"
                     ],
                     "label": "igloo_igloo_11",
-                    "components": [],
-                    "x": 71,
-                    "y": -140,
+                    "x": 22,
+                    "y": -76,
                     "scaleX": 0.8,
                     "scaleY": 0.8,
+                    "angle": 8,
                     "flipX": true,
                     "flipY": false
                 },
@@ -640,9 +625,8 @@
                         "flipY"
                     ],
                     "label": "igloo_igloo_4",
-                    "components": [],
-                    "x": 37,
-                    "y": -107,
+                    "x": -19,
+                    "y": -39,
                     "scaleX": 0.8,
                     "scaleY": 0.8,
                     "flipX": false,
@@ -652,56 +636,37 @@
                     "type": "Image",
                     "id": "d53efe40-376e-4cc6-a15b-dfb0ed159bc7",
                     "label": "igloo_note",
-                    "components": [],
                     "texture": {
                         "key": "map",
                         "frame": "igloo/note"
                     },
-                    "x": -485,
-                    "y": -268
+                    "x": -600,
+                    "y": -231
                 },
                 {
-                    "type": "Image",
-                    "id": "af62013d-607b-4256-a491-261942b80644",
-                    "label": "grey_button",
-                    "components": [
-                        "Button"
-                    ],
-                    "Button.spriteName": "grey-button",
-                    "Button.callback": "() => this.visible = false",
-                    "texture": {
-                        "key": "main",
-                        "frame": "grey-button"
-                    },
-                    "x": 476,
-                    "y": -286,
-                    "angle": 6
-                },
-                {
-                    "type": "Image",
-                    "id": "7b6b5267-1b9a-4fb1-95b0-6b3f0f0fb333",
-                    "label": "grey_x",
-                    "components": [],
-                    "texture": {
-                        "key": "main",
-                        "frame": "grey-x"
-                    },
-                    "x": 476,
-                    "y": -288,
-                    "angle": 6
+                    "type": "Text",
+                    "id": "28d3b04e-7d7a-4615-9220-9e489d9453b3",
+                    "label": "text_1",
+                    "x": -701,
+                    "y": -264,
+                    "angle": -10,
+                    "text": "CLICK AN\nIGLOO\nTO VISIT",
+                    "align": "center",
+                    "fontFamily": "CCComicrazy",
+                    "fontSize": "30px",
+                    "color": "#00000",
+                    "wordWrapWidth": 169
                 },
                 {
                     "type": "Image",
                     "id": "d0e542f4-15de-4092-bd3a-a31a1e0bbec6",
                     "label": "spinner",
                     "scope": "CLASS",
-                    "components": [],
                     "texture": {
                         "key": "map",
                         "frame": "igloo/spinner"
                     },
-                    "x": -19,
-                    "y": -55,
+                    "x": -127,
                     "originX": 0.5076923076923077
                 },
                 {
@@ -709,203 +674,289 @@
                     "id": "45cbd5aa-ebf1-43ce-9f40-73d7d11a58ff",
                     "label": "panel",
                     "scope": "CLASS",
-                    "components": [],
-                    "x": 268,
-                    "y": -238,
+                    "x": 295,
+                    "y": -297,
                     "list": [
+                        {
+                            "type": "Image",
+                            "id": "c80782dc-ad95-4f26-81ce-7a896b77546f",
+                            "label": "igloo_background",
+                            "texture": {
+                                "key": "map",
+                                "frame": "igloo/background"
+                            },
+                            "x": 199,
+                            "y": 327
+                        },
+                        {
+                            "type": "Image",
+                            "id": "65ebf756-7ae2-4497-9ed7-2f392995981d",
+                            "label": "igloo_tab",
+                            "scope": "CLASS",
+                            "components": [
+                                "SimpleButton"
+                            ],
+                            "SimpleButton.callback": "() => this.setActiveTab(0)",
+                            "texture": {
+                                "key": "map",
+                                "frame": "igloo/tab"
+                            },
+                            "x": 61.6,
+                            "y": 76,
+                            "visible": false
+                        },
+                        {
+                            "type": "Image",
+                            "id": "8f96a36d-fd71-4a1b-b001-528b4785559a",
+                            "label": "igloo_tab_1",
+                            "scope": "CLASS",
+                            "components": [
+                                "SimpleButton"
+                            ],
+                            "SimpleButton.callback": "() => this.setActiveTab(1)",
+                            "texture": {
+                                "key": "map",
+                                "frame": "igloo/tab"
+                            },
+                            "x": 195.5,
+                            "y": 76
+                        },
+                        {
+                            "type": "Image",
+                            "id": "8e597b70-ed7a-44ae-9ea0-1d69caf98568",
+                            "label": "igloo_tab_2",
+                            "scope": "CLASS",
+                            "components": [
+                                "SimpleButton"
+                            ],
+                            "SimpleButton.callback": "() => this.setActiveTab(2)",
+                            "texture": {
+                                "key": "map",
+                                "frame": "igloo/tab"
+                            },
+                            "x": 330,
+                            "y": 76
+                        },
                         {
                             "type": "Image",
                             "id": "0d9804c6-6a48-4ba9-af80-89679f23a786",
                             "label": "igloo_card",
-                            "components": [],
                             "texture": {
                                 "key": "map",
                                 "frame": "igloo/card"
                             },
-                            "x": 197,
-                            "y": 318
+                            "x": 196,
+                            "y": 393.5
                         },
                         {
                             "type": "Image",
-                            "id": "7192d193-b7ad-47b0-86b4-a2796f557856",
-                            "label": "igloo_tape",
-                            "components": [],
-                            "texture": {
-                                "key": "map",
-                                "frame": "igloo/tape"
-                            },
-                            "x": 5,
-                            "originX": 0.5017421602787456
-                        },
-                        {
-                            "type": "Image",
-                            "id": "4e36026d-3b7d-4007-a57d-e84e78537bd7",
-                            "label": "igloo_item_large",
+                            "id": "9c64408b-c8bf-4c8f-aced-fee281bb1617",
+                            "label": "igloo_selected_tab",
+                            "scope": "CLASS",
                             "components": [
-                                "Button"
+                                "Interactive"
                             ],
-                            "Button.spriteName": "igloo/item_large",
-                            "Button.callback": "() => this.onIglooClick()",
-                            "Button.activeFrame": false,
                             "texture": {
                                 "key": "map",
-                                "frame": "igloo/item_large"
+                                "frame": "igloo/selected_tab"
                             },
-                            "x": 183,
-                            "y": 72
+                            "x": 61.5,
+                            "y": 61
                         },
                         {
                             "type": "Image",
-                            "id": "86fc79de-83a1-4397-b1b0-bd45a9bd9e1a",
-                            "label": "igloo_icon_player",
-                            "components": [],
+                            "id": "fdeb4f33-663f-4c0c-a7f5-b52c2bade82e",
+                            "label": "igloo_selected_tab_1",
+                            "scope": "CLASS",
+                            "components": [
+                                "Interactive"
+                            ],
                             "texture": {
                                 "key": "map",
-                                "frame": "igloo/icon_player"
+                                "frame": "igloo/selected_tab"
                             },
-                            "x": 18,
-                            "y": 72,
-                            "originX": 0.5128205128205128,
-                            "originY": 0.5128205128205128
+                            "x": 195.7,
+                            "y": 61,
+                            "visible": false
                         },
                         {
-                            "type": "Text",
-                            "id": "8f18b6fc-d6a7-40da-8487-0c5d8675270d",
-                            "label": "username",
-                            "components": [],
-                            "x": 180,
-                            "y": 72,
-                            "originX": 0.5,
-                            "originY": 0.5,
-                            "fixedWidth": 270,
-                            "fontFamily": "Arial",
-                            "fontSize": "24px",
-                            "color": "#000"
+                            "type": "Image",
+                            "id": "d6bce1d7-5384-479f-a1c7-34fe0aace30c",
+                            "label": "igloo_selected_tab_2",
+                            "scope": "CLASS",
+                            "components": [
+                                "Interactive"
+                            ],
+                            "texture": {
+                                "key": "map",
+                                "frame": "igloo/selected_tab"
+                            },
+                            "x": 330,
+                            "y": 61,
+                            "visible": false
                         },
                         {
                             "prefabId": "1cc2585a-e5f3-48aa-ba82-cf1dc70a902c",
-                            "id": "b4ad7b54-24cd-4e69-b4e0-b8ed5e2e2e43",
+                            "id": "472abb7d-b7e7-4e96-a88b-caae0490342e",
                             "unlock": [
                                 "x",
-                                "y"
+                                "y",
+                                "visible"
                             ],
-                            "label": "iglooItem_7",
-                            "components": [],
-                            "x": 155,
-                            "y": 549,
-                            "nestedPrefabs": []
+                            "label": "iglooClient",
+                            "scope": "CLASS",
+                            "x": 182,
+                            "y": -15,
+                            "visible": true
+                        },
+                        {
+                            "type": "Text",
+                            "id": "876a1a5f-7ffa-43e1-aa87-4adda0ec2cfe",
+                            "label": "popular",
+                            "x": 26,
+                            "y": 53,
+                            "text": "Popular",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "20px",
+                            "fontStyle": "bold",
+                            "color": "#4283C0"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "23a22dd4-c648-4d6b-9b35-81fb3a9e3923",
+                            "label": "friends",
+                            "x": 163,
+                            "y": 53,
+                            "text": "Friends",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "20px",
+                            "fontStyle": "bold",
+                            "color": "#4283C0"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "57e24347-9684-450b-8dd0-ceb40d91e88a",
+                            "label": "everyone",
+                            "x": 290,
+                            "y": 53,
+                            "text": "Everyone",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "20px",
+                            "fontStyle": "bold",
+                            "color": "#4283C0"
                         },
                         {
                             "prefabId": "1cc2585a-e5f3-48aa-ba82-cf1dc70a902c",
                             "id": "7389ebc2-225c-4f21-9e4a-58c1d3c0afde",
                             "unlock": [
                                 "x",
-                                "y"
+                                "y",
+                                "visible"
                             ],
                             "label": "iglooItem_6",
-                            "components": [],
-                            "x": 155,
-                            "y": 497,
-                            "nestedPrefabs": []
+                            "x": 173,
+                            "y": 642,
+                            "visible": true
                         },
                         {
                             "prefabId": "1cc2585a-e5f3-48aa-ba82-cf1dc70a902c",
                             "id": "593ab029-6de6-4edc-ba30-e7ad3fdc04cc",
                             "unlock": [
                                 "x",
-                                "y"
+                                "y",
+                                "visible"
                             ],
                             "label": "iglooItem_5",
-                            "components": [],
-                            "x": 155,
-                            "y": 445,
-                            "nestedPrefabs": []
+                            "x": 173,
+                            "y": 561,
+                            "visible": true
                         },
                         {
                             "prefabId": "1cc2585a-e5f3-48aa-ba82-cf1dc70a902c",
                             "id": "5dbd37c9-55d0-43c1-940d-4087cf5944ab",
                             "unlock": [
                                 "x",
-                                "y"
+                                "y",
+                                "visible"
                             ],
                             "label": "iglooItem_4",
-                            "components": [],
-                            "x": 155,
-                            "y": 393,
-                            "nestedPrefabs": []
+                            "x": 173,
+                            "y": 481,
+                            "visible": true
                         },
                         {
                             "prefabId": "1cc2585a-e5f3-48aa-ba82-cf1dc70a902c",
                             "id": "d85c52aa-7b0b-49e0-8c9b-899fe1830966",
                             "unlock": [
                                 "x",
-                                "y"
+                                "y",
+                                "visible"
                             ],
                             "label": "iglooItem_3",
-                            "components": [],
-                            "x": 155,
-                            "y": 341,
-                            "nestedPrefabs": []
+                            "x": 173,
+                            "y": 400,
+                            "visible": true
                         },
                         {
                             "prefabId": "1cc2585a-e5f3-48aa-ba82-cf1dc70a902c",
                             "id": "b75f4b5c-afd1-42b7-9e70-73ca9fe90bfb",
                             "unlock": [
                                 "x",
-                                "y"
+                                "y",
+                                "visible"
                             ],
                             "label": "iglooItem_2",
-                            "components": [],
-                            "x": 155,
-                            "y": 289,
-                            "nestedPrefabs": []
+                            "x": 173,
+                            "y": 319,
+                            "visible": true
                         },
                         {
                             "prefabId": "1cc2585a-e5f3-48aa-ba82-cf1dc70a902c",
                             "id": "44e57939-2e00-429f-97cf-b163a0147f69",
                             "unlock": [
                                 "x",
-                                "y"
+                                "y",
+                                "visible"
                             ],
                             "label": "iglooItem_1",
-                            "components": [],
-                            "x": 155,
-                            "y": 237,
-                            "nestedPrefabs": []
+                            "x": 173,
+                            "y": 239,
+                            "visible": true
                         },
                         {
                             "prefabId": "1cc2585a-e5f3-48aa-ba82-cf1dc70a902c",
                             "id": "7a199c85-4d85-466f-9ced-f1e6b418af81",
                             "unlock": [
                                 "x",
-                                "y"
+                                "y",
+                                "visible"
                             ],
                             "label": "iglooItem",
-                            "components": [],
-                            "x": 155,
-                            "y": 185,
-                            "nestedPrefabs": []
+                            "x": 173,
+                            "y": 158,
+                            "visible": true
                         },
                         {
-                            "type": "Text",
-                            "id": "c2811f19-01cb-4c16-881e-5d242be4e96a",
-                            "label": "open",
-                            "components": [],
-                            "y": 126,
-                            "text": "Open Igloos",
-                            "fontFamily": "Burbank Small",
-                            "fontSize": "22px",
-                            "fontStyle": "bold",
-                            "color": "#999"
+                            "type": "Image",
+                            "id": "446b13bc-594b-44be-ae86-cff48ef5081a",
+                            "label": "spinner_1",
+                            "scope": "CLASS",
+                            "texture": {
+                                "key": "map",
+                                "frame": "igloo/spinner"
+                            },
+                            "x": 198,
+                            "y": 377,
+                            "originX": 0.5076923076923077
                         },
                         {
                             "type": "Container",
                             "id": "e1f5687b-5fa9-4500-80e3-7ee473c70128",
                             "label": "down",
                             "scope": "CLASS",
-                            "components": [],
-                            "x": 358,
-                            "y": 549,
+                            "x": 373,
+                            "y": 667,
+                            "visible": false,
                             "list": [
                                 {
                                     "type": "Image",
@@ -927,7 +978,6 @@
                                     "type": "Image",
                                     "id": "e8a64295-995f-4067-875d-286ce73f0f51",
                                     "label": "downArrow",
-                                    "components": [],
                                     "texture": {
                                         "key": "main",
                                         "frame": "grey-arrow"
@@ -941,9 +991,9 @@
                             "id": "7d998331-bb1f-4151-ade2-cc27e0e56973",
                             "label": "up",
                             "scope": "CLASS",
-                            "components": [],
-                            "x": 358,
-                            "y": 180,
+                            "x": 375,
+                            "y": 117,
+                            "visible": false,
                             "list": [
                                 {
                                     "type": "Image",
@@ -965,7 +1015,6 @@
                                     "type": "Image",
                                     "id": "fdb66dac-1879-4780-be1c-d0f874dc7ab1",
                                     "label": "upArrow",
-                                    "components": [],
                                     "texture": {
                                         "key": "main",
                                         "frame": "grey-arrow"
@@ -974,16 +1023,32 @@
                             ]
                         }
                     ]
+                },
+                {
+                    "type": "Image",
+                    "id": "0d084527-c33a-4eb4-8bbd-d33b017bed86",
+                    "label": "igloo_close",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "igloo/close",
+                    "Button.callback": "() => this.visible = false",
+                    "texture": {
+                        "key": "map",
+                        "frame": "igloo/close"
+                    },
+                    "x": 682,
+                    "y": -326
                 }
             ]
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     },
     "lists": [
         {
@@ -1032,8 +1097,7 @@
                 "d85c52aa-7b0b-49e0-8c9b-899fe1830966",
                 "5dbd37c9-55d0-43c1-940d-4087cf5944ab",
                 "593ab029-6de6-4edc-ba30-e7ad3fdc04cc",
-                "7389ebc2-225c-4f21-9e4a-58c1d3c0afde",
-                "b4ad7b54-24cd-4e69-b4e0-b8ed5e2e2e43"
+                "7389ebc2-225c-4f21-9e4a-58c1d3c0afde"
             ]
         }
     ]

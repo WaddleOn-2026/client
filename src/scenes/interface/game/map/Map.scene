@@ -23,21 +23,8 @@
             "y": 480,
             "list": [
                 {
-                    "type": "Rectangle",
-                    "id": "43dbb293-36da-4727-8b01-a9969fda2bec",
-                    "label": "block",
-                    "components": [
-                        "Interactive"
-                    ],
-                    "isFilled": true,
-                    "fillColor": "#000000",
-                    "fillAlpha": 0.2,
-                    "width": 1520,
-                    "height": 960
-                },
-                {
                     "type": "Image",
-                    "id": "3b02b716-3b32-4703-89fd-ec27acfcacf2",
+                    "id": "4073519f-220a-4210-9040-fe345d475472",
                     "label": "bg",
                     "components": [
                         "Interactive"
@@ -46,12 +33,11 @@
                         "key": "map",
                         "frame": "bg"
                     },
-                    "y": -35,
-                    "originY": 0.5007429420505201
+                    "y": 1
                 },
                 {
                     "type": "Image",
-                    "id": "ac515e14-94e2-4872-845c-ff165b0bb45d",
+                    "id": "93131334-dd48-44c8-8876-9d27d61f8efa",
                     "label": "dojo",
                     "components": [
                         "Button",
@@ -60,140 +46,29 @@
                     "Button.spriteName": "dojo",
                     "Button.callback": "() => this.onRoomClick(321)",
                     "Button.activeFrame": false,
-                    "ShowHint.text": "dojoext_hint",
+                    "ShowHint.text": "dojoext",
                     "texture": {
                         "key": "map",
                         "frame": "dojo"
                     },
-                    "x": 69,
-                    "y": -310,
-                    "originX": 0.5038759689922481,
-                    "originY": 0.5056179775280899
+                    "x": 163.27068515039718,
+                    "y": -213.5,
+                    "originX": 0.4839617636719222
                 },
                 {
                     "type": "Image",
-                    "id": "78f24163-a8fc-466e-aef4-9d47733701c5",
-                    "label": "mountains",
-                    "texture": {
-                        "key": "map",
-                        "frame": "mountains"
-                    },
-                    "x": 29,
-                    "y": -276
-                },
-                {
-                    "type": "Image",
-                    "id": "7195e0a7-5c4e-4f00-9419-5a583b6c23e2",
+                    "id": "dd437129-d68d-46aa-88bc-039f50a0f901",
                     "label": "island",
                     "texture": {
                         "key": "map",
                         "frame": "island"
                     },
-                    "x": -12,
-                    "y": -30,
-                    "originX": 0.5005417118093174
+                    "x": 3.5,
+                    "y": 101
                 },
                 {
                     "type": "Image",
-                    "id": "0641ff28-946b-4d7c-8d9d-368067367dc1",
-                    "label": "mtn",
-                    "components": [
-                        "Button",
-                        "ShowHint"
-                    ],
-                    "Button.spriteName": "mtn",
-                    "Button.callback": "() => this.onRoomClick(230)",
-                    "Button.activeFrame": false,
-                    "ShowHint.text": "mtn_hint",
-                    "texture": {
-                        "key": "map",
-                        "frame": "mtn"
-                    },
-                    "x": -232,
-                    "y": -256
-                },
-                {
-                    "type": "Image",
-                    "id": "50d7b312-f4fe-47d2-bf65-2e4d25bfeebc",
-                    "label": "village",
-                    "components": [
-                        "Button",
-                        "ShowHint"
-                    ],
-                    "Button.spriteName": "village",
-                    "Button.callback": "() => this.onRoomClick(200)",
-                    "Button.activeFrame": false,
-                    "ShowHint.text": "village_hint",
-                    "texture": {
-                        "key": "map",
-                        "frame": "village"
-                    },
-                    "x": -181,
-                    "y": -179,
-                    "originX": 0.503030303030303,
-                    "originY": 0.5041322314049587
-                },
-                {
-                    "type": "Image",
-                    "id": "a389ddf6-8668-40bf-8f74-ccddc823e608",
-                    "label": "beach",
-                    "components": [
-                        "Button",
-                        "ShowHint"
-                    ],
-                    "Button.spriteName": "beach",
-                    "Button.callback": "() => this.onRoomClick(400)",
-                    "Button.activeFrame": false,
-                    "ShowHint.text": "beach_hint",
-                    "texture": {
-                        "key": "map",
-                        "frame": "beach"
-                    },
-                    "x": -390,
-                    "y": -94
-                },
-                {
-                    "type": "Image",
-                    "id": "df5b5b0b-75a3-4fcf-9d3c-0949e2b203a6",
-                    "label": "dock",
-                    "components": [
-                        "Button",
-                        "ShowHint"
-                    ],
-                    "Button.spriteName": "dock",
-                    "Button.callback": "() => this.onRoomClick(800)",
-                    "Button.activeFrame": false,
-                    "ShowHint.text": "dock_hint",
-                    "texture": {
-                        "key": "map",
-                        "frame": "dock"
-                    },
-                    "x": -370,
-                    "y": 114,
-                    "originY": 0.5037037037037037
-                },
-                {
-                    "type": "Image",
-                    "id": "6ebf11b0-353f-4461-b443-5b908e39f478",
-                    "label": "town",
-                    "components": [
-                        "Button",
-                        "ShowHint"
-                    ],
-                    "Button.spriteName": "town",
-                    "Button.callback": "() => this.onRoomClick(100)",
-                    "Button.activeFrame": false,
-                    "ShowHint.text": "town_hint",
-                    "texture": {
-                        "key": "map",
-                        "frame": "town"
-                    },
-                    "x": -128,
-                    "y": 22
-                },
-                {
-                    "type": "Image",
-                    "id": "a9575e75-c858-4cb9-8a36-d203a05d6f41",
+                    "id": "a1bd7653-d236-42b1-95bc-235faa9f2a18",
                     "label": "forts",
                     "components": [
                         "Button",
@@ -202,78 +77,17 @@
                     "Button.spriteName": "forts",
                     "Button.callback": "() => this.onRoomClick(801)",
                     "Button.activeFrame": false,
-                    "ShowHint.text": "forts_hint",
+                    "ShowHint.text": "forts",
                     "texture": {
                         "key": "map",
                         "frame": "forts"
                     },
-                    "x": 78,
-                    "y": 30,
-                    "originX": 0.5045045045045045,
-                    "originY": 0.5045871559633027
+                    "x": 12,
+                    "y": 47.5
                 },
                 {
                     "type": "Image",
-                    "id": "4cd7313a-df16-45c5-982d-47ef02db8644",
-                    "label": "igloo",
-                    "components": [
-                        "Button",
-                        "ShowHint"
-                    ],
-                    "Button.spriteName": "igloo",
-                    "Button.callback": "() => this.iglooMap.show()",
-                    "Button.activeFrame": false,
-                    "ShowHint.text": "igloos_hint",
-                    "texture": {
-                        "key": "map",
-                        "frame": "igloo"
-                    },
-                    "x": 201,
-                    "y": 141
-                },
-                {
-                    "type": "Image",
-                    "id": "d3b40e62-b025-4aa8-8921-e44f27622978",
-                    "label": "plaza",
-                    "components": [
-                        "Button",
-                        "ShowHint"
-                    ],
-                    "Button.spriteName": "plaza",
-                    "Button.callback": "() => this.onRoomClick(300)",
-                    "Button.activeFrame": false,
-                    "ShowHint.text": "plaza_hint",
-                    "texture": {
-                        "key": "map",
-                        "frame": "plaza"
-                    },
-                    "x": 264,
-                    "y": 22,
-                    "originY": 0.5038167938931297
-                },
-                {
-                    "type": "Image",
-                    "id": "ad02f0a0-536f-4527-916d-160fbff13923",
-                    "label": "rink",
-                    "components": [
-                        "Button",
-                        "ShowHint"
-                    ],
-                    "Button.spriteName": "rink",
-                    "Button.callback": "() => this.onRoomClick(802)",
-                    "Button.activeFrame": false,
-                    "ShowHint.text": "rink_hint",
-                    "texture": {
-                        "key": "map",
-                        "frame": "rink"
-                    },
-                    "x": 52,
-                    "y": -98,
-                    "originX": 0.5023041474654378
-                },
-                {
-                    "type": "Image",
-                    "id": "49d0d4bf-c5a0-4b1d-8ca8-f81b4bf1e890",
+                    "id": "f1feba73-1c96-4e21-91a4-9fd8e90f4388",
                     "label": "forest",
                     "components": [
                         "Button",
@@ -282,19 +96,17 @@
                     "Button.spriteName": "forest",
                     "Button.callback": "() => this.onRoomClick(809)",
                     "Button.activeFrame": false,
-                    "ShowHint.text": "forest_hint",
+                    "ShowHint.text": "forest",
                     "texture": {
                         "key": "map",
                         "frame": "forest"
                     },
-                    "x": 291,
-                    "y": -84,
-                    "originX": 0.5027027027027027,
-                    "originY": 0.5057471264367817
+                    "x": 422,
+                    "y": 135.5
                 },
                 {
                     "type": "Image",
-                    "id": "b44b0389-8323-44c5-9b76-6930d99d787c",
+                    "id": "b83f0bd1-2665-4feb-bb88-831c51a8fd7a",
                     "label": "cove",
                     "components": [
                         "Button",
@@ -303,66 +115,1750 @@
                     "Button.spriteName": "cove",
                     "Button.callback": "() => this.onRoomClick(810)",
                     "Button.activeFrame": false,
-                    "ShowHint.text": "cove_hint",
+                    "ShowHint.text": "cove",
                     "texture": {
                         "key": "map",
                         "frame": "cove"
                     },
-                    "x": 334,
-                    "y": -169,
-                    "originY": 0.5058823529411764
+                    "x": 657,
+                    "y": 161
                 },
                 {
                     "type": "Image",
-                    "id": "a36839c5-3b16-4c3f-b57f-bba9dc74caa9",
-                    "label": "mine",
+                    "id": "a711f0b7-ae94-47ab-9e29-4ffaf664df8e",
+                    "label": "shack",
                     "components": [
                         "Button",
                         "ShowHint"
                     ],
-                    "Button.spriteName": "mine",
+                    "Button.spriteName": "shack",
                     "Button.callback": "() => this.onRoomClick(807)",
                     "Button.activeFrame": false,
-                    "ShowHint.text": "shack_hint",
+                    "ShowHint.text": "shack",
                     "texture": {
                         "key": "map",
-                        "frame": "mine"
+                        "frame": "shack"
                     },
-                    "x": 168,
-                    "y": -214,
-                    "originX": 0.5042016806722689
+                    "x": 406,
+                    "y": -8
                 },
                 {
                     "type": "Image",
-                    "id": "6ef9d490-a6ca-4c85-88d6-7a6a329da016",
+                    "id": "d9943436-ae39-4b05-b4ed-ef6312051717",
+                    "label": "tree",
+                    "texture": {
+                        "key": "map",
+                        "frame": "tree"
+                    },
+                    "x": 327.5,
+                    "y": 22
+                },
+                {
+                    "type": "Image",
+                    "id": "f345fdff-5998-4fb0-b9aa-17085592cc92",
+                    "label": "snow",
+                    "texture": {
+                        "key": "map",
+                        "frame": "snow"
+                    },
+                    "x": -264,
+                    "y": -56
+                },
+                {
+                    "type": "Image",
+                    "id": "77b53562-134c-4781-96f2-6d39e38e8027",
+                    "label": "mtn",
+                    "components": [
+                        "Button",
+                        "ShowHint"
+                    ],
+                    "Button.spriteName": "mtn",
+                    "Button.callback": "() => this.onRoomClick(230)",
+                    "Button.activeFrame": false,
+                    "ShowHint.text": "mtn",
+                    "texture": {
+                        "key": "map",
+                        "frame": "mtn"
+                    },
+                    "x": -447,
+                    "y": -115
+                },
+                {
+                    "type": "Image",
+                    "id": "42ac9875-988e-479c-90b5-c036aef44141",
+                    "label": "pufflewild",
+                    "components": [
+                        "Button",
+                        "ShowHint"
+                    ],
+                    "Button.spriteName": "pufflewild",
+                    "Button.callback": "() => this.onRoomClick(436)",
+                    "Button.activeFrame": false,
+                    "ShowHint.text": "pufflewild",
+                    "texture": {
+                        "key": "map",
+                        "frame": "pufflewild"
+                    },
+                    "x": -240,
+                    "y": -103
+                },
+                {
+                    "type": "Image",
+                    "id": "92da60b3-421d-4eaf-97e5-d1fe67c7dbb1",
+                    "label": "snow1",
+                    "texture": {
+                        "key": "map",
+                        "frame": "snow1"
+                    },
+                    "x": -614,
+                    "y": 54
+                },
+                {
+                    "type": "Image",
+                    "id": "8587fcd8-c91f-4d00-a573-29fd2f9bb08c",
                     "label": "berg",
                     "components": [
-                        "Button"
+                        "SimpleButton"
                     ],
-                    "Button.spriteName": "berg",
-                    "Button.callback": "() => this.onRoomClick(805)",
-                    "Button.activeFrame": false,
+                    "SimpleButton.callback": "() => this.onRoomClick(805)",
+                    "SimpleButton.pixelPerfect": true,
                     "texture": {
                         "key": "map",
                         "frame": "berg"
                     },
-                    "x": 402,
-                    "y": -210
+                    "x": 672,
+                    "y": -41
                 },
                 {
                     "type": "Image",
-                    "id": "6ff6b726-9bc1-4d27-8da8-381fb36f8e39",
-                    "label": "note",
+                    "id": "38807f03-34c0-4d4a-bd8b-d77562375385",
+                    "label": "beach",
+                    "components": [
+                        "Button",
+                        "ShowHint"
+                    ],
+                    "Button.spriteName": "beach",
+                    "Button.callback": "() => this.onRoomClick(400)",
+                    "Button.activeFrame": false,
+                    "ShowHint.text": "beach",
+                    "texture": {
+                        "key": "map",
+                        "frame": "beach"
+                    },
+                    "x": -628.164881008752,
+                    "y": 112.53665787425837,
+                    "originX": 0.9401022533687549,
+                    "originY": 0.4362596552224392
+                },
+                {
+                    "type": "Image",
+                    "id": "a59ea68b-8411-4a4d-8497-89278221ef97",
+                    "label": "snow2",
+                    "texture": {
+                        "key": "map",
+                        "frame": "snow2"
+                    },
+                    "x": -195,
+                    "y": 46.5
+                },
+                {
+                    "type": "Image",
+                    "id": "9190c9a8-c145-44f1-b4f4-2335046f1ff7",
+                    "label": "village",
+                    "components": [
+                        "Button",
+                        "ShowHint"
+                    ],
+                    "Button.spriteName": "village",
+                    "Button.callback": "() => this.onRoomClick(200)",
+                    "Button.activeFrame": false,
+                    "ShowHint.text": "village",
+                    "texture": {
+                        "key": "map",
+                        "frame": "village"
+                    },
+                    "x": -316.5,
+                    "y": -9
+                },
+                {
+                    "type": "Image",
+                    "id": "cbfcd78c-4713-4dc0-9be5-3230df1b7ca2",
+                    "label": "stadium",
+                    "components": [
+                        "Button",
+                        "ShowHint"
+                    ],
+                    "Button.spriteName": "stadium",
+                    "Button.callback": "() => this.onRoomClick(802)",
+                    "Button.activeFrame": false,
+                    "ShowHint.text": "rink",
+                    "texture": {
+                        "key": "map",
+                        "frame": "stadium"
+                    },
+                    "x": -99,
+                    "y": -91
+                },
+                {
+                    "type": "Image",
+                    "id": "248a1e97-ed31-4f6b-b7db-941bd846a4f0",
+                    "label": "tree1",
+                    "texture": {
+                        "key": "map",
+                        "frame": "tree1"
+                    },
+                    "x": -182.5,
+                    "y": -13
+                },
+                {
+                    "type": "Image",
+                    "id": "fc333814-9385-41fa-b785-e9e55b87f142",
+                    "label": "igloos",
+                    "components": [
+                        "Button",
+                        "ShowHint"
+                    ],
+                    "Button.spriteName": "igloos",
+                    "Button.callback": "() => this.iglooMap.show()",
+                    "Button.activeFrame": false,
+                    "ShowHint.text": "igloos",
+                    "texture": {
+                        "key": "map",
+                        "frame": "igloos"
+                    },
+                    "x": -150,
+                    "y": 256
+                },
+                {
+                    "type": "Image",
+                    "id": "68265d8b-4feb-4091-aad5-41a18943d6dc",
+                    "label": "myigloo",
+                    "components": [
+                        "Button",
+                        "ShowHint"
+                    ],
+                    "Button.spriteName": "myigloo",
+                    "Button.callback": "() => this.onMyIglooClick()",
+                    "Button.activeFrame": false,
+                    "ShowHint.text": "your_igloo",
+                    "texture": {
+                        "key": "map",
+                        "frame": "myigloo"
+                    },
+                    "x": -26.5,
+                    "y": 179
+                },
+                {
+                    "type": "Image",
+                    "id": "b608615f-3a1a-4b10-8144-d81ed67d0a83",
+                    "label": "dock",
+                    "components": [
+                        "Button",
+                        "ShowHint"
+                    ],
+                    "Button.spriteName": "dock",
+                    "Button.callback": "() => this.onRoomClick(800)",
+                    "Button.activeFrame": false,
+                    "ShowHint.text": "dock",
+                    "texture": {
+                        "key": "map",
+                        "frame": "dock"
+                    },
+                    "x": -459,
+                    "y": 318.5
+                },
+                {
+                    "type": "Image",
+                    "id": "0813ab0f-e970-4be5-a7eb-04799ad9725e",
+                    "label": "plaza",
+                    "components": [
+                        "Button",
+                        "ShowHint"
+                    ],
+                    "Button.spriteName": "plaza",
+                    "Button.callback": "() => this.onRoomClick(300)",
+                    "Button.activeFrame": false,
+                    "ShowHint.text": "plaza",
+                    "texture": {
+                        "key": "map",
+                        "frame": "plaza"
+                    },
+                    "x": 228,
+                    "y": 108
+                },
+                {
+                    "type": "Image",
+                    "id": "cf20c600-72f1-4881-9fa3-31e5c4e12852",
+                    "label": "town",
+                    "components": [
+                        "Button",
+                        "ShowHint"
+                    ],
+                    "Button.spriteName": "town",
+                    "Button.callback": "() => this.onRoomClick(100)",
+                    "Button.activeFrame": false,
+                    "ShowHint.text": "town",
+                    "texture": {
+                        "key": "map",
+                        "frame": "town"
+                    },
+                    "x": -187.5,
+                    "y": 94.5
+                },
+                {
+                    "type": "Image",
+                    "id": "6cb7c637-7158-42fe-814b-a729700a8ab3",
+                    "label": "pufflepark",
+                    "components": [
+                        "Button",
+                        "ShowHint"
+                    ],
+                    "Button.spriteName": "pufflepark",
+                    "Button.activeFrame": false,
+                    "ShowHint.text": "pufflepark",
+                    "texture": {
+                        "key": "map",
+                        "frame": "pufflepark"
+                    },
+                    "x": 163.5,
+                    "y": -15
+                },
+                {
+                    "type": "Image",
+                    "id": "3fd904c7-ee39-4a34-8bfc-ddbd33174fa5",
+                    "label": "skatepark",
+                    "components": [
+                        "Button",
+                        "ShowHint"
+                    ],
+                    "Button.spriteName": "skatepark",
+                    "Button.activeFrame": false,
+                    "ShowHint.text": "skatepark",
+                    "texture": {
+                        "key": "map",
+                        "frame": "skatepark"
+                    },
+                    "x": 619.5,
+                    "y": 8
+                },
+                {
+                    "type": "Rectangle",
+                    "id": "ccb3d63f-fa8d-4a72-9900-ab64980f7287",
+                    "label": "tint",
+                    "scope": "CLASS",
                     "components": [
                         "Interactive"
                     ],
+                    "visible": false,
+                    "isFilled": true,
+                    "fillAlpha": 0.4,
+                    "width": 1520,
+                    "height": 960
+                },
+                {
+                    "type": "Container",
+                    "id": "14a56510-e43d-4745-8562-d1be0bbabcac",
+                    "label": "places",
+                    "scope": "CLASS",
+                    "x": -22.515880584716797,
+                    "y": 60.627116971169585,
+                    "visible": false,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "ecb82199-f8dc-46c1-b290-a1840db5e299",
+                            "label": "places_beach",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/beach",
+                            "Button.callback": "() => this.onRoomClick(400)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "beach",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/beach"
+                            },
+                            "x": -607.1388019845334,
+                            "y": 55.42385590964943,
+                            "originX": 0.9313873572624429,
+                            "originY": 0.4625056795426112
+                        },
+                        {
+                            "type": "Image",
+                            "id": "86446a2d-c8c3-4dba-bdf2-95e6b265a4ad",
+                            "label": "places_dock",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/dock",
+                            "Button.callback": "() => this.onRoomClick(800)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "dock",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/dock"
+                            },
+                            "x": -435.48412015481995,
+                            "y": 256.37288037255496
+                        },
+                        {
+                            "type": "Image",
+                            "id": "034f516a-25a6-4224-8440-6828402775b5",
+                            "label": "places_igloos",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/igloos",
+                            "Button.callback": "() => this.iglooMap.show()",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "igloos",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/igloos"
+                            },
+                            "x": -126.48412015481995,
+                            "y": 193.37288037255496
+                        },
+                        {
+                            "type": "Image",
+                            "id": "4f58a14b-c80c-40dd-bc26-0d1a02f00aa3",
+                            "label": "places_dojo",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/dojo",
+                            "Button.callback": "() => this.onRoomClick(321)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "dojoext",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/dojo"
+                            },
+                            "x": 186.40122697461265,
+                            "y": -274.1271057128906,
+                            "originX": 0.4919808818359611
+                        },
+                        {
+                            "type": "Image",
+                            "id": "56480339-b2fc-406e-a894-e752b86d148a",
+                            "label": "places_forts",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/forts",
+                            "Button.callback": "() => this.onRoomClick(801)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "forts",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/forts"
+                            },
+                            "x": 34.01587984518005,
+                            "y": -12.62711962744504
+                        },
+                        {
+                            "type": "Image",
+                            "id": "045c2472-9b39-434d-8984-81d6941a5861",
+                            "label": "places_town",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/town",
+                            "Button.callback": "() => this.onRoomClick(100)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "town",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/town"
+                            },
+                            "x": -163.98412015481995,
+                            "y": 34.37288037255496
+                        },
+                        {
+                            "type": "Image",
+                            "id": "5633598b-a98e-4227-8267-d6bb90a6c33b",
+                            "label": "places_shack",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/shack",
+                            "Button.callback": "() => this.onRoomClick(807)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "shack",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/shack"
+                            },
+                            "x": 429.01587984518005,
+                            "y": -69.62711962744504
+                        },
+                        {
+                            "type": "Image",
+                            "id": "71f618b8-fea1-44b9-86cb-dec912e84e7c",
+                            "label": "places_plaza",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/plaza",
+                            "Button.callback": "() => this.onRoomClick(300)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "plaza",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/plaza"
+                            },
+                            "x": 250.51587984518005,
+                            "y": 47.37288037255496
+                        },
+                        {
+                            "type": "Image",
+                            "id": "076865cd-2598-4807-bedc-fe7bae9b346c",
+                            "label": "places_cove",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/cove",
+                            "Button.callback": "() => this.onRoomClick(810)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "cove",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/cove"
+                            },
+                            "x": 681.51587984518,
+                            "y": 108.37288037255496
+                        },
+                        {
+                            "type": "Image",
+                            "id": "6bccf473-2260-479c-a99e-16086a52e7dd",
+                            "label": "places_pufflewild",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/pufflewild",
+                            "Button.callback": "() => this.onRoomClick(436)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "pufflewild",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/pufflewild"
+                            },
+                            "x": -215.98412015481995,
+                            "y": -158.62711962744504
+                        },
+                        {
+                            "type": "Image",
+                            "id": "8e5addfe-d89f-4df2-be29-b494dc04cd47",
+                            "label": "places_mtn",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/mtn",
+                            "Button.callback": "() => this.onRoomClick(230)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "mtn",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/mtn"
+                            },
+                            "x": -411.78412015482013,
+                            "y": -176.12711962744504
+                        },
+                        {
+                            "type": "Image",
+                            "id": "8221b033-44c2-449c-a8f1-9b10ce8c4ee1",
+                            "label": "places_village",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/village",
+                            "Button.callback": "() => this.onRoomClick(200)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "village",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/village"
+                            },
+                            "x": -292.98412015481995,
+                            "y": -68.62711962744504
+                        },
+                        {
+                            "type": "Image",
+                            "id": "27ee1efe-46c7-474a-b520-03d9d8183d92",
+                            "label": "places_forest",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/forest",
+                            "Button.callback": "() => this.onRoomClick(809)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "forest",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/forest"
+                            },
+                            "x": 443.01587984518005,
+                            "y": 74.37288037255496
+                        },
+                        {
+                            "type": "Image",
+                            "id": "a6153101-97bf-4193-8286-05570e6df4a9",
+                            "label": "places_berg",
+                            "components": [
+                                "SimpleButton"
+                            ],
+                            "SimpleButton.callback": "() => this.onRoomClick(805)",
+                            "SimpleButton.pixelPerfect": true,
+                            "texture": {
+                                "key": "map",
+                                "frame": "berg"
+                            },
+                            "x": 694.51587984518,
+                            "y": -101.12711962744504
+                        },
+                        {
+                            "type": "Image",
+                            "id": "9b36c612-63be-4960-af80-b4893f2a56cb",
+                            "label": "places_myigloo",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/myigloo",
+                            "Button.callback": "() => this.onMyIglooClick()",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "your_igloo",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/myigloo"
+                            },
+                            "x": 6.015879845180052,
+                            "y": 119.87288037255496
+                        },
+                        {
+                            "type": "Image",
+                            "id": "e9808f33-67fa-404a-bea5-a4a55884d17f",
+                            "label": "places_stadium",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/stadium",
+                            "Button.callback": "() => this.onRoomClick(802)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "rink",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/stadium"
+                            },
+                            "x": -75.48412015481995,
+                            "y": -151.12711962744504
+                        },
+                        {
+                            "type": "Image",
+                            "id": "3f57be0e-a5fe-4cfc-a329-1ff34cb9233b",
+                            "label": "places_pufflepark",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/pufflepark",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "pufflepark",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/pufflepark"
+                            },
+                            "x": 185.01587984518005,
+                            "y": -73.12711962744504
+                        },
+                        {
+                            "type": "Image",
+                            "id": "42f48dd7-ebf6-4196-b2e6-9965ab677949",
+                            "label": "places_skatepark",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/skatepark",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "skatepark",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/skatepark"
+                            },
+                            "x": 641.01587984518,
+                            "y": -53.12711962744504
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "2488b7ed-8b43-428a-89bb-b97d5dc58eb4",
+                    "label": "games",
+                    "scope": "CLASS",
+                    "x": -11.062798500061035,
+                    "y": -26.874243248880703,
+                    "visible": false,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "11f7bd39-3ceb-4500-a379-2d751ed0baaa",
+                            "label": "games_sled",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/sled",
+                            "Button.callback": "() => this.onRoomClick(230)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "sled",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/sled"
+                            },
+                            "x": -452.4372019146042,
+                            "y": -174.62575547884614
+                        },
+                        {
+                            "type": "Image",
+                            "id": "ae6c4401-d290-46f2-b134-ef0c9dc4da29",
+                            "label": "games_fish",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/fish",
+                            "Button.callback": "() => this.onRoomClick(220)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "fishing",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/fish"
+                            },
+                            "x": -390,
+                            "y": -16
+                        },
+                        {
+                            "type": "Image",
+                            "id": "43c435c7-2e2d-4228-9e3e-f0889b14baff",
+                            "label": "games_jetpack",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/jetpack",
+                            "Button.callback": "() => this.onRoomClick(411)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "jetpack",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/jetpack"
+                            },
+                            "x": -598,
+                            "y": 82
+                        },
+                        {
+                            "type": "Image",
+                            "id": "d85cef6c-9cf7-4689-99f1-7345927edcf5",
+                            "label": "games_hydro",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/hydro",
+                            "Button.callback": "() => this.onRoomClick(800)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "hydro_hint",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/hydro"
+                            },
+                            "x": -476.5,
+                            "y": 316.5
+                        },
+                        {
+                            "type": "Image",
+                            "id": "a2c8a693-6b92-4d51-84d4-23e1a717060d",
+                            "label": "games_bean",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/bean",
+                            "Button.callback": "() => this.onRoomClick(110)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "beans",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/bean"
+                            },
+                            "x": -317,
+                            "y": 111
+                        },
+                        {
+                            "type": "Image",
+                            "id": "d370f03d-b2e3-4172-b467-e12cc5a1692a",
+                            "label": "games_superdj",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/superdj",
+                            "Button.callback": "() => this.onRoomClick(120)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "soundstudio",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/superdj"
+                            },
+                            "x": -169,
+                            "y": 157
+                        },
+                        {
+                            "type": "Image",
+                            "id": "19d1e76b-5f21-423f-b242-5da8474cdd65",
+                            "label": "games_arcade",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/arcade",
+                            "Button.callback": "() => this.onRoomClick(121)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "arcade",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/arcade"
+                            },
+                            "x": -177,
+                            "y": 17
+                        },
+                        {
+                            "type": "Image",
+                            "id": "fec0e7a1-082e-4328-bd1f-effb4e3fed2e",
+                            "label": "games_dance",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/dance",
+                            "Button.callback": "() => this.onRoomClick(120)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "dancing_hint",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/dance"
+                            },
+                            "x": -45,
+                            "y": 81.5
+                        },
+                        {
+                            "type": "Image",
+                            "id": "3a4fc835-2870-464d-862e-8d08bc79b42c",
+                            "label": "games_launch",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/launch",
+                            "Button.callback": "() => this.onRoomClick(310)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "launch",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/launch"
+                            },
+                            "x": 166,
+                            "y": 123
+                        },
+                        {
+                            "type": "Image",
+                            "id": "b0397bef-7043-45c2-b057-0369cd4e1fcf",
+                            "label": "games_roundup",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/roundup",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "roundup",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/roundup"
+                            },
+                            "x": 135,
+                            "y": -7
+                        },
+                        {
+                            "type": "Image",
+                            "id": "22d673dc-e9a6-4eb1-ab81-3e1ed2e18014",
+                            "label": "games_pizza",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/pizza",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "pizzatron",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/pizza"
+                            },
+                            "x": 323,
+                            "y": 103
+                        },
+                        {
+                            "type": "Image",
+                            "id": "128c2017-5957-4dfe-b548-7707a37d2aab",
+                            "label": "games_waves",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/waves",
+                            "Button.callback": "() => this.onRoomClick(810)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "waves",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/waves"
+                            },
+                            "x": 602.5,
+                            "y": 173
+                        },
+                        {
+                            "type": "Image",
+                            "id": "461810d2-9a0a-431e-9bff-ce50a2785d84",
+                            "label": "games_aqua",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/aqua",
+                            "Button.callback": "() => this.onRoomClick(805)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "aqua",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/aqua"
+                            },
+                            "x": 621.5,
+                            "y": -66
+                        },
+                        {
+                            "type": "Image",
+                            "id": "f04745ef-5c56-4b69-aa5f-ce6f4a6e1ff3",
+                            "label": "games_cart",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/cart",
+                            "Button.callback": "() => this.onRoomClick(808)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "cart",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/cart"
+                            },
+                            "x": 458,
+                            "y": -46
+                        },
+                        {
+                            "type": "Image",
+                            "id": "3d8fcd0d-41aa-412d-81ac-1a67ffda6ba2",
+                            "label": "games_rescue",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/rescue",
+                            "Button.callback": "() => this.onRoomClick(808)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "rescue",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/rescue"
+                            },
+                            "x": 294.5,
+                            "y": -28.5
+                        },
+                        {
+                            "type": "Image",
+                            "id": "517fcd0b-f21e-49ca-b091-97f48dd5fa7d",
+                            "label": "games_ninja",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/ninja",
+                            "Button.callback": "() => this.onRoomClick(320)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "card_jitsu",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/ninja"
+                            },
+                            "x": 164.8,
+                            "y": -217.5
+                        },
+                        {
+                            "type": "Image",
+                            "id": "2b8cd084-acc0-43eb-9b75-4dd4f38012cc",
+                            "label": "games_pufflescape",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/pufflescape",
+                            "Button.callback": "() => this.onRoomClick(310)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "pufflescape",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/pufflescape"
+                            },
+                            "x": 258.5,
+                            "y": 208
+                        },
+                        {
+                            "type": "Image",
+                            "id": "36d058ef-ed7b-4d72-b101-681d793eabf2",
+                            "label": "games_smoothie",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "games/smoothie",
+                            "Button.callback": "() => this.onRoomClick(110)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "smoothie",
+                            "texture": {
+                                "key": "map",
+                                "frame": "games/smoothie"
+                            },
+                            "x": -289.5,
+                            "y": 240.5
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "8f954c3b-232e-416f-98b6-f2a89877bec0",
+                    "label": "shops",
+                    "useGameObjectName": true,
+                    "scope": "CLASS",
+                    "x": -43.43413105219224,
+                    "y": 40.53944278439508,
+                    "visible": false,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "6012ad98-cb0f-43af-86a0-6681f85925b4",
+                            "label": "shops_tables",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "shops/tables",
+                            "Button.callback": "() => this.onRoomClick(800)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "game_upgrade",
+                            "texture": {
+                                "key": "map",
+                                "frame": "shops/tables"
+                            },
+                            "x": -383.5,
+                            "y": 230
+                        },
+                        {
+                            "type": "Image",
+                            "id": "d4261650-9e20-4821-9fc5-8391ed3cdcab",
+                            "label": "shops_surf",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "shops/surf",
+                            "Button.callback": "() => this.onRoomClick(810)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "game_upgrade",
+                            "texture": {
+                                "key": "map",
+                                "frame": "shops/surf"
+                            },
+                            "x": 639.5,
+                            "y": 131.5
+                        },
+                        {
+                            "type": "Image",
+                            "id": "2f47740b-33a1-46f8-97b2-d504384f7d0e",
+                            "label": "shops_sports",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "shops/sports",
+                            "Button.callback": "() => this.onRoomClick(802)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "sports",
+                            "texture": {
+                                "key": "map",
+                                "frame": "shops/sports"
+                            },
+                            "x": -22,
+                            "y": -102.5
+                        },
+                        {
+                            "type": "Image",
+                            "id": "5e7a425f-c7fc-4d12-b82a-9398925b6736",
+                            "label": "shops_sleds",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "shops/sleds",
+                            "Button.callback": "() => this.onRoomClick(230)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "game_upgrade",
+                            "texture": {
+                                "key": "map",
+                                "frame": "shops/sleds"
+                            },
+                            "x": -386.5,
+                            "y": -195
+                        },
+                        {
+                            "type": "Image",
+                            "id": "2a127835-bc62-47fb-aa09-f90fd3c18065",
+                            "label": "shops_martial",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "shops/martial",
+                            "Button.callback": "() => this.onRoomClick(320)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "martial",
+                            "texture": {
+                                "key": "map",
+                                "frame": "shops/martial"
+                            },
+                            "x": 193.5,
+                            "y": -235.5
+                        },
+                        {
+                            "type": "Image",
+                            "id": "4c98ee02-7803-4159-8293-8e3d5852994e",
+                            "label": "shops_instruments",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "shops/instruments",
+                            "Button.callback": "() => this.onRoomClick(410)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "music_catalog",
+                            "texture": {
+                                "key": "map",
+                                "frame": "shops/instruments"
+                            },
+                            "x": -546.5,
+                            "y": 102.5
+                        },
+                        {
+                            "type": "Image",
+                            "id": "88deda39-314d-4d3f-9af7-0efd4f24671e",
+                            "label": "shops_furniture",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "shops/furniture",
+                            "Button.callback": "() => this.onRoomClick(310)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "pet_furniture",
+                            "texture": {
+                                "key": "map",
+                                "frame": "shops/furniture"
+                            },
+                            "x": 207.5,
+                            "y": 48
+                        },
+                        {
+                            "type": "Image",
+                            "id": "d3d772fc-7ee0-45e2-840e-463e8823d121",
+                            "label": "shops_fish",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "shops/fish",
+                            "Button.callback": "() => this.onRoomClick(220)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "game_upgrade",
+                            "texture": {
+                                "key": "map",
+                                "frame": "shops/fish"
+                            },
+                            "x": -332,
+                            "y": -59
+                        },
+                        {
+                            "type": "Image",
+                            "id": "f38dffec-22c3-400d-97b2-96d67a63917f",
+                            "label": "shops_costumes",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "shops/costumes",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "costumes",
+                            "texture": {
+                                "key": "map",
+                                "frame": "shops/costumes"
+                            },
+                            "x": 353.5,
+                            "y": 52
+                        },
+                        {
+                            "type": "Image",
+                            "id": "d8f6e1cc-3e3a-4ff1-9cf1-7ab464095aab",
+                            "label": "shops_clothes",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "shops/clothes",
+                            "Button.callback": "() => this.onRoomClick(130)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "penguin_style",
+                            "texture": {
+                                "key": "map",
+                                "frame": "shops/clothes"
+                            },
+                            "x": -49,
+                            "y": 60
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "1448b855-89b0-4f40-adab-da1f6d2fe5c5",
+                    "label": "pets",
+                    "scope": "CLASS",
+                    "x": 3.181328860635176,
+                    "y": 48.134685854760846,
+                    "visible": false,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "bb88295a-5a1d-4b64-b50f-c149dd27b50f",
+                            "label": "pets_jetpack",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/jetpack",
+                            "Button.callback": "() => this.onRoomClick(411)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "jetpack",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/jetpack"
+                            },
+                            "x": -610,
+                            "y": 7
+                        },
+                        {
+                            "type": "Image",
+                            "id": "9c0284e8-f11e-4e49-b32e-ced467a3b3a7",
+                            "label": "pets_igloo",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/igloo",
+                            "Button.callback": "() => this.onMyIglooClick()",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "puffle_care",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/igloo"
+                            },
+                            "x": -119,
+                            "y": 215
+                        },
+                        {
+                            "type": "Image",
+                            "id": "7633b2cc-0907-4242-9a8b-2bdd46d328c0",
+                            "label": "pets_roundup",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/roundup",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "roundup",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/roundup"
+                            },
+                            "x": 79,
+                            "y": -85
+                        },
+                        {
+                            "type": "Image",
+                            "id": "32462279-8de1-4d31-8590-385be53f09cc",
+                            "label": "pets_rescue",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/rescue",
+                            "Button.callback": "() => this.onRoomClick(808)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "rescue",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/rescue"
+                            },
+                            "x": 298.5,
+                            "y": -109
+                        },
+                        {
+                            "type": "Image",
+                            "id": "87b9356a-e5d4-4354-967d-d4ec4c18f38c",
+                            "label": "pets_launch",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/launch",
+                            "Button.callback": "() => this.onRoomClick(310)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "launch",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/launch"
+                            },
+                            "x": 38.5,
+                            "y": 48
+                        },
+                        {
+                            "type": "Image",
+                            "id": "782bdb43-7a4f-4b23-bc47-c83785e1f5f0",
+                            "label": "pets_waves",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/waves",
+                            "Button.callback": "() => this.onRoomClick(810)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "waves",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/waves"
+                            },
+                            "x": 582.5,
+                            "y": 95.5
+                        },
+                        {
+                            "type": "Image",
+                            "id": "ded9106e-faba-4c1f-93a5-12f270cf7ddb",
+                            "label": "pets_cart",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/cart",
+                            "Button.callback": "() => this.onRoomClick(808)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "cart",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/cart"
+                            },
+                            "x": 454,
+                            "y": -146
+                        },
+                        {
+                            "type": "Image",
+                            "id": "f45d3048-b0de-4ff5-9cd9-721ff61da7bf",
+                            "label": "pets_aqua",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/aqua",
+                            "Button.callback": "() => this.onRoomClick(805)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "aqua",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/aqua"
+                            },
+                            "x": 597,
+                            "y": -138.5
+                        },
+                        {
+                            "type": "Image",
+                            "id": "102c11b4-ce07-468c-8f0c-e0c69e5f71c0",
+                            "label": "pets_arcade",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/arcade",
+                            "Button.callback": "() => this.onRoomClick(121)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "arcade",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/arcade"
+                            },
+                            "x": -188.5,
+                            "y": -37.5
+                        },
+                        {
+                            "type": "Image",
+                            "id": "6d0f16f9-19cc-4210-bcca-ecfd74f9a6e0",
+                            "label": "pets_dance",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/dance",
+                            "Button.callback": "() => this.onRoomClick(120)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "dance",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/dance"
+                            },
+                            "x": -110,
+                            "y": 81
+                        },
+                        {
+                            "type": "Image",
+                            "id": "3fbc9789-805e-4c36-93f6-c6648e660970",
+                            "label": "pets_adopt",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/adopt",
+                            "Button.callback": "() => this.onRoomClick(310)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "adoption",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/adopt"
+                            },
+                            "x": 169,
+                            "y": 24
+                        },
+                        {
+                            "type": "Image",
+                            "id": "edfb2ce1-0303-495f-a49a-0bc6825c4d9a",
+                            "label": "pets_rainbow",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/rainbow",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "rainbow",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/rainbow"
+                            },
+                            "x": 302,
+                            "y": 22
+                        },
+                        {
+                            "type": "Image",
+                            "id": "a27ba09e-786f-49eb-86ce-8c3de371a1de",
+                            "label": "pets_shop",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/shop",
+                            "Button.callback": "() => this.onRoomClick(310)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "pet_furniture",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/shop"
+                            },
+                            "x": 259.5,
+                            "y": 142
+                        },
+                        {
+                            "type": "Image",
+                            "id": "280ed6eb-5f0b-4aae-8450-203cfee9367a",
+                            "label": "pets_pufflescape",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/pufflescape",
+                            "Button.callback": "() => this.onRoomClick(310)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "pufflescape",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/pufflescape"
+                            },
+                            "x": 125,
+                            "y": 149
+                        },
+                        {
+                            "type": "Image",
+                            "id": "81ef4289-edd3-451d-a63b-30bfdddb3e5e",
+                            "label": "pets_wild",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "pets/wild",
+                            "Button.callback": "() => this.onRoomClick(436)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "pufflewild",
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets/wild"
+                            },
+                            "x": -240.5,
+                            "y": -173.5
+                        }
+                    ]
+                },
+                {
+                    "type": "Image",
+                    "id": "da0d007b-c8ad-481f-bab4-9599dccde259",
+                    "label": "border",
                     "texture": {
                         "key": "map",
-                        "frame": "note"
+                        "frame": "border"
                     },
-                    "x": 419,
-                    "y": 242,
-                    "originX": 0.5017667844522968
+                    "x": 1
+                },
+                {
+                    "type": "Container",
+                    "id": "0fb0f100-bc3a-47ae-b11d-e6a3adfa8b2f",
+                    "label": "nav",
+                    "x": -674,
+                    "y": -393,
+                    "list": [
+                        {
+                            "type": "Container",
+                            "id": "73d1147e-30dd-4226-a53d-d48f203ea717",
+                            "label": "nav_puffle",
+                            "scope": "CLASS",
+                            "x": 672,
+                            "y": -56,
+                            "visible": false,
+                            "list": [
+                                {
+                                    "type": "Image",
+                                    "id": "8017169e-5493-44ad-a15b-953dadf6f220",
+                                    "label": "nav_puffle_back",
+                                    "texture": {
+                                        "key": "map",
+                                        "frame": "nav_puffle"
+                                    },
+                                    "x": 29.5,
+                                    "y": 62.5
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "a1ec6820-95c0-4bcd-bfbd-9fd14b6677c3",
+                                    "label": "pets_info_txt",
+                                    "text": "Different colored puffles play different games.line3",
+                                    "lineSpacing": 4,
+                                    "align": "center",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "22px",
+                                    "fontStyle": "bold",
+                                    "color": "#333333",
+                                    "wordWrapWidth": 260
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "a426287b-ab2f-4426-b4ef-839b2ff8e3bb",
+                                    "label": "hidegames_btn",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "hidegames_btn",
+                                    "texture": {
+                                        "key": "map",
+                                        "frame": "hidegames_btn"
+                                    },
+                                    "x": 109,
+                                    "y": 104
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "387f03d1-682d-409a-b6d3-461fb4c42c85",
+                                    "label": "pets_games_txt",
+                                    "x": 48,
+                                    "y": 91,
+                                    "text": "Hide games",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "22px",
+                                    "fontStyle": "bold",
+                                    "color": "#00475B"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Image",
+                            "id": "ae792c18-918b-4b1f-890c-e27e3c32cafb",
+                            "label": "nav_back",
+                            "texture": {
+                                "key": "map",
+                                "frame": "nav"
+                            },
+                            "x": 199,
+                            "y": 8
+                        },
+                        {
+                            "type": "Image",
+                            "id": "275378d2-5d0c-4c9e-9747-3781c8583a09",
+                            "label": "shop_btn",
+                            "scope": "CLASS",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "shop_btn",
+                            "Button.callback": "() => this.toggleSection('shop')",
+                            "Button.activeFrame": false,
+                            "texture": {
+                                "key": "map",
+                                "frame": "shop_btn"
+                            },
+                            "x": 264
+                        },
+                        {
+                            "type": "Image",
+                            "id": "598e5719-2cf8-4375-be0a-329e1c027272",
+                            "label": "places_btn",
+                            "scope": "CLASS",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "places_btn",
+                            "Button.callback": "() => this.toggleSection('places')",
+                            "Button.activeFrame": false,
+                            "texture": {
+                                "key": "map",
+                                "frame": "places_btn"
+                            }
+                        },
+                        {
+                            "type": "Image",
+                            "id": "6added36-8c21-4649-b9e5-942c4a62e746",
+                            "label": "pets_btn",
+                            "scope": "CLASS",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "pets_btn",
+                            "Button.callback": "() => this.toggleSection('pets')",
+                            "Button.activeFrame": false,
+                            "texture": {
+                                "key": "map",
+                                "frame": "pets_btn"
+                            },
+                            "x": 396
+                        },
+                        {
+                            "type": "Image",
+                            "id": "5479d394-373c-43b4-8ffb-c5d3306a4887",
+                            "label": "games_btn",
+                            "scope": "CLASS",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "games_btn",
+                            "Button.callback": "() => this.toggleSection('games')",
+                            "Button.activeFrame": false,
+                            "texture": {
+                                "key": "map",
+                                "frame": "games_btn"
+                            },
+                            "x": 134,
+                            "y": 1
+                        },
+                        {
+                            "type": "Text",
+                            "id": "9632233f-639b-44d2-9011-d7330100455a",
+                            "label": "places_txt",
+                            "x": -39,
+                            "y": 64,
+                            "text": "Places",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "22px",
+                            "fontStyle": "bold",
+                            "color": "#666666"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "750e1be3-ef4f-4f29-830e-5bf483134f0a",
+                            "label": "games_txt",
+                            "x": 96,
+                            "y": 64,
+                            "text": "Games",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "22px",
+                            "fontStyle": "bold",
+                            "color": "#666666"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "34b9e834-9997-4266-a0eb-06d4c3ecc165",
+                            "label": "shop_txt",
+                            "x": 237,
+                            "y": 64,
+                            "text": "Shop",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "22px",
+                            "fontStyle": "bold",
+                            "color": "#666666"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "f5ec3731-820d-499e-bd8d-b1c8bd830c80",
+                            "label": "pets_txt",
+                            "x": 371,
+                            "y": 64,
+                            "text": "Pets",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "22px",
+                            "fontStyle": "bold",
+                            "color": "#666666"
+                        }
+                    ]
                 },
                 {
                     "type": "Image",
@@ -377,8 +1873,8 @@
                         "key": "main",
                         "frame": "grey-button"
                     },
-                    "x": 483,
-                    "y": -333
+                    "x": 712,
+                    "y": -438
                 },
                 {
                     "type": "Image",
@@ -388,8 +1884,8 @@
                         "key": "main",
                         "frame": "grey-x"
                     },
-                    "x": 483,
-                    "y": -335
+                    "x": 712,
+                    "y": -440
                 },
                 {
                     "prefabId": "9f793ade-93a8-4ab2-bd68-ccd899fb9179",

@@ -17,7 +17,6 @@
             "type": "Container",
             "id": "460fe828-2a5c-48b5-8e64-374780777136",
             "label": "container_1",
-            "components": [],
             "x": 760,
             "y": 480,
             "list": [
@@ -28,48 +27,102 @@
                     "components": [
                         "Button"
                     ],
-                    "Button.spriteName": "igloo/item_small",
+                    "Button.spriteName": "igloo/user_button",
                     "Button.callback": "() => this.onClick()",
-                    "Button.activeFrame": false,
                     "texture": {
                         "key": "map",
-                        "frame": "igloo/item_small"
+                        "frame": "igloo/user_button"
                     }
+                },
+                {
+                    "type": "Image",
+                    "id": "d8b93774-d5c7-416f-9875-4a4a0ea4ef78",
+                    "label": "igloo_best_friend",
+                    "texture": {
+                        "key": "map",
+                        "frame": "igloo/best_friend"
+                    },
+                    "x": -165,
+                    "y": -27,
+                    "visible": false
                 },
                 {
                     "type": "Image",
                     "id": "93bfe9fd-2100-410e-928f-454002f9117d",
                     "label": "icon",
                     "scope": "CLASS",
-                    "components": [],
                     "texture": {
                         "key": "map",
-                        "frame": "igloo/icon_none"
+                        "frame": "igloo/everyone"
                     },
-                    "x": -137
+                    "x": -139,
+                    "y": -1
+                },
+                {
+                    "type": "Image",
+                    "id": "a8ba81fe-1ead-4648-a21d-984e47f0b7e5",
+                    "label": "igloo_lock",
+                    "texture": {
+                        "key": "map",
+                        "frame": "igloo/lock"
+                    },
+                    "x": 146.5,
+                    "visible": false
                 },
                 {
                     "type": "Text",
                     "id": "730363a5-60c9-4711-80a6-53256a41c9bd",
                     "label": "username",
                     "scope": "CLASS",
-                    "components": [],
-                    "x": 25,
+                    "x": 29,
+                    "y": -9,
                     "originX": 0.5,
                     "originY": 0.5,
+                    "text": "Penguin1234",
                     "fixedWidth": 270,
-                    "fontFamily": "Arial",
-                    "fontSize": "24px",
-                    "color": "#000"
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "25.4px",
+                    "fontStyle": "bold",
+                    "color": "#4283C0"
+                },
+                {
+                    "type": "Text",
+                    "id": "2a312802-221f-4109-90b0-e5a351601625",
+                    "label": "likes_txt",
+                    "x": 29,
+                    "y": 14,
+                    "originX": 0.5,
+                    "originY": 0.5,
+                    "text": "Likes",
+                    "fixedWidth": 270,
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "17.2px",
+                    "color": "#1F5380"
+                },
+                {
+                    "type": "Text",
+                    "id": "0d799617-97b4-4c65-bc77-43aecb8811ae",
+                    "label": "likes",
+                    "scope": "CLASS",
+                    "x": 77,
+                    "y": 14.5,
+                    "originX": 0.5,
+                    "originY": 0.5,
+                    "text": "0",
+                    "fixedWidth": 270,
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "17.2px",
+                    "fontStyle": "bold",
+                    "color": "#1F5380"
                 }
             ]
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     }
 }
