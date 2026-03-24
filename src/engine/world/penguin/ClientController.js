@@ -18,6 +18,7 @@ export default class ClientController {
 
         this.id = user.id
         this.joinTime = user.joinTime
+        this.agentStatus = user.agentStatus
 
         this.iglooOpen = false
 

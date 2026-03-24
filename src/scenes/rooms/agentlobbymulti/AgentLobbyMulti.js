@@ -77,7 +77,7 @@ export default class AgentLobbyMulti extends RoomScene {
 			'agentcom': () => this.isEPFAgent ? null : null // this.triggerRoom(323, 1260, 380)
         }
 
-		this.isEPFAgent = true; // IMPORTANT
+		this.isEPFAgent = this.world.client.agentStatus;
 		this.tvClick = 0;
 
 		this.phoneState = 'idle';
