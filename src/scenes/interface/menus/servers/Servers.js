@@ -98,9 +98,12 @@ export default class Servers extends BaseScene {
             return this.interface.prompt.showError('Sorry this server is full. Please select another server.')
         }
 
-        this.interface.showLoading(`${this.getString('joining')} ${world}`)
+        this.interface.showLoading(`${this.getString('joining')} ${world}`, true, true)
         this.scene.stop()
-        this.network.connectGame(world, username, key)
+
+        this.interface.loading.runAfterLogo(() => {
+            this.network.connectGame(world, username, key)
+        })
     }
 
     /* END-USER-CODE */

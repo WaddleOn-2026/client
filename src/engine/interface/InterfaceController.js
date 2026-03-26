@@ -42,13 +42,18 @@ export default class InterfaceController extends BaseScene {
         return this.scene.get('IglooEdit')
     }
 
-    showLoading(text = '', showBar = false) {
+    showLoading(text = '', showBar = false, isLogoScreen = false) {
         if (this.scene.isActive(this.loading)) {
-            this.loading.setContent(text, showBar)
+            this.loading.setContent(text, showBar, isLogoScreen)
 
         } else {
             this.hideInterface()
-            this.runScene(this.loading, { text, showBar })
+
+            if (isLogoScreen) {
+                this.loading.logoBusy = true
+            }
+
+            this.runScene(this.loading, { text, showBar, isLogoScreen })
         }
     }
 
@@ -62,6 +67,11 @@ export default class InterfaceController extends BaseScene {
     }
 
     hideLoading() {
+        if (this.scene.isActive(this.loading) && this.loading.logoBusy) {
+            this.loading.logoHidePending = true
+            return
+        }
+
         this.sleepScene(this.loading)
     }
 

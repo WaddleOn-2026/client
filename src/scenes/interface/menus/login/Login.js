@@ -212,7 +212,7 @@ export default class Login extends BaseScene {
 
     onBackClick() {
         this.network.disconnect()
-        this.scene.start('Start')
+        if (this.network.isSavedPenguins) this.scene.start('PenguinSelect')
     }
 
     /* END-USER-CODE */
