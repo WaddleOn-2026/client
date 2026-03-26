@@ -31,10 +31,10 @@ export default class Load extends BaseScene {
         /* START-USER-CTR-CODE */
 
         this.usedAnimationIndices = [];
+        this.logoRequested = false;
         this.logoBusy = false;
         this.logoFx = null;
         this.logoGoTimer = null;
-        this.logoHidePending = false;
         this.logoQ = [];
 
         /* END-USER-CTR-CODE */
@@ -140,8 +140,8 @@ export default class Load extends BaseScene {
             this.logoGoTimer = null
         }
 
+        this.logoRequested = false
         this.logoBusy = false
-        this.logoHidePending = false
         this.logoQ = []
 
         this.cart_surfer.stop()
@@ -161,7 +161,7 @@ export default class Load extends BaseScene {
             return
         }
 
-        if (!this.logoBusy) {
+        if (!this.logoBusy && !this.logoRequested) {
             callback()
             return
         }
@@ -187,6 +187,7 @@ export default class Load extends BaseScene {
                 return
             }
 
+            this.logoRequested = false
             this.logoBusy = true
             this.logo.visible = true
             this.logo.setScale(1)
@@ -221,15 +222,12 @@ export default class Load extends BaseScene {
                     this.logoBusy = false
                     this.logo.visible = false
                     this.runLogoQueue()
-
-                    if (this.logoHidePending) {
-                        this.logoHidePending = false
-                        this.interface.hideLoading()
-                    }
                 }
             })
 
         } else {
+            this.logoRequested = false
+
             if (this.logoBusy) {
                 this.logo.visible = true
                 this.bar.y = 754

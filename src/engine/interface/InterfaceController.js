@@ -50,7 +50,7 @@ export default class InterfaceController extends BaseScene {
             this.hideInterface()
 
             if (isLogoScreen) {
-                this.loading.logoBusy = true
+                this.loading.logoRequested = true
             }
 
             this.runScene(this.loading, { text, showBar, isLogoScreen })
@@ -67,11 +67,6 @@ export default class InterfaceController extends BaseScene {
     }
 
     hideLoading() {
-        if (this.scene.isActive(this.loading) && this.loading.logoBusy) {
-            this.loading.logoHidePending = true
-            return
-        }
-
         this.sleepScene(this.loading)
     }
 
