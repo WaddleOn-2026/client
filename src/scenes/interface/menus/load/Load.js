@@ -36,6 +36,7 @@ export default class Load extends BaseScene {
         this.logoFx = null;
         this.logoGoTimer = null;
         this.logoQ = [];
+        this.activeAnimationIndex = null;
 
         /* END-USER-CTR-CODE */
     }
@@ -54,9 +55,8 @@ export default class Load extends BaseScene {
         bg.setOrigin(0, 0);
 
         // text
-        const text = this.add.text(760, 590, "", {});
+        const text = this.add.text(760, 633, "", {});
         text.setOrigin(0.5, 0);
-        text.visible = false;
         text.setStyle({ "align": "center", "fixedWidth": 800, "fixedHeight": 40, "fontFamily": "Burbank Small", "fontSize": "32px" });
 
         // cart_surfer
@@ -114,7 +114,6 @@ export default class Load extends BaseScene {
         this.events.on('wake', this.onWake, this)
 
         this._create()
-
         this.setContent(data.text, data.showBar, data.isLogoScreen)
 
         this.tween = this.tweens.add({
@@ -130,41 +129,25 @@ export default class Load extends BaseScene {
         this.tween.pause()
         this.spinner.angle = 0
 
-        if (this.logoFx) {
-            this.logoFx.remove()
-            this.logoFx = null
-        }
-
-        if (this.logoGoTimer) {
-            this.logoGoTimer.remove(false)
-            this.logoGoTimer = null
-        }
+        this.clearLogoEffects()
 
         this.logoRequested = false
         this.logoBusy = false
         this.logoQ = []
+        this.activeAnimationIndex = null
 
-        this.cart_surfer.stop()
-        this.pizza_toss.stop()
-        this.snow_shovel.stop()
+        this.stopAndHidePenguins()
     }
 
     onWake(sys, data) {
         this.tween.restart()
         this.tween.play()
-
         this.setContent(data.text, data.showBar, data.isLogoScreen)
     }
 
     runAfterLogo(callback) {
-        if (!callback) {
-            return
-        }
-
-        if (!this.logoBusy && !this.logoRequested) {
-            callback()
-            return
-        }
+        if(!callback) return
+        if(!this.logoBusy && !this.logoRequested) return callback()
 
         this.logoQ.push(callback)
     }
@@ -175,15 +158,44 @@ export default class Load extends BaseScene {
         callbacks.forEach((callback) => callback())
     }
 
+    clearLogoEffects() {
+        if (this.logoFx) {
+            this.logoFx.remove()
+            this.logoFx = null
+        }
+
+        if (this.logoGoTimer) {
+            this.logoGoTimer.remove(false)
+            this.logoGoTimer = null
+        }
+    }
+
+    setLoadLayout(isLogoScreen) {
+        this.bar.y = isLogoScreen ? 754 : 553
+        this.text.y = isLogoScreen ? 833 : 633
+    }
+
+    forEachPenguinAnimation(callback) {
+        callback(this.pizza_toss, 'pizza_toss', 0)
+        callback(this.snow_shovel, 'snow_shovel', 1)
+        callback(this.cart_surfer, 'cart_surfer', 2)
+    }
+
+    stopAndHidePenguins() {
+        this.forEachPenguinAnimation((sprite) => {
+            sprite.visible = false
+            sprite.stop()
+        })
+    }
+
     setContent(text, showBar, isLogoScreen = false) {
         this.text.text = text
-        this.text.visible = text.startsWith('Logging in')
         this.bar.visible = showBar
 
         if(isLogoScreen) {
-            if (this.logoFx) {
+            if(this.logoFx) {
                 this.logo.visible = true
-                this.bar.y = 754
+                this.setLoadLayout(true)
                 return
             }
 
@@ -191,23 +203,13 @@ export default class Load extends BaseScene {
             this.logoBusy = true
             this.logo.visible = true
             this.logo.setScale(1)
-            this.bar.y = 754
+            this.setLoadLayout(true)
+            this.activeAnimationIndex = null
 
-            this.pizza_toss.visible = false
-            this.snow_shovel.visible = false
-            this.cart_surfer.visible = false
+            this.stopAndHidePenguins()
+            this.clearLogoEffects()
 
-            if (this.logoFx) {
-                this.logoFx.remove()
-                this.logoFx = null
-            }
-
-            if (this.logoGoTimer) {
-                this.logoGoTimer.remove(false)
-                this.logoGoTimer = null
-            }
-
-            this.logoGoTimer = this.time.delayedCall(2500, () => { // change the time line when the logo is modified
+            this.logoGoTimer = this.time.delayedCall(2500, () => { // Change 2500 to the amount of time you want the logo to remain
                 this.logoGoTimer = null
                 this.runLogoQueue()
             })
@@ -215,7 +217,7 @@ export default class Load extends BaseScene {
             this.logoFx = this.tweens.add({
                 targets: this.logo,
                 scale: 1.1,
-                duration: 6800,
+                duration: 7000,
                 ease: 'Linear',
                 onComplete: () => {
                     this.logoFx = null
@@ -225,49 +227,40 @@ export default class Load extends BaseScene {
                 }
             })
 
-        } else {
-            this.logoRequested = false
-
-            if (this.logoBusy) {
-                this.logo.visible = true
-                this.bar.y = 754
-                return
-            }
-
-            this.logo.visible = false
-            this.pizza_toss.visible = false
-            this.snow_shovel.visible = false
-            this.cart_surfer.visible = false
-
-            this.bar.y = 553
-            const index = this.getRandomIndex()
-            switch (index) {
-                case 0:
-                    this.pizza_toss.visible = true
-                    this.pizza_toss.play('pizza_toss')
-                    break;
-
-                case 1:
-                    this.snow_shovel.visible = true
-                    this.snow_shovel.play('snow_shovel')
-                    break;
-
-                case 2:
-                    this.cart_surfer.visible = true
-                    this.cart_surfer.play('cart_surfer')
-                    break;
-            }
+            return
         }
+
+        this.logoRequested = false
+        if(this.logoBusy) return this.logo.visible = true
+
+        this.logo.visible = false
+        this.setLoadLayout(false)
+
+        if(this.activeAnimationIndex === null) this.activeAnimationIndex = this.getRandomIndex()
+        this.showLoadAnimation(this.activeAnimationIndex)
+    }
+
+    showLoadAnimation(index) {
+        this.forEachPenguinAnimation((sprite, animKey, animIndex) => {
+            const isActive = index === animIndex
+            sprite.visible = isActive
+
+            if (isActive) {
+                if (!sprite.anims.isPlaying) sprite.play(animKey)
+            } else {
+                sprite.stop()
+            }
+        })
     }
 
     getRandomIndex() {
-        if (this.usedAnimationIndices.length === 3) this.usedAnimationIndices = [];
+        if(this.usedAnimationIndices.length === 3) this.usedAnimationIndices = []
 
-        let randomIndex;
-        do { randomIndex = Phaser.Math.Between(0, 2) } while (this.usedAnimationIndices.includes(randomIndex));
+        let randomIndex
+        do { randomIndex = Phaser.Math.Between(0, 2) } while (this.usedAnimationIndices.includes(randomIndex))
 
-        this.usedAnimationIndices.push(randomIndex);
-        return randomIndex;
+        this.usedAnimationIndices.push(randomIndex)
+        return randomIndex
     }
 
     /* END-USER-CODE */
