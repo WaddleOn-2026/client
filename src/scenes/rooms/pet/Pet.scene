@@ -20,573 +20,1656 @@
     "displayList": [
         {
             "type": "Image",
-            "id": "e88724c5-a30a-4168-a286-ca17ac9c4180",
+            "id": "c905b760-86fa-4cef-b565-0832f345bf88",
+            "label": "plaza_back",
+            "texture": {
+                "key": "pet",
+                "frame": "plaza_back"
+            },
+            "x": 930,
+            "y": 308
+        },
+        {
+            "type": "Image",
+            "id": "e31ec746-c619-476f-bce6-d5ded0119818",
+            "label": "pufflescape_back",
+            "texture": {
+                "key": "pet",
+                "frame": "pufflescape_back"
+            },
+            "x": 984,
+            "y": 185
+        },
+        {
+            "type": "Sprite",
+            "id": "ee762403-375f-424c-905e-007a714cc478",
+            "label": "pufflescape",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "pufflescape/pufflescape",
+            "Animation.end": 70,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "pet",
+                "frame": "pufflescape/pufflescape0001"
+            },
+            "x": 995,
+            "y": 220
+        },
+        {
+            "type": "Image",
+            "id": "38241062-da91-4575-bf19-b54e4590c3dc",
+            "label": "pufflescape_tube",
+            "texture": {
+                "key": "pet",
+                "frame": "pufflescape_tube"
+            },
+            "x": 1003,
+            "y": 121
+        },
+        {
+            "type": "Image",
+            "id": "1604ca47-db60-48ff-96ad-fa953a698a9d",
+            "label": "cannon_back1",
+            "texture": {
+                "key": "pet",
+                "frame": "cannon_back1"
+            },
+            "x": 1194,
+            "y": 218
+        },
+        {
+            "type": "Sprite",
+            "id": "66192945-e672-48ac-8475-f1101f2a6b52",
+            "label": "cannon_window",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "cannon_window/cannon_window",
+            "Animation.end": 61,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "pet",
+                "frame": "cannon_window/cannon_window0001"
+            },
+            "x": 1186,
+            "y": 157
+        },
+        {
+            "type": "Image",
+            "id": "277015a0-ea7d-486d-89c1-f6baa9b5ed40",
+            "label": "cannon_back",
+            "texture": {
+                "key": "pet",
+                "frame": "cannon_back"
+            },
+            "x": 1212,
+            "y": 278
+        },
+        {
+            "type": "Sprite",
+            "id": "56955622-94de-47bc-8130-edc512a729dc",
+            "label": "cannon",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "cannon/cannon",
+            "Animation.end": 61,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "pet",
+                "frame": "cannon/cannon0001"
+            },
+            "x": 1237,
+            "y": 226
+        },
+        {
+            "type": "Image",
+            "id": "a8d91152-6407-43d4-af80-722a7e863806",
+            "label": "cannon_top",
+            "texture": {
+                "key": "pet",
+                "frame": "cannon_top"
+            },
+            "x": 1209,
+            "y": 188
+        },
+        {
+            "type": "Image",
+            "id": "bfe6a1f6-9ec4-4d8c-8f6d-a25463f44880",
+            "label": "plaza",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "plaza",
+            "Button.activeFrame": false,
+            "MoveTo.x": "760",
+            "MoveTo.y": "320",
+            "texture": {
+                "key": "pet",
+                "frame": "plaza"
+            },
+            "x": 761.5,
+            "y": 194
+        },
+        {
+            "type": "Image",
+            "id": "b4ba5343-b128-43e0-be41-ad9adb0d86e4",
+            "label": "tubes1",
+            "texture": {
+                "key": "pet",
+                "frame": "tubes1"
+            },
+            "x": 770,
+            "y": 480
+        },
+        {
+            "type": "Sprite",
+            "id": "31293f37-8ec6-4a20-b739-823c56b3e862",
+            "label": "anim2",
+            "scope": "CLASS",
+            "texture": {
+                "key": "pet",
+                "frame": "anim2/blue/blue0001"
+            },
+            "x": 989,
+            "y": 615
+        },
+        {
+            "type": "Sprite",
+            "id": "aa3538b7-c139-4c4a-91f2-9266639971af",
+            "label": "anim3",
+            "scope": "CLASS",
+            "texture": {
+                "key": "pet",
+                "frame": "anim3/blue/blue0001"
+            },
+            "x": 174,
+            "y": 149
+        },
+        {
+            "type": "Sprite",
+            "id": "c4330920-9435-4807-96e0-2c4582549083",
+            "label": "anim4",
+            "scope": "CLASS",
+            "texture": {
+                "key": "pet",
+                "frame": "anim4/blue/blue0001"
+            },
+            "x": 832,
+            "y": 12
+        },
+        {
+            "type": "Image",
+            "id": "65b30640-2d54-4209-8d88-a5aaf8037a6a",
+            "label": "park",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "park",
+            "Button.hoverCallback": "() => this.onParkOver()",
+            "Button.hoverOutCallback": "() => this.onParkOut()",
+            "Button.activeFrame": false,
+            "MoveTo.x": "1380",
+            "MoveTo.y": "510",
+            "texture": {
+                "key": "pet",
+                "frame": "park"
+            },
+            "x": 1459.5,
+            "y": 344
+        },
+        {
+            "type": "Sprite",
+            "id": "179dc0ce-176b-43d9-92b7-34efa1ecfb29",
+            "label": "puffle_park",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "puffle_park/puffle_park",
+            "Animation.end": 67,
+            "Animation.autoPlay": false,
+            "texture": {
+                "key": "pet",
+                "frame": "puffle_park/puffle_park0001"
+            },
+            "x": 1478.5,
+            "y": 445,
+            "visible": false
+        },
+        {
+            "type": "Image",
+            "id": "656892b8-7818-4cc5-9d3e-56d222ff8a8e",
             "label": "bg",
             "texture": {
                 "key": "pet",
                 "frame": "bg"
             },
-            "x": -4,
-            "originX": 0,
-            "originY": 0
+            "x": 771,
+            "y": 480
+        },
+        {
+            "type": "Image",
+            "id": "479ddb4e-3e58-4053-bb66-674722ebce26",
+            "label": "exit_sign",
+            "texture": {
+                "key": "pet",
+                "frame": "exit_sign"
+            },
+            "x": 1463,
+            "y": 145
         },
         {
             "type": "Sprite",
-            "id": "cbd0d9a5-cd03-449a-a668-57a6ac47f32a",
-            "label": "black",
+            "id": "951d8c77-5978-4ea8-9542-1ff34dc9de69",
+            "label": "machine",
             "scope": "CLASS",
             "texture": {
                 "key": "pet",
-                "frame": "black/black0001"
+                "frame": "machine/machine0001"
             },
-            "x": 92,
-            "y": 375,
-            "originX": 0.56875,
-            "originY": 0.9064039408866995
+            "x": 562,
+            "y": 170
+        },
+        {
+            "type": "Container",
+            "id": "24edecf0-2a31-496a-920f-1c1372bc1ade",
+            "label": "berry_mini_lights",
+            "scope": "CLASS",
+            "x": 519,
+            "y": 34,
+            "list": [
+                {
+                    "type": "Sprite",
+                    "id": "87c6f9f9-754b-46f2-861f-54bfeafcd919",
+                    "label": "mini_light_8",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 8,
+                    "y": 29
+                },
+                {
+                    "type": "Sprite",
+                    "id": "0536ae11-1c27-4f5e-aa38-a1ee9564e20c",
+                    "label": "mini_light_5",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 25,
+                    "y": 12
+                },
+                {
+                    "type": "Sprite",
+                    "id": "13f57a7b-3e0e-444e-864e-eed2739e7fc0",
+                    "label": "mini_light_4",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 32,
+                    "y": 7
+                },
+                {
+                    "type": "Sprite",
+                    "id": "50f77b14-1ce2-4da0-acdd-0f515c34293d",
+                    "label": "mini_light_3",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 40,
+                    "y": 3
+                },
+                {
+                    "type": "Sprite",
+                    "id": "189cbf3c-8106-4c76-9162-1dbdcd7e8175",
+                    "label": "mini_light_2",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 48,
+                    "y": 1
+                },
+                {
+                    "type": "Sprite",
+                    "id": "a75e0c73-1e8b-446c-b3a0-164d489d8306",
+                    "label": "mini_light_1",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 57
+                },
+                {
+                    "type": "Sprite",
+                    "id": "c4389797-4dfe-4d8a-a495-eaa741f56c3d",
+                    "label": "mini_light_44",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 66,
+                    "y": 1
+                },
+                {
+                    "type": "Sprite",
+                    "id": "68f0f0f8-79a7-47f0-b79f-1fceaa6c8a4d",
+                    "label": "mini_light_43",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 75,
+                    "y": 3
+                },
+                {
+                    "type": "Sprite",
+                    "id": "33d84305-bc9b-4105-8056-77dbdad23e76",
+                    "label": "mini_light_9",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 4,
+                    "y": 36
+                },
+                {
+                    "type": "Sprite",
+                    "id": "07094f28-615a-4a46-aa86-38daf95864f6",
+                    "label": "mini_light_10",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 1,
+                    "y": 44
+                },
+                {
+                    "type": "Sprite",
+                    "id": "3a083f4a-4e38-48a6-be8a-df8566114b16",
+                    "label": "mini_light_11",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "y": 52
+                },
+                {
+                    "type": "Sprite",
+                    "id": "7ed4cd57-feba-49ce-968a-aa85c2e402dc",
+                    "label": "mini_light_12",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "y": 60
+                },
+                {
+                    "type": "Sprite",
+                    "id": "90ac6fc3-cfea-4838-ac5e-0cd23470d001",
+                    "label": "mini_light_13",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 1,
+                    "y": 68
+                },
+                {
+                    "type": "Sprite",
+                    "id": "8e09a96d-8382-429c-b9fc-496a278ef56e",
+                    "label": "mini_light_14",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 3,
+                    "y": 76
+                },
+                {
+                    "type": "Sprite",
+                    "id": "a9c23111-6a69-4418-bd65-1ac11d3c0fcb",
+                    "label": "mini_light_15",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 6,
+                    "y": 84
+                },
+                {
+                    "type": "Sprite",
+                    "id": "a5cec0ca-06dd-4500-b29b-9099bd2ffa9f",
+                    "label": "mini_light_16",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 10,
+                    "y": 91
+                },
+                {
+                    "type": "Sprite",
+                    "id": "bc24d06a-f0b6-4246-a556-db7cd4726992",
+                    "label": "mini_light_17",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 14,
+                    "y": 97
+                },
+                {
+                    "type": "Sprite",
+                    "id": "91bf2b5d-04b8-4e49-8e59-47490e6c5887",
+                    "label": "mini_light_18",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 20,
+                    "y": 102
+                },
+                {
+                    "type": "Sprite",
+                    "id": "4cbbe29d-15ed-418f-9fa7-e150b908a88c",
+                    "label": "mini_light_19",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 26,
+                    "y": 107
+                },
+                {
+                    "type": "Sprite",
+                    "id": "7feb979b-a54c-49c8-bacd-0e39f8ca8c7b",
+                    "label": "mini_light_20",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 33,
+                    "y": 111
+                },
+                {
+                    "type": "Sprite",
+                    "id": "c782d6a9-e4c0-4fad-8c34-100ac39bf41f",
+                    "label": "mini_light_21",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 40,
+                    "y": 114
+                },
+                {
+                    "type": "Sprite",
+                    "id": "3f436029-8665-4709-99c9-97924f89db6e",
+                    "label": "mini_light_22",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 48,
+                    "y": 115.5
+                },
+                {
+                    "type": "Sprite",
+                    "id": "320beedd-64a7-4454-8b58-0647389aa6c5",
+                    "label": "mini_light_23",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 56,
+                    "y": 116
+                },
+                {
+                    "type": "Sprite",
+                    "id": "f6bb1d55-7990-42dd-ad1f-a47622753079",
+                    "label": "mini_light_24",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 64,
+                    "y": 115
+                },
+                {
+                    "type": "Sprite",
+                    "id": "7281a229-ec3c-4821-a7ce-89298a3c42d3",
+                    "label": "mini_light_25",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 72,
+                    "y": 113
+                },
+                {
+                    "type": "Sprite",
+                    "id": "b20cf026-d14c-42b2-87f3-b9bd5fe852cd",
+                    "label": "mini_light_26",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 79,
+                    "y": 110
+                },
+                {
+                    "type": "Sprite",
+                    "id": "3674d4fb-1726-4666-92fc-161d3089a70e",
+                    "label": "mini_light_27",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 86,
+                    "y": 106
+                },
+                {
+                    "type": "Sprite",
+                    "id": "a08cbdd2-56c6-40ee-8f62-9d5d6b4e528f",
+                    "label": "mini_light_28",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 93,
+                    "y": 101
+                },
+                {
+                    "type": "Sprite",
+                    "id": "887bdd67-4c8d-4b61-b82f-b596ee4d716e",
+                    "label": "mini_light_29",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 99,
+                    "y": 96
+                },
+                {
+                    "type": "Sprite",
+                    "id": "ee45bde9-e57b-4bb4-aa4b-b2ed97073439",
+                    "label": "mini_light_30",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 104,
+                    "y": 89
+                },
+                {
+                    "type": "Sprite",
+                    "id": "a8e8442c-f3c8-4ff1-840a-798c90c36045",
+                    "label": "mini_light_31",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 108,
+                    "y": 81
+                },
+                {
+                    "type": "Sprite",
+                    "id": "91fd8493-298c-4a57-b407-920b560f7a3d",
+                    "label": "mini_light_32",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 112,
+                    "y": 73
+                },
+                {
+                    "type": "Sprite",
+                    "id": "a00cb92d-ab10-464b-933a-953317e8139e",
+                    "label": "mini_light_33",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 114,
+                    "y": 65
+                },
+                {
+                    "type": "Sprite",
+                    "id": "1542816b-2cbe-4771-9bbf-5300af058659",
+                    "label": "mini_light_34",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 114,
+                    "y": 57
+                },
+                {
+                    "type": "Sprite",
+                    "id": "aa3123c9-8656-4d7a-be16-ec8516f1a27b",
+                    "label": "mini_light_35",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 113,
+                    "y": 50
+                },
+                {
+                    "type": "Sprite",
+                    "id": "4293479a-47ab-4510-8db2-480aa69ae52d",
+                    "label": "mini_light_36",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 111,
+                    "y": 42
+                },
+                {
+                    "type": "Sprite",
+                    "id": "39895484-6295-4ec5-a1d5-948b41c71fd3",
+                    "label": "mini_light_37",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 108,
+                    "y": 34.5
+                },
+                {
+                    "type": "Sprite",
+                    "id": "e8914cff-b5b3-4176-b2a4-aeecf94beca1",
+                    "label": "mini_light_38",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 105,
+                    "y": 27
+                },
+                {
+                    "type": "Sprite",
+                    "id": "8dbf4a79-3d02-44d6-8113-290141eef223",
+                    "label": "mini_light_39",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 101,
+                    "y": 21
+                },
+                {
+                    "type": "Sprite",
+                    "id": "d5bedbe1-650a-41e1-b600-53244869bd63",
+                    "label": "mini_light_40",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 96,
+                    "y": 15
+                },
+                {
+                    "type": "Sprite",
+                    "id": "0d53f17f-f320-4132-82ce-ca8b2fc24e9d",
+                    "label": "mini_light_41",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 89,
+                    "y": 10
+                },
+                {
+                    "type": "Sprite",
+                    "id": "3e2c4c65-546d-4466-9fa6-f86be905b91f",
+                    "label": "mini_light_42",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 82,
+                    "y": 6
+                },
+                {
+                    "type": "Sprite",
+                    "id": "0576890a-c396-4d93-8924-005e8d0e5b8f",
+                    "label": "mini_light_6",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 18.5,
+                    "y": 17
+                },
+                {
+                    "type": "Sprite",
+                    "id": "5911a263-9f7f-4865-a69a-e4030aaf0a35",
+                    "label": "mini_light_7",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "mini_light/mini_light0001"
+                    },
+                    "x": 12.5,
+                    "y": 22.4
+                }
+            ]
         },
         {
             "type": "Image",
-            "id": "761bd4ac-b103-4f1f-a969-9cd62098769a",
-            "label": "post",
+            "id": "8339b6b0-0e93-42f7-a673-a5503a7d06c1",
+            "label": "puffle_berry",
             "texture": {
                 "key": "pet",
-                "frame": "post"
+                "frame": "puffle_berry"
             },
-            "x": 1084,
-            "y": 439,
-            "originX": 0.5220125786163522,
-            "originY": 0.8860103626943006
-        },
-        {
-            "type": "Image",
-            "id": "fb1dca20-69ae-437e-a665-3da3b89718c9",
-            "label": "bowls",
-            "texture": {
-                "key": "pet",
-                "frame": "bowls"
-            },
-            "x": 1104,
-            "y": 499,
-            "originX": 0.5116279069767442,
-            "originY": 0.7614678899082569
-        },
-        {
-            "type": "Image",
-            "id": "b2ef29ac-0b56-45c7-96d3-4f364c54b24e",
-            "label": "sack",
-            "texture": {
-                "key": "pet",
-                "frame": "sack"
-            },
-            "x": 1427,
-            "y": 602,
-            "originX": 0.4557823129251701,
-            "originY": 0.660377358490566
+            "x": 575.5,
+            "y": 92
         },
         {
             "type": "Sprite",
-            "id": "4e7f9204-8bd5-4b1f-a255-f4cb4912c0b4",
-            "label": "os",
-            "components": [
-                "SimpleButton",
-                "Animation"
-            ],
-            "SimpleButton.pixelPerfect": true,
-            "Animation.key": "os/os",
-            "Animation.end": 74,
-            "Animation.repeat": 0,
-            "Animation.autoPlay": false,
-            "Animation.onHover": true,
-            "Animation.stopOnOut": false,
-            "texture": {
-                "key": "pet",
-                "frame": "os/os0001"
-            },
-            "x": 1423,
-            "y": 688,
-            "originX": 0.395,
-            "originY": 0.6936619718309859
-        },
-        {
-            "type": "Image",
-            "id": "b37b2069-f913-4234-a962-ddbbe5d0255d",
-            "label": "employees",
-            "components": [
-                "Button",
-                "MoveTo",
-                "ShowHint"
-            ],
-            "Button.spriteName": "employees",
-            "Button.activeFrame": false,
-            "MoveTo.x": 1328,
-            "MoveTo.y": 572,
-            "ShowHint.text": "roundup_hint",
-            "texture": {
-                "key": "pet",
-                "frame": "employees"
-            },
-            "x": 1423,
-            "y": 352,
-            "originY": 0.5015479876160991
-        },
-        {
-            "type": "Image",
-            "id": "a61c8143-4e72-49dd-ad31-6e24133d848c",
-            "label": "door",
-            "components": [
-                "Button",
-                "MoveTo"
-            ],
-            "Button.spriteName": "door",
-            "Button.activeFrame": false,
-            "MoveTo.x": 808,
-            "MoveTo.y": 380,
-            "texture": {
-                "key": "pet",
-                "frame": "door"
-            },
-            "x": 639,
-            "y": 58,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Sprite",
-            "id": "b757dc27-6d71-4f31-b2ca-3cbaad9ffb98",
-            "label": "puffles",
+            "id": "a269ed8b-7d2a-4cf1-b961-8cb662e5f801",
+            "label": "mini_lights",
             "scope": "CLASS",
             "texture": {
                 "key": "pet",
-                "frame": "puffles"
+                "frame": "mini_lights/mini_lights0001"
             },
-            "x": 369,
-            "y": 325,
-            "originX": 0,
-            "originY": 0
+            "x": 584.5,
+            "y": 72.5
+        },
+        {
+            "type": "Image",
+            "id": "cbb50d90-581c-4775-9178-dc047eadafb0",
+            "label": "tubes",
+            "texture": {
+                "key": "pet",
+                "frame": "tubes"
+            },
+            "x": 840.5,
+            "y": 200.5
         },
         {
             "type": "Sprite",
-            "id": "4bc8849a-4aa7-4298-9443-f1c9393128db",
-            "label": "jump",
+            "id": "6622ea22-d940-4b0c-9bec-e0b1516ca311",
+            "label": "anim1",
             "scope": "CLASS",
-            "components": [
-                "Animation"
-            ],
-            "Animation.key": "jump/jump",
-            "Animation.end": 89,
             "texture": {
                 "key": "pet",
-                "frame": "jump/jump0001"
+                "frame": "anim1/blue/blue0001"
             },
-            "x": 432,
-            "y": 288,
-            "originX": 0,
-            "originY": 0,
+            "x": 1355,
+            "y": 56.5
+        },
+        {
+            "type": "Image",
+            "id": "f4fd3b3a-cf97-4149-addb-d741a4eac042",
+            "label": "berry_bottom",
+            "texture": {
+                "key": "pet",
+                "frame": "berry_bottom"
+            },
+            "x": 546.5,
+            "y": 378
+        },
+        {
+            "type": "Image",
+            "id": "a6548f7e-3b81-41fe-bd48-e2e099d5ed6c",
+            "label": "berry_hover",
+            "scope": "CLASS",
+            "texture": {
+                "key": "pet",
+                "frame": "berry_hover"
+            },
+            "x": 548,
+            "y": 252,
             "visible": false
         },
         {
             "type": "Sprite",
-            "id": "f5aa0dde-b746-419f-829e-93c3f515d5b3",
-            "label": "red",
-            "scope": "CLASS",
-            "components": [
-                "SimpleButton"
-            ],
-            "SimpleButton.hoverCallback": "() => this.onRedOver()",
-            "texture": {
-                "key": "pet",
-                "frame": "red/red0001"
-            },
-            "x": -243,
-            "y": -280,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Sprite",
-            "id": "1d132305-e2e7-4740-97be-ca630fa53880",
-            "label": "yellow",
+            "id": "c4d47a41-14d2-4292-8d4c-0a560f54fc90",
+            "label": "spout",
             "scope": "CLASS",
             "components": [
                 "Animation"
             ],
-            "Animation.key": "yellow/yellow",
+            "Animation.key": "spout/spout",
             "Animation.end": 11,
-            "Animation.autoPlay": false,
-            "texture": {
-                "key": "pet",
-                "frame": "yellow/yellow"
-            },
-            "x": 554,
-            "y": 172,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Sprite",
-            "id": "775562cb-7343-4413-bc37-14cf491452e4",
-            "label": "eyesBlack",
-            "components": [
-                "Animation"
-            ],
-            "Animation.key": "eyes/black/black",
-            "Animation.end": 54,
-            "texture": {
-                "key": "pet",
-                "frame": "eyes/black/black0001"
-            },
-            "x": 600,
-            "y": 383,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Sprite",
-            "id": "4e7b4258-e9a0-4e2e-ba33-71b902178160",
-            "label": "eyesPink",
-            "components": [
-                "Animation"
-            ],
-            "Animation.key": "eyes/pink/pink",
-            "Animation.end": 50,
-            "texture": {
-                "key": "pet",
-                "frame": "eyes/pink/pink0001"
-            },
-            "x": 503,
-            "y": 408,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Sprite",
-            "id": "6cdb4477-429b-4aa9-98b5-0ae047e7dd35",
-            "label": "eyesBlue",
-            "components": [
-                "Animation"
-            ],
-            "Animation.key": "eyes/blue/blue",
-            "Animation.end": 54,
-            "texture": {
-                "key": "pet",
-                "frame": "eyes/blue/blue0001"
-            },
-            "x": 438,
-            "y": 390,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Sprite",
-            "id": "a4312f77-6b66-445e-8aad-4ec994c9c20c",
-            "label": "eyesGreen",
-            "components": [
-                "Animation"
-            ],
-            "Animation.key": "eyes/green/green",
-            "Animation.end": 56,
-            "texture": {
-                "key": "pet",
-                "frame": "eyes/green/green0001"
-            },
-            "x": 528,
-            "y": 365,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Sprite",
-            "id": "933514a5-a714-4cf6-add8-65d2393f90c3",
-            "label": "eyesPurple",
-            "components": [
-                "Animation"
-            ],
-            "Animation.key": "eyes/purple/purple",
-            "Animation.end": 62,
-            "texture": {
-                "key": "pet",
-                "frame": "eyes/purple/purple0001"
-            },
-            "x": 481,
-            "y": 354,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Sprite",
-            "id": "6d1f6f64-d092-47ca-bceb-22547290f889",
-            "label": "eyesYellow",
-            "scope": "CLASS",
-            "components": [
-                "Animation"
-            ],
-            "Animation.key": "eyes/green/green",
-            "Animation.end": 56,
-            "texture": {
-                "key": "pet",
-                "frame": "eyes/green/green0001"
-            },
-            "x": 570,
-            "y": 241,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Image",
-            "id": "8df55129-8dbe-464f-ac5b-5123133563e0",
-            "label": "pen",
-            "components": [
-                "SimpleButton",
-                "MoveTo"
-            ],
-            "SimpleButton.hoverCallback": "() => this.onPenOver()",
-            "SimpleButton.hoverOutCallback": "() => this.onPenOut()",
-            "MoveTo.x": 590,
-            "MoveTo.y": 490,
-            "texture": {
-                "key": "pet",
-                "frame": "pen_front"
-            },
-            "x": 370,
-            "y": 323,
-            "originX": 0,
-            "originY": 0
-        },
-        {
-            "type": "Sprite",
-            "id": "22e15ec4-192a-4adb-abad-623ada05eb08",
-            "label": "fish",
-            "scope": "CLASS",
-            "components": [
-                "SimpleButton",
-                "Animation"
-            ],
-            "SimpleButton.hoverCallback": "() => this.onFishOver()",
-            "SimpleButton.pixelPerfect": true,
-            "Animation.key": "fish/fish",
-            "Animation.start": 2,
-            "Animation.end": 32,
             "Animation.repeat": 0,
             "Animation.autoPlay": false,
             "texture": {
                 "key": "pet",
-                "frame": "fish/fish0001"
+                "frame": "spout/spout0001"
             },
-            "x": 363,
-            "y": 473,
-            "originX": 0.8174807197943444,
-            "originY": 0.8061420345489443
+            "x": 485,
+            "y": 306
         },
         {
             "type": "Sprite",
-            "id": "e6ea8f42-57ba-4fa0-9c61-b49f8ccae2ec",
-            "label": "fishIdle",
+            "id": "bd9bd7db-29a9-40d6-8dfc-2b0086f0af95",
+            "label": "spout_overlay",
             "scope": "CLASS",
             "components": [
                 "Animation"
             ],
-            "Animation.key": "fish/idle/idle",
-            "Animation.end": 95,
+            "Animation.key": "spout/spout",
+            "Animation.end": 11,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
             "texture": {
                 "key": "pet",
-                "frame": "fish/idle/idle0001"
+                "frame": "spout/spout0001"
             },
-            "x": 316,
-            "y": 380,
-            "originX": 0,
-            "originY": 0
+            "x": 485,
+            "y": 306,
+            "visible": false,
+            "alpha": 0.15,
+            "alphaTopLeft": 0.15,
+            "alphaTopRight": 0.15,
+            "alphaBottomLeft": 0.15,
+            "alphaBottomRight": 0.15,
+            "tintTopLeft": "#FFFE89",
+            "tintTopRight": "#FFFE89",
+            "tintBottomLeft": "#FFFE89",
+            "tintBottomRight": "#FFFE89",
+            "tintFill": true
+        },
+        {
+            "type": "Container",
+            "id": "c4e7ee85-41ba-4425-aa57-cd61cc7beb82",
+            "label": "puffles_house",
+            "x": 230.5,
+            "y": 255,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "de5a751d-6d13-4d7b-829d-502f543cd925",
+                    "label": "house",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "house"
+                    },
+                    "x": 79.5,
+                    "y": 89
+                },
+                {
+                    "type": "Sprite",
+                    "id": "55321372-278a-453e-8cbd-fed36cce97b5",
+                    "label": "white",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "white/white",
+                    "Animation.end": 55,
+                    "texture": {
+                        "key": "pet",
+                        "frame": "white/white0001"
+                    },
+                    "x": 147,
+                    "y": 21.5
+                },
+                {
+                    "type": "Image",
+                    "id": "c651b389-f563-4778-91fa-2d5cb94de69e",
+                    "label": "house_top",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "house_top"
+                    },
+                    "x": 177.5,
+                    "y": 1
+                },
+                {
+                    "type": "Sprite",
+                    "id": "4ef13469-cbf6-49b4-a455-b209b90f1124",
+                    "label": "purple",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "purple/purple",
+                    "Animation.end": 61,
+                    "texture": {
+                        "key": "pet",
+                        "frame": "purple/purple0001"
+                    },
+                    "x": 54.5
+                },
+                {
+                    "type": "Sprite",
+                    "id": "5e5049f7-d6fa-426a-b5aa-ce4804d0572a",
+                    "label": "yellow",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "yellow/yellow",
+                    "Animation.end": 59,
+                    "texture": {
+                        "key": "pet",
+                        "frame": "yellow/yellow0001"
+                    },
+                    "x": 121,
+                    "y": 58
+                },
+                {
+                    "type": "Sprite",
+                    "id": "88b1d116-5f64-4463-8ee9-0fd39873de39",
+                    "label": "brown",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "brown/brown",
+                    "Animation.end": 52,
+                    "texture": {
+                        "key": "pet",
+                        "frame": "brown/brown0001"
+                    },
+                    "x": 64.5,
+                    "y": 60.5
+                },
+                {
+                    "type": "Sprite",
+                    "id": "57f85a4d-ebf8-4869-b037-fffa89931caa",
+                    "label": "green",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "green/green",
+                    "Animation.end": 56,
+                    "texture": {
+                        "key": "pet",
+                        "frame": "green/green0001"
+                    },
+                    "y": 73
+                },
+                {
+                    "type": "Sprite",
+                    "id": "6c8d643b-d5d5-4888-8750-95f2ab7a9401",
+                    "label": "dog",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "dog/dog",
+                    "Animation.end": 50,
+                    "texture": {
+                        "key": "pet",
+                        "frame": "dog/dog0001"
+                    },
+                    "x": 42,
+                    "y": 97.5
+                },
+                {
+                    "type": "Sprite",
+                    "id": "0951c96d-86a7-48af-bc14-9fef6a673706",
+                    "label": "blue",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "blue/blue",
+                    "Animation.end": 57,
+                    "texture": {
+                        "key": "pet",
+                        "frame": "blue/blue0001"
+                    },
+                    "x": 1.5,
+                    "y": 129
+                },
+                {
+                    "type": "Sprite",
+                    "id": "e5f70648-af42-4c0e-b0d0-cf0269e3bad9",
+                    "label": "cat",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "cat/cat",
+                    "Animation.end": 50,
+                    "texture": {
+                        "key": "pet",
+                        "frame": "cat/cat0001"
+                    },
+                    "x": 104.5,
+                    "y": 103
+                },
+                {
+                    "type": "Sprite",
+                    "id": "c1c151f2-6ad7-4029-bb21-78132ec58a53",
+                    "label": "red",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "red/red",
+                    "Animation.end": 64,
+                    "texture": {
+                        "key": "pet",
+                        "frame": "red/red0001"
+                    },
+                    "x": 151.5,
+                    "y": 93.5
+                },
+                {
+                    "type": "Image",
+                    "id": "35004795-d0ae-4212-9e97-a76960a52f72",
+                    "label": "light",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "pet",
+                        "frame": "light"
+                    },
+                    "x": 79.5,
+                    "y": 40,
+                    "visible": false
+                }
+            ]
         },
         {
             "type": "Image",
-            "id": "e454a7f6-e81e-4665-8125-f4e5b6398d4c",
-            "label": "house3",
+            "id": "c19ff4d0-dcdd-4104-90d0-9cbd19d9667f",
+            "label": "bg_top",
             "texture": {
                 "key": "pet",
-                "frame": "house_3"
+                "frame": "bg_top"
             },
-            "x": 178,
-            "y": 581,
-            "originX": 0.4897959183673469,
-            "originY": 0.7444933920704846
+            "x": 760,
+            "y": 397
         },
         {
             "type": "Image",
-            "id": "e7a60d84-41d3-44b5-b973-721f84a2c866",
-            "label": "house2",
+            "id": "ae2d0aa4-f16e-4e68-a09e-307f859da087",
+            "label": "stick",
             "texture": {
                 "key": "pet",
-                "frame": "house_2"
+                "frame": "stick"
             },
-            "x": 280,
-            "y": 652,
-            "originX": 0.4724137931034483,
-            "originY": 0.6473029045643154
+            "x": 313,
+            "y": 458
         },
         {
             "type": "Image",
-            "id": "53dc0206-2ea3-40a7-85e7-4a22b8e1a4de",
-            "label": "house1",
+            "id": "b047dbc7-bb55-4615-ab23-1f543125048c",
+            "label": "sign",
             "texture": {
                 "key": "pet",
-                "frame": "house_1"
+                "frame": "sign"
             },
-            "x": 170,
-            "y": 710,
-            "originX": 0.5288135593220339,
-            "originY": 0.6590038314176245
-        },
-        {
-            "type": "Image",
-            "id": "05b754ff-4859-407c-8f1b-898903a8b89a",
-            "label": "bedBack",
-            "texture": {
-                "key": "pet",
-                "frame": "bed_back"
-            },
-            "x": 182,
-            "y": 781,
-            "originX": 0.5020080321285141
-        },
-        {
-            "type": "Image",
-            "id": "802aa5e7-aef2-4431-96c1-1b63044c3b92",
-            "label": "bedFront",
-            "texture": {
-                "key": "pet",
-                "frame": "bed_front"
-            },
-            "x": 182,
-            "y": 860,
-            "originX": 0.5020242914979757,
-            "originY": 0.6495726495726496
+            "x": 317.5,
+            "y": 127
         },
         {
             "type": "Sprite",
-            "id": "a5f73ea6-6bad-4ebd-9d2e-6b64c26eab65",
-            "label": "eyesRed",
+            "id": "df47df87-2079-462b-81b2-db14b9c419c6",
+            "label": "orange",
+            "scope": "CLASS",
+            "texture": {
+                "key": "pet",
+                "frame": "orange/orange0001"
+            },
+            "x": 339.5,
+            "y": 145.5
+        },
+        {
+            "type": "Sprite",
+            "id": "bc7d37e2-6091-4c88-a100-b2a9bc380d46",
+            "label": "pink",
             "scope": "CLASS",
             "components": [
                 "Animation"
             ],
-            "Animation.key": "eyes/green/green",
-            "Animation.end": 56,
+            "Animation.key": "pink/pink",
+            "Animation.end": 62,
             "texture": {
                 "key": "pet",
-                "frame": "eyes/green/green0001"
+                "frame": "pink/pink0001"
             },
-            "x": 293,
-            "y": 112,
-            "originX": 0,
-            "originY": 0
+            "x": 258,
+            "y": 161
         },
         {
-            "type": "Rectangle",
-            "id": "e694ffc0-c8ce-4072-86b4-33ce71de365b",
-            "label": "yellowZone",
+            "type": "Sprite",
+            "id": "60e2e58e-5df4-48b4-98c8-674a7d92e197",
+            "label": "black",
             "components": [
-                "Zone"
+                "Animation"
             ],
-            "Zone.hoverCallback": "() => this.onYellowOver()",
-            "Zone.hoverOutCallback": "() => this.onYellowOut()",
-            "x": 585,
-            "y": 248,
-            "alpha": 0.5,
-            "isFilled": true,
-            "fillColor": "#00ff00",
-            "width": 60,
-            "height": 50
-        },
-        {
-            "type": "Rectangle",
-            "id": "1ad54d6e-f590-4845-a633-f80495cb45ba",
-            "label": "blackZone",
-            "components": [
-                "Zone"
-            ],
-            "Zone.hoverCallback": "() => this.onBlackOver()",
-            "x": 92,
-            "y": 356,
-            "alpha": 0.5,
-            "isFilled": true,
-            "fillColor": "#00ff00",
-            "width": 150,
-            "height": 120
+            "Animation.key": "black/black",
+            "Animation.end": 67,
+            "texture": {
+                "key": "pet",
+                "frame": "black/black0001"
+            },
+            "x": 415,
+            "y": 159
         },
         {
             "type": "Image",
-            "id": "a22dddc2-d89d-4c08-ad23-cf627eb9fb9b",
-            "label": "adoptCatalog",
-            "scope": "CLASS",
-            "components": [
-                "Button"
-            ],
-            "Button.spriteName": "adopt_catalog",
-            "Button.callback": "() => this.onAdoptCatalogClick()",
-            "Button.activeFrame": false,
-            "Button.pixelPerfect": true,
+            "id": "cd1096aa-0b05-4e71-82fc-03e584be4251",
+            "label": "rug",
             "texture": {
                 "key": "pet",
-                "frame": "adopt_catalog"
+                "frame": "rug"
             },
-            "x": 1331,
-            "y": 927,
-            "originX": 0,
-            "originY": 1
+            "x": 760,
+            "y": 689
         },
         {
             "type": "Image",
-            "id": "d1a03736-bb62-47fb-8129-e2d22de3e12a",
-            "label": "petCatalog",
+            "id": "8804cb92-1847-409e-b09e-6e0f17b5b6c3",
+            "label": "rug_puffles",
             "scope": "CLASS",
-            "components": [
-                "Button"
-            ],
-            "Button.spriteName": "pets_catalog",
-            "Button.callback": "() => this.onPetCatalogClick()",
-            "Button.activeFrame": false,
-            "Button.pixelPerfect": true,
             "texture": {
                 "key": "pet",
-                "frame": "pets_catalog"
+                "frame": "rug_puffles_blue"
             },
-            "x": 1331,
-            "y": 808,
-            "originX": 0,
+            "x": 766,
+            "y": 684
+        },
+        {
+            "type": "Sprite",
+            "id": "c3756a85-4d64-4764-8670-0160bf183c76",
+            "label": "flying_berry",
+            "scope": "CLASS",
+            "texture": {
+                "key": "pet",
+                "frame": "flying_berry/flying_berry0001"
+            },
+            "x": 312.5,
+            "y": 262
+        },
+        {
+            "type": "Image",
+            "id": "ca529024-7c2d-48cb-9c8a-9f3508f73b97",
+            "label": "car",
+            "texture": {
+                "key": "pet",
+                "frame": "car"
+            },
+            "x": 1216,
+            "y": 464.68134624717806,
+            "originY": 0.635286148555971
+        },
+        {
+            "type": "Image",
+            "id": "631f90fd-9b0b-44db-b020-07a58d26e287",
+            "label": "cart_top",
+            "texture": {
+                "key": "pet",
+                "frame": "cart_top"
+            },
+            "x": 1213.564453125,
+            "y": 513.2967529739611,
+            "originX": 0.5411108349968449,
+            "originY": 0.5116824612191809
+        },
+        {
+            "type": "Image",
+            "id": "ad0a780a-8408-4bd6-a163-f30d8686b0bc",
+            "label": "fence1",
+            "texture": {
+                "key": "pet",
+                "frame": "fence1"
+            },
+            "x": 1425,
+            "y": 614.3793805183531,
+            "originY": 0.8031330702923276
+        },
+        {
+            "type": "Image",
+            "id": "5a37c063-b530-40ee-a93f-a9209312b7ef",
+            "label": "furniture2",
+            "texture": {
+                "key": "pet",
+                "frame": "furniture2"
+            },
+            "x": 1322.43359375,
+            "y": 684.3692793488968,
+            "originX": 0.3651525107685712,
+            "originY": 0.7442982335822032
+        },
+        {
+            "type": "Image",
+            "id": "fc574cb1-7797-466a-82a1-804d5ee58827",
+            "label": "fence",
+            "texture": {
+                "key": "pet",
+                "frame": "fence"
+            },
+            "x": 1316,
+            "y": 525.3094038741312,
+            "originY": 0.8124760109401405
+        },
+        {
+            "type": "Image",
+            "id": "e6c27ad1-ac0c-4a79-9d96-85834e7c3a0f",
+            "label": "furniture2_top",
+            "texture": {
+                "key": "pet",
+                "frame": "furniture2_top"
+            },
+            "x": 1319.5,
+            "y": 919.5634869061205,
+            "originY": 0.7502073860700367
+        },
+        {
+            "type": "Sprite",
+            "id": "2207bf1c-59a1-4e91-b13d-a57ccb916598",
+            "label": "book",
+            "components": [
+                "SimpleButton",
+                "Animation"
+            ],
+            "SimpleButton.callback": "() => this.onPetCatalogClick()",
+            "Animation.key": "book/book",
+            "Animation.start": 2,
+            "Animation.end": 10,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "Animation.onHover": true,
+            "texture": {
+                "key": "pet",
+                "frame": "book/book0001"
+            },
+            "x": 256,
+            "y": 544.7243407522749,
+            "originY": 0.7222353760492819
+        },
+        {
+            "type": "Image",
+            "id": "1416b806-eb15-4f80-ac00-1b9de73c3347",
+            "label": "dish2",
+            "texture": {
+                "key": "pet",
+                "frame": "dish2"
+            },
+            "x": 1022.7523193359375,
+            "y": 835.5432871731036,
+            "originX": 0.5015668808983741,
+            "originY": 0.20127943966623718
+        },
+        {
+            "type": "Image",
+            "id": "bef05de8-653a-42ad-a39b-1e397b619bc2",
+            "label": "skate",
+            "texture": {
+                "key": "pet",
+                "frame": "skate"
+            },
+            "x": 974.122214802725,
+            "y": 763.2178344726562,
+            "originX": 0.43395923590264346,
+            "originY": 0.3002261788743753
+        },
+        {
+            "type": "Image",
+            "id": "547ef2fe-51ff-467f-aa0a-69d8340674b8",
+            "label": "ball",
+            "texture": {
+                "key": "pet",
+                "frame": "ball"
+            },
+            "x": 469,
+            "y": 426.359130859375,
+            "originY": 0.6947516417637722
+        },
+        {
+            "type": "Image",
+            "id": "27ef631e-aac7-47a9-9b00-ee69161d88df",
+            "label": "dish",
+            "texture": {
+                "key": "pet",
+                "frame": "dish"
+            },
+            "x": 898.5,
+            "y": 408.08927650124315,
+            "originY": 0.6263948864052793
+        },
+        {
+            "type": "Image",
+            "id": "29894ccb-4f3a-454d-9d5a-e39b2adfd00a",
+            "label": "dish1",
+            "texture": {
+                "key": "pet",
+                "frame": "dish1"
+            },
+            "x": 935,
+            "y": 437.43565069779834,
+            "originY": 0.49026951957104503
+        },
+        {
+            "type": "Image",
+            "id": "d4a2f5eb-9de0-468d-a43d-032b4df7e8f5",
+            "label": "hotel",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "hotel",
+            "Button.activeFrame": false,
+            "MoveTo.x": "100",
+            "MoveTo.y": "700",
+            "texture": {
+                "key": "pet",
+                "frame": "hotel"
+            },
+            "x": 58,
+            "y": 539.5
+        },
+        {
+            "type": "Image",
+            "id": "122a322c-1cd1-40a0-bb6d-0d1f5bbd2f84",
+            "label": "hotel_top",
+            "texture": {
+                "key": "pet",
+                "frame": "hotel_top"
+            },
+            "x": 190.38850781937077,
+            "y": 579.2120933453892,
+            "originX": 0.9357210100331851,
+            "originY": 0.532060905865007
+        },
+        {
+            "type": "Image",
+            "id": "fe341453-6574-4b06-8a4f-b427167e754c",
+            "label": "art",
+            "texture": {
+                "key": "pet",
+                "frame": "art"
+            },
+            "x": 242.42232745520653,
+            "y": 587.3221435546875,
+            "originX": 0.32011454341863327,
+            "originY": 0.5039525613018365
+        },
+        {
+            "type": "Image",
+            "id": "cd2b8ff5-1dfa-473e-aed4-2c69a9adb64c",
+            "label": "thing",
+            "texture": {
+                "key": "pet",
+                "frame": "thing"
+            },
+            "x": 220.5,
+            "y": 657.5115620989584,
+            "originY": 0.5163155177251354
+        },
+        {
+            "type": "Image",
+            "id": "cfb0d55f-391d-4193-bbf6-01e2385798a2",
+            "label": "furniture",
+            "texture": {
+                "key": "pet",
+                "frame": "furniture"
+            },
+            "x": 330.5,
+            "y": 804.7364669666064,
+            "originY": 0.160253217230167
+        },
+        {
+            "type": "Image",
+            "id": "5bbdd1b7-3c11-4377-9e5c-a5039b1c9d12",
+            "label": "furniture1",
+            "texture": {
+                "key": "pet",
+                "frame": "furniture1"
+            },
+            "x": 550,
+            "y": 791.8356849615805,
+            "originY": 0.2069308318710905
+        },
+        {
+            "type": "Image",
+            "id": "e1f3b3fe-00bf-4286-964b-14fda4754a0f",
+            "label": "furniture1_top",
+            "texture": {
+                "key": "pet",
+                "frame": "furniture1_top"
+            },
+            "x": 573,
+            "y": 833.0157993126588,
+            "originY": 0.67386264081892
+        },
+        {
+            "type": "Image",
+            "id": "76e5fdd6-f986-499e-af4e-d2e384121edd",
+            "label": "fg",
+            "texture": {
+                "key": "pet",
+                "frame": "fg"
+            },
+            "x": 1540,
+            "y": 1003,
+            "originX": 1,
             "originY": 1
+        },
+        {
+            "type": "Container",
+            "id": "70dfdc9c-f8df-4667-9ed2-974405029eb3",
+            "label": "interface_catalogs",
+            "x": 1542.3895263671875,
+            "y": 1004.160158751343,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "c0a82854-b3a3-434d-b5af-2b0a7ee74377",
+                    "label": "adopt",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "adopt",
+                    "Button.callback": "() => this.onAdoptCatalogClick()",
+                    "Button.activeFrame": false,
+                    "Button.pixelPerfect": true,
+                    "texture": {
+                        "key": "pet",
+                        "frame": "adopt"
+                    },
+                    "x": -116.8895747603433,
+                    "y": -127.16016049433586
+                },
+                {
+                    "type": "Image",
+                    "id": "539c49ec-7d21-4b3e-9b82-e7c5eba56976",
+                    "label": "book_obj",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "book_obj",
+                    "Button.callback": "() => this.onPetCatalogClick()",
+                    "Button.activeFrame": false,
+                    "Button.pixelPerfect": true,
+                    "texture": {
+                        "key": "pet",
+                        "frame": "book_obj"
+                    },
+                    "x": -136.8895747603433,
+                    "y": -264.16016049433586
+                }
+            ]
+        },
+        {
+            "type": "Polygon",
+            "id": "e19daad9-1983-4e1a-b4d6-eba6ca4dd777",
+            "label": "berry_hit",
+            "components": [
+                "Zone",
+                "MoveTo"
+            ],
+            "Zone.hoverCallback": "() => this.onBerryOver()",
+            "Zone.hoverOutCallback": "() => this.onBerryOut()",
+            "Zone.isPolygon": true,
+            "MoveTo.x": "578",
+            "MoveTo.y": "430",
+            "x": 597,
+            "y": 252,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "points": "-34.19240876302051 392.66415537054763 -24.915453511824595 204.93737507295134 23.01677336594541 -0.4086813147219459 172.9161403305666 0.010438152546470292 171.29687287408743 375.7026136649632 212.97439684528652 412.24594990057994 211.58011978543746 429.80147328847755 204.4400719570531 439.9403412047833 188.98806847761492 455.14828209585426 169.52700888719554 461.6353019593273 144.2276314196503 466.17621586375856 108.18781298875115 467.6271153053014 77.4332280726941 459.36688420170447 54.966192654200455 447.9170813620191"
+        },
+        {
+            "type": "Polygon",
+            "id": "0fad2f88-c0d0-44cb-a4c1-71d63513b9d2",
+            "label": "adopt_hit",
+            "components": [
+                "Zone",
+                "MoveTo"
+            ],
+            "Zone.hoverCallback": "() => this.onAdoptOver()",
+            "Zone.hoverOutCallback": "() => this.onAdoptOut()",
+            "Zone.isPolygon": true,
+            "MoveTo.x": "360",
+            "MoveTo.y": "480",
+            "x": 311,
+            "y": 250,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "points": "16.86987253044086 371.73480582667725 5.567454044788008 166.81786737921448 24.035551134291865 65.03750426918774 229.84148340596298 11.310665995545634 269.988429302114 113.94849461039635 262.45210337392325 355.36465473518166 144.66933640890218 405.09446449881364 117.42325330455137 370.8051905961"
+        },
+        {
+            "type": "Polygon",
+            "id": "b76ca0d5-daaa-418d-bb63-5f3c1f17469e",
+            "label": "pufflescape_hit",
+            "components": [
+                "Zone",
+                "ShowHint",
+                "MoveTo"
+            ],
+            "Zone.hoverCallback": "() => this.onPufflescapeOver()",
+            "Zone.hoverOutCallback": "() => this.onPufflescapeOut()",
+            "Zone.isPolygon": true,
+            "ShowHint.text": "pufflescape_hint",
+            "MoveTo.x": "1000",
+            "MoveTo.y": "300",
+            "x": 1011,
+            "y": 162,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "points": "-8.13908247707181 295.6064531457886 -7.857254237564689 72.05667983849571 5.102595212658784 64.37716503404867 27.314892126109825 57.603908576135325 44.24803327089329 54.31688705979502 77.44850545421355 53.643211704869046 115.07764349681871 55.7491039939715 128.33704485010287 57.45388416796517 140.45992608739095 60.48460447728722 156.93946776932978 66.73546511526398 165.46336863929798 72.03922565657759 165.5309161503942 101.32006631372857 166.0228781527452 316.94096288719555"
+        },
+        {
+            "type": "Polygon",
+            "id": "e043e019-335a-4a7f-9b83-273782e9d0e2",
+            "label": "cannon_hit",
+            "components": [
+                "Zone",
+                "ShowHint",
+                "MoveTo"
+            ],
+            "Zone.hoverCallback": "() => this.onCannonOver()",
+            "Zone.hoverOutCallback": "() => this.onCannonOut()",
+            "Zone.isPolygon": true,
+            "ShowHint.text": "launch_hint",
+            "MoveTo.x": "1150",
+            "MoveTo.y": "420",
+            "x": 1220,
+            "y": 172.27289500932199,
+            "originY": 0.18737492972281436,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "points": "-18.9465733814106 301.1859856405868 -9.306493784007131 64.12619857888143 -6.7173815203240395 51.840278722680864 -0.3062742433718597 37.923484877589715 7.981254675614849 26.8213234955507 20.80346922951921 16.501004464359482 31.453771521786933 11.248206470432876 47.90564815522302 6.2137524186709925 62.559505484458526 4.146030218840224 83.37836551130076 3.052951678030979 108.16527269240655 4.259453450807371 124.14626830881033 6.922952720208002 143.55176298587193 13.201200998080878 161.8157579760476 21.952698597540063 181.5236100654009 40.620637893296646 189.09825664363288 51.261212848432024 196.49255449381175 67.13190091710851 203.34362763830538 90.62059442182505 200.93489452676863 379.6289826149621"
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
         "version": 5
     },
     "lists": [
         {
-            "id": "ffa743ec-f661-48bd-82e4-076e20f85b1d",
-            "label": "penEyes",
-            "objectIds": [
-                "4e7b4258-e9a0-4e2e-ba33-71b902178160",
-                "6cdb4477-429b-4aa9-98b5-0ae047e7dd35",
-                "933514a5-a714-4cf6-add8-65d2393f90c3",
-                "a4312f77-6b66-445e-8aad-4ec994c9c20c",
-                "775562cb-7343-4413-bc37-14cf491452e4"
-            ]
-        },
-        {
             "id": "479b788d-9380-4553-9c47-adac09b27579",
             "label": "sort",
             "objectIds": [
-                "802aa5e7-aef2-4431-96c1-1b63044c3b92",
-                "05b754ff-4859-407c-8f1b-898903a8b89a",
-                "53dc0206-2ea3-40a7-85e7-4a22b8e1a4de",
-                "e7a60d84-41d3-44b5-b973-721f84a2c866",
-                "e454a7f6-e81e-4665-8125-f4e5b6398d4c",
-                "fb1dca20-69ae-437e-a665-3da3b89718c9",
-                "761bd4ac-b103-4f1f-a969-9cd62098769a",
-                "b2ef29ac-0b56-45c7-96d3-4f364c54b24e",
-                "4e7f9204-8bd5-4b1f-a255-f4cb4912c0b4"
+                "76e5fdd6-f986-499e-af4e-d2e384121edd",
+                "70dfdc9c-f8df-4667-9ed2-974405029eb3",
+                "ca529024-7c2d-48cb-9c8a-9f3508f73b97",
+                "631f90fd-9b0b-44db-b020-07a58d26e287",
+                "ad0a780a-8408-4bd6-a163-f30d8686b0bc",
+                "5a37c063-b530-40ee-a93f-a9209312b7ef",
+                "fc574cb1-7797-466a-82a1-804d5ee58827",
+                "e6c27ad1-ac0c-4a79-9d96-85834e7c3a0f",
+                "2207bf1c-59a1-4e91-b13d-a57ccb916598",
+                "1416b806-eb15-4f80-ac00-1b9de73c3347",
+                "bef05de8-653a-42ad-a39b-1e397b619bc2",
+                "547ef2fe-51ff-467f-aa0a-69d8340674b8",
+                "27ef631e-aac7-47a9-9b00-ee69161d88df",
+                "29894ccb-4f3a-454d-9d5a-e39b2adfd00a",
+                "122a322c-1cd1-40a0-bb6d-0d1f5bbd2f84",
+                "fe341453-6574-4b06-8a4f-b427167e754c",
+                "cd2b8ff5-1dfa-473e-aed4-2c69a9adb64c",
+                "cfb0d55f-391d-4193-bbf6-01e2385798a2",
+                "5bbdd1b7-3c11-4377-9e5c-a5039b1c9d12",
+                "e1f3b3fe-00bf-4286-964b-14fda4754a0f"
             ]
         }
     ]
