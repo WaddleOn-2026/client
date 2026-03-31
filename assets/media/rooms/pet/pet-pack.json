@@ -8,11 +8,6 @@
                 "key": "pet"
             },
             {
-                "url": "assets/media/rooms/pet/pet.png",
-                "type": "image",
-                "key": "pet_1"
-            },
-            {
                 "url": "assets/media/rooms/pet/pet-anims.json",
                 "type": "animation",
                 "key": "pet-anims"
