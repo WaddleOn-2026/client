@@ -36,7 +36,7 @@
                         "key": "main",
                         "frame": "blue-button-disabled"
                     },
-                    "x": 150
+                    "x": 210
                 },
                 {
                     "type": "Image",
@@ -50,6 +50,23 @@
                     "Button.spriteName": "blue-button",
                     "Button.callback": "() => this.onIgnoreClick()",
                     "ShowHint.text": "add_ignore_hint",
+                    "texture": {
+                        "key": "main",
+                        "frame": "blue-button-disabled"
+                    },
+                    "x": 150
+                },
+                {
+                    "type": "Image",
+                    "id": "2873bc48-94f0-4846-8731-c47c57b07943",
+                    "label": "stamps_button",
+                    "scope": "CLASS",
+                    "components": [
+                        "Button",
+                        "ShowHint"
+                    ],
+                    "Button.spriteName": "blue-button",
+                    "ShowHint.text": "stamps_hint",
                     "texture": {
                         "key": "main",
                         "frame": "blue-button-disabled"
@@ -137,7 +154,7 @@
                         "key": "main",
                         "frame": "mod-icon-disabled"
                     },
-                    "x": 150,
+                    "x": 210,
                     "y": -1
                 },
                 {
@@ -149,8 +166,20 @@
                         "key": "main",
                         "frame": "ignore-icon-disabled"
                     },
-                    "x": 90,
+                    "x": 150,
                     "y": -2
+                },
+                {
+                    "type": "Image",
+                    "id": "deabda53-8f48-45ce-a049-c9b8907a89d4",
+                    "label": "stamps_icon",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "main",
+                        "frame": "stamps-icon-disabled"
+                    },
+                    "x": 90.5,
+                    "y": -0.5
                 },
                 {
                     "type": "Image",
@@ -173,8 +202,7 @@
                         "key": "main",
                         "frame": "igloo-icon-disabled"
                     },
-                    "x": -30,
-                    "y": -2
+                    "x": -29.5
                 },
                 {
                     "type": "Image",
@@ -198,15 +226,15 @@
                         "frame": "buddies-icon-disabled"
                     },
                     "x": -150,
-                    "y": -2
+                    "y": -0.5
                 }
             ]
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
         "version": 5
     }

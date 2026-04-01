@@ -49,8 +49,6 @@ export default class Main extends BaseScene {
         this.request_button;
         /** @type {MailButton} */
         this.mailButton;
-        /** @type {Phaser.GameObjects.Sprite} */
-        this.mod_m;
         /** @type {Phone} */
         this.phone;
         /** @type {Waddle} */
@@ -94,11 +92,17 @@ export default class Main extends BaseScene {
         // chat_box
         const chat_box = this.add.image(748, 923, "main", "chat-box");
 
+        // puffle_button
+        const puffle_button = this.add.image(246, 923, "main", "blue-button");
+
+        // puffle_disabled
+        this.add.image(246, 921, "main", "puffle-disabled");
+
         // chat_button
-        const chat_button = this.add.image(246, 923, "main", "blue-button");
+        const chat_button = this.add.image(486.5, 923, "main", "blue-button");
 
         // chat_icon
-        this.add.image(246, 921, "main", "chat-icon");
+        this.add.image(486.5, 922, "main", "chat-icon");
 
         // emote_button
         const emote_button = this.add.image(306, 923, "main", "blue-button");
@@ -116,37 +120,37 @@ export default class Main extends BaseScene {
         const snowball_button = this.add.image(426, 923, "main", "blue-button");
 
         // snowball_icon
-        this.add.image(426, 922, "main", "snowball-icon");
+        this.add.image(426, 921, "main", "snowball-icon");
 
         // chat_send_button
         const chat_send_button = this.add.image(1026, 923, "main", "blue-button");
 
         // chat_send_icon
-        this.add.image(1026, 921, "main", "chat-icon");
+        this.add.image(1027, 921, "main", "send-icon");
 
         // player_button
         const player_button = this.add.image(1086, 923, "main", "blue-button");
 
         // badge_member
-        this.add.image(1086, 921, "main", "badge-member");
+        this.add.image(1086, 921, "main", "user-icon");
 
         // buddies_button
         const buddies_button = this.add.image(1146, 923, "main", "blue-button");
 
         // buddies_icon
-        this.add.image(1146, 921, "main", "buddies-icon");
+        this.add.image(1146, 922.5, "main", "buddies-icon");
 
         // igloo_button
         const igloo_button = this.add.image(1206, 923, "main", "blue-button");
 
         // igloo_icon
-        this.add.image(1206, 921, "main", "igloo-icon");
+        this.add.image(1206.5, 922, "main", "igloo-icon");
 
         // help_button
         const help_button = this.add.image(1266, 923, "main", "blue-button");
 
         // help_icon
-        this.add.image(1266, 921, "main", "help-icon");
+        this.add.image(1266, 921, "main", "settings-icon");
 
         // onlinePopup
         const onlinePopup = this.add.container(1155, 849);
@@ -159,7 +163,7 @@ export default class Main extends BaseScene {
         // popupText
         const popupText = this.add.text(-6, 0, "", {});
         popupText.setOrigin(0.5, 0.5);
-        popupText.setStyle({ "align": "center", "color": "#000000", "fixedWidth":380,"fontFamily": "Arial", "fontSize": "24px" });
+        popupText.setStyle({ "align": "center", "color": "#000000", "fixedWidth": 380, "fontFamily": "Arial", "fontSize": "24px" });
         onlinePopup.add(popupText);
 
         // chatLog
@@ -174,7 +178,7 @@ export default class Main extends BaseScene {
         const map_button = this.add.sprite(96, 880, "main", "map-button");
 
         // phone_button
-        const phone_button = this.add.sprite(96, 757, "main", "phone-button");
+        const phone_button = this.add.sprite(87, 757, "main", "epf");
         phone_button.setOrigin(0.5, 0.504424778761062);
 
         // request_button
@@ -188,11 +192,11 @@ export default class Main extends BaseScene {
         // news_button
         const news_button = this.add.image(76, 70, "main", "news-button");
 
-        // mod_button
-        const mod_button = this.add.image(1426, 78, "main", "mod/button");
+        // news_new
+        this.add.image(101.5, 96.5, "main", "news-new");
 
-        // mod_m
-        const mod_m = this.add.sprite(1426, 78, "main", "mod/m");
+        // mod_button
+        const mod_button = this.add.image(1426, 80.5, "main", "safety");
 
         // widgetLayer
         const widgetLayer = this.add.layer();
@@ -265,6 +269,12 @@ export default class Main extends BaseScene {
 
         // chat_box (components)
         new Interactive(chat_box);
+
+        // puffle_button (components)
+        const puffle_buttonButton = new Button(puffle_button);
+        puffle_buttonButton.spriteName = "blue-button";
+        const puffle_buttonShowHint = new ShowHint(puffle_button);
+        puffle_buttonShowHint.text = "Puffle Tricks";
 
         // chat_button (components)
         const chat_buttonButton = new Button(chat_button);
@@ -357,10 +367,9 @@ export default class Main extends BaseScene {
         news_buttonButton.activeFrame = false;
 
         // mod_button (components)
-        const mod_buttonSimpleButton = new SimpleButton(mod_button);
-        mod_buttonSimpleButton.hoverCallback = () => this.onModOver();
-        mod_buttonSimpleButton.hoverOutCallback = () => this.onModOut();
-        mod_buttonSimpleButton.callback = () => this.onModClick();
+        const mod_buttonButton = new Button(mod_button);
+        mod_buttonButton.spriteName = "safety";
+        mod_buttonButton.callback = () => this.onModClick();
 
         this.popup = popup;
         this.popupText = popupText;
@@ -370,7 +379,6 @@ export default class Main extends BaseScene {
         this.phone_button = phone_button;
         this.request_button = request_button;
         this.mailButton = mailButton;
-        this.mod_m = mod_m;
         this.phone = phone;
         this.waddle = waddle;
         this.buddy = buddy;
@@ -426,14 +434,14 @@ export default class Main extends BaseScene {
         // Chat input
 
         let style = {
-            width: 510,
+            width: 440,
             height: 50,
             fontFamily: 'Burbank Small',
             fontSize: 24,
             color: '#fff'
         }
 
-        this.chatInput = new TextInput(this, 745, 923, 'text', style, () => this.onChatSend(), 48)
+        this.chatInput = new TextInput(this, 745, 927, 'text', style, () => this.onChatSend(), 48)
         this.add.existing(this.chatInput)
 
         // Input
@@ -606,18 +614,8 @@ export default class Main extends BaseScene {
         })
     }
 
-    onModOver() {
-        this.mod_m.play('mod_button')
-    }
-
-    onModOut() {
-        this.mod_m.stop()
-        this.mod_m.setFrame('mod/m')
-    }
-
     onModClick() {
-        this.onModOut()
-        this.moderator.visible = true
+        //this.moderator.visible = true
     }
 
     onPhoneClick() {

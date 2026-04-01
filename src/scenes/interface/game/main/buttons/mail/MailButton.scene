@@ -44,8 +44,8 @@
                     ],
                     "label": "notification",
                     "scope": "CLASS",
-                    "x": 30,
-                    "y": -17,
+                    "x": 25,
+                    "y": -16,
                     "visible": false
                 }
             ]
@@ -53,8 +53,8 @@
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
         "version": 5
     }

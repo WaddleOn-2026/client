@@ -15,6 +15,8 @@ export default class Buttons extends BaseContainer {
         /** @type {Phaser.GameObjects.Image} */
         this.ignore_button;
         /** @type {Phaser.GameObjects.Image} */
+        this.stamps_button;
+        /** @type {Phaser.GameObjects.Image} */
         this.mail_button;
         /** @type {Phaser.GameObjects.Image} */
         this.igloo_button;
@@ -27,6 +29,8 @@ export default class Buttons extends BaseContainer {
         /** @type {Phaser.GameObjects.Image} */
         this.ignore_icon;
         /** @type {Phaser.GameObjects.Image} */
+        this.stamps_icon;
+        /** @type {Phaser.GameObjects.Image} */
         this.mail_icon;
         /** @type {Phaser.GameObjects.Image} */
         this.igloo_icon;
@@ -37,12 +41,16 @@ export default class Buttons extends BaseContainer {
 
 
         // report_button
-        const report_button = scene.add.image(150, 0, "main", "blue-button-disabled");
+        const report_button = scene.add.image(210, 0, "main", "blue-button-disabled");
         this.add(report_button);
 
         // ignore_button
-        const ignore_button = scene.add.image(90, 0, "main", "blue-button-disabled");
+        const ignore_button = scene.add.image(150, 0, "main", "blue-button-disabled");
         this.add(ignore_button);
+
+        // stamps_button
+        const stamps_button = scene.add.image(90, 0, "main", "blue-button-disabled");
+        this.add(stamps_button);
 
         // mail_button
         const mail_button = scene.add.image(30, 0, "main", "blue-button-disabled");
@@ -61,19 +69,23 @@ export default class Buttons extends BaseContainer {
         this.add(buddy_button);
 
         // report_icon
-        const report_icon = scene.add.image(150, -1, "main", "mod-icon-disabled");
+        const report_icon = scene.add.image(210, -1, "main", "mod-icon-disabled");
         this.add(report_icon);
 
         // ignore_icon
-        const ignore_icon = scene.add.image(90, -2, "main", "ignore-icon-disabled");
+        const ignore_icon = scene.add.image(150, -2, "main", "ignore-icon-disabled");
         this.add(ignore_icon);
+
+        // stamps_icon
+        const stamps_icon = scene.add.image(90.5, -0.5, "main", "stamps-icon-disabled");
+        this.add(stamps_icon);
 
         // mail_icon
         const mail_icon = scene.add.image(30, -2, "main", "mail-icon-disabled");
         this.add(mail_icon);
 
         // igloo_icon
-        const igloo_icon = scene.add.image(-30, -2, "main", "igloo-icon-disabled");
+        const igloo_icon = scene.add.image(-29.5, 0, "main", "igloo-icon-disabled");
         this.add(igloo_icon);
 
         // profile_icon
@@ -81,7 +93,7 @@ export default class Buttons extends BaseContainer {
         this.add(profile_icon);
 
         // buddy_icon
-        const buddy_icon = scene.add.image(-150, -2, "main", "buddies-icon-disabled");
+        const buddy_icon = scene.add.image(-150, -0.5, "main", "buddies-icon-disabled");
         this.add(buddy_icon);
 
         // report_button (components)
@@ -97,6 +109,12 @@ export default class Buttons extends BaseContainer {
         ignore_buttonButton.callback = () => this.onIgnoreClick();
         const ignore_buttonShowHint = new ShowHint(ignore_button);
         ignore_buttonShowHint.text = "add_ignore_hint";
+
+        // stamps_button (components)
+        const stamps_buttonButton = new Button(stamps_button);
+        stamps_buttonButton.spriteName = "blue-button";
+        const stamps_buttonShowHint = new ShowHint(stamps_button);
+        stamps_buttonShowHint.text = "stamps_hint";
 
         // mail_button (components)
         const mail_buttonButton = new Button(mail_button);
@@ -128,12 +146,14 @@ export default class Buttons extends BaseContainer {
 
         this.report_button = report_button;
         this.ignore_button = ignore_button;
+        this.stamps_button = stamps_button;
         this.mail_button = mail_button;
         this.igloo_button = igloo_button;
         this.profile_button = profile_button;
         this.buddy_button = buddy_button;
         this.report_icon = report_icon;
         this.ignore_icon = ignore_icon;
+        this.stamps_icon = stamps_icon;
         this.mail_icon = mail_icon;
         this.igloo_icon = igloo_icon;
         this.profile_icon = profile_icon;
@@ -141,7 +161,7 @@ export default class Buttons extends BaseContainer {
 
         /* START-USER-CTR-CODE */
 
-        this.buttonNames = ['buddy', 'profile', 'igloo', 'mail', 'ignore', 'report']
+        this.buttonNames = ['buddy', 'profile', 'igloo', 'mail', 'stamps', 'ignore', 'report']
         this.buttons = this.initButtons()
 
         /* END-USER-CTR-CODE */

@@ -6,6 +6,7 @@ import Interactive from "../../../components/Interactive";
 import PaperDoll from "./paperdoll/PaperDoll";
 import Buttons from "./buttons/Buttons";
 import Button from "../../../components/Button";
+import ShowHint from "../../../components/ShowHint";
 import InventorySort from "./inventory_sort/InventorySort";
 import Inventory from "./inventory/Inventory";
 import Animation from "../../../components/Animation";
@@ -27,6 +28,8 @@ export default class PlayerCard extends BaseWidget {
         this.buttons;
         /** @type {Phaser.GameObjects.Text} */
         this.coins;
+        /** @type {Phaser.GameObjects.Text} */
+        this.stamps;
         /** @type {Phaser.GameObjects.Container} */
         this.stats;
         /** @type {Phaser.GameObjects.Text} */
@@ -64,43 +67,57 @@ export default class PlayerCard extends BaseWidget {
         this.add(paperDoll);
 
         // buttons
-        const buttons = new Buttons(scene, 0, 255);
+        const buttons = new Buttons(scene, -30, 263);
         buttons.visible = false;
         this.add(buttons);
 
         // stats
         const stats = scene.add.container(-13, 255);
-        stats.visible = false;
         this.add(stats);
 
+        // stamps_button
+        const stamps_button = scene.add.image(-167, 28, "main", "blue-button");
+        stats.add(stamps_button);
+
+        // stamps_icon
+        const stamps_icon = scene.add.image(-167, 28, "main", "stamps-icon");
+        stats.add(stamps_icon);
+
         // card_coin
-        const card_coin = scene.add.image(177, 0, "main", "card-coin");
+        const card_coin = scene.add.image(-168, -26, "main", "card-coin");
         stats.add(card_coin);
 
         // coins
-        const coins = scene.add.text(0, 0, "", {});
+        const coins = scene.add.text(17, -19, "", {});
         coins.setOrigin(0.5, 0.5);
         coins.text = "Your Coins: 000000";
-        coins.setStyle({ "align": "right", "color": "#000000ff", "fixedWidth":300,"fontFamily": "Arial", "fontSize": "24px" });
+        coins.setStyle({ "color": "#000000ff", "fixedWidth": 300, "fontFamily": "Burbank Small", "fontSize": "21.4px" });
         stats.add(coins);
+
+        // stamps
+        const stamps = scene.add.text(17, 27, "", {});
+        stamps.setOrigin(0.5, 0.5);
+        stamps.text = "Your Stamps: 355/355";
+        stamps.setStyle({ "color": "#000000ff", "fixedWidth": 300, "fontFamily": "Burbank Small", "fontSize": "21.4px" });
+        stats.add(stamps);
 
         // username
         const username = scene.add.text(0, -238, "", {});
         username.setOrigin(0.5, 0.5);
-        username.text = "Username";
-        username.setStyle({ "align": "center", "color": "#000000ff", "fixedWidth":360,"fontFamily": "Arial", "fontSize": "32px", "fontStyle": "bold" });
+        username.text = "Nickname";
+        username.setStyle({ "align": "center", "color": "#000000ff", "fixedWidth": 360, "fontFamily": "Burbank Small", "fontSize": "35px" });
         this.add(username);
 
         // x_button
-        const x_button = scene.add.image(177, -237, "main", "blue-button");
+        const x_button = scene.add.image(176, -239, "main", "blue-button");
         this.add(x_button);
 
         // blue_x
-        const blue_x = scene.add.image(177, -239, "main", "blue-x");
+        const blue_x = scene.add.image(176, -241, "main", "blue-x");
         this.add(blue_x);
 
         // inventorySort
-        const inventorySort = new InventorySort(scene, 434, 315);
+        const inventorySort = new InventorySort(scene, 456, 315);
         inventorySort.visible = false;
         this.add(inventorySort);
 
@@ -110,7 +127,7 @@ export default class PlayerCard extends BaseWidget {
         this.add(inventory);
 
         // badge
-        const badge = scene.add.container(-153, -240);
+        const badge = scene.add.container(-156, -240);
         this.add(badge);
 
         // badge_member
@@ -143,6 +160,12 @@ export default class PlayerCard extends BaseWidget {
         // card_photo (components)
         new Interactive(card_photo);
 
+        // stamps_button (components)
+        const stamps_buttonButton = new Button(stamps_button);
+        stamps_buttonButton.spriteName = "blue-button";
+        const stamps_buttonShowHint = new ShowHint(stamps_button);
+        stamps_buttonShowHint.text = "stamp_book_hint";
+
         // x_button (components)
         const x_buttonButton = new Button(x_button);
         x_buttonButton.spriteName = "blue-button";
@@ -158,6 +181,7 @@ export default class PlayerCard extends BaseWidget {
         this.paperDoll = paperDoll;
         this.buttons = buttons;
         this.coins = coins;
+        this.stamps = stamps;
         this.stats = stats;
         this.username = username;
         this.inventorySort = inventorySort;

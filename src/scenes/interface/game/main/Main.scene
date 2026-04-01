@@ -46,6 +46,34 @@
         },
         {
             "type": "Image",
+            "id": "a45a0a81-221d-4793-9a4f-226f8e5d2059",
+            "label": "puffle_button",
+            "components": [
+                "Button",
+                "ShowHint"
+            ],
+            "Button.spriteName": "blue-button",
+            "ShowHint.text": "Puffle Tricks",
+            "texture": {
+                "key": "main",
+                "frame": "blue-button"
+            },
+            "x": 246,
+            "y": 923
+        },
+        {
+            "type": "Image",
+            "id": "b54e7b32-d8b0-4522-b604-99ddcae1acdd",
+            "label": "puffle_disabled",
+            "texture": {
+                "key": "main",
+                "frame": "puffle-disabled"
+            },
+            "x": 246,
+            "y": 921
+        },
+        {
+            "type": "Image",
             "id": "6791cf27-2369-4375-b006-df8d483ad73a",
             "label": "chat_button",
             "components": [
@@ -59,7 +87,7 @@
                 "key": "main",
                 "frame": "blue-button"
             },
-            "x": 246,
+            "x": 486.5,
             "y": 923
         },
         {
@@ -70,8 +98,8 @@
                 "key": "main",
                 "frame": "chat-icon"
             },
-            "x": 246,
-            "y": 921
+            "x": 486.5,
+            "y": 922
         },
         {
             "type": "Image",
@@ -158,7 +186,7 @@
                 "frame": "snowball-icon"
             },
             "x": 426,
-            "y": 922
+            "y": 921
         },
         {
             "type": "Image",
@@ -184,9 +212,9 @@
             "label": "chat_send_icon",
             "texture": {
                 "key": "main",
-                "frame": "chat-icon"
+                "frame": "send-icon"
             },
-            "x": 1026,
+            "x": 1027,
             "y": 921
         },
         {
@@ -213,7 +241,7 @@
             "label": "badge_member",
             "texture": {
                 "key": "main",
-                "frame": "badge-member"
+                "frame": "user-icon"
             },
             "x": 1086,
             "y": 921
@@ -245,7 +273,7 @@
                 "frame": "buddies-icon"
             },
             "x": 1146,
-            "y": 921
+            "y": 922.5
         },
         {
             "type": "Image",
@@ -273,8 +301,8 @@
                 "key": "main",
                 "frame": "igloo-icon"
             },
-            "x": 1206,
-            "y": 921
+            "x": 1206.5,
+            "y": 922
         },
         {
             "type": "Image",
@@ -300,7 +328,7 @@
             "label": "help_icon",
             "texture": {
                 "key": "main",
-                "frame": "help-icon"
+                "frame": "settings-icon"
             },
             "x": 1266,
             "y": 921
@@ -399,9 +427,9 @@
             "Button.activeFrame": false,
             "texture": {
                 "key": "main",
-                "frame": "phone-button"
+                "frame": "epf"
             },
-            "x": 96,
+            "x": 87,
             "y": 757,
             "originY": 0.504424778761062
         },
@@ -454,32 +482,30 @@
         },
         {
             "type": "Image",
+            "id": "862a13d2-59e5-4dbf-ad2b-75e00ce6ffa9",
+            "label": "news_new",
+            "texture": {
+                "key": "main",
+                "frame": "news-new"
+            },
+            "x": 101.5,
+            "y": 96.5
+        },
+        {
+            "type": "Image",
             "id": "3d799d81-5005-4dfc-820b-ddeb0ea8307e",
             "label": "mod_button",
             "components": [
-                "SimpleButton"
+                "Button"
             ],
-            "SimpleButton.hoverCallback": "() => this.onModOver()",
-            "SimpleButton.hoverOutCallback": "() => this.onModOut()",
-            "SimpleButton.callback": "() => this.onModClick()",
+            "Button.spriteName": "safety",
+            "Button.callback": "() => this.onModClick()",
             "texture": {
                 "key": "main",
-                "frame": "mod/button"
+                "frame": "safety"
             },
             "x": 1426,
-            "y": 78
-        },
-        {
-            "type": "Sprite",
-            "id": "6dca3f2a-91a7-4ed4-8cf2-5a0ddf89d4c9",
-            "label": "mod_m",
-            "scope": "CLASS",
-            "texture": {
-                "key": "main",
-                "frame": "mod/m"
-            },
-            "x": 1426,
-            "y": 78
+            "y": 80.5
         },
         {
             "type": "Layer",
@@ -652,8 +678,8 @@
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
         "version": 5
     },
