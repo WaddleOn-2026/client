@@ -1013,6 +1013,7 @@
                                 "ShowHint"
                             ],
                             "Button.spriteName": "games/pizza",
+                            "Button.callback": "() => this.onRoomClick(330)",
                             "Button.activeFrame": false,
                             "ShowHint.text": "pizzatron",
                             "texture": {
