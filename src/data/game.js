@@ -54,7 +54,7 @@ const game = {
 
     crumbs: {
         fonts: fonts,
-        frameColor: 0x2e3440,
+        frameColor: 0x22a4f3,
         iglooIdOffset: 2000
     },
 
