@@ -30,6 +30,8 @@ export default class Town extends RoomScene {
             'gift': () => this.triggerRoom(130, 1110, 420),
         }
 
+        this.music = '581'
+
         /* END-USER-CTR-CODE */
     }
 

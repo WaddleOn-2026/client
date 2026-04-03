@@ -26,6 +26,8 @@ export default class Shop extends RoomScene {
             'redemption': null
         }
 
+        this.music = '960'
+
         /* END-USER-CTR-CODE */
     }
 

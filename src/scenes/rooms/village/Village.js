@@ -27,6 +27,8 @@ export default class Village extends RoomScene {
             'pufflewild': () => this.triggerRoom(436, 720, 600)
         }
 
+        this.music = '591'
+
         /* END-USER-CTR-CODE */
     }
 
