@@ -1,0 +1,228 @@
+{
+    "id": "9930628c-e52f-44e1-85de-8305e29c8352",
+    "sceneType": "SCENE",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "superClassName": "BaseScene",
+        "preloadPackFiles": [],
+        "createMethodName": "_create",
+        "sceneKey": "Create",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Image",
+            "id": "848c12c8-c304-4ea4-8306-4ccb89c8efa4",
+            "label": "bg",
+            "texture": {
+                "key": "load",
+                "frame": "bg"
+            },
+            "y": 1,
+            "originX": 0,
+            "originY": 0
+        },
+        {
+            "type": "Sprite",
+            "id": "ace8205d-4b62-4251-baf7-8c88211bba3a",
+            "label": "backButton",
+            "components": [
+                "SimpleButton",
+                "Animation"
+            ],
+            "SimpleButton.callback": "() => this.onBackClick()",
+            "Animation.key": "small-button",
+            "Animation.end": 3,
+            "Animation.repeat": 0,
+            "Animation.onHover": true,
+            "texture": {
+                "key": "login",
+                "frame": "small-button"
+            },
+            "x": 760,
+            "y": 876
+        },
+        {
+            "type": "Sprite",
+            "id": "9fffb44f-0263-427a-ad6d-13ec11f64022",
+            "label": "createButton",
+            "components": [
+                "Button"
+            ],
+            "Button.spriteName": "login-button",
+            "Button.callback": "() => this.onCreateSubmit()",
+            "texture": {
+                "key": "login",
+                "frame": "login-button"
+            },
+            "x": 760,
+            "y": 581
+        },
+        {
+            "type": "Text",
+            "id": "995e7186-4a96-434b-93f0-b8ce81ae6407",
+            "label": "createText",
+            "x": 760,
+            "y": 581,
+            "originX": 0.5,
+            "originY": 0.5,
+            "text": "Create",
+            "lineSpacing": 25,
+            "align": "right",
+            "fontFamily": "Arial Narrow",
+            "fontSize": "38px",
+            "color": "#ffffffff"
+        },
+        {
+            "type": "Text",
+            "id": "cd81bc8e-d3db-467b-b7da-93762aa35946",
+            "label": "backText",
+            "x": 760,
+            "y": 876,
+            "originX": 0.5,
+            "originY": 0.5,
+            "text": "Back",
+            "lineSpacing": 25,
+            "align": "right",
+            "fontFamily": "Arial Narrow",
+            "fontSize": "30px",
+            "color": "#ffffffff"
+        },
+        {
+            "type": "Image",
+            "id": "19f1064c-4112-44ab-80b5-1723769079b4",
+            "label": "username",
+            "texture": {
+                "key": "login",
+                "frame": "input"
+            },
+            "x": 815,
+            "y": 298
+        },
+        {
+            "type": "Image",
+            "id": "ec0b24da-3aae-4b42-a634-07eeeff9a134",
+            "label": "password",
+            "texture": {
+                "key": "login",
+                "frame": "input"
+            },
+            "x": 815,
+            "y": 356
+        },
+        {
+            "type": "Image",
+            "id": "b3a29095-fa59-44e8-abe2-97d3ffd80047",
+            "label": "note",
+            "texture": {
+                "key": "login",
+                "frame": "note"
+            },
+            "x": 1182,
+            "y": 556
+        },
+        {
+            "type": "Text",
+            "id": "f7294317-08a5-404a-bf72-afa9e3f9e830",
+            "label": "usernameText",
+            "x": 448,
+            "y": 298,
+            "originY": 0.5,
+            "text": "Penguin Name:",
+            "lineSpacing": 25,
+            "align": "right",
+            "fontFamily": "Arial Narrow",
+            "fontSize": "30px",
+            "color": "#000000ff"
+        },
+        {
+            "type": "Text",
+            "id": "b43b99a7-c9f7-4f7b-914d-33b84721c61c",
+            "label": "passwordText",
+            "x": 503,
+            "y": 356,
+            "originY": 0.5,
+            "text": "Password:",
+            "lineSpacing": 25,
+            "align": "right",
+            "fontFamily": "Arial Narrow",
+            "fontSize": "30px",
+            "color": "#000000ff"
+        },
+        {
+            "type": "Image",
+            "id": "53370760-caec-4a7a-8da0-b38b5f06f7ba",
+            "label": "email",
+            "texture": {
+                "key": "login",
+                "frame": "input"
+            },
+            "x": 815,
+            "y": 240
+        },
+        {
+            "type": "Text",
+            "id": "a5142e32-508b-4ebe-8bd9-6efecc8636fd",
+            "label": "emailText",
+            "x": 455,
+            "y": 240,
+            "originY": 0.5,
+            "text": "Email Address:",
+            "lineSpacing": 25,
+            "align": "right",
+            "fontFamily": "Arial Narrow",
+            "fontSize": "30px",
+            "color": "#000000ff"
+        },
+        {
+            "prefabId": "1a09293b-d8f0-454f-ad6c-dc0364729549",
+            "id": "fe12633a-5d59-4365-8008-cdd9a34c70f4",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "checks",
+            "scope": "CLASS",
+            "x": 568,
+            "y": 426
+        },
+        {
+            "prefabId": "b1f49bb5-b7f5-4eb9-81d7-21aa125e487f",
+            "id": "d5b0d29a-9257-4cc6-aa31-270ef9bf7aa6",
+            "unlock": [
+                "visible",
+                "x",
+                "y"
+            ],
+            "label": "waitPrompt",
+            "scope": "CLASS",
+            "x": 760,
+            "y": 480,
+            "visible": false
+        },
+        {
+            "prefabId": "4a66782f-1b3a-41da-b0c3-3d9d3c24217c",
+            "id": "bcb4cf40-7bcd-4947-9c77-1ac356f3e8c1",
+            "unlock": [
+                "visible",
+                "x",
+                "y"
+            ],
+            "label": "savePrompt",
+            "scope": "CLASS",
+            "x": 760,
+            "y": 480,
+            "visible": false
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

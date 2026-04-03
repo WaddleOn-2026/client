@@ -1,0 +1,145 @@
+{
+	"textures": [
+		{
+			"image": "create.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 363,
+				"h": 736
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "paperdoll-base",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 284,
+						"h": 348
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 284,
+						"h": 348
+					},
+					"frame": {
+						"x": 0,
+						"y": 0,
+						"w": 284,
+						"h": 348
+					}
+				},
+				{
+					"filename": "penguin-color-sprites",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 295,
+						"h": 330
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 5,
+						"w": 291,
+						"h": 323
+					},
+					"frame": {
+						"x": 0,
+						"y": 348,
+						"w": 291,
+						"h": 323
+					}
+				},
+				{
+					"filename": "icon-checkmark",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 79,
+						"h": 170
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 79,
+						"h": 170
+					},
+					"frame": {
+						"x": 284,
+						"y": 0,
+						"w": 79,
+						"h": 170
+					}
+				},
+				{
+					"filename": "icon-choose-color",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 92
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 92
+					},
+					"frame": {
+						"x": 284,
+						"y": 170,
+						"w": 76,
+						"h": 92
+					}
+				},
+				{
+					"filename": "btn-back",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 65,
+						"h": 65
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 65,
+						"h": 65
+					},
+					"frame": {
+						"x": 284,
+						"y": 262,
+						"w": 65,
+						"h": 65
+					}
+				},
+				{
+					"filename": "btn-x",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 65,
+						"h": 65
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 65,
+						"h": 65
+					},
+					"frame": {
+						"x": 0,
+						"y": 671,
+						"w": 65,
+						"h": 65
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "http://free-tex-packer.com",
+		"version": "0.6.7"
+	}
+}

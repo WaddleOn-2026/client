@@ -16,7 +16,6 @@
             "type": "Image",
             "id": "96cc930f-376d-4def-b717-53a62834f7f0",
             "label": "bg",
-            "components": [],
             "texture": {
                 "key": "load",
                 "frame": "bg"
@@ -28,7 +27,6 @@
             "type": "Image",
             "id": "533f6f60-9a4c-4425-b6bc-e454b4d5ef33",
             "label": "startscreen",
-            "components": [],
             "texture": {
                 "key": "start",
                 "frame": "startscreen"
@@ -40,7 +38,6 @@
             "type": "Image",
             "id": "17b698fc-769a-49c8-acd0-5b4f8e354a86",
             "label": "bottom",
-            "components": [],
             "texture": {
                 "key": "start",
                 "frame": "bottom"
@@ -52,7 +49,6 @@
             "type": "Image",
             "id": "4bfbb7f7-41a1-45fc-b078-2904917758a3",
             "label": "blog-text",
-            "components": [],
             "texture": {
                 "key": "start",
                 "frame": "blog-text"
@@ -90,47 +86,18 @@
                 "frame": "create-button"
             },
             "x": 1115,
-            "y": 777
-        },
-        {
-            "type": "Image",
-            "id": "010d3ca9-7f96-47e1-a952-19baeb027de0",
-            "label": "memberButton",
-            "components": [
-                "Button"
-            ],
-            "Button.spriteName": "member-button",
-            "Button.activeFrame": false,
-            "texture": {
-                "key": "start",
-                "frame": "member-button"
-            },
-            "x": 1115,
-            "y": 861
+            "y": 826
         },
         {
             "type": "Image",
             "id": "fe3e6e46-ff99-4094-8992-0b287cd9a319",
             "label": "penguin_1",
-            "components": [],
             "texture": {
                 "key": "start",
                 "frame": "penguin-1"
             },
             "x": 1281,
-            "y": 771
-        },
-        {
-            "type": "Image",
-            "id": "aee4306f-3002-4322-b1fa-e5dcedffef0c",
-            "label": "penguin_2",
-            "components": [],
-            "texture": {
-                "key": "start",
-                "frame": "penguin-2"
-            },
-            "x": 1274,
-            "y": 855
+            "y": 820
         },
         {
             "type": "Sprite",
@@ -152,7 +119,6 @@
             "type": "Image",
             "id": "3300ec3a-a3fc-4011-93a4-65617aa1efa9",
             "label": "startText",
-            "components": [],
             "texture": {
                 "key": "start",
                 "frame": "start-text"
@@ -164,20 +130,21 @@
             "type": "Image",
             "id": "2dded06f-d699-4d10-b5be-b8d036c25a58",
             "label": "logo",
-            "components": [],
             "texture": {
-                "key": "start",
+                "key": "load",
                 "frame": "logo"
             },
             "x": 760,
-            "y": 682
+            "y": 682,
+            "scaleX": 0.35,
+            "scaleY": 0.35
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     }
 }

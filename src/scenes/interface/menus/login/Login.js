@@ -207,12 +207,13 @@ export default class Login extends BaseScene {
     }
 
     onCreateClick() {
-        window.location.href = '/create'
+        this.network.disconnect()
+        this.scene.start('Create')
     }
 
     onBackClick() {
         this.network.disconnect()
-        if (this.network.isSavedPenguins) this.scene.start('PenguinSelect')
+        this.scene.start('Start')
     }
 
     /* END-USER-CODE */
