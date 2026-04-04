@@ -421,18 +421,7 @@
                     "type": "Image",
                     "id": "0c32bfa0-b39f-4528-adc3-ea2573fe192b",
                     "label": "smoothie_light",
-                    "components": [
-                        "ShowHint",
-                        "Button",
-                        "MoveTo"
-                    ],
-                    "ShowHint.text": "smoothie_hint",
-                    "Button.spriteName": "smoothie_light",
-                    "Button.hoverCallback": "() => this.onSmoothieHover()",
-                    "Button.hoverOutCallback": "() => this.onSmoothieOut()",
-                    "Button.activeFrame": false,
-                    "MoveTo.x": "136",
-                    "MoveTo.y": "650",
+                    "scope": "CLASS",
                     "texture": {
                         "key": "coffee",
                         "frame": "smoothie_light"
@@ -495,6 +484,30 @@
             "y": 985.5,
             "originX": 1,
             "originY": 1
+        },
+        {
+            "type": "Polygon",
+            "id": "11a79fad-197b-4d9a-af33-445d68684019",
+            "label": "smoothie_hit",
+            "components": [
+                "Zone",
+                "ShowHint",
+                "MoveTo"
+            ],
+            "Zone.hoverCallback": "() => this.onSmoothieHover()",
+            "Zone.hoverOutCallback": "() => this.onSmoothieOut()",
+            "Zone.isPolygon": true,
+            "ShowHint.text": "smoothie_hint",
+            "MoveTo.x": "136",
+            "MoveTo.y": "650",
+            "x": 265.0117141597535,
+            "y": 693.225920268907,
+            "originX": 0.8880239792546607,
+            "originY": 0.45785337576320384,
+            "isFilled": true,
+            "fillColor": "#19cc80",
+            "fillAlpha": 0.5,
+            "points": "-98.55054462533718 -197.50431162233804 200.5111178680727 -194.84748714519708 201.48908727947006 166.61866612031793 49.11268257927554 342.4035396882866 -100.06882421143254 342.84950860349227"
         },
         {
             "type": "Rectangle",

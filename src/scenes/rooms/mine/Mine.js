@@ -25,7 +25,7 @@ export default class Mine extends RoomScene {
 			'shack': () => this.triggerRoom(807, 940, 470),
 			'cavemine': () => this.triggerRoom(813, 220, 660),
             'cart': () => this.triggerGame(905),
-            'rescue': null // () => this.triggerGame(900)
+            'rescue': () => this.triggerGame(928)
         }
 
 		/* END-USER-CTR-CODE */
@@ -177,7 +177,7 @@ export default class Mine extends RoomScene {
 		cavemine_hit.fillAlpha = 0.5;
 
 		// lists
-		const sort = [fg, table, table_puffle, puffle, puffle_front, rock4, rock5, kit, rock6, fg_top, rock7, rock, rock2, rock3, cart_front, cart_back, cavemine];
+		const sort = [fg, table, table_puffle, puffle, puffle_front, rock4, rock5, kit, rock6, fg_top, rock7, rock, rock2, rock3, cart_front, cart_back, cavemine, cartsurfer_front];
 
 		// cart (components)
 		const cartAnimation = new Animation(cart);
