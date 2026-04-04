@@ -62,7 +62,7 @@
                     "text": "Ok",
                     "fixedWidth": 280,
                     "align": "center",
-                    "fontFamily": "Arial Narrow",
+                    "fontFamily": "Burbank Small",
                     "fontSize": "40px",
                     "fontStyle": "bold"
                 },
@@ -76,7 +76,7 @@
                     "originY": 0.5,
                     "fixedWidth": 658,
                     "align": "center",
-                    "fontFamily": "Arial",
+                    "fontFamily": "Burbank Small",
                     "fontSize": "32px",
                     "color": "#000",
                     "wordWrapWidth": 658

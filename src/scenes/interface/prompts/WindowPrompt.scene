@@ -60,7 +60,7 @@
                     "text": "Message goes here\nMessage goes here",
                     "fixedWidth": 628,
                     "align": "center",
-                    "fontFamily": "Arial Narrow",
+                    "fontFamily": "Burbank Small",
                     "fontSize": "32px",
                     "color": "#000000",
                     "wordWrapWidth": 628
@@ -96,8 +96,8 @@
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
         "version": 5
     }
