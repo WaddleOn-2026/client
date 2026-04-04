@@ -1,0 +1,252 @@
+{
+    "id": "8523fb43-6c47-40fa-9384-3f8c73e34d51",
+    "sceneType": "PREFAB",
+    "settings": {
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "superClassName": "BaseContainer",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "b030a306-e84c-439d-a1cf-08f069073544",
+            "label": "container_1",
+            "x": 760,
+            "y": 480,
+            "visible": false,
+            "list": [
+                {
+                    "type": "Rectangle",
+                    "id": "00842fad-ab78-40af-bd7b-bd8273d219e7",
+                    "label": "block",
+                    "components": [
+                        "Interactive"
+                    ],
+                    "isFilled": true,
+                    "fillColor": "#000000",
+                    "fillAlpha": 0.2,
+                    "width": 1520,
+                    "height": 960
+                },
+                {
+                    "type": "Image",
+                    "id": "ea2d062f-7c91-4880-addc-3608e7f5776a",
+                    "label": "bg",
+                    "texture": {
+                        "key": "notenoughcoins",
+                        "frame": "bg"
+                    },
+                    "x": -92,
+                    "y": -2
+                },
+                {
+                    "type": "Image",
+                    "id": "ee19c4d8-5ac9-4ed2-904e-5c99ffc6aad8",
+                    "label": "blue_button",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "blue_button",
+                    "Button.callback": "() => this.close()",
+                    "texture": {
+                        "key": "notenoughcoins",
+                        "frame": "blue_button"
+                    },
+                    "x": -10,
+                    "y": 361
+                },
+                {
+                    "type": "Image",
+                    "id": "5ac2c946-93e6-465f-9267-3de36c97a0fa",
+                    "label": "games_button",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "gold_button",
+                    "Button.callback": "() => this.enterMap()",
+                    "texture": {
+                        "key": "notenoughcoins",
+                        "frame": "gold_button"
+                    },
+                    "x": -146.5,
+                    "y": 180.5
+                },
+                {
+                    "type": "Image",
+                    "id": "8a9757cc-509b-470e-a201-5381a83b2e80",
+                    "label": "puffle_button",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "gold_button",
+                    "Button.callback": "() => this.enterIgloo()",
+                    "texture": {
+                        "key": "notenoughcoins",
+                        "frame": "gold_button"
+                    },
+                    "x": 138.5,
+                    "y": 180.5
+                },
+                {
+                    "type": "Text",
+                    "id": "ae1d9fde-fbe6-4c1b-93a8-c01e20b9e1f2",
+                    "label": "title_text",
+                    "x": -68.5,
+                    "y": -293,
+                    "text": "Uh-oh!",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "44px",
+                    "fontStyle": "bold",
+                    "stroke": "#232A2C",
+                    "strokeThickness": 7,
+                    "shadow.stroke": true,
+                    "shadow.fill": true,
+                    "shadow.color": "#232A2C",
+                    "shadow.blur": 6
+                },
+                {
+                    "type": "Text",
+                    "id": "9fc04115-8c21-470a-b91d-43777451ec1a",
+                    "label": "description_text",
+                    "x": -186,
+                    "y": -229,
+                    "text": "You'll need more coins to get this item.",
+                    "lineSpacing": -7,
+                    "align": "center",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "36px",
+                    "stroke": "#232A2C",
+                    "strokeThickness": 7,
+                    "shadow.stroke": true,
+                    "shadow.fill": true,
+                    "shadow.color": "#232A2C",
+                    "shadow.blur": 6,
+                    "wordWrapWidth": 390
+                },
+                {
+                    "type": "Text",
+                    "id": "52460379-a676-49a5-8904-4554f74df7ee",
+                    "label": "earn_text",
+                    "x": -129.5,
+                    "y": -92,
+                    "text": "Earn more coins by",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "28px",
+                    "fontStyle": "bold",
+                    "stroke": "#232A2C",
+                    "strokeThickness": 7,
+                    "shadow.stroke": true,
+                    "shadow.fill": true,
+                    "shadow.color": "#232A2C",
+                    "shadow.blur": 6
+                },
+                {
+                    "type": "Text",
+                    "id": "14745923-4448-486b-9f52-24af10687570",
+                    "label": "games_text",
+                    "x": -226.5,
+                    "y": -26,
+                    "text": "Playing games",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "24px",
+                    "fontStyle": "bold",
+                    "stroke": "#4E4C2E",
+                    "strokeThickness": 5,
+                    "shadow.stroke": true,
+                    "shadow.fill": true,
+                    "shadow.color": "#4E4C2E",
+                    "shadow.blur": 6
+                },
+                {
+                    "type": "Text",
+                    "id": "fba8fa51-11b2-43f4-b159-87c8d2a7f6c2",
+                    "label": "puffles_text",
+                    "x": 27.5,
+                    "y": -26,
+                    "text": "Walking your puffle",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "24px",
+                    "fontStyle": "bold",
+                    "stroke": "#4E4C2E",
+                    "strokeThickness": 5,
+                    "shadow.stroke": true,
+                    "shadow.fill": true,
+                    "shadow.color": "#4E4C2E",
+                    "shadow.blur": 6
+                },
+                {
+                    "type": "Text",
+                    "id": "b7a98098-8385-4b8c-bc46-41d51b8e1e44",
+                    "label": "games_go_text",
+                    "x": -198.5,
+                    "y": 164.5,
+                    "text": "Go There!",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "24px",
+                    "fontStyle": "bold",
+                    "color": "#4f2807",
+                    "stroke": "",
+                    "shadow.color": ""
+                },
+                {
+                    "type": "Text",
+                    "id": "1aac3fb3-f98b-4484-b537-487d0fb17aeb",
+                    "label": "puffles_go_text",
+                    "x": 86.5,
+                    "y": 164.5,
+                    "text": "Go There!",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "24px",
+                    "fontStyle": "bold",
+                    "color": "#4f2807",
+                    "stroke": "",
+                    "shadow.color": ""
+                },
+                {
+                    "type": "Text",
+                    "id": "af3c8147-2e15-49ec-a2f3-498c9360f767",
+                    "label": "ok_text",
+                    "x": -30,
+                    "y": 342,
+                    "text": "OK",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "28px",
+                    "fontStyle": "bold",
+                    "stroke": "#094D6A",
+                    "strokeThickness": 4,
+                    "shadow.stroke": true,
+                    "shadow.fill": true,
+                    "shadow.color": "#094D6A",
+                    "shadow.blur": 7
+                },
+                {
+                    "type": "Image",
+                    "id": "1c8eb443-3324-4b50-a250-47cd57c0b907",
+                    "label": "close",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.close()",
+                    "texture": {
+                        "key": "notenoughcoins",
+                        "frame": "close"
+                    },
+                    "x": 314,
+                    "y": -311
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}
