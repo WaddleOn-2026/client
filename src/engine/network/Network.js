@@ -97,7 +97,7 @@ export default class Network {
         this.disconnect()
 
         let prompt = this.game.scene.getScene('InterfaceController').prompt
-        prompt.showError('Connection was lost.\nPlease click to learn more', 'Learn More', () => { })
+        prompt.showError('Connection was lost.\nPlease click to restart the game', 'Restart', () => window.location.reload())
     }
 
     // Saved penguins
