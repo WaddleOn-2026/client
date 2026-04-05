@@ -9,7 +9,6 @@ import SimpleButton from "../../../components/SimpleButton";
 import MailButton from "./buttons/mail/MailButton";
 import Phone from "../phone/Phone";
 import Waddle from "../waddle/Waddle";
-import Buddy from "../buddy/Buddy";
 import PetCard from "../pet/PetCard";
 import PlayerCard from "../playercard/PlayerCard";
 import ActionsMenu from "../floating/actions/ActionsMenu";
@@ -33,28 +32,18 @@ export default class Main extends BaseScene {
     constructor() {
         super("Main");
 
-        /** @type {Phaser.GameObjects.Image} */
-        this.popup;
-        /** @type {Phaser.GameObjects.Text} */
-        this.popupText;
-        /** @type {Phaser.GameObjects.Container} */
-        this.onlinePopup;
         /** @type {ChatLog} */
         this.chatLog;
         /** @type {Phaser.GameObjects.Image} */
         this.crosshair;
         /** @type {Phaser.GameObjects.Sprite} */
         this.phone_button;
-        /** @type {Phaser.GameObjects.Image} */
-        this.request_button;
         /** @type {MailButton} */
         this.mailButton;
         /** @type {Phone} */
         this.phone;
         /** @type {Waddle} */
         this.waddle;
-        /** @type {Buddy} */
-        this.buddy;
         /** @type {PetCard} */
         this.petCard;
         /** @type {PlayerCard} */
@@ -75,7 +64,7 @@ export default class Main extends BaseScene {
         this.mail;
         /** @type {Mailbook} */
         this.mailbook;
-        /** @type {Array<Settings|Moderator|PlayerCard|PetCard|Buddy|Waddle|Phone>} */
+        /** @type {Array<Settings|Moderator|PlayerCard|PetCard|Waddle|Phone>} */
         this.hideOnSleep;
 
 
@@ -152,20 +141,6 @@ export default class Main extends BaseScene {
         // help_icon
         this.add.image(1266, 921, "main", "settings-icon");
 
-        // onlinePopup
-        const onlinePopup = this.add.container(1155, 849);
-        onlinePopup.visible = false;
-
-        // popup
-        const popup = this.add.image(0, 11, "main", "buddy-online");
-        onlinePopup.add(popup);
-
-        // popupText
-        const popupText = this.add.text(-6, 0, "", {});
-        popupText.setOrigin(0.5, 0.5);
-        popupText.setStyle({ "align": "center", "color": "#000000", "fixedWidth": 380, "fontFamily": "Arial", "fontSize": "24px" });
-        onlinePopup.add(popupText);
-
         // chatLog
         const chatLog = new ChatLog(this, 760, 12);
         this.add.existing(chatLog);
@@ -180,10 +155,6 @@ export default class Main extends BaseScene {
         // phone_button
         const phone_button = this.add.sprite(87, 757, "main", "epf");
         phone_button.setOrigin(0.5, 0.504424778761062);
-
-        // request_button
-        const request_button = this.add.image(276, 71, "main", "buddy-button");
-        request_button.visible = false;
 
         // mailButton
         const mailButton = new MailButton(this, 176, 58);
@@ -210,11 +181,6 @@ export default class Main extends BaseScene {
         const waddle = new Waddle(this, 1104, 332);
         waddle.visible = false;
         widgetLayer.add(waddle);
-
-        // buddy
-        const buddy = new Buddy(this, 1144, 444);
-        buddy.visible = false;
-        widgetLayer.add(buddy);
 
         // petCard
         const petCard = new PetCard(this, 484, 444);
@@ -262,7 +228,7 @@ export default class Main extends BaseScene {
         mailbook.visible = false;
 
         // lists
-        const hideOnSleep = [settings, moderator, playerCard, petCard, buddy, waddle, phone];
+        const hideOnSleep = [settings, moderator, playerCard, petCard, waddle, phone];
 
         // dock (components)
         new Interactive(dock);
@@ -355,12 +321,6 @@ export default class Main extends BaseScene {
         phone_buttonButton.callback = () => this.onPhoneClick();
         phone_buttonButton.activeFrame = false;
 
-        // request_button (components)
-        const request_buttonButton = new Button(request_button);
-        request_buttonButton.spriteName = "buddy-button";
-        request_buttonButton.callback = () => this.onRequestClick();
-        request_buttonButton.activeFrame = false;
-
         // news_button (components)
         const news_buttonButton = new Button(news_button);
         news_buttonButton.spriteName = "news-button";
@@ -371,17 +331,12 @@ export default class Main extends BaseScene {
         mod_buttonButton.spriteName = "safety";
         mod_buttonButton.callback = () => this.onModClick();
 
-        this.popup = popup;
-        this.popupText = popupText;
-        this.onlinePopup = onlinePopup;
         this.chatLog = chatLog;
         this.crosshair = crosshair;
         this.phone_button = phone_button;
-        this.request_button = request_button;
         this.mailButton = mailButton;
         this.phone = phone;
         this.waddle = waddle;
-        this.buddy = buddy;
         this.petCard = petCard;
         this.playerCard = playerCard;
         this.widgetLayer = widgetLayer;
@@ -425,7 +380,10 @@ export default class Main extends BaseScene {
 
         // Buddy requests
 
+        this.interface.buddies?.startBuddyRequestListener()
+        this.interface.buddies?.scheduleInitialDisneySync()
         this.requests = []
+        this.pendingOnlinePopups = []
 
         // Secret agent
 
@@ -529,29 +487,18 @@ export default class Main extends BaseScene {
     }
 
     onPlayerClick() {
-        this.interface.showCard(this.world.client.id, this.world.client.penguin.username)
+        const username = this.world.client?.penguin?.username
+        if (!username) return
+
+        this.interface.showCard(this.world.client.id, username)
     }
 
     onBuddyClick() {
-        this.buddy.show()
+        this.interface.buddies?.toggleFriendsSection()
     }
 
     onIglooClick() {
         this.world.client.sendJoinIgloo(this.world.client.id)
-    }
-
-    onRequestClick() {
-        let request = this.requests.shift()
-        if (this.requests.length < 1) this.request_button.visible = false
-        if (!request) return
-
-        if (request.requester) {
-            // Show buddy accept prompt
-            this.showAccept(request)
-        } else {
-            // Show buddy request prompt
-            this.showRequest(request)
-        }
     }
 
     showAccept(request) {
@@ -570,33 +517,6 @@ export default class Main extends BaseScene {
         }, () => {
             this.network.send('buddy_reject', { id: request.id })
             this.interface.prompt.window.visible = false
-        })
-    }
-
-    addRequest(request) {
-        // Prevent duplicate requests
-        if (this.requests.some(item => item.id == request.id && !item.requester)) return
-
-        this.requests.push(request)
-
-        this.request_button.visible = true
-        this.bounce(this.request_button)
-    }
-
-    showOnlinePopup(username) {
-        let text = `${username} is online`
-        let texture = (text.length > 18) ? 'buddy-online-large' : 'buddy-online'
-
-        this.popupText.text = text
-        this.popup.setTexture('main', texture)
-
-        this.onlinePopup.visible = true
-        this.bounce(this.onlinePopup, 20)
-
-        // Hide popup after 10 seconds
-        this.time.addEvent({
-            delay: 10000,
-            callback: () => this.onlinePopup.visible = false
         })
     }
 
@@ -624,6 +544,18 @@ export default class Main extends BaseScene {
 
     onMapClick() {
         this.interface.loadWidget('Map')
+    }
+
+    handleFindPlayer(username) {
+        this.interface.buddies?.handleFindPlayer(username)
+    }
+
+    onBuddySearchResult(result) {
+        this.interface.buddies?.onBuddySearchResult(result)
+    }
+
+    loadFriendsToDisney(listArg = null) {
+        this.interface.buddies?.loadFriendsToDisney(listArg)
     }
 
     /* END-USER-CODE */

@@ -47,9 +47,24 @@ export default class Login extends Plugin {
             this.network.token = args.token
         }
 
+        // HUD friend list configuration
+        this.network.buddyRequests = Array.isArray(args.buddyRequests) ? args.buddyRequests : []
+        this.network.pendingRequestsNeedNotification = this.network.buddyRequests.length > 0
+        this.network.syncPendingFromGameAuth = this.network.pendingRequestsNeedNotification
+        this.syncDisneyPendingAfterAuth()
+
         if (args.success) {
             this.network.send('join_server')
         }
+    }
+
+    syncDisneyPendingAfterAuth() {
+        const pendingRequests = Array.isArray(this.network?.buddyRequests) ? this.network.buddyRequests : []
+        const hasPendingRequests = pendingRequests.length > 0
+        const shouldNotify = !!this.network?.pendingRequestsNeedNotification
+        if (!hasPendingRequests || !shouldNotify) return
+
+        this.interface.buddies?.dispatchPendingRequestsFromAuth?.(pendingRequests)
     }
 
 }
