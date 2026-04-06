@@ -25,6 +25,10 @@ export default class Join extends Plugin {
 
         this.scene.start('WorldController')
         this.world.setClient(args)
+
+        if (this.network?.syncPendingFromGameAuth && this.interface?.buddies?.loadFriendsToDisney) {
+            this.interface.buddies.loadFriendsToDisney()
+        }
     }
 
     joinRoom(args) {

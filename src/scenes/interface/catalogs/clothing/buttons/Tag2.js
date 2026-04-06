@@ -19,7 +19,7 @@ export default class Tag2 extends BaseImage {
         // this (components)
         const thisButton = new Button(this);
         thisButton.spriteName = "buy2";
-        thisButton.callback = () => this.interface.prompt.showItem(this.item);
+        thisButton.callback = () => this.showItem();
 
         /* START-USER-CTR-CODE */
         /* END-USER-CTR-CODE */
@@ -27,6 +27,14 @@ export default class Tag2 extends BaseImage {
 
 
     /* START-USER-CODE */
+
+    showItem() {
+        const data = this.crumbs.items[this.item];
+        if (data.cost > this.world.client.coins) return this.interface.prompt.showNotEnoughCoins();
+
+        this.interface.prompt.showItem(this.item);
+    }
+
     /* END-USER-CODE */
 }
 

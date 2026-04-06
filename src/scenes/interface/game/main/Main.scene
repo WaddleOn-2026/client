@@ -334,42 +334,6 @@
             "y": 921
         },
         {
-            "type": "Container",
-            "id": "fcd23835-76eb-4b24-bcc1-920fa5429d8f",
-            "label": "onlinePopup",
-            "scope": "CLASS",
-            "x": 1155,
-            "y": 849,
-            "visible": false,
-            "list": [
-                {
-                    "type": "Image",
-                    "id": "795c7f78-2f45-46e5-b2dd-de88c796aa68",
-                    "label": "popup",
-                    "scope": "CLASS",
-                    "texture": {
-                        "key": "main",
-                        "frame": "buddy-online"
-                    },
-                    "y": 11
-                },
-                {
-                    "type": "Text",
-                    "id": "7cf83357-cb16-4ae2-94c0-49e37796db74",
-                    "label": "popupText",
-                    "scope": "CLASS",
-                    "x": -6,
-                    "originX": 0.5,
-                    "originY": 0.5,
-                    "fixedWidth": 380,
-                    "align": "center",
-                    "fontFamily": "Arial",
-                    "fontSize": "24px",
-                    "color": "#000000"
-                }
-            ]
-        },
-        {
             "prefabId": "cd6b92e2-56e2-4e72-a90d-c4edead84679",
             "id": "4040e412-ba63-4812-bbe9-fc4ba0f76672",
             "unlock": [
@@ -432,25 +396,6 @@
             "x": 87,
             "y": 757,
             "originY": 0.504424778761062
-        },
-        {
-            "type": "Image",
-            "id": "c054d933-88b4-4df6-a787-8b5f568974ac",
-            "label": "request_button",
-            "scope": "CLASS",
-            "components": [
-                "Button"
-            ],
-            "Button.spriteName": "buddy-button",
-            "Button.callback": "() => this.onRequestClick()",
-            "Button.activeFrame": false,
-            "texture": {
-                "key": "main",
-                "frame": "buddy-button"
-            },
-            "x": 276,
-            "y": 71,
-            "visible": false
         },
         {
             "prefabId": "4910867d-2158-40cd-881f-3b9764388f90",
@@ -539,20 +484,6 @@
                     "scope": "CLASS",
                     "x": 1104,
                     "y": 332,
-                    "visible": false
-                },
-                {
-                    "prefabId": "27889184-8ae4-4103-ab57-1cbad21b7401",
-                    "id": "9acd4a58-cbf9-4751-b96a-2822f121af9c",
-                    "unlock": [
-                        "visible",
-                        "x",
-                        "y"
-                    ],
-                    "label": "buddy",
-                    "scope": "CLASS",
-                    "x": 1144,
-                    "y": 444,
                     "visible": false
                 },
                 {
@@ -692,7 +623,6 @@
                 "7b10953c-f288-40da-8b3f-44af0dea100d",
                 "9770a528-0c5a-4720-a6db-eabd53c787e1",
                 "e7e1f84c-7eae-42d4-8334-a0c8ac014563",
-                "9acd4a58-cbf9-4751-b96a-2822f121af9c",
                 "0040eb03-91ac-4caf-8c26-67b736b50f60",
                 "5e592d35-f189-44bc-a565-6d8504e3f7bc"
             ]

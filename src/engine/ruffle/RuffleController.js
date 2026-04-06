@@ -7,6 +7,7 @@ const gamesPath = `${basePath}games/`
 const keys = [
     'getGamesPath',
     'getMyPlayer',
+    'getMyPlayerNickname',
     'getMyPlayerHex',
     'getMyPlayerId',
     'getPlayerObjectById',
@@ -47,6 +48,10 @@ export default class RuffleController extends BaseScene {
 
             getMyPlayer: () => {
                 return this.clientObject
+            },
+
+            getMyPlayerNickname: () => {
+                return this.client.penguin.username
             },
 
             getMyPlayerHex: () => {

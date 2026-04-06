@@ -100,6 +100,10 @@
         "key": "Sensei",
         "path": "sensei/Sensei"
     },
+    "952": {
+        "key": "dancing",
+        "path": "dancing/dance.swf"
+    },
     "998": {
         "key": "card",
         "path": "card/CardJitsu"

@@ -29,7 +29,7 @@ export default class Dance extends RoomScene {
             'boiler': () => this.triggerRoom(804, 1120, 640),
             'lounge': () => this.triggerRoom(121, 1130, 610),
             'mix': null,
-            'dance': null
+            'dance': () => this.triggerGame(952)
         }
 
         this.music = '5'

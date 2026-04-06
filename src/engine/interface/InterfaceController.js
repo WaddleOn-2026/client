@@ -5,6 +5,7 @@ import Hint from '@scenes/interface/game/hint/Hint'
 import PromptController from './prompt/PromptController'
 import WidgetManager from './widget/WidgetManager'
 import PaperDollLoader from '@engine/loaders/PaperDollLoader'
+import BuddiesController from './buddies/BuddiesController'
 
 
 const Status = Phaser.Scenes
@@ -21,6 +22,8 @@ export default class InterfaceController extends BaseScene {
 
         this.widgets = new WidgetManager(this)
         this.add.existing(this.widgets)
+
+        this.buddies = new BuddiesController(this)
 
         drawFrame(this)
 
@@ -156,7 +159,6 @@ export default class InterfaceController extends BaseScene {
     updateBuddies() {
         if (this.main.scene.isActive()) {
             this.main.playerCard.updateButtons()
-            this.main.buddy.showPage()
         }
     }
 
