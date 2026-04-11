@@ -386,7 +386,7 @@
             "components": [
                 "Button"
             ],
-            "Button.spriteName": "phone-button",
+            "Button.spriteName": "epf",
             "Button.callback": "() => this.onPhoneClick()",
             "Button.activeFrame": false,
             "texture": {
@@ -468,8 +468,8 @@
                     ],
                     "label": "phone",
                     "scope": "CLASS",
-                    "x": 285,
-                    "y": 401,
+                    "x": 760,
+                    "y": 480,
                     "visible": false
                 },
                 {
