@@ -1,0 +1,1280 @@
+{
+	"textures": [
+		{
+			"image": "epfrecruitment.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1015,
+				"h": 1040
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "bubble",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1005,
+						"h": 353
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1005,
+						"h": 353
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 1005,
+						"h": 353
+					}
+				},
+				{
+					"filename": "director",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 354,
+						"h": 506
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 354,
+						"h": 506
+					},
+					"frame": {
+						"x": 1,
+						"y": 356,
+						"w": 354,
+						"h": 506
+					}
+				},
+				{
+					"filename": "phone_button-active",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 60
+					},
+					"frame": {
+						"x": 1,
+						"y": 864,
+						"w": 250,
+						"h": 60
+					}
+				},
+				{
+					"filename": "phone_button-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 60
+					},
+					"frame": {
+						"x": 357,
+						"y": 356,
+						"w": 250,
+						"h": 60
+					}
+				},
+				{
+					"filename": "phone_button",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 60
+					},
+					"frame": {
+						"x": 1,
+						"y": 926,
+						"w": 250,
+						"h": 60
+					}
+				},
+				{
+					"filename": "button-active",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 156,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 156,
+						"h": 60
+					},
+					"frame": {
+						"x": 357,
+						"y": 418,
+						"w": 156,
+						"h": 60
+					}
+				},
+				{
+					"filename": "button-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 156,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 156,
+						"h": 60
+					},
+					"frame": {
+						"x": 609,
+						"y": 356,
+						"w": 156,
+						"h": 60
+					}
+				},
+				{
+					"filename": "button",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 156,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 156,
+						"h": 60
+					},
+					"frame": {
+						"x": 357,
+						"y": 480,
+						"w": 156,
+						"h": 60
+					}
+				},
+				{
+					"filename": "phone/phone0023",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 128,
+						"w": 85,
+						"h": 120
+					},
+					"frame": {
+						"x": 253,
+						"y": 864,
+						"w": 85,
+						"h": 120
+					}
+				},
+				{
+					"filename": "phone/phone0022",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 128,
+						"w": 83,
+						"h": 120
+					},
+					"frame": {
+						"x": 515,
+						"y": 418,
+						"w": 83,
+						"h": 120
+					}
+				},
+				{
+					"filename": "phone/phone0021",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 4,
+						"y": 128,
+						"w": 82,
+						"h": 119
+					},
+					"frame": {
+						"x": 357,
+						"y": 542,
+						"w": 82,
+						"h": 119
+					}
+				},
+				{
+					"filename": "phone/phone0024",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 4,
+						"y": 128,
+						"w": 82,
+						"h": 119
+					},
+					"frame": {
+						"x": 600,
+						"y": 418,
+						"w": 82,
+						"h": 119
+					}
+				},
+				{
+					"filename": "phone/phone0017",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 321,
+						"y": 15,
+						"w": 81,
+						"h": 119
+					},
+					"frame": {
+						"x": 357,
+						"y": 663,
+						"w": 81,
+						"h": 119
+					}
+				},
+				{
+					"filename": "phone/phone0019",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 158,
+						"y": 60,
+						"w": 81,
+						"h": 119
+					},
+					"frame": {
+						"x": 684,
+						"y": 418,
+						"w": 81,
+						"h": 119
+					}
+				},
+				{
+					"filename": "phone/phone0020",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 80,
+						"y": 92,
+						"w": 81,
+						"h": 119
+					},
+					"frame": {
+						"x": 767,
+						"y": 356,
+						"w": 81,
+						"h": 119
+					}
+				},
+				{
+					"filename": "phone/phone0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 405,
+						"y": 3,
+						"w": 80,
+						"h": 119
+					},
+					"frame": {
+						"x": 850,
+						"y": 356,
+						"w": 80,
+						"h": 119
+					}
+				},
+				{
+					"filename": "phone/phone0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 1118,
+						"y": 227,
+						"w": 82,
+						"h": 114
+					},
+					"frame": {
+						"x": 932,
+						"y": 356,
+						"w": 82,
+						"h": 114
+					}
+				},
+				{
+					"filename": "phone/phone0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 819,
+						"y": 60,
+						"w": 79,
+						"h": 118
+					},
+					"frame": {
+						"x": 441,
+						"y": 542,
+						"w": 79,
+						"h": 118
+					}
+				},
+				{
+					"filename": "phone/phone0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 739,
+						"y": 33,
+						"w": 79,
+						"h": 118
+					},
+					"frame": {
+						"x": 522,
+						"y": 540,
+						"w": 79,
+						"h": 118
+					}
+				},
+				{
+					"filename": "phone/phone0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 1120,
+						"y": 230,
+						"w": 86,
+						"h": 112
+					},
+					"frame": {
+						"x": 603,
+						"y": 539,
+						"w": 86,
+						"h": 112
+					}
+				},
+				{
+					"filename": "phone/phone0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 1108,
+						"y": 221,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 691,
+						"y": 539,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 1121,
+						"y": 234,
+						"w": 83,
+						"h": 108
+					},
+					"frame": {
+						"x": 357,
+						"y": 784,
+						"w": 83,
+						"h": 108
+					}
+				},
+				{
+					"filename": "phone/phone0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 1121,
+						"y": 232,
+						"w": 86,
+						"h": 110
+					},
+					"frame": {
+						"x": 340,
+						"y": 894,
+						"w": 86,
+						"h": 110
+					}
+				},
+				{
+					"filename": "phone/phone0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 574,
+						"y": 3,
+						"w": 80,
+						"h": 118
+					},
+					"frame": {
+						"x": 771,
+						"y": 477,
+						"w": 80,
+						"h": 118
+					}
+				},
+				{
+					"filename": "phone/phone0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 658,
+						"y": 14,
+						"w": 79,
+						"h": 118
+					},
+					"frame": {
+						"x": 853,
+						"y": 477,
+						"w": 79,
+						"h": 118
+					}
+				},
+				{
+					"filename": "phone/phone0018",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 239,
+						"y": 35,
+						"w": 80,
+						"h": 118
+					},
+					"frame": {
+						"x": 934,
+						"y": 472,
+						"w": 80,
+						"h": 118
+					}
+				},
+				{
+					"filename": "phone/phone0015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 490,
+						"y": 0,
+						"w": 80,
+						"h": 117
+					},
+					"frame": {
+						"x": 934,
+						"y": 592,
+						"w": 80,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 969,
+						"y": 131,
+						"w": 79,
+						"h": 117
+					},
+					"frame": {
+						"x": 771,
+						"y": 597,
+						"w": 79,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 1040,
+						"y": 174,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 852,
+						"y": 597,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 896,
+						"y": 93,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 428,
+						"y": 894,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0025",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 440,
+						"y": 663,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 1121,
+						"y": 239,
+						"w": 69,
+						"h": 100
+					},
+					"frame": {
+						"x": 442,
+						"y": 782,
+						"w": 69,
+						"h": 100
+					}
+				},
+				{
+					"filename": "phone/phone0026",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 13,
+						"y": 129,
+						"w": 77,
+						"h": 117
+					},
+					"frame": {
+						"x": 520,
+						"y": 662,
+						"w": 77,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0027",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 12,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 599,
+						"y": 660,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0028",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 679,
+						"y": 658,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0029",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 679,
+						"y": 658,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0030",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 679,
+						"y": 658,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0031",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 679,
+						"y": 658,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0032",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 679,
+						"y": 658,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0033",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 679,
+						"y": 658,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0034",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 679,
+						"y": 658,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0035",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 679,
+						"y": 658,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0036",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 759,
+						"y": 716,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0037",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 839,
+						"y": 716,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0038",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 679,
+						"y": 777,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0039",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 599,
+						"y": 779,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0040",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 759,
+						"y": 835,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0041",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 839,
+						"y": 835,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0042",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 679,
+						"y": 896,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone_epf_button-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 59,
+						"h": 85
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 59,
+						"h": 85
+					},
+					"frame": {
+						"x": 759,
+						"y": 954,
+						"w": 59,
+						"h": 85
+					}
+				},
+				{
+					"filename": "phone_epf_button",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 59,
+						"h": 85
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 59,
+						"h": 85
+					},
+					"frame": {
+						"x": 820,
+						"y": 954,
+						"w": 59,
+						"h": 85
+					}
+				},
+				{
+					"filename": "phone/phone0043",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 919,
+						"y": 716,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0044",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 919,
+						"y": 835,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0045",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 508,
+						"y": 898,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0046",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 588,
+						"y": 898,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0047",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 588,
+						"y": 898,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0048",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 588,
+						"y": 898,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0049",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 588,
+						"y": 898,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0050",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 129,
+						"w": 78,
+						"h": 117
+					},
+					"frame": {
+						"x": 588,
+						"y": 898,
+						"w": 78,
+						"h": 117
+					}
+				},
+				{
+					"filename": "phone/phone0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1207,
+						"h": 342
+					},
+					"spriteSourceSize": {
+						"x": 1109,
+						"y": 246,
+						"w": 68,
+						"h": 94
+					},
+					"frame": {
+						"x": 513,
+						"y": 782,
+						"w": 68,
+						"h": 94
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:036db1daa323afdeb7ec0f54b1d92d1b:c7c4c60efe9f85372252a3ab5a1b80fa:a76a73fc3d6a5751d6aaababd256a497$"
+	}
+}

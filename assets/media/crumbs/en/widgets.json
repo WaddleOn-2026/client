@@ -113,5 +113,12 @@
     },
     "TourQuiz": {
         "path": "interface/quiz/tour/TourQuiz"
+    },
+    "EPFRecruitment": {
+        "path": "interface/close_ups/epfrecruitment/EPFRecruitment",
+        "preload": {
+            "key": "epfrecruitment-pack",
+            "url": "assets/media/interface/close_ups/epfrecruitment/epfrecruitment-pack.json"
+        }
     }
 }
