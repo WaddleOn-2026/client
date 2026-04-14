@@ -1,0 +1,450 @@
+{
+    "id": "e16108e3-fd16-426b-89ea-6436d2bbcb3b",
+    "sceneType": "PREFAB",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "BaseDynamicWidget",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "24ae7165-7d72-4574-9cc4-83c13d84c331",
+            "label": "container_1",
+            "list": [
+                {
+                    "type": "Rectangle",
+                    "id": "295ef4bd-5d81-4c88-8fff-998b09c86043",
+                    "label": "block",
+                    "components": [
+                        "Interactive"
+                    ],
+                    "originX": 0,
+                    "originY": 0,
+                    "isFilled": true,
+                    "fillColor": "#000000",
+                    "fillAlpha": 0.2,
+                    "width": 1520,
+                    "height": 960
+                },
+                {
+                    "type": "Container",
+                    "id": "754018a2-8c02-4dd5-82ea-e480418c1742",
+                    "label": "page_no",
+                    "useGameObjectName": true,
+                    "scope": "CLASS",
+                    "x": 317,
+                    "y": 606,
+                    "visible": false,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "69a7f084-48c1-47e0-8e63-365e6bfd108f",
+                            "label": "director_3",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "director"
+                            },
+                            "y": 193
+                        },
+                        {
+                            "type": "Image",
+                            "id": "803a4062-4225-4b7a-ae9d-8c803c7b3d19",
+                            "label": "bubble_3",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "bubble"
+                            },
+                            "x": 603,
+                            "y": 160
+                        },
+                        {
+                            "type": "Text",
+                            "id": "dbd72409-6282-4d7c-b3f4-1d1edeac7681",
+                            "label": "title_3",
+                            "x": 197,
+                            "text": "The Director",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "a1ef1af3-32f0-4d52-9bdb-a5cb5e4e2877",
+                            "label": "text_3",
+                            "x": 203.5,
+                            "y": 69.5,
+                            "text": "Very well. Carry on.\nIf you change your mind, give us a call.",
+                            "lineSpacing": 5,
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px",
+                            "color": "#333333"
+                        },
+                        {
+                            "type": "Image",
+                            "id": "928838f2-190d-47b5-adb2-3123f8c71de9",
+                            "label": "button_ok_1",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "button",
+                            "Button.callback": "() => this.finishNoButton()",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "button"
+                            },
+                            "x": 1003,
+                            "y": 280.5
+                        },
+                        {
+                            "type": "Text",
+                            "id": "585c5db8-534a-4126-b3fa-3f1b7d6fac31",
+                            "label": "ok_1",
+                            "x": 987,
+                            "y": 269,
+                            "text": "OK",
+                            "lineSpacing": 5,
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "24px",
+                            "fontStyle": "bold",
+                            "color": "#3A504C"
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "f344e55f-8275-44f0-a187-90d760b02691",
+                    "label": "page_yes1",
+                    "scope": "CLASS",
+                    "x": 317,
+                    "y": 606,
+                    "visible": false,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "8d7b2345-b256-48ba-8b76-b5f86ff9e896",
+                            "label": "director_2",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "director"
+                            },
+                            "y": 193
+                        },
+                        {
+                            "type": "Image",
+                            "id": "c1b76ba4-3e09-4942-8f44-18378537238a",
+                            "label": "bubble_2",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "bubble"
+                            },
+                            "x": 603,
+                            "y": 160
+                        },
+                        {
+                            "type": "Text",
+                            "id": "e3427940-dbf2-440e-b10f-7831fce80f5f",
+                            "label": "title_2",
+                            "x": 197,
+                            "text": "The Director",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "793a95ac-5600-4ee5-831c-1dc6e181db6e",
+                            "label": "text_2",
+                            "x": 203.5,
+                            "y": 69.5,
+                            "text": "We look forward to working with you, agent.\nEnter the Command Room to hone your skills.\nAnd good luck.",
+                            "lineSpacing": 5,
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px",
+                            "color": "#333333"
+                        },
+                        {
+                            "type": "Image",
+                            "id": "28f73760-5609-4ffa-a25b-21b97e647651",
+                            "label": "phone_1",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "phone/phone0050"
+                            },
+                            "x": 324,
+                            "y": 134
+                        },
+                        {
+                            "type": "Image",
+                            "id": "fda94648-ecab-4f05-bb7e-975f6419ab45",
+                            "label": "button_ok",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "button",
+                            "Button.callback": "() => this.finishButton()",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "button"
+                            },
+                            "x": 1003,
+                            "y": 280.5
+                        },
+                        {
+                            "type": "Text",
+                            "id": "6fb04bc9-51e5-4828-b07d-5572c1fa1f48",
+                            "label": "ok",
+                            "x": 987,
+                            "y": 269,
+                            "text": "OK",
+                            "lineSpacing": 5,
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "24px",
+                            "fontStyle": "bold",
+                            "color": "#3A504C"
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "76b6197c-f61f-43f6-9680-d38531570381",
+                    "label": "page_yes",
+                    "scope": "CLASS",
+                    "x": 317,
+                    "y": 606,
+                    "visible": false,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "b98de299-7d6b-4d47-b3aa-944d1f3cec2a",
+                            "label": "director_1",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "director"
+                            },
+                            "y": 193
+                        },
+                        {
+                            "type": "Image",
+                            "id": "c5b6c81f-a24c-4e31-b5b2-34eda9880b74",
+                            "label": "bubble_1",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "bubble"
+                            },
+                            "x": 603,
+                            "y": 160
+                        },
+                        {
+                            "type": "Text",
+                            "id": "e8a051fb-33ba-482a-9644-bcec0e3ad221",
+                            "label": "title_1",
+                            "x": 197,
+                            "text": "The Director",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "7659190c-f2cc-40ad-9846-70462a61b14f",
+                            "label": "text_1",
+                            "x": 203.5,
+                            "y": 69.5,
+                            "text": "Welcome to the Elite Penguin Force Agent (Skibidi).\nHere's your spy phone - your most important tool.\nKeep it on you to receive your orders.",
+                            "lineSpacing": 5,
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px",
+                            "color": "#333333"
+                        },
+                        {
+                            "type": "Sprite",
+                            "id": "fa620d03-36ca-4a9e-a811-a8e1943b605e",
+                            "label": "phone",
+                            "scope": "CLASS",
+                            "components": [
+                                "Animation"
+                            ],
+                            "Animation.key": "phone/phone",
+                            "Animation.end": 50,
+                            "Animation.repeat": 0,
+                            "Animation.autoPlay": false,
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "phone/phone0001"
+                            },
+                            "x": 324,
+                            "y": 134,
+                            "visible": false
+                        },
+                        {
+                            "type": "Image",
+                            "id": "1112d9cc-847c-4804-b664-7272f10443d9",
+                            "label": "phone_button",
+                            "scope": "CLASS",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "phone_button",
+                            "Button.hoverCallback": "() => this.phone_epf_button.setFrame('phone_epf_button-hover')",
+                            "Button.hoverOutCallback": "() => this.phone_epf_button.setFrame('phone_epf_button')",
+                            "Button.callback": "() => this.phoneButton()",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "phone_button"
+                            },
+                            "x": 955.5,
+                            "y": 280.5
+                        },
+                        {
+                            "type": "Image",
+                            "id": "b936d3a3-7215-4152-8bea-3ba550105379",
+                            "label": "phone_epf_button",
+                            "scope": "CLASS",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "phone_epf_button"
+                            },
+                            "x": 865,
+                            "y": 257.5
+                        },
+                        {
+                            "type": "Text",
+                            "id": "669430e9-1b8b-47e6-95b9-9238e22c9b0b",
+                            "label": "yes_1",
+                            "x": 910,
+                            "y": 270,
+                            "text": "Add phone",
+                            "lineSpacing": 5,
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "24px",
+                            "fontStyle": "bold",
+                            "color": "#3A504C"
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "b1449e98-4b02-4e0e-88cc-57c4a9519416",
+                    "label": "page1",
+                    "scope": "CLASS",
+                    "x": 317,
+                    "y": 606,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "868f6f80-d61e-44fa-9182-c5484ccc70ec",
+                            "label": "director",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "director"
+                            },
+                            "y": 193
+                        },
+                        {
+                            "type": "Image",
+                            "id": "d02c0eff-684f-4d69-b8f0-622f8d71d3c4",
+                            "label": "bubble",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "bubble"
+                            },
+                            "x": 603,
+                            "y": 160
+                        },
+                        {
+                            "type": "Image",
+                            "id": "8d3f4b8a-1c92-4c16-bbe0-307ee5339d77",
+                            "label": "button_yes",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "button",
+                            "Button.callback": "() => this.nextYesPage()",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "button"
+                            },
+                            "x": 1003,
+                            "y": 280.5
+                        },
+                        {
+                            "type": "Image",
+                            "id": "058a1eae-7f69-426a-be62-33d752acb1d6",
+                            "label": "button_no",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "button",
+                            "Button.callback": "() => this.pageNo()",
+                            "texture": {
+                                "key": "epfrecruitment",
+                                "frame": "button"
+                            },
+                            "x": 825,
+                            "y": 280.5
+                        },
+                        {
+                            "type": "Text",
+                            "id": "63d75a6c-4ecc-478c-93f6-36f5c6e90a04",
+                            "label": "no",
+                            "x": 810,
+                            "y": 269,
+                            "text": "No",
+                            "lineSpacing": 5,
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "24px",
+                            "fontStyle": "bold",
+                            "color": "#3A504C"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "ff86c656-95cd-4de5-ac69-540d5dfe4249",
+                            "label": "yes",
+                            "x": 984,
+                            "y": 269,
+                            "text": "Yes",
+                            "lineSpacing": 5,
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "24px",
+                            "fontStyle": "bold",
+                            "color": "#3A504C"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "df99d167-f6aa-477f-9801-61b1a88764b5",
+                            "label": "title",
+                            "x": 197,
+                            "text": "The Director",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "f6731cf7-f03c-4b4c-beab-a04d0b35dd84",
+                            "label": "text",
+                            "x": 203.5,
+                            "y": 69.5,
+                            "text": "Skibidi, the island needs you.\nBecome an agent and help protect Waddle On.\nWill you take up the challenge?",
+                            "lineSpacing": 5,
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px",
+                            "color": "#333333"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

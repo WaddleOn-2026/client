@@ -1,0 +1,30 @@
+{
+    "section1": {
+        "files": [
+            {
+                "type": "multiatlas",
+                "url": "assets/media/rooms/agentcom/agentcom.json",
+                "path": "assets/media/rooms/agentcom",
+                "key": "agentcom"
+            },
+            {
+                "url": "assets/media/rooms/agentcom/agentcom-anims.json",
+                "type": "animation",
+                "key": "agentcom-anims"
+            },
+            {
+                "url": "assets/media/rooms/agentcom/agentcom-physics.json",
+                "type": "json",
+                "key": "agentcom-physics"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

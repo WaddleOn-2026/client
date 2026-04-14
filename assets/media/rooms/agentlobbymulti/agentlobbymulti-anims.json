@@ -2350,12 +2350,6 @@
                     "frame": "phone/phone0140",
                     "duration": 0,
                     "keyframe": false
-                },
-                {
-                    "key": "agentlobbymulti",
-                    "frame": "phone/phone0141",
-                    "duration": 0,
-                    "keyframe": false
                 }
             ],
             "frameRate": 24,
@@ -7207,6 +7201,1731 @@
             "frameRate": 24,
             "skipMissedFrames": true,
             "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "bushOpeningFirstTime",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20211",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20212",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20213",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20214",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20215",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20216",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20217",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20218",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20219",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20220",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20221",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20222",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20223",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20224",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20225",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20226",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20227",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20228",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20229",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20230",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20231",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20232",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20233",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20234",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20235",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20236",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20237",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20238",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20239",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20240",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20241",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20242",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20243",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20244",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20245",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20246",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20247",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20248",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20249",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20250",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20251",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20252",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20253",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20254",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20255",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20256",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20257",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20258",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20259",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20260",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20261",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20262",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20263",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20264",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20265",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20266",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20267",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20268",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20269",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20270",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20271",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20272",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20273",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20274",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone2/phone20275",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "secretOpeningFirstTime",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0211",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0212",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0213",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0214",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0215",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0216",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0217",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0218",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0219",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0220",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0221",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0222",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0223",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0224",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0225",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0226",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0227",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0228",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0229",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0230",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0231",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0232",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0233",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0234",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0235",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0236",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0237",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0238",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0239",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0240",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0241",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0242",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0243",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0244",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0245",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0246",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0247",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0248",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0249",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0250",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0251",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0252",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0253",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0254",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0255",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0256",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0257",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0258",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0259",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0260",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0261",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0262",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0263",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0264",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0265",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0266",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0267",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0268",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0269",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0270",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0271",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0272",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0273",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0274",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_top/phone3_top0275",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "secretOpeningFirstTime1",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0211",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0212",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0213",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0214",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0215",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0216",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0217",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0218",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0219",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0220",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0221",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0222",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0223",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0224",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0225",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0226",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0227",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0228",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0229",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0230",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0231",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0232",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0233",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0234",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0235",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0236",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0237",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0238",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0239",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0240",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0241",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0242",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0243",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0244",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0245",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0246",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0247",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0248",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0249",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0250",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0251",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0252",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0253",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0254",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0255",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0256",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0257",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0258",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0259",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0260",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0261",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0262",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0263",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0264",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0265",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0266",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0267",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0268",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0269",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0270",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0271",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0272",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0273",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0274",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle/phone3_middle0275",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "screenClosing",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0121",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0122",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0123",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0124",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0125",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0126",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0127",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0128",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0129",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0130",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0131",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0132",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0133",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0134",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0135",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0136",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0137",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0138",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0139",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone/phone0140",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "secretOpeningFirstTime2",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0211",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0212",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0213",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0214",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0215",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0216",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0217",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0218",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0219",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0220",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0221",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0222",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0223",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0224",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0225",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0226",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0227",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0228",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0229",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0230",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0231",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0232",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0233",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0234",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0235",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0236",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0237",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0238",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0239",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0240",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0241",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0242",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0243",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0244",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0245",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0246",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0247",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0248",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0249",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0250",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0251",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0252",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0253",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0254",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0255",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0256",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0257",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0258",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0259",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0260",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0261",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0262",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0263",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0264",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0265",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0266",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0267",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0268",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0269",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0270",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0271",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0272",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0273",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0274",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "agentlobbymulti",
+                    "frame": "phone3_middle_overlay/phone3_middle_overlay0275",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
             "randomFrame": false
         }
     ],

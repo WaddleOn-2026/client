@@ -173,7 +173,7 @@ export default class Main extends BaseScene {
         const widgetLayer = this.add.layer();
 
         // phone
-        const phone = new Phone(this, 285, 401);
+        const phone = new Phone(this, 760, 480);
         phone.visible = false;
         widgetLayer.add(phone);
 
@@ -317,7 +317,7 @@ export default class Main extends BaseScene {
 
         // phone_button (components)
         const phone_buttonButton = new Button(phone_button);
-        phone_buttonButton.spriteName = "phone-button";
+        phone_buttonButton.spriteName = "epf";
         phone_buttonButton.callback = () => this.onPhoneClick();
         phone_buttonButton.activeFrame = false;
 
@@ -447,7 +447,7 @@ export default class Main extends BaseScene {
     }
 
     showPhone() {
-        this.phone_button.visible = this.world.client?.isSecretAgent
+        this.phone_button.visible = this.world.client?.agentStatus
     }
 
     onSnowballClick() {
