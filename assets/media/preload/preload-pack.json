@@ -8,6 +8,12 @@
             },
             {
                 "type": "multiatlas",
+                "url": "assets/media/interface/menus/login/create.json",
+                "path": "assets/media/interface/menus/login/",
+                "key": "create"
+            },
+            {
+                "type": "multiatlas",
                 "url": "assets/media/interface/game/iglooedit/iglooedit.json",
                 "path": "assets/media/interface/game/iglooedit/",
                 "key": "iglooedit"
