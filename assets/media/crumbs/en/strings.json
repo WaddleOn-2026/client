@@ -171,6 +171,7 @@
     "load_book2": "Loading Paint by Letters",
     "load_book3": "Loading Paint by Letters",
     "load_mixmaster": "Loading DJ3K",
+    "load_smoothie": "Loading Smoothie Smash",
     "load_treasurehunt": "Loading Treasure Hunt",
     "load_balloon": "Loading Balloon Pop",
     "load_bell": "Loading Ring The Bell",
@@ -685,5 +686,24 @@
     "agent_done_text": "Your application has been sent to the\n%1 Team.\n\nWe will check your application and if you are\naccepted a Spy Phone will appear in your\ninventory the next time you log in.\nIf not, please try again later.",
     "agent_start_button": "Your Mission",
     "agent_mission_button": "The Rewards",
-    "agent_rewards_button": "Continue"
+    "agent_rewards_button": "Continue",
+
+    "w.games.smoothie.hintmovetitle": "MOVE",
+    "w.games.smoothie.hintsmashtitle": "SMASH",
+    "w.games.smoothie.hintcombostitle": "COMBOS",
+    "w.games.smoothie.hintwatchouttitle": "WATCH OUT!",
+    "w.games.smoothie.timesuptitle": "Time's up. Great job!",
+    "w.games.smoothie.awesomeskillstitle": "Awesome skills!",
+    "w.games.smoothie.hintmovetxt": "Use the arrow keys",
+    "w.games.smoothie.hintsmashtxt": "Jump on the \ncorrect fruit",
+    "w.games.smoothie.hintsmash2txt": "Jump on fruit to \nheal",
+    "w.games.smoothie.hintcombostxt": "Follow the recipe",
+    "w.games.smoothie.hintwatchouttxt": "Avoid hazards",
+    "w.games.smoothie.scoretxt.nocolon": "Your score",
+    "w.games.smoothie.buttonplay": "PLAY",
+    "w.games.smoothie.buttonnormal": "NORMAL",
+    "w.games.smoothie.buttonsurvival": "SURVIVAL",
+    "w.games.smoothie.buttoninstructions": "INSTRUCTIONS",
+    "w.games.smoothie.buttondone": "Done",
+    "w.games.smoothie.scoretxt": "Your score:"
 }

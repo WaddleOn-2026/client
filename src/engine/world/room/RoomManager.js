@@ -22,10 +22,10 @@ export default class RoomManager {
     }
 
     joinGameRoom(gameId) {
-        const { key, path, music } = this.crumbs.games[gameId]
+        const { key, path, music, as3 } = this.crumbs.games[gameId]
 
         if (path.endsWith('.swf')) {
-            this.addFlashGame(path, music)
+            this.addFlashGame(path, music, as3)
             return
         }
 
@@ -48,12 +48,12 @@ export default class RoomManager {
         this.room = this.scene.scene.add(key, scene, true, data)
     }
 
-    addFlashGame(path, music) {
+    addFlashGame(path, music, as3) {
         this.removeCurrent()
 
         this.scene.scene.run(this.scene.ruffle)
 
-        this.scene.ruffle.bootGame(path, music)
+        this.scene.ruffle.bootGame(path, music, as3)
     }
 
     removeCurrent() {

@@ -28,7 +28,7 @@ export default class Coffee extends RoomScene {
             'town': () => this.triggerRoom(100, 580, 520),
             'beans': () => this.triggerGame(901),
             'book': () => this.triggerRoom(111, 1250, 490),
-            'smoothie': null
+            'smoothie': () => this.triggerGame(959)
         }
 
         this.music = '1'

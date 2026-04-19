@@ -17,6 +17,7 @@ export default class MiniGame extends Plugin {
         }
 
         // Difference in coins = coins earned
+        this.world.client.sendJoinLastRoom()
         this.interface.prompt.showCoin(args.coins - this.world.client.coins)
 
         this.world.client.coins = args.coins

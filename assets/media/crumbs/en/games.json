@@ -104,6 +104,11 @@
         "key": "dancing",
         "path": "dancing/dance.swf"
     },
+    "959": {
+        "key": "smoothie",
+        "path": "smoothie/smoothie.swf",
+        "as3": true
+    },
     "998": {
         "key": "card",
         "path": "card/CardJitsu"

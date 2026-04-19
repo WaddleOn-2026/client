@@ -27,6 +27,11 @@ export default class RuffleController extends BaseScene {
         this.container = null
 
         this.path = ''
+        this.as3 = null
+        this.gameStartParams = {}
+        this.loadGameStartTime = 0
+        this.gameName = ''
+        this.myStampsByIds = []
 
         // Object accessed from Flash ExternalInterface
         window.ruffle = {
@@ -81,7 +86,7 @@ export default class RuffleController extends BaseScene {
             },
 
             sendGameOver: (obj) => {
-                this.network.send('game_over', { coins: obj.coins })
+                this.network.send('game_over', { coins: this.as3 ? obj.coins / 10 : obj.coins  })
             },
 
             sendJoinLastRoom: () => {
@@ -130,6 +135,22 @@ export default class RuffleController extends BaseScene {
                 this.load.once(`filecomplete-audio-${music}`, () => {
                     this.playMusic(music)
                 })
+            },
+
+            getGameData: () => {
+                return {
+                    gameStartParams: this.gameStartParams, // add params in crumbs
+                    gamePath: this.path,
+                    isMusicMuted: this.soundManager?.muteMusic ?? false,
+                    loadGameStartTime: this.loadGameStartTime,
+                    gameName: this.gameName,
+                    assetsPath: window.location.origin + "/assets/media/flash",
+                    myStampsByIds: this.myStampsByIds, // TODO: send minigame stamps
+                }
+            },
+
+            getString: (string) => {
+                return this.getString(string)
             }
         }
     }
@@ -164,9 +185,13 @@ export default class RuffleController extends BaseScene {
         }
     }
 
-    bootGame(path, music) {
+    bootGame(path, music, as3 = false) {
         this.path = `${gamesPath}${path}`
         this.music = music || 0
+        this.as3 = as3
+        this.gameStartParams = {}
+        this.loadGameStartTime = Date.now()
+        this.gameName = path.split('/').pop()?.replace(/\.swf$/i, '') || ''
 
         this.events.once('update', () => this.boot())
     }
@@ -178,7 +203,7 @@ export default class RuffleController extends BaseScene {
         this.container.setElement(this.player, this.playerStyle)
 
         this.player.load({
-            url: `${basePath}boot.swf`,
+            url: this.as3 ? `${basePath}game_launcher.swf` : `${basePath}boot.swf`,
             allowScriptAccess: true,
             menu: false,
             contextMenu: 'off',
@@ -197,6 +222,11 @@ export default class RuffleController extends BaseScene {
 
         this.path = null
         this.music = null
+        this.as3 = null
+        this.gameStartParams = {}
+        this.loadGameStartTime = 0
+        this.gameName = ''
+        this.myStampsByIds = []
 
         this.removePlayer()
         this.resetDepth()
