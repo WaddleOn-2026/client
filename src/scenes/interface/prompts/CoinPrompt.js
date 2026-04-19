@@ -78,10 +78,6 @@ export default class CoinPrompt extends BaseContainer {
     }
 
     callback() {
-        this.ruffle.stop()
-
-        this.world.client.sendJoinLastRoom()
-
         this.close()
     }
 
