@@ -71,7 +71,7 @@ export default class Load extends BaseScene {
         snow_shovel.visible = false;
 
         // logo
-        const logo = this.add.image(762, 474, "load", "logo");
+        const logo = this.add.image(760, 480, "load", "logo");
         logo.visible = false;
 
         // bar
