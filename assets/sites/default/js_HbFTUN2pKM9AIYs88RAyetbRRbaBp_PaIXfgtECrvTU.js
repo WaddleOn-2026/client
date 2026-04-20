@@ -515,30 +515,7 @@ CP.utils.Modal.prototype.close = function(callback){
 (function($) {
   Drupal.behaviors.cp_mobile_interstitial = {
     attach: function (context,settings) {
-    	var add_mobile_popup = false;
-    	var mobile_slug = '';
-      // Watching Play buttons for iOS devices
-      if( (navigator.userAgent.match(/iP(hone|od|ad)/i)) ) {
-      	add_mobile_popup = true;
-      	mobile_slug = 'ios';
-      }
-      // Watching Play buttons for Android devices
-      else if( (navigator.userAgent.match(/android/i)) ) {
-      	add_mobile_popup = true;
-      	mobile_slug = 'android';
-      }
-      // Inject mobile interstitial details
-      if ( add_mobile_popup ) {
-        var popup = settings.cp_mobile_interstitial;
-        $('a.play-now, a.play-now-v2, a.cp-mobile-pop')
-          .addClass('agegated-link')
-          .attr('href', popup[ mobile_slug ].action_link )
-          .attr('data-interstitial_ok', popup[ mobile_slug ].buttons.action )
-          .attr('data-interstitial_cancel', popup[ mobile_slug ].buttons.cancel )
-          .attr('data-interstitial_text', popup[ mobile_slug ].content )
-          .attr('data-interstitial_title', popup[ mobile_slug ].title )
-          .attr('data-interstitial_class', popup[ mobile_slug ].class )
-      }
+    	
     }
   };
 

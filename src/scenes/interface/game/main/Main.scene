@@ -443,11 +443,11 @@
             "components": [
                 "Button"
             ],
-            "Button.spriteName": "safety",
+            "Button.spriteName": "mod",
             "Button.callback": "() => this.onModClick()",
             "texture": {
                 "key": "main",
-                "frame": "safety"
+                "frame": "mod"
             },
             "x": 1426,
             "y": 80.5
@@ -559,20 +559,6 @@
             "visible": false
         },
         {
-            "prefabId": "d44a536e-8824-4c11-8cdd-649f5629a29c",
-            "id": "7b10953c-f288-40da-8b3f-44af0dea100d",
-            "unlock": [
-                "visible",
-                "x",
-                "y"
-            ],
-            "label": "moderator",
-            "scope": "CLASS",
-            "x": 760,
-            "y": 480,
-            "visible": false
-        },
-        {
             "prefabId": "f2e8b538-6469-4a45-b23d-beac8cbf03a0",
             "id": "4904443b-abe1-429f-9557-f064db674790",
             "unlock": [
@@ -620,7 +606,6 @@
             "label": "hideOnSleep",
             "objectIds": [
                 "4904443b-abe1-429f-9557-f064db674790",
-                "7b10953c-f288-40da-8b3f-44af0dea100d",
                 "9770a528-0c5a-4720-a6db-eabd53c787e1",
                 "e7e1f84c-7eae-42d4-8334-a0c8ac014563",
                 "0040eb03-91ac-4caf-8c26-67b736b50f60",

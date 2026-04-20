@@ -14,7 +14,6 @@ import PlayerCard from "../playercard/PlayerCard";
 import ActionsMenu from "../floating/actions/ActionsMenu";
 import EmotesMenu from "../floating/emotes/EmotesMenu";
 import Safe from "../floating/safe/Safe";
-import Moderator from "../moderator/Moderator";
 import Settings from "../settings/Settings";
 import Mail from "../mail/Mail";
 import Mailbook from "../mailbook/Mailbook";
@@ -56,15 +55,13 @@ export default class Main extends BaseScene {
         this.emotesMenu;
         /** @type {Safe} */
         this.safe;
-        /** @type {Moderator} */
-        this.moderator;
         /** @type {Settings} */
         this.settings;
         /** @type {Mail} */
         this.mail;
         /** @type {Mailbook} */
         this.mailbook;
-        /** @type {Array<Settings|Moderator|PlayerCard|PetCard|Waddle|Phone>} */
+        /** @type {Array<Settings|PlayerCard|PetCard|Waddle|Phone>} */
         this.hideOnSleep;
 
 
@@ -167,7 +164,7 @@ export default class Main extends BaseScene {
         this.add.image(101.5, 96.5, "main", "news-new");
 
         // mod_button
-        const mod_button = this.add.image(1426, 80.5, "main", "safety");
+        const mod_button = this.add.image(1426, 80.5, "main", "mod");
 
         // widgetLayer
         const widgetLayer = this.add.layer();
@@ -207,11 +204,6 @@ export default class Main extends BaseScene {
         this.add.existing(safe);
         safe.visible = false;
 
-        // moderator
-        const moderator = new Moderator(this, 760, 480);
-        this.add.existing(moderator);
-        moderator.visible = false;
-
         // settings
         const settings = new Settings(this, 760, 480);
         this.add.existing(settings);
@@ -228,7 +220,7 @@ export default class Main extends BaseScene {
         mailbook.visible = false;
 
         // lists
-        const hideOnSleep = [settings, moderator, playerCard, petCard, waddle, phone];
+        const hideOnSleep = [settings, playerCard, petCard, waddle, phone];
 
         // dock (components)
         new Interactive(dock);
@@ -328,7 +320,7 @@ export default class Main extends BaseScene {
 
         // mod_button (components)
         const mod_buttonButton = new Button(mod_button);
-        mod_buttonButton.spriteName = "safety";
+        mod_buttonButton.spriteName = "mod";
         mod_buttonButton.callback = () => this.onModClick();
 
         this.chatLog = chatLog;
@@ -343,7 +335,6 @@ export default class Main extends BaseScene {
         this.actionsMenu = actionsMenu;
         this.emotesMenu = emotesMenu;
         this.safe = safe;
-        this.moderator = moderator;
         this.settings = settings;
         this.mail = mail;
         this.mailbook = mailbook;
@@ -535,7 +526,7 @@ export default class Main extends BaseScene {
     }
 
     onModClick() {
-        //this.moderator.visible = true
+        openRulesOverlay()
     }
 
     onPhoneClick() {

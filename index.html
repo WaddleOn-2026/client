@@ -6,6 +6,7 @@
     <link rel="shortcut icon" href="/assets/sites/play.clubpenguin.com/themes/snowball/favicon.ico" type="image/vnd.microsoft.icon" />
     <title>Play Now! | Waddle On</title>
     <link type="text/css" rel="stylesheet" href="/assets/styles/styles.css" media="all" />
+    <link type="text/css" rel="stylesheet" href="/assets/styles/rules.css" media="all" />
 
     <!-- Fonts -->
     <script src="assets/scripts/lib/webfont.js"></script>
@@ -69,6 +70,37 @@
             <p id="footer-legal">Waddle On is a fan-made recreation of Club Penguin; it is not affiliated with Walt Disney or related companies.</p>
         </footer>
     </div>
+
+    <div id="rules-overlay" aria-hidden="true">
+        <div id="rules-modal" role="dialog" aria-modal="true" aria-labelledby="rules-modal-title">
+            <button id="rules-modal-close" type="button" aria-label="Close rules">&times;</button>
+            <img id="rules-title" src="/assets/sites/rules-title.png" alt="Rules" height="100px">
+            <div class="rules-list">
+                <div class="rule-item">
+                    <img src="/assets/sites/rules-smiley.png" alt="Smiley">
+                    <h3>Respect Others</h3>
+                    <h4>No bullying or being mean to others</h4>
+                </div>
+                <div class="rule-item">
+                    <img src="/assets/sites/rules-chatbox.png" alt="Chat">
+                    <h3>Chat Nicely</h3>
+                    <h4>No rude or inappropriate language</h4>
+                </div>
+                <div class="rule-item">
+                    <img src="/assets/sites/rules-tube.png" alt="Lock">
+                    <h3>Stay Safe Online</h3>
+                    <h4>No sharing of personal information</h4>
+                </div>
+                <div class="rule-item">
+                    <img src="/assets/sites/rules-controller.png" alt="Cheater">
+                    <h3>Play Fair</h3>
+                    <h4>No cheating or use of third party programs</h4>
+                </div>
+                <p class="rules-footer">Players found not following the Club Penguin Infinite rules risk being banned.</p>
+            </div>
+        </div>
+    </div>
+
     <div class="region region-page-bottom" id="region-page-bottom"><div class="region-inner region-page-bottom-inner"></div></div>
     <script type="text/javascript" src="/assets/sites/default/js_jpJjaUC0z8JMIyav5oQrYykDRUb64rpaUDpB4Y9aklU.js"></script>
     <script type="text/javascript" src="/assets/sites/default/js_32OCC7TUXcQ26myiC_PKkpvoU5ltaaDe8niVutpKtrA.js"></script>
@@ -346,6 +378,36 @@
                 }
             }
         );
+
+        (function() {
+            var overlay = document.getElementById('rules-overlay');
+            var closeButton = document.getElementById('rules-modal-close');
+
+            function closeRulesOverlay() {
+                if (!overlay) return;
+                overlay.classList.remove('is-open');
+                overlay.setAttribute('aria-hidden', 'true');
+            }
+
+            if (closeButton) {
+                closeButton.addEventListener('click', closeRulesOverlay);
+            }
+
+            if (overlay) {
+                overlay.addEventListener('click', function(event) {
+                    if (event.target === overlay) {
+                        closeRulesOverlay();
+                    }
+                });
+
+                window.openRulesOverlay = function() {
+                    overlay.classList.add('is-open');
+                    overlay.setAttribute('aria-hidden', 'false');
+                };
+
+                window.closeRulesOverlay = closeRulesOverlay;
+            }
+        })();
     </script>
 </body>
 </html>
