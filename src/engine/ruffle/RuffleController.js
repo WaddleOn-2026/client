@@ -86,7 +86,8 @@ export default class RuffleController extends BaseScene {
             },
 
             sendGameOver: (obj) => {
-                this.network.send('game_over', { coins: this.as3 ? obj.coins / 10 : obj.coins  })
+                const coins = obj.coins ? obj.coins : obj[0] / 10
+                this.network.send('game_over', { coins: this.as3 ? coins / 10 : coins  })
             },
 
             sendJoinLastRoom: () => {
