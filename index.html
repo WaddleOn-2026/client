@@ -71,7 +71,7 @@
         </footer>
     </div>
 
-    <div id="rules-overlay" aria-hidden="true">
+    <div id="rules-overlay">
         <div id="rules-modal" role="dialog" aria-modal="true" aria-labelledby="rules-modal-title">
             <button id="rules-modal-close" type="button" aria-label="Close rules">&times;</button>
             <img id="rules-title" src="/assets/sites/rules-title.png" alt="Rules" height="100px">
@@ -382,11 +382,44 @@
         (function() {
             var overlay = document.getElementById('rules-overlay');
             var closeButton = document.getElementById('rules-modal-close');
+            var lastFocusedElement = null;
+            var openFrameId = null;
+
+            function setOverlayClosedState() {
+                if (!overlay) return;
+                overlay.classList.remove('is-open');
+                if ('inert' in overlay) overlay.inert = true;
+            }
+
+            function finalizeOverlayClose() {
+                if (!overlay) return;
+                overlay.classList.remove('is-visible');
+            }
 
             function closeRulesOverlay() {
                 if (!overlay) return;
-                overlay.classList.remove('is-open');
-                overlay.setAttribute('aria-hidden', 'true');
+                if (openFrameId !== null) {
+                    cancelAnimationFrame(openFrameId);
+                    openFrameId = null;
+                }
+
+                if (overlay.contains(document.activeElement)) {
+                    var target = null;
+
+                    if (lastFocusedElement && typeof lastFocusedElement.focus === 'function' && !overlay.contains(lastFocusedElement)) {
+                        target = lastFocusedElement;
+                    } else {
+                        target = document.getElementById('home-link') || document.getElementById('penguin-login');
+                    }
+
+                    if (target && typeof target.focus === 'function') {
+                        target.focus();
+                    } else if (document.activeElement && typeof document.activeElement.blur === 'function') {
+                        document.activeElement.blur();
+                    }
+                }
+
+                setOverlayClosedState();
             }
 
             if (closeButton) {
@@ -394,15 +427,35 @@
             }
 
             if (overlay) {
+                if ('inert' in overlay) overlay.inert = true;
+
+                overlay.classList.remove('is-open');
+                overlay.classList.remove('is-visible');
                 overlay.addEventListener('click', function(event) {
-                    if (event.target === overlay) {
-                        closeRulesOverlay();
-                    }
+                    if (event.target === overlay) closeRulesOverlay();
+                });
+                overlay.addEventListener('transitionend', function(event) {
+                    if (event.target !== overlay || event.propertyName !== 'opacity') return;
+                    if (!overlay.classList.contains('is-open')) finalizeOverlayClose();
                 });
 
                 window.openRulesOverlay = function() {
-                    overlay.classList.add('is-open');
-                    overlay.setAttribute('aria-hidden', 'false');
+                    lastFocusedElement = document.activeElement;
+                    if (openFrameId !== null) {
+                        cancelAnimationFrame(openFrameId);
+                        openFrameId = null;
+                    }
+
+                    if ('inert' in overlay) overlay.inert = false;
+                    overlay.classList.add('is-visible');
+
+                    // Wait one frame so opacity transition can run from 0 to 1.
+                    openFrameId = requestAnimationFrame(function() {
+                        overlay.classList.add('is-open');
+                        openFrameId = null;
+                    });
+
+                    if (closeButton && typeof closeButton.focus === 'function') closeButton.focus();
                 };
 
                 window.closeRulesOverlay = closeRulesOverlay;
