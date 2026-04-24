@@ -184,8 +184,9 @@ export default class Login extends BaseScene {
             fontFamily: 'Asterisk'
         }
 
-        this.usernameInput = new TextInput(this, 815, 200, 'text', style, () => this.onLoginSubmit(), 12, false)
-        this.passwordInput = new TextInput(this, 815, 259, 'password', passwordStyle, () => this.onLoginSubmit(), 128, false)
+        // TODO: increase username max length to 20 when we can better support it
+        this.usernameInput = new TextInput(this, 815, 200, 'text', style, () => this.onLoginSubmit(), 12, false, /[^A-Za-z0-9 ]/)
+        this.passwordInput = new TextInput(this, 815, 259, 'password', passwordStyle, () => this.onLoginSubmit(), 60, false, /[^A-Za-z0-9!@#$%^&*()_+\-=\[\]{};\':"\\\\|,.<>\/?`~ ]/)
 
         this.add.existing(this.usernameInput)
         this.add.existing(this.passwordInput)
