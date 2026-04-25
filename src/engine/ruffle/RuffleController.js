@@ -26,6 +26,9 @@ export default class RuffleController extends BaseScene {
         this.container = null
 
         this.path = ''
+        this.gameRoomId = null
+        this.gameSessionId = null
+        this.pendingGameStart = null
 
         // Object accessed from Flash ExternalInterface
         window.ruffle = {
@@ -75,8 +78,18 @@ export default class RuffleController extends BaseScene {
                 return true
             },
 
-            sendGameOver: (obj) => {
-                this.network.send('game_over', { coins: obj.coins })
+            sendGameOver: (obj = {}) => {
+                const coins = this.getGameOverCoins(obj)
+
+                if (coins === null) {
+                    return
+                }
+
+                this.network.send('game_over', {
+                    sessionId: this.gameSessionId,
+                    roomId: this.gameRoomId,
+                    coins: coins
+                })
             },
 
             sendJoinLastRoom: () => {
@@ -159,11 +172,56 @@ export default class RuffleController extends BaseScene {
         }
     }
 
-    bootGame(path, music) {
+    bootGame(path, music, gameRoomId) {
         this.path = `${gamesPath}${path}`
         this.music = music || 0
+        this.gameRoomId = gameRoomId
+
+        this.startGameSession()
 
         this.events.once('update', () => this.boot())
+    }
+
+    startGameSession() {
+        this.gameSessionId = null
+
+        if (this.pendingGameStart) {
+            this.network.events.off('game_start', this.pendingGameStart)
+        }
+
+        this.pendingGameStart = (args) => {
+            if (args.roomId !== this.gameRoomId) {
+                return
+            }
+
+            this.gameSessionId = args.sessionId
+            this.pendingGameStart = null
+        }
+
+        this.network.events.once('game_start', this.pendingGameStart)
+        this.network.send('game_start', { roomId: this.gameRoomId })
+    }
+
+    getGameOverCoins(obj) {
+        let coins = null
+
+        if (obj && Object.prototype.hasOwnProperty.call(obj, 'coins')) {
+            coins = obj.coins
+        } else if (Array.isArray(obj) && obj.length) {
+            coins = obj[0] / 10
+        } else if (typeof obj === 'number') {
+            coins = obj
+        }
+
+        coins = Number(coins)
+
+        if (!Number.isFinite(coins)) {
+            return null
+        }
+
+        coins = Math.floor(coins)
+
+        return coins >= 0 ? coins : null
     }
 
     boot() {
@@ -192,6 +250,13 @@ export default class RuffleController extends BaseScene {
 
         this.path = null
         this.music = null
+        this.gameRoomId = null
+        this.gameSessionId = null
+
+        if (this.pendingGameStart) {
+            this.network.events.off('game_start', this.pendingGameStart)
+            this.pendingGameStart = null
+        }
 
         this.removePlayer()
         this.resetDepth()
