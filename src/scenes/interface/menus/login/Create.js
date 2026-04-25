@@ -147,6 +147,7 @@ export default class Create extends BaseScene {
             fontFamily: 'Asterisk'
         }
 
+        // TODO: increase username max length to 20 when we can better support it
         this.emailInput = new TextInput(this, 815, 240, 'text', style, () => {}, 254, false)
         this.usernameInput = new TextInput(this, 815, 298, 'text', style, () => {}, 12, false, /[^A-Za-z0-9 ]/)
         this.passwordInput = new TextInput(this, 815, 356, 'password', passwordStyle, () => {}, 60, false, /[^A-Za-z0-9!@#$%^&*()_+\-=\[\]{};\':"\\\\|,.<>\/?`~ ]/)
