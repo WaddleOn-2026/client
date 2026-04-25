@@ -7,11 +7,18 @@ export default class PenguinLoader {
         this.world = world
 
         this.nameStyle = {
-            fontFamily: 'Arial',
+            fontFamily: 'Burbank Small',
             fontSize: 24,
             color: '#000000',
             align: 'center',
             fixedWidth: 250
+        }
+
+        this.clientNameStyle = {
+            ...this.nameStyle,
+            color: '#FFFFFF',
+            stroke: '#333333',
+            strokeThickness: 8
         }
     }
 
@@ -43,7 +50,7 @@ export default class PenguinLoader {
     addName(penguin) {
         let x = penguin.x
         let y = penguin.y + 40
-        let nameTag = penguin.room.add.text(x, y, penguin.username, this.nameStyle)
+        let nameTag = penguin.room.add.text(x, y, penguin.username, penguin.id === this.world.client.id ? this.clientNameStyle : this.nameStyle)
 
         nameTag.setOrigin(0.5)
         nameTag.depth = penguin.depth + 2000 // Keep nametag above everything else
