@@ -104,6 +104,11 @@
         "key": "dancing",
         "path": "dancing/dance.swf"
     },
+    "956": {
+        "key": "bitsandbolts",
+        "path": "robots/BitsNBolts.swf",
+        "as3": true
+    },
     "959": {
         "key": "smoothie",
         "path": "smoothie/smoothie.swf",
