@@ -16,46 +16,89 @@
     </head>
 
     <body>
-        <section class="modal-container">
-            <div id="modal" class="modal fade">
-                <h1 id="modal-title">Create an Account</h1>
+        <main class="create-page">
+            <header class="create-header">
+                <a href="/" class="nav-button back-button" aria-label="Back">&lsaquo;</a>
+                <h1 id="modal-title">CREATE YOUR PENGUIN</h1>
+                <a href="/" class="nav-button close-button" aria-label="Close">&times;</a>
+            </header>
 
-                <div id="modal-content">
-                    <form id="modal-form">
-
-                        <div class="form-group" id="username-group">
-                            <input type="text" name="username" placeholder="Username" maxlength="12" required autofocus>
-                            <div class="feedback"></div>
+            <section id="modal" class="create-layout fade">
+                <div class="penguin-panel">
+                    <div class="penguin-stage">
+                        <div class="color-ring" aria-label="Penguin color">
+                            <button class="color-swatch selected" type="button" data-color="1" style="--swatch:#003b79" aria-label="Blue"></button>
+                            <button class="color-swatch" type="button" data-color="2" style="--swatch:#009939" aria-label="Green"></button>
+                            <button class="color-swatch" type="button" data-color="6" style="--swatch:#f15b2a" aria-label="Orange"></button>
+                            <button class="color-swatch" type="button" data-color="4" style="--swatch:#222222" aria-label="Black"></button>
+                            <button class="color-swatch" type="button" data-color="3" style="--swatch:#e73688" aria-label="Pink"></button>
+                            <button class="color-swatch" type="button" data-color="8" style="--swatch:#4c1696" aria-label="Purple"></button>
+                            <button class="color-swatch" type="button" data-color="5" style="--swatch:#d81e1e" aria-label="Red"></button>
+                            <button class="color-swatch" type="button" data-color="7" style="--swatch:#ffd51f" aria-label="Yellow"></button>
+                            <button class="color-swatch" type="button" data-color="16" style="--swatch:#f1f0d9" aria-label="White"></button>
+                            <button class="color-swatch" type="button" data-color="9" style="--swatch:#7a4a00" aria-label="Brown"></button>
+                            <button class="color-swatch" type="button" data-color="13" style="--swatch:#77d800" aria-label="Lime"></button>
+                            <button class="color-swatch" type="button" data-color="12" style="--swatch:#00a4d7" aria-label="Light blue"></button>
+                            <button class="color-swatch" type="button" data-color="11" style="--swatch:#006f1f" aria-label="Dark green"></button>
+                            <button class="color-swatch" type="button" data-color="10" style="--swatch:#f25b6b" aria-label="Coral"></button>
+                            <button class="color-swatch" type="button" data-color="15" style="--swatch:#00958c" aria-label="Aqua"></button>
+                            <button class="color-swatch" type="button" data-color="14" style="--swatch:#00345f" aria-label="Dark blue"></button>
                         </div>
 
-                        <div class="form-group" id="email-group">
-                            <input type="email" name="email" placeholder="Email Address" maxlength="254" required>
-                            <div class="feedback"></div>
-                        </div>
+                        <img id="penguin-preview" class="penguin-preview" src="/assets/media/clothing/icon/240/1.png" alt="">
+                    </div>
 
-                        <div class="form-group" id="password-group">
-                            <input type="password" name="password" placeholder="Password" autocomplete="new-password" maxlength="60" required>
-                            <div class="feedback"></div>
-                        </div>
+                    <div class="name-card" id="name-hint">
+                        Penguin names can only have letters, numbers and spaces.
+                    </div>
 
-                        <div class="form-group" id="password-repeat-group">
-                            <input type="password" name="password-repeat" placeholder="Repeat Password" autocomplete="new-password" maxlength="60" required>
-                            <div class="feedback"></div>
-                        </div>
-
-                        <div class="form-group" id="h-captcha-response-group">
-                            <div class="h-captcha" data-sitekey="10000000-ffff-ffff-ffff-000000000001"></div>
-                            <div class="feedback"></div>
-                        </div>
-
-                    </form>
+                    <div class="form-group name-entry" id="username-group">
+                        <input id="username" type="text" name="username" placeholder="Penguin Name" maxlength="12" required autofocus form="modal-form">
+                        <div class="feedback"></div>
+                    </div>
                 </div>
 
-                <button id="modal-button" class="button" type="submit" form="modal-form">Create</button>
+                <div class="form-panel">
+                    <div id="modal-content">
+                        <form id="modal-form">
+                            <input type="hidden" name="color" id="penguin-color" value="1">
+                            <input id="password-repeat" type="hidden" name="password-repeat">
 
-                <a href="/" class="modal-close">×</a>
-            </div>
-        </section>
+                            <div class="form-group" id="password-group">
+                                <label for="password">CREATE A PASSWORD</label>
+                                <input id="password" type="password" name="password" placeholder="Password" autocomplete="new-password" maxlength="60" required>
+                                <div class="feedback"></div>
+                            </div>
+
+                            <button id="show-password-toggle" class="password-toggle" type="button" aria-pressed="false">
+                                SHOW PASSWORD: <span>OFF</span>
+                            </button>
+
+                            <div class="form-group" id="email-group">
+                                <label for="email">YOUR PARENT'S EMAIL</label>
+                                <input id="email" type="email" name="email" placeholder="Parent Email" maxlength="254" required>
+                                <div class="feedback"></div>
+                            </div>
+
+                            <label class="terms-row" for="terms">
+                                <input id="terms" type="checkbox" name="terms" required>
+                                <span>I agree to the <strong>Terms of Use</strong> and <strong>Rules</strong>.</span>
+                            </label>
+
+                            <div class="captcha-section">
+                                <h2>CAPTCHA</h2>
+                                <div class="form-group" id="h-captcha-response-group">
+                                    <div class="h-captcha" data-sitekey="10000000-ffff-ffff-ffff-000000000001"></div>
+                                    <div class="feedback"></div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <button id="modal-button" class="button create-button" type="submit" form="modal-form">CREATE YOUR PENGUIN</button>
+                </div>
+            </section>
+        </main>
     </body>
 
 </html>

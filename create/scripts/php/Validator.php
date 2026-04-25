@@ -15,7 +15,8 @@
             'provide' => 'Please provide a valid %s.',
             'min' => '%s must be at least %s characters.',
             'max' => '%s must not exceed %s characters.',
-            'equals' => '%s does not match %s.'
+            'equals' => '%s does not match %s.',
+            'range' => '%s is not valid.'
         ];
 
         function name($name, $label) {
@@ -94,6 +95,46 @@
             return $this;
         }
 
+        function integer() {
+            if ($this->isFieldError()) {
+                return $this;
+            }
+
+            $validated = filter_var($this->field, FILTER_VALIDATE_INT);
+
+            if ($validated === false || strval($validated) !== strval($this->field)) {
+                $this->setFieldError($this->messages['provide'], [$this->label]);
+            } else {
+                $this->field = $validated;
+            }
+
+            return $this;
+        }
+
+        function range($min, $max) {
+            if ($this->isFieldError()) {
+                return $this;
+            }
+
+            if ($this->field < $min || $this->field > $max) {
+                $this->setFieldError($this->messages['range'], [$this->label]);
+            }
+
+            return $this;
+        }
+
+        function accepted() {
+            if ($this->isFieldError()) {
+                return $this;
+            }
+
+            if ($this->field !== 'on') {
+                $this->setFieldError($this->messages['provide'], [$this->label]);
+            }
+
+            return $this;
+        }
+
         function length($min, $max) {
             if ($this->isFieldError()) {
                 return $this;
@@ -131,6 +172,10 @@
                 'response' => $this->field
             );
 
+            if (!empty($_SERVER['REMOTE_ADDR'])) {
+                $data['remoteip'] = $_SERVER['REMOTE_ADDR'];
+            }
+
             $verify = curl_init();
 
             curl_setopt($verify, CURLOPT_URL, 'https://hcaptcha.com/siteverify');
@@ -141,7 +186,7 @@
             $response = curl_exec($verify);
             $responseData = json_decode($response);
 
-            if (!$responseData->success) {
+            if (!$responseData || empty($responseData->success)) {
                 $this->setFieldError($this->messages['provide'], [$this->label]);
             }
 

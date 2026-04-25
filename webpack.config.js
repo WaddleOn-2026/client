@@ -2,6 +2,7 @@ const fs = require('fs')
 const path = require('path')
 
 const BannerPlugin = require('./webpack_plugins/BannerPlugin')
+const createAccountHandler = require('./utils/create-account-handler')
 const DefinePlugin = require('webpack').DefinePlugin
 const HtmlWebpackPlugin = require('html-webpack-plugin')
 const TerserPlugin = require('terser-webpack-plugin')
@@ -44,12 +45,13 @@ let config = {
                 target: 'http://localhost:6112',
                 pathRewrite: { '^/world/blizzard': '' },
                 ws: true
-            },
-            {
-                context: '/create/scripts/php',
-                target: 'http://localhost:80',
             }
         ],
+        setupMiddlewares: (middlewares, devServer) => {
+            devServer.app.post('/create/scripts/php/create.php', createAccountHandler())
+
+            return middlewares
+        },
         client: {
             overlay: false
         },
