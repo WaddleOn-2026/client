@@ -1,0 +1,77 @@
+<!-- This is a template file used by webpack -->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="shortcut icon" href="/assets/sites/play.clubpenguin.com/themes/snowball/favicon.ico?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>" type="image/vnd.microsoft.icon" />
+    <title>Play Now! | Club Penguin Infinite</title>
+    <link rel="stylesheet" href="/assets/styles/styles.css?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>" type="text/css">
+
+    <!-- Fonts -->
+    <script src="/assets/scripts/lib/webfont.js?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>"></script>
+
+    <!-- Phaser -->
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>"></script>
+    <script src="/assets/scripts/lib/phaser-cachebuster.min.js?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>"></script>
+
+    <!-- Ruffle -->
+    <script src="https://cdn.jsdelivr.net/npm/@ruffle-rs/ruffle/ruffle.min.js?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>"></script>
+
+    <!-- Game scripts -->
+    <script src="/assets/scripts/client/play.bundle.js?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>"></script>
+    <script src="/assets/sites/js/disney-friends-ostrta-min.js?v=1.3.57"></script>
+</head>
+<body>
+    <div class="page clearfix" id="page">
+        <header id="section-header" class="section section-header">
+            <div id="affiliate-header" style="display: none;">
+                <a id="affiliate-header-link" href="/">
+                    <img src="/assets/sites/play.clubpenguin.com/themes/snowball/img/affiliate-cp-logo.png">
+                </a>
+            </div>
+            <nav>
+                <a id="home-link" href="/">Home</a>
+                <ul class="mainnav" itemscope="itemscope">
+                    <li itemprop="name"><a itemprop="url" href="/#/whats-new" class="cpmenu" target="_blank">What's New</a></li>
+                    <li itemprop="name"><a itemprop="url" href="/#/community" class="cpmenu" target="_blank">Community</a></li>
+                    <li itemprop="name"><a itemprop="url" href="/#/help" class="cpmenu" target="_blank">Help</a></li>
+                </ul>
+                <div id="language-select">
+                    <div>
+                        <a id="language-select-link" class="top-level" href="#" tabindex="1">Language Select<span class="indicator"></span></a>
+                        <div id="bottom-languages">
+                            <a class="first" href="/">ENGLISH</a>
+                            <a href="/es/">ESPA&Ntilde;OL</a>
+                            <!-- <a href="/fr/">FRAN&Ccedil;AIS</a> -->
+                            <a class="last" href="/pt/">PORTUGU&Ecirc;S</a>
+                        </div>
+                    </div>
+                </div>
+                <ul class="navbar navbar-right">
+                    <li>
+                        <a id="logout-link" class="logout" href="/penguin/logout">
+                            <img src="/assets/sites/play.clubpenguin.com/themes/snowball/img/icon-logout.png"> Log off
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+    <section id="D_F_GameSection" style="width: 90%; height: 90%; margin: auto">
+        <div id="game" class="game"></div>
+    </section>
+    <footer id="section-footer" class="section section-footer">
+        <p id="name">Club Penguin Infinite - 2026</p>
+        <p id="footer-updated">
+            <a target="_blank" href="/#/help">Help</a>
+            &nbsp;| &nbsp;
+            <a target="_blank" href="/#/terms-of-use">Terms of Use</a>
+            &nbsp;| &nbsp;
+            <a target="_blank" href="/#/privacy-policy">Privacy Policy</a>
+        </p>
+        <p id="footer-legal">Club Penguin Infinite is a fanmade recreation of Club Penguin; it is not affiliated with Walt Disney or related companies.</p>
+    </footer>
+</body>
+</html>

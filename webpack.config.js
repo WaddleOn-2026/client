@@ -4,6 +4,7 @@ const path = require('path')
 const BannerPlugin = require('./webpack_plugins/BannerPlugin')
 const DefinePlugin = require('webpack').DefinePlugin
 const HtmlWebpackPlugin = require('html-webpack-plugin')
+const MiniCssExtractPlugin = require('mini-css-extract-plugin')
 const TerserPlugin = require('terser-webpack-plugin')
 const WebpackObfuscator = require('webpack-obfuscator')
 
@@ -13,7 +14,8 @@ const timestamp = + Date.now()
 let config = {
     mode: 'development',
     entry: {
-        yukon: './src/Game.js'
+        main: './pages/main/main.js',
+        play: './src/Game.js'
     },
     output: {
         filename: '[name].bundle.js',
@@ -26,8 +28,7 @@ let config = {
     devServer: {
         static: {
             directory: path.resolve(__dirname),
-            publicPath: '/',
-            watch: false
+            publicPath: '/'
         },
         devMiddleware: {
             writeToDisk: true
@@ -44,10 +45,6 @@ let config = {
                 target: 'http://localhost:6112',
                 pathRewrite: { '^/world/blizzard': '' },
                 ws: true
-            },
-            {
-                context: '/create/scripts/php',
-                target: 'http://localhost:80',
             }
         ],
         client: {
@@ -62,8 +59,12 @@ let config = {
             '@engine': path.resolve(__dirname, 'src/engine'),
             '@scenes': path.resolve(__dirname, 'src/scenes'),
             '@components': path.resolve(__dirname, 'src/scenes/components'),
-            '@igloos': path.resolve(__dirname, 'src/scenes/igloos')
-        }
+            '@igloos': path.resolve(__dirname, 'src/scenes/igloos'),
+            svelte: path.resolve(__dirname, 'node_modules', 'svelte/src/runtime')
+        },
+        extensions: ['.mjs', '.js', '.svelte'],
+        mainFields: ['svelte', 'browser', 'module', 'main'],
+        conditionNames: ['svelte', 'browser', 'import']
     },
     module: {
         rules: [
@@ -75,15 +76,57 @@ let config = {
                 }
             },
             {
+                test: /\.svelte$/,
+                use: {
+                    loader: 'svelte-loader',
+                    options: {
+                        emitCss: true
+                    }
+                }
+            },
+            {
                 test: /\.css$/i,
-                use: ['style-loader', 'css-loader']
+                use: [
+                    MiniCssExtractPlugin.loader,
+                    {
+                        loader: 'css-loader',
+                        options: {
+                            url: false
+                        }
+                    }
+                ]
+            },
+            {
+                test: /node_modules\/svelte\/.*\.mjs$/,
+                resolve: {
+                    fullySpecified: false
+                }
             }
         ]
     },
     plugins: [
+        new MiniCssExtractPlugin(),
         new DefinePlugin({
             VERSION: JSON.stringify(require('./package.json').version),
             TIMESTAMP: timestamp
+        }),
+        new HtmlWebpackPlugin({
+            filename: 'index.html',
+            inject: true,
+            template: 'pages/main/index.ejs',
+            chunks: ['main'],
+            templateParameters: {
+                timestamp: timestamp
+            }
+        }),
+        new HtmlWebpackPlugin({
+            filename: 'play',
+            inject: false,
+            template: 'pages/play/index.ejs',
+            chunks: ['play'],
+            templateParameters: {
+                timestamp: timestamp
+            }
         })
     ]
 }
@@ -108,14 +151,6 @@ module.exports = (env, argv) => {
     ]
 
     config.plugins.push(
-        new HtmlWebpackPlugin({
-            filename: 'index.html',
-            inject: false,
-            template: 'index.ejs',
-            templateParameters: {
-                timestamp: timestamp
-            }
-        }),
         // MIT License do not remove
         new BannerPlugin({
             banner: fs.readFileSync('./LICENSE', 'utf-8')
