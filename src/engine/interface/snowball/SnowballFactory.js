@@ -12,7 +12,7 @@ export default class SnowballFactory {
         this.maxHeight = 425
         this.minHeight = 350
 
-        world.events.on('snowballcomplete', (x, y) => world.room.onSnowballComplete(x, y))
+        world.events.on('snowballcomplete', (ball, x, y) => world.room.onSnowballComplete(ball, x, y))
     }
 
     throwBall(id, x, y) {
@@ -105,7 +105,7 @@ export default class SnowballFactory {
 
         if (ball.active) {
             ball.setTexture('main', 'snowball/ground')
-            this.world.events.emit('snowballcomplete', ball.x, ball.y)
+            this.world.events.emit('snowballcomplete', ball, ball.x, ball.y)
         }
     }
 
@@ -123,6 +123,17 @@ export default class SnowballFactory {
 
     clearBalls() {
         this.balls = []
+    }
+
+    destroy(ball) {
+        this.balls = this.balls.filter(currentBall => currentBall !== ball)
+
+        if (ball.tween) {
+            ball.tween.stop()
+        }
+
+        ball.shadow.destroy()
+        ball.destroy()
     }
 
 }

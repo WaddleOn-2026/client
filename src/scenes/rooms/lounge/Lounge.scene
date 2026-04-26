@@ -17,315 +17,1264 @@
     },
     "displayList": [
         {
+            "type": "Sprite",
+            "id": "2be22d41-4621-44a3-8e50-0a81b8df739f",
+            "label": "dance",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "dance/dance",
+            "Animation.end": 60,
+            "texture": {
+                "key": "lounge",
+                "frame": "dance/dance0001"
+            },
+            "x": 762,
+            "y": 808
+        },
+        {
+            "type": "Sprite",
+            "id": "0f9f0b2c-5ea0-4e50-b7a6-00e832ab31c6",
+            "label": "penguin",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "penguin/penguin",
+            "Animation.end": 194,
+            "texture": {
+                "key": "lounge",
+                "frame": "penguin/penguin0001"
+            },
+            "x": 672,
+            "y": 791
+        },
+        {
+            "type": "Sprite",
+            "id": "ddc91bf4-d151-4b75-98dd-75328e44c721",
+            "label": "penguin1",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "penguin/penguin1",
+            "Animation.end": 194,
+            "texture": {
+                "key": "lounge",
+                "frame": "penguin/penguin10001"
+            },
+            "x": 752,
+            "y": 776
+        },
+        {
+            "type": "Sprite",
+            "id": "34e23695-66c2-444e-ab0c-dbed5a6a1959",
+            "label": "penguin2",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "penguin/penguin2",
+            "Animation.end": 194,
+            "texture": {
+                "key": "lounge",
+                "frame": "penguin/penguin20001"
+            },
+            "x": 714,
+            "y": 834
+        },
+        {
+            "type": "Sprite",
+            "id": "c0d64168-4080-4064-a6b5-18ef8188cb42",
+            "label": "penguin3",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "penguin/penguin3",
+            "Animation.end": 194,
+            "texture": {
+                "key": "lounge",
+                "frame": "penguin/penguin30001"
+            },
+            "x": 795,
+            "y": 802
+        },
+        {
+            "type": "Sprite",
+            "id": "2ba42f67-6790-4be8-9582-b60a7f53f0c8",
+            "label": "penguin4",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "penguin/penguin4",
+            "Animation.end": 194,
+            "texture": {
+                "key": "lounge",
+                "frame": "penguin/penguin40001"
+            },
+            "x": 825,
+            "y": 850
+        },
+        {
+            "type": "Sprite",
+            "id": "7ab72b4e-6b85-4627-bc19-3a6804b21e57",
+            "label": "penguin5",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "penguin/penguin5",
+            "Animation.end": 194,
+            "texture": {
+                "key": "lounge",
+                "frame": "penguin/penguin50001"
+            },
+            "x": 839,
+            "y": 781
+        },
+        {
             "type": "Image",
-            "id": "c9d8a072-5746-43ad-99db-a0707d77be3a",
+            "id": "069c94fc-7b9a-4ec6-877c-255d4bfb1133",
             "label": "bg",
-            "components": [],
             "texture": {
                 "key": "lounge",
                 "frame": "bg"
             },
-            "x": -2,
-            "originX": 0,
-            "originY": 0
+            "x": 763,
+            "y": 482
+        },
+        {
+            "type": "Container",
+            "id": "872d97f4-ad20-4d63-9577-822492faf613",
+            "label": "machine",
+            "x": 561,
+            "y": 16,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "09b4396c-6fec-4219-bfba-4a7a45fd8d18",
+                    "label": "machine_bg3",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "machine_bg3"
+                    },
+                    "x": 207,
+                    "y": 216
+                },
+                {
+                    "type": "Sprite",
+                    "id": "94038689-6956-4112-bd11-9fd3d2ea5b66",
+                    "label": "targetRed8",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_red/target_red0001"
+                    },
+                    "x": 343,
+                    "y": 23
+                },
+                {
+                    "type": "Sprite",
+                    "id": "8ac596cc-378c-4ec8-94e0-6d1b79baa639",
+                    "label": "targetBlue8",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_blue/target_blue0001"
+                    },
+                    "x": 334,
+                    "y": 19
+                },
+                {
+                    "type": "Sprite",
+                    "id": "7eacd2d7-e2c7-4871-bb5d-55f309edb1c5",
+                    "label": "targetRed7",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_red/target_red0001"
+                    },
+                    "x": 233,
+                    "y": 49
+                },
+                {
+                    "type": "Sprite",
+                    "id": "cd9f8369-2ac9-40e9-8e80-c4aac2eb6475",
+                    "label": "targetBlue7",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_blue/target_blue0001"
+                    },
+                    "x": 233,
+                    "y": 49
+                },
+                {
+                    "type": "Sprite",
+                    "id": "69e13400-16d8-4feb-bbc7-bf532704a7f0",
+                    "label": "targetRed6",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_red/target_red0001"
+                    },
+                    "x": 178,
+                    "y": 49
+                },
+                {
+                    "type": "Sprite",
+                    "id": "10934877-25bc-4768-940b-e07dd18bfd9e",
+                    "label": "targetBlue6",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_blue/target_blue0001"
+                    },
+                    "x": 178,
+                    "y": 49
+                },
+                {
+                    "type": "Sprite",
+                    "id": "907e31de-d4e5-46d6-bee8-6d2f114df58c",
+                    "label": "targetRed5",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_red/target_red0001"
+                    },
+                    "x": 70,
+                    "y": 22
+                },
+                {
+                    "type": "Sprite",
+                    "id": "0aaee8e0-eb69-49cb-ac51-9a7c41fef250",
+                    "label": "targetBlue5",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_blue/target_blue0001"
+                    },
+                    "x": 70,
+                    "y": 22
+                },
+                {
+                    "type": "Image",
+                    "id": "18a7df21-d541-47ef-bf7a-6233d19ae62f",
+                    "label": "machine_bg2",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "machine_bg2"
+                    },
+                    "x": 207.5,
+                    "y": 224
+                },
+                {
+                    "type": "Sprite",
+                    "id": "7bbbf99a-91ac-4f43-92d9-2713516df0c0",
+                    "label": "targetRed4",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_big_red/target_big_red0001"
+                    },
+                    "x": 350,
+                    "y": 1
+                },
+                {
+                    "type": "Sprite",
+                    "id": "2ce997ec-90c0-4bbb-8908-4bb411afc6c3",
+                    "label": "targetBlue4",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_big_blue/target_big_blue0001"
+                    },
+                    "x": 350,
+                    "y": 1
+                },
+                {
+                    "type": "Sprite",
+                    "id": "1bd10285-26cb-484d-b2d9-e9fcfaa8694e",
+                    "label": "targetRed3",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_big_red/target_big_red0001"
+                    },
+                    "x": 254,
+                    "y": 1
+                },
+                {
+                    "type": "Sprite",
+                    "id": "981ed1bb-2b3e-4b49-b758-bee6bfe6335d",
+                    "label": "targetBlue3",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_big_blue/target_big_blue0001"
+                    },
+                    "x": 254,
+                    "y": 1
+                },
+                {
+                    "type": "Sprite",
+                    "id": "8a27123e-15df-4826-bf9d-0a121ea52fb9",
+                    "label": "targetRed2",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_big_red/target_big_red0001"
+                    },
+                    "x": 156,
+                    "y": 1
+                },
+                {
+                    "type": "Sprite",
+                    "id": "c3c21568-2518-4157-9873-1bb36aea0937",
+                    "label": "targetBlue2",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_big_blue/target_big_blue0001"
+                    },
+                    "x": 156,
+                    "y": 1
+                },
+                {
+                    "type": "Sprite",
+                    "id": "b2da727a-191f-4aa9-90b5-44fc2a758870",
+                    "label": "targetRed1",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_big_red/target_big_red0001"
+                    },
+                    "x": 64
+                },
+                {
+                    "type": "Sprite",
+                    "id": "f29bde64-1a5b-4295-9df9-862dad467165",
+                    "label": "targetBlue1",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_big_blue/target_big_blue0001"
+                    },
+                    "x": 64
+                },
+                {
+                    "type": "Image",
+                    "id": "fa331b7d-0839-4288-aa4b-e39ffd3268e6",
+                    "label": "machine_bg1",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "machine_bg1"
+                    },
+                    "x": 211,
+                    "y": 256
+                },
+                {
+                    "type": "Sprite",
+                    "id": "294d674a-4466-4f07-ac65-f472eb316c38",
+                    "label": "targetRed10",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_red/target_red0001"
+                    },
+                    "x": 367,
+                    "y": 138
+                },
+                {
+                    "type": "Sprite",
+                    "id": "4a05547c-6331-4076-b30a-005d47a0d09b",
+                    "label": "targetBlue10",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_blue/target_blue0001"
+                    },
+                    "x": 367,
+                    "y": 138
+                },
+                {
+                    "type": "Sprite",
+                    "id": "a160d4e2-8ac5-48d2-b113-fdeb3262ebcb",
+                    "label": "targetRed9",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_red/target_red0001"
+                    },
+                    "x": 37,
+                    "y": 138
+                },
+                {
+                    "type": "Sprite",
+                    "id": "74ec9e32-38cd-4c7e-9414-2f12e23fbb30",
+                    "label": "targetBlue9",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "target_blue/target_blue0001"
+                    },
+                    "x": 37,
+                    "y": 138
+                },
+                {
+                    "type": "Sprite",
+                    "id": "e30323b1-8de6-4a4f-95c9-37d4ebe1c186",
+                    "label": "monsterRed",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "monster_red/monster_red0001"
+                    },
+                    "x": 206,
+                    "y": 185
+                },
+                {
+                    "type": "Sprite",
+                    "id": "406c17ca-308c-4810-abe3-c36c637b1db7",
+                    "label": "monsterBlue",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "monster_blue/monster_blue0001"
+                    },
+                    "x": 206,
+                    "y": 185
+                },
+                {
+                    "type": "Image",
+                    "id": "9a672d5f-c288-4815-a17a-2d5a766d0f12",
+                    "label": "machine_bg",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "machine_bg"
+                    },
+                    "x": 198,
+                    "y": 275
+                },
+                {
+                    "type": "Image",
+                    "id": "f96689a5-a3ee-4946-8581-1d381bea44b6",
+                    "label": "machine_bottom",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "machine_bottom"
+                    },
+                    "x": 307,
+                    "y": 431
+                },
+                {
+                    "type": "Image",
+                    "id": "536c8fa1-3c8d-412c-a901-60c6712bf59c",
+                    "label": "machine_bottom1",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "machine_bottom1"
+                    },
+                    "x": 107,
+                    "y": 431
+                },
+                {
+                    "type": "Image",
+                    "id": "8817897c-6e1a-4ec3-bd6c-8d91c45952f3",
+                    "label": "machine_line",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "machine_line"
+                    },
+                    "x": 207,
+                    "y": 382.5
+                },
+                {
+                    "type": "Image",
+                    "id": "2bc629ab-ebda-4f19-b690-3e4e74c8ac12",
+                    "label": "machine_top",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "machine_top"
+                    },
+                    "x": 330,
+                    "y": 247
+                },
+                {
+                    "type": "Image",
+                    "id": "8aa36d77-e60e-4cba-a53c-1e587a8e66bf",
+                    "label": "machine_top1",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "machine_top1"
+                    },
+                    "x": 85,
+                    "y": 247
+                },
+                {
+                    "type": "Image",
+                    "id": "4c9f2486-eab4-4c29-b080-ae40dc3573bb",
+                    "label": "red_sign",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "red-sign"
+                    },
+                    "x": 23,
+                    "y": 338
+                },
+                {
+                    "type": "Image",
+                    "id": "6da04586-bc95-4cc1-af23-49b8ef5eccf6",
+                    "label": "blue_sign",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "blue-sign"
+                    },
+                    "x": 391,
+                    "y": 338
+                },
+                {
+                    "type": "Text",
+                    "id": "0a7a6f5e-887c-4477-8e73-cabad331438b",
+                    "label": "red_points",
+                    "scope": "CLASS",
+                    "x": -7,
+                    "y": 313,
+                    "text": "00",
+                    "fixedWidth": 60,
+                    "align": "center",
+                    "fontFamily": "CPLCD",
+                    "fontSize": "45px"
+                },
+                {
+                    "type": "Text",
+                    "id": "5d750d96-4555-4ea0-8b9c-ca131644c448",
+                    "label": "blue_points",
+                    "scope": "CLASS",
+                    "x": 361,
+                    "y": 313,
+                    "text": "00",
+                    "fixedWidth": 60,
+                    "align": "center",
+                    "fontFamily": "CPLCD",
+                    "fontSize": "45px"
+                },
+                {
+                    "type": "Image",
+                    "id": "016eb379-d115-4c29-a237-07a39fe7c379",
+                    "label": "hit_sign",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "hit-sign"
+                    },
+                    "x": 206,
+                    "y": 333
+                },
+                {
+                    "type": "Sprite",
+                    "id": "d280e034-fae8-4fbf-a160-0a4dbe25e0f2",
+                    "label": "mini_light",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "mini_light",
+                    "Animation.end": 11,
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "mini_light0001"
+                    },
+                    "x": 31,
+                    "y": 109
+                },
+                {
+                    "type": "Sprite",
+                    "id": "53987f56-fbd3-436e-be9c-b6518d769865",
+                    "label": "mini_light1",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "mini_light1",
+                    "Animation.end": 11,
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "mini_light10001"
+                    },
+                    "x": 43,
+                    "y": 109
+                },
+                {
+                    "type": "Sprite",
+                    "id": "8535ab6e-044a-46ec-bbc3-7da9e71c88bf",
+                    "label": "mini_light2",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "mini_light",
+                    "Animation.end": 11,
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "mini_light0001"
+                    },
+                    "x": 56,
+                    "y": 109
+                },
+                {
+                    "type": "Sprite",
+                    "id": "673d2e06-25a6-4b9f-bfc8-dd2acd4e1c0f",
+                    "label": "mini_light3",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "mini_light",
+                    "Animation.end": 11,
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "mini_light0001"
+                    },
+                    "x": 358,
+                    "y": 109,
+                    "scaleX": -1
+                },
+                {
+                    "type": "Sprite",
+                    "id": "6300c618-90b2-4c7b-9f13-93e05a9210ef",
+                    "label": "mini_light4",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "mini_light1",
+                    "Animation.end": 11,
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "mini_light10001"
+                    },
+                    "x": 370,
+                    "y": 109,
+                    "scaleX": -1
+                },
+                {
+                    "type": "Sprite",
+                    "id": "076b1ac2-d671-4868-92c3-4270b22257c4",
+                    "label": "mini_light5",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "mini_light",
+                    "Animation.end": 11,
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "mini_light0001"
+                    },
+                    "x": 382,
+                    "y": 109,
+                    "scaleX": -1
+                }
+            ]
+        },
+        {
+            "type": "Sprite",
+            "id": "722b1f41-5aa0-4643-94ee-ea94aecc1abb",
+            "label": "box",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "box",
+            "Animation.end": 10,
+            "texture": {
+                "key": "lounge",
+                "frame": "box0001"
+            },
+            "x": 314,
+            "y": 62,
+            "scaleX": -1
+        },
+        {
+            "type": "Sprite",
+            "id": "30710167-92bc-4232-9703-ceba19bfb719",
+            "label": "box1",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "box1",
+            "Animation.end": 10,
+            "texture": {
+                "key": "lounge",
+                "frame": "box10001"
+            },
+            "x": 310.5,
+            "y": 105,
+            "scaleX": -1
+        },
+        {
+            "type": "Sprite",
+            "id": "dd1b5c6c-ae5a-4af4-a84e-56ddbd9e9df4",
+            "label": "box2",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "box",
+            "Animation.end": 10,
+            "texture": {
+                "key": "lounge",
+                "frame": "box0001"
+            },
+            "x": 1224,
+            "y": 62
+        },
+        {
+            "type": "Sprite",
+            "id": "a82aa66c-fa39-4277-8fae-55c4717d9ce7",
+            "label": "box3",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "box1",
+            "Animation.end": 10,
+            "texture": {
+                "key": "lounge",
+                "frame": "box10001"
+            },
+            "x": 1227,
+            "y": 105
         },
         {
             "type": "Image",
-            "id": "a1e9f797-d571-4134-b86e-b6fec7486917",
+            "id": "7fe41dc5-9320-467b-9e2c-e6d9fc1957a6",
+            "label": "chair1",
+            "texture": {
+                "key": "lounge",
+                "frame": "chair1"
+            },
+            "x": 155,
+            "y": 753.1010234886205,
+            "originY": 0.4220554903833919
+        },
+        {
+            "type": "Image",
+            "id": "e7a1814a-8df3-4d17-89ca-941cc95a88e2",
+            "label": "chair",
+            "texture": {
+                "key": "lounge",
+                "frame": "chair"
+            },
+            "x": 343.3885498046875,
+            "y": 702.8279936077566,
+            "originX": 0.5820951581132148,
+            "originY": 0.46021542337590343
+        },
+        {
+            "type": "Image",
+            "id": "96b584e0-1659-4bc3-a3c2-b4ba5775f8b3",
+            "label": "chair3",
+            "texture": {
+                "key": "lounge",
+                "frame": "chair3"
+            },
+            "x": 412.1747741699219,
+            "y": 831.4008479039999,
+            "originX": 0.5908196257943268,
+            "originY": 0.17632704792096898
+        },
+        {
+            "type": "Image",
+            "id": "876d46d6-b6de-46a3-9f55-888457e173cb",
+            "label": "chair2",
+            "texture": {
+                "key": "lounge",
+                "frame": "chair2"
+            },
+            "x": 199.2583465576172,
+            "y": 859.901004060011,
+            "originX": 0.5155350816282638,
+            "originY": 0.20695814181301841
+        },
+        {
+            "type": "Image",
+            "id": "49c17460-01e5-49ca-968e-8251098186f7",
+            "label": "table",
+            "texture": {
+                "key": "lounge",
+                "frame": "table"
+            },
+            "x": 273,
+            "y": 856.5892129373257,
+            "originY": 0.9487149962173205
+        },
+        {
+            "type": "Image",
+            "id": "7ff8647e-e934-479a-8d9e-a9a5942b3b42",
+            "label": "chair2_top",
+            "texture": {
+                "key": "lounge",
+                "frame": "chair2_top"
+            },
+            "x": 172.45449829101562,
+            "y": 910.2748843538551,
+            "originX": 0.49282224147399417,
+            "originY": 0.6969895951026059
+        },
+        {
+            "type": "Image",
+            "id": "741e3a1f-533c-4ba2-a712-c2fce402c328",
+            "label": "chair3_top",
+            "texture": {
+                "key": "lounge",
+                "frame": "chair3_top"
+            },
+            "x": 429.3599853515625,
+            "y": 894.8667395949697,
+            "originX": 0.38249981253091886,
+            "originY": 0.8454073752371931
+        },
+        {
+            "type": "Image",
+            "id": "ed86b77d-7eb7-4340-8dfb-84508d670a15",
+            "label": "broken_machine",
+            "texture": {
+                "key": "lounge",
+                "frame": "broken_machine"
+            },
+            "x": 359.7135925292969,
+            "y": 383.00120462744303,
+            "originX": 0.46732547759500925,
+            "originY": 0.785227493101312
+        },
+        {
+            "type": "Container",
+            "id": "62015143-8c12-47d2-adbd-329478d7a2d5",
+            "label": "bits",
+            "x": 236.67952956275744,
+            "y": 408.7323892176811,
+            "list": [
+                {
+                    "type": "Sprite",
+                    "id": "aec3e33f-4bf6-4b38-8829-a0899c165353",
+                    "label": "bits_screen",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation",
+                        "SimpleButton",
+                        "ShowHint",
+                        "MoveTo"
+                    ],
+                    "Animation.key": "bits_screen",
+                    "Animation.end": 17,
+                    "SimpleButton.hoverCallback": "() => this.onGameMachineOver(this.bits_screen, \"bits_screen\")",
+                    "SimpleButton.hoverOutCallback": "() => this.bits_screen.__Animation.play()",
+                    "SimpleButton.pixelPerfect": true,
+                    "ShowHint.text": "bitsandbolts_hint",
+                    "MoveTo.x": "320",
+                    "MoveTo.y": "490",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "bits_screen0001"
+                    },
+                    "x": -16.679528159739164,
+                    "y": -18.732393164014752
+                },
+                {
+                    "type": "Image",
+                    "id": "8ab765a3-c02b-458f-bf9e-ba7e3a0bfbb0",
+                    "label": "bits_machine",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "bits_machine"
+                    },
+                    "x": 1.3204718402608364,
+                    "y": -4.732393164014752
+                }
+            ]
+        },
+        {
+            "type": "Image",
+            "id": "02fbf4c3-6d86-4223-91e2-5e3266a0ed2d",
+            "label": "drink",
+            "texture": {
+                "key": "lounge",
+                "frame": "drink"
+            },
+            "x": 58.27537241543093,
+            "y": 608.6290283203125,
+            "originX": 0.2763108487160499,
+            "originY": 0.7496007301471367
+        },
+        {
+            "type": "Image",
+            "id": "1738c950-a55c-40ca-8705-3ad347b09a8c",
+            "label": "trash",
+            "texture": {
+                "key": "lounge",
+                "frame": "trash"
+            },
+            "x": 25.704949557274198,
+            "y": 674.0959016444101,
+            "originX": 0.4416146085734492,
+            "originY": 0.6807166877488475
+        },
+        {
+            "type": "Image",
+            "id": "1c1cf61e-2372-4384-8c78-9891882d6733",
+            "label": "chair8",
+            "texture": {
+                "key": "lounge",
+                "frame": "chair8"
+            },
+            "x": 313.5,
+            "y": 474.41911618994516,
+            "originY": 0.0320782463659058
+        },
+        {
+            "type": "Container",
+            "id": "806fa462-3c13-4048-884b-03f7c023b13b",
+            "label": "thin",
+            "x": 1179.5,
+            "y": 306.98270560054243,
+            "list": [
+                {
+                    "type": "Sprite",
+                    "id": "ee46c467-e7cf-40bb-8256-474dbd88a713",
+                    "label": "thin_screen",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation",
+                        "SimpleButton",
+                        "ShowHint",
+                        "MoveTo"
+                    ],
+                    "Animation.key": "thin_screen",
+                    "Animation.end": 15,
+                    "SimpleButton.hoverCallback": "() => this.onGameMachineOver(this.thin_screen, \"thin_screen\")",
+                    "SimpleButton.hoverOutCallback": "() => this.thin_screen.__Animation.play()",
+                    "SimpleButton.pixelPerfect": true,
+                    "ShowHint.text": "thinice_hint",
+                    "MoveTo.x": "1100",
+                    "MoveTo.y": "380",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "thin_screen0001"
+                    },
+                    "x": 22,
+                    "y": -39.98270560054243
+                },
+                {
+                    "type": "Image",
+                    "id": "87482ea9-8402-4b0e-a0ad-b98c501d613f",
+                    "label": "thin_machine",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "thin_machine"
+                    },
+                    "y": -8.982705600542431
+                }
+            ]
+        },
+        {
+            "type": "Container",
+            "id": "5351bc50-a6be-4c74-b03a-af7c1d1e33ec",
             "label": "astro",
-            "components": [
-                "Button",
-                "MoveTo",
-                "ShowHint"
-            ],
-            "Button.spriteName": "astro",
-            "Button.activeFrame": false,
-            "Button.pixelPerfect": true,
-            "MoveTo.x": 940,
-            "MoveTo.y": 520,
-            "ShowHint.text": "astro_hint",
-            "texture": {
-                "key": "lounge",
-                "frame": "astro"
-            },
-            "x": 1033,
-            "y": 380,
-            "originX": 0.5022222222222222,
-            "originY": 0.501577287066246
+            "x": 1264.5,
+            "y": 387.94661549888446,
+            "list": [
+                {
+                    "type": "Sprite",
+                    "id": "5e0c267c-80ab-4c57-b15c-c44c3d3ae36f",
+                    "label": "astro_screen",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation",
+                        "ShowHint",
+                        "SimpleButton",
+                        "MoveTo"
+                    ],
+                    "Animation.key": "astro_screen",
+                    "Animation.end": 18,
+                    "ShowHint.text": "astro_hint",
+                    "SimpleButton.hoverCallback": "() => this.onGameMachineOver(this.astro_screen, \"astro_screen\")",
+                    "SimpleButton.hoverOutCallback": "() => this.astro_screen.__Animation.play()",
+                    "SimpleButton.pixelPerfect": true,
+                    "MoveTo.x": "1190",
+                    "MoveTo.y": "460",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "astro_screen0001"
+                    },
+                    "x": 8.5,
+                    "y": -9.446629232151054
+                },
+                {
+                    "type": "Image",
+                    "id": "0b46e1a1-688c-4ab4-adcf-8a0af27b760f",
+                    "label": "astro_machine",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "astro_machine"
+                    },
+                    "y": 16.053370767848946
+                }
+            ]
         },
         {
             "type": "Image",
-            "id": "3396b008-0eaa-4b47-8d21-f2c6056f64c1",
-            "label": "ice",
-            "components": [
-                "Button",
-                "MoveTo",
-                "ShowHint"
-            ],
-            "Button.spriteName": "ice",
-            "Button.activeFrame": false,
-            "Button.pixelPerfect": true,
-            "MoveTo.x": 672,
-            "MoveTo.y": 512,
-            "ShowHint.text": "thinice_hint",
+            "id": "a61515d9-8e63-4fef-a2b5-103759aebe3e",
+            "label": "chair10",
             "texture": {
                 "key": "lounge",
-                "frame": "ice"
+                "frame": "chair10"
             },
-            "x": 626,
-            "y": 377,
-            "originX": 0.5026178010471204
+            "x": 1190,
+            "y": 450.61930234872943,
+            "originY": 0.05625604317583441
         },
         {
             "type": "Image",
-            "id": "da775854-13dc-41bc-8d75-dc350847eb90",
-            "label": "plant",
-            "components": [],
+            "id": "66acf616-73d7-4f62-9ccc-349e021b5eec",
+            "label": "fence",
             "texture": {
                 "key": "lounge",
-                "frame": "plant"
+                "frame": "fence"
             },
-            "x": 30,
-            "y": 701,
-            "originX": 0.45652173913043476,
-            "originY": 0.9061224489795918
+            "x": 1402,
+            "y": 629.6472100483757,
+            "originY": 0.24844239242917468
         },
         {
             "type": "Image",
-            "id": "acf8e866-b719-4a94-94e1-899322db2b4a",
-            "label": "chair_1",
-            "components": [
-                "SimpleButton",
-                "MoveTo"
-            ],
-            "SimpleButton.pixelPerfect": true,
-            "MoveTo.y": 488,
+            "id": "c22f4311-3aac-41c2-a4da-4b72fe31a3f4",
+            "label": "chair9",
             "texture": {
                 "key": "lounge",
-                "frame": "chair_1"
+                "frame": "chair9"
             },
-            "x": 264,
-            "y": 478,
-            "originX": 0.5225225225225225,
-            "originY": 0.4567901234567901
+            "x": 1101.5,
+            "y": 366.39722406815105,
+            "originY": 0.05381543422471883
         },
         {
             "type": "Image",
-            "id": "3661acca-77f6-4faa-b5da-8105ab82118a",
-            "label": "chair_2",
-            "components": [
-                "SimpleButton",
-                "MoveTo"
-            ],
-            "SimpleButton.pixelPerfect": true,
-            "MoveTo.y": 466,
+            "id": "c314670b-4eca-4a73-8c3d-4739be36182b",
+            "label": "chair6",
             "texture": {
                 "key": "lounge",
-                "frame": "chair_2"
+                "frame": "chair6"
             },
-            "x": 431,
-            "y": 456,
-            "originX": 0.3867924528301887,
-            "originY": 0.38181818181818183
+            "x": 1113.68212890625,
+            "y": 833.5576625184935,
+            "originX": 0.4073680696793659,
+            "originY": 0.17839063520448026
         },
         {
             "type": "Image",
-            "id": "bff848fe-51ca-467e-a12d-e16ebee675e5",
-            "label": "table_1",
-            "components": [],
+            "id": "df219077-89fc-46e8-ae80-87e79702e0fe",
+            "label": "chair6_top",
             "texture": {
                 "key": "lounge",
-                "frame": "table_1"
+                "frame": "chair6_top"
             },
-            "x": 356,
-            "y": 540,
-            "originY": 0.6330935251798561
+            "x": 1096.56201171875,
+            "y": 896.2595433898006,
+            "originX": 0.6158738938037374,
+            "originY": 0.8406266694493186
         },
         {
             "type": "Image",
-            "id": "9571ee18-a150-41b4-bc41-0115cf9189db",
-            "label": "chair_1_1",
-            "components": [
-                "SimpleButton",
-                "MoveTo"
-            ],
-            "SimpleButton.pixelPerfect": true,
-            "MoveTo.y": 690,
+            "id": "45fc68a3-94a5-4552-9f54-5e69cbdcd9a7",
+            "label": "chair5",
             "texture": {
                 "key": "lounge",
-                "frame": "chair_1"
+                "frame": "chair5"
             },
-            "x": 164,
-            "y": 680,
-            "originX": 0.5225225225225225,
-            "originY": 0.4567901234567901
+            "x": 1363,
+            "y": 758.6466608608728,
+            "originY": 0.4184776445738013
         },
         {
             "type": "Image",
-            "id": "606ff56e-cfcb-4333-95aa-e407be181b27",
-            "label": "chair_2_1",
-            "components": [
-                "SimpleButton",
-                "MoveTo"
-            ],
-            "SimpleButton.pixelPerfect": true,
-            "MoveTo.y": 667,
+            "id": "ad98ef87-723f-446e-bb42-2c4dcd69b652",
+            "label": "chair4",
             "texture": {
                 "key": "lounge",
-                "frame": "chair_2"
+                "frame": "chair4"
             },
-            "x": 371,
-            "y": 657,
-            "originX": 0.3867924528301887,
-            "originY": 0.38181818181818183
+            "x": 1177.3899066939803,
+            "y": 712.4266310369024,
+            "originX": 0.3987774147609748,
+            "originY": 0.4532818837358351
         },
         {
             "type": "Image",
-            "id": "e9b341be-b019-4c84-95b3-59a1d2c8277d",
-            "label": "table_2",
-            "components": [],
+            "id": "b9af4139-7d41-4da1-9d15-dfcf93ae4c11",
+            "label": "table1",
             "texture": {
                 "key": "lounge",
-                "frame": "table_2"
+                "frame": "table1"
             },
-            "x": 274,
-            "y": 761,
-            "originX": 0.4824120603015075,
-            "originY": 0.7052631578947368
+            "x": 1249.9196891791348,
+            "y": 854.3191471096513,
+            "originX": 0.4948555303832963,
+            "originY": 0.8894946479918098
         },
         {
             "type": "Image",
-            "id": "88625929-070a-459f-a34d-a84cd8232ea1",
-            "label": "chair_1_2",
-            "components": [
-                "SimpleButton",
-                "MoveTo"
-            ],
-            "SimpleButton.pixelPerfect": true,
-            "MoveTo.y": 728,
+            "id": "aa3d868b-9c18-4c81-8417-1e96f7d13d1f",
+            "label": "chair7",
             "texture": {
                 "key": "lounge",
-                "frame": "chair_1"
+                "frame": "chair7"
             },
-            "x": 627,
-            "y": 718,
-            "originX": 0.5225225225225225,
-            "originY": 0.4567901234567901
+            "x": 1325.1145119939722,
+            "y": 854.22412109375,
+            "originX": 0.4890680493082988,
+            "originY": 0.2253347388710362
         },
         {
             "type": "Image",
-            "id": "bdb0be30-f3d8-4277-bcca-8906f4c7f884",
-            "label": "chair_1_3",
-            "components": [
-                "SimpleButton",
-                "MoveTo"
-            ],
-            "SimpleButton.pixelPerfect": true,
-            "MoveTo.y": 739,
+            "id": "faf5138d-f10b-49e9-b7a7-d1de2dc5f2dc",
+            "label": "chair7_top",
             "texture": {
                 "key": "lounge",
-                "frame": "chair_1"
+                "frame": "chair7_top"
             },
-            "x": 841,
-            "y": 729,
-            "originX": 0.5225225225225225,
-            "originY": 0.4567901234567901,
-            "flipX": true
+            "x": 1352.02978515625,
+            "y": 903.2511143236659,
+            "originX": 0.5135489097341525,
+            "originY": 0.6875102199010618
         },
         {
             "type": "Image",
-            "id": "3494e81b-643b-4756-927a-23d08ea4f2ff",
-            "label": "table_3",
-            "components": [],
+            "id": "e8d74d52-ba79-4954-aaf9-90eb0b6b1e3c",
+            "label": "machine_fence",
             "texture": {
                 "key": "lounge",
-                "frame": "table_3"
+                "frame": "machine_fence"
             },
-            "x": 733,
-            "y": 778,
-            "originX": 0.4691358024691358,
-            "originY": 0.5379310344827586
+            "x": 501.8491516113281,
+            "y": 471.3172112183505,
+            "originX": -0.19210067070628686,
+            "originY": 0.8568285330957425
         },
         {
-            "type": "Image",
-            "id": "71108d45-7bfb-4447-bd20-66a33691e012",
-            "label": "rail_2",
-            "components": [],
-            "texture": {
-                "key": "lounge",
-                "frame": "rail_2"
-            },
-            "x": 1512,
-            "y": 698,
-            "originX": 0.5142857142857142
+            "type": "Container",
+            "id": "745e45c3-d229-40d5-ac7d-b118d9d5819d",
+            "label": "foreground",
+            "x": 468,
+            "y": 48,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "ad63b9c9-032d-4638-9097-6840b7f502d8",
+                    "label": "screen_back",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "screen_back"
+                    },
+                    "x": 301,
+                    "y": 30
+                },
+                {
+                    "type": "Sprite",
+                    "id": "d2461e3b-7988-4564-b999-f94491eda18d",
+                    "label": "screen",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "screen/pregame0001"
+                    },
+                    "x": 301,
+                    "y": 33
+                },
+                {
+                    "type": "Text",
+                    "id": "b62b7074-8d68-43e3-ae51-bc3a9fa92b97",
+                    "label": "screen_time",
+                    "scope": "CLASS",
+                    "x": 151,
+                    "y": -8,
+                    "visible": false,
+                    "text": "00:00",
+                    "fixedWidth": 300,
+                    "align": "center",
+                    "fontFamily": "CPLCD",
+                    "fontSize": "75px"
+                },
+                {
+                    "type": "Image",
+                    "id": "39cb0310-4fb6-4927-98ba-c63c2eef0116",
+                    "label": "screen_top",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "screen_top"
+                    },
+                    "x": 301,
+                    "y": 11
+                },
+                {
+                    "type": "Image",
+                    "id": "86e4af8f-30cf-4a21-a033-5c4bd901c410",
+                    "label": "fg1",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "fg1"
+                    },
+                    "x": 604,
+                    "y": 1
+                },
+                {
+                    "type": "Image",
+                    "id": "b3aac8d2-b1e3-4736-aee4-5fab5a1faf8a",
+                    "label": "fg",
+                    "texture": {
+                        "key": "lounge",
+                        "frame": "fg"
+                    }
+                }
+            ]
         },
         {
-            "type": "Image",
-            "id": "5d9a6895-145f-4097-b222-3c834ae23e32",
-            "label": "rail_3",
-            "components": [],
-            "texture": {
-                "key": "lounge",
-                "frame": "rail_3"
-            },
-            "x": 1419,
-            "y": 627,
-            "originY": 0.5038167938931297
-        },
-        {
-            "type": "Image",
-            "id": "7f2a52f5-cc21-422d-8d37-dab1fb490290",
-            "label": "rail_4",
-            "components": [],
-            "texture": {
-                "key": "lounge",
-                "frame": "rail_4"
-            },
-            "x": 1343,
-            "y": 573,
-            "originX": 0.5121951219512195
-        },
-        {
-            "type": "Image",
-            "id": "0f779640-c5cb-4432-a51d-6fdff91bba81",
-            "label": "rail_1",
-            "components": [],
-            "texture": {
-                "key": "lounge",
-                "frame": "rail_1"
-            },
-            "x": 1438,
-            "y": 636,
-            "originX": 0.5027932960893855,
-            "originY": 1
+            "type": "Polygon",
+            "id": "fffc0c50-6f95-4731-a0ec-6314ff5e4396",
+            "label": "target_snowballs",
+            "scope": "CLASS",
+            "x": 893,
+            "y": 289,
+            "fillColor": "#000000",
+            "fillAlpha": 0.2,
+            "points": "-120.61884888010317 227.20474960357353 -125.20428393346685 163.95807436745167 -121.96969038618295 116.27217767519521 -80.38772318322998 -18.584185732530344 288.14949700704375 -17.976267623640638 330.45831182732223 85.36465204132521 334.16019430333563 139.23205386035573 331.14772786643397 227.2411427240988"
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     },
     "lists": [
         {
             "id": "1deb63f7-8547-4b4f-baeb-5ff892618e32",
             "label": "sort",
             "objectIds": [
-                "88625929-070a-459f-a34d-a84cd8232ea1",
-                "bdb0be30-f3d8-4277-bcca-8906f4c7f884",
-                "3494e81b-643b-4756-927a-23d08ea4f2ff",
-                "e9b341be-b019-4c84-95b3-59a1d2c8277d",
-                "606ff56e-cfcb-4333-95aa-e407be181b27",
-                "9571ee18-a150-41b4-bc41-0115cf9189db",
-                "acf8e866-b719-4a94-94e1-899322db2b4a",
-                "bff848fe-51ca-467e-a12d-e16ebee675e5",
-                "3661acca-77f6-4faa-b5da-8105ab82118a",
-                "da775854-13dc-41bc-8d75-dc350847eb90",
-                "7f2a52f5-cc21-422d-8d37-dab1fb490290",
-                "5d9a6895-145f-4097-b222-3c834ae23e32",
-                "71108d45-7bfb-4447-bd20-66a33691e012",
-                "0f779640-c5cb-4432-a51d-6fdff91bba81"
+                "745e45c3-d229-40d5-ac7d-b118d9d5819d",
+                "66acf616-73d7-4f62-9ccc-349e021b5eec",
+                "7fe41dc5-9320-467b-9e2c-e6d9fc1957a6",
+                "e7a1814a-8df3-4d17-89ca-941cc95a88e2",
+                "96b584e0-1659-4bc3-a3c2-b4ba5775f8b3",
+                "876d46d6-b6de-46a3-9f55-888457e173cb",
+                "49c17460-01e5-49ca-968e-8251098186f7",
+                "7ff8647e-e934-479a-8d9e-a9a5942b3b42",
+                "741e3a1f-533c-4ba2-a712-c2fce402c328",
+                "ed86b77d-7eb7-4340-8dfb-84508d670a15",
+                "62015143-8c12-47d2-adbd-329478d7a2d5",
+                "02fbf4c3-6d86-4223-91e2-5e3266a0ed2d",
+                "1738c950-a55c-40ca-8705-3ad347b09a8c",
+                "1c1cf61e-2372-4384-8c78-9891882d6733",
+                "806fa462-3c13-4048-884b-03f7c023b13b",
+                "5351bc50-a6be-4c74-b03a-af7c1d1e33ec",
+                "a61515d9-8e63-4fef-a2b5-103759aebe3e",
+                "c22f4311-3aac-41c2-a4da-4b72fe31a3f4",
+                "c314670b-4eca-4a73-8c3d-4739be36182b",
+                "df219077-89fc-46e8-ae80-87e79702e0fe",
+                "45fc68a3-94a5-4552-9f54-5e69cbdcd9a7",
+                "ad98ef87-723f-446e-bb42-2c4dcd69b652",
+                "b9af4139-7d41-4da1-9d15-dfcf93ae4c11",
+                "aa3d868b-9c18-4c81-8417-1e96f7d13d1f",
+                "faf5138d-f10b-49e9-b7a7-d1de2dc5f2dc",
+                "e8d74d52-ba79-4954-aaf9-90eb0b6b1e3c"
             ]
         }
     ]

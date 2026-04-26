@@ -19,60 +19,14 @@
 				"label": "",
 				"isSensor": false,
 				"vertices": [
-					[ { "x":4, "y":719 }, { "x":271, "y":478 }, { "x":0, "y":0 } ],
-					[ { "x":1038, "y":496 }, { "x":1121, "y":458 }, { "x":1528, "y":0 }, { "x":938, "y":437 } ],
-					[ { "x":0, "y":0 }, { "x":271, "y":478 }, { "x":1528, "y":0 } ],
-					[ { "x":1245, "y":563 }, { "x":1417, "y":566 }, { "x":1528, "y":0 }, { "x":1121, "y":458 } ],
-					[ { "x":1528, "y":662 }, { "x":1528, "y":0 }, { "x":1417, "y":566 } ],
-					[ { "x":938, "y":437 }, { "x":1528, "y":0 }, { "x":380, "y":437 } ]
-				]
-			}
-		]
-	},
-	"astro": {
-		"type": "fromPhysicsEditor",
-		"label": "astro",
-		"isStatic": true,
-		"density": 0.1,
-		"restitution": 0,
-		"friction": 0.1,
-		"frictionAir": 0.01,
-		"frictionStatic": 0.5,
-		"collisionFilter": {
-			"group": 0,
-			"category": 1,
-			"mask": 255
-		},
-		"fixtures": [
-			{
-				"label": "",
-				"isSensor": false,
-				"vertices": [
-					[ { "x":885, "y":557 }, { "x":1147, "y":557 }, { "x":1147, "y":433 }, { "x":885, "y":433 } ]
-				]
-			}
-		]
-	},
-	"ice": {
-		"type": "fromPhysicsEditor",
-		"label": "ice",
-		"isStatic": true,
-		"density": 0.1,
-		"restitution": 0,
-		"friction": 0.1,
-		"frictionAir": 0.01,
-		"frictionStatic": 0.5,
-		"collisionFilter": {
-			"group": 0,
-			"category": 1,
-			"mask": 255
-		},
-		"fixtures": [
-			{
-				"label": "",
-				"isSensor": false,
-				"vertices": [
-					[ { "x":515, "y":557 }, { "x":777, "y":557 }, { "x":777, "y":433 }, { "x":515, "y":433 } ]
+					[ { "x":192, "y":525 }, { "x":0, "y":0 }, { "x":0, "y":766 }, { "x":185, "y":631 } ],
+					[ { "x":971, "y":485 }, { "x":916, "y":390 }, { "x":623, "y":390 }, { "x":569, "y":485 } ],
+					[ { "x":1520, "y":659 }, { "x":1520, "y":0 }, { "x":1165, "y":411 }, { "x":1277, "y":504 } ],
+					[ { "x":1018, "y":390 }, { "x":1101, "y":364 }, { "x":1520, "y":0 }, { "x":623, "y":390 } ],
+					[ { "x":192, "y":525 }, { "x":521, "y":390 }, { "x":0, "y":0 } ],
+					[ { "x":623, "y":390 }, { "x":1520, "y":0 }, { "x":0, "y":0 }, { "x":521, "y":390 } ],
+					[ { "x":1165, "y":411 }, { "x":1520, "y":0 }, { "x":1139, "y":391 } ],
+					[ { "x":1139, "y":391 }, { "x":1520, "y":0 }, { "x":1101, "y":364 } ]
 				]
 			}
 		]
@@ -81,10 +35,10 @@
 		"type": "fromPhysicsEditor",
 		"label": "dance",
 		"isStatic": true,
-		"density": 0.1,
+		"density": 0.10000000149011612,
 		"restitution": 0,
-		"friction": 0.1,
-		"frictionAir": 0.01,
+		"friction": 0.10000000149011612,
+		"frictionAir": 0.009999999776482582,
 		"frictionStatic": 0.5,
 		"collisionFilter": {
 			"group": 0,
@@ -96,7 +50,79 @@
 				"label": "",
 				"isSensor": false,
 				"vertices": [
-					[ { "x":1533, "y":947 }, { "x":1533, "y":650 }, { "x":1411, "y":558 }, { "x":1187, "y":560 } ]
+					[ { "x":1441, "y":605 }, { "x":1294, "y":608 }, { "x":1520, "y":897 }, { "x":1520, "y":656 } ]
+				]
+			}
+		]
+	},
+	"ice": {
+		"type": "fromPhysicsEditor",
+		"label": "ice",
+		"isStatic": true,
+		"density": 0.10000000149011612,
+		"restitution": 0,
+		"friction": 0.10000000149011612,
+		"frictionAir": 0.009999999776482582,
+		"frictionStatic": 0.5,
+		"collisionFilter": {
+			"group": 0,
+			"category": 1,
+			"mask": 255
+		},
+		"fixtures": [
+			{
+				"label": "",
+				"isSensor": false,
+				"vertices": [
+					[ { "x":1061, "y":417 }, { "x":1157, "y":452 }, { "x":1202, "y":342 }, { "x":1107, "y":319 } ]
+				]
+			}
+		]
+	},
+	"astro": {
+		"type": "fromPhysicsEditor",
+		"label": "astro",
+		"isStatic": true,
+		"density": 0.10000000149011612,
+		"restitution": 0,
+		"friction": 0.10000000149011612,
+		"frictionAir": 0.009999999776482582,
+		"frictionStatic": 0.5,
+		"collisionFilter": {
+			"group": 0,
+			"category": 1,
+			"mask": 255
+		},
+		"fixtures": [
+			{
+				"label": "",
+				"isSensor": false,
+				"vertices": [
+					[ { "x":1154, "y":500 }, { "x":1265, "y":536 }, { "x":1306, "y":413 }, { "x":1201, "y":388 } ]
+				]
+			}
+		]
+	},
+	"bits": {
+		"type": "fromPhysicsEditor",
+		"label": "bits",
+		"isStatic": true,
+		"density": 0.10000000149011612,
+		"restitution": 0,
+		"friction": 0.10000000149011612,
+		"frictionAir": 0.009999999776482582,
+		"frictionStatic": 0.5,
+		"collisionFilter": {
+			"group": 0,
+			"category": 1,
+			"mask": 255
+		},
+		"fixtures": [
+			{
+				"label": "",
+				"isSensor": false,
+				"vertices": [
+					[ { "x":258, "y":576 }, { "x":369, "y":529 }, { "x":343, "y":422 }, { "x":217, "y":468 } ]
 				]
 			}
 		]

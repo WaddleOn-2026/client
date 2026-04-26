@@ -8,6 +8,11 @@
                 "key": "lounge"
             },
             {
+                "url": "assets/media/rooms/lounge/lounge-anims.json",
+                "type": "animation",
+                "key": "lounge-anims"
+            },
+            {
                 "url": "assets/media/rooms/lounge/lounge-physics.json",
                 "type": "json",
                 "key": "lounge-physics"
@@ -18,6 +23,8 @@
         "app": "Phaser Editor 2D - Asset Pack Editor",
         "contentType": "phasereditor2d.pack.core.AssetContentType",
         "url": "https://phasereditor2d.com",
-        "version": 2
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
     }
 }
