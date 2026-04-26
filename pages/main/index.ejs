@@ -1,0 +1,50 @@
+<!-- This is a template file used by webpack -->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Club Penguin Infinite</title>
+    <link rel="shortcut icon" href="/assets/sites/play.clubpenguin.com/themes/snowball/favicon.ico?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>" type="image/vnd.microsoft.icon" />
+
+    <!-- Styles -->
+    <link type="text/css" rel="stylesheet" href="/assets/styles/fonts.css?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>" />
+    <link type="text/css" rel="stylesheet" href="/assets/styles/styles.css?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>" media="all" />
+
+    <!-- Landing -->
+    <link type="text/css" rel="stylesheet" href="/assets/styles/landing.css?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>" />
+    <script src="/assets/scripts/landing.js?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>" defer></script>
+
+    <!-- Fonts -->
+    <script src="/assets/scripts/lib/webfont.js?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>"></script>
+</head>
+<body>
+    <header id="section-header" class="section section-header">
+        <a href="#/">
+            <img src="/assets/sites/default/themes/snowball/img/club-penguin-logo.png" alt="Club Penguin Infinite logo" class="logo">
+        </a>
+        <div class="nav-and-announce">
+            <div class="navigation">
+                <a class="cp-button-blue nav-button" href="#/about">About</a>
+                <a class="cp-button-blue nav-button" href="#/whats-new">What's New</a>
+                <a class="cp-button-blue nav-button" href="#/community">Community</a>
+                <a class="cp-button-blue nav-button" href="#/help">Help</a>
+            </div>
+            <div class="announcement">
+                <a href="#"></a>
+            </div>
+        </div>
+        <a class="cp-button-play-feature" href="/play">PLAY NOW!</a>
+    </header>
+    <main id="page-content"></main>
+    <footer id="section-footer" class="section section-footer">
+        <div class="footer-content">
+            <p>Club Penguin Infinite is a fanmade recreation of Club Penguin; it is not affiliated with Walt Disney or related companies.</p>
+            <div class="legal-links">
+                <a href="#/terms-of-use">Terms of Use</a>
+                <a href="#/privacy-policy">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
