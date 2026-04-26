@@ -7,6 +7,9 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="shortcut icon" href="/assets/sites/play.clubpenguin.com/themes/snowball/favicon.ico?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>" type="image/vnd.microsoft.icon" />
     <title>Play Now! | Club Penguin Infinite</title>
+
+    <!-- Game styles -->
+    <link rel="stylesheet" href="/assets/styles/rules.css?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>" type="text/css">
     <link rel="stylesheet" href="/assets/styles/styles.css?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>" type="text/css">
 
     <!-- Fonts -->
@@ -38,17 +41,17 @@
                     <li itemprop="name"><a itemprop="url" href="/#/community" class="cpmenu" target="_blank">Community</a></li>
                     <li itemprop="name"><a itemprop="url" href="/#/help" class="cpmenu" target="_blank">Help</a></li>
                 </ul>
-                <div id="language-select">
+                <!--<div id="language-select">
                     <div>
                         <a id="language-select-link" class="top-level" href="#" tabindex="1">Language Select<span class="indicator"></span></a>
                         <div id="bottom-languages">
                             <a class="first" href="/">ENGLISH</a>
                             <a href="/es/">ESPA&Ntilde;OL</a>
-                            <!-- <a href="/fr/">FRAN&Ccedil;AIS</a> -->
+                            <a href="/fr/">FRAN&Ccedil;AIS</a>
                             <a class="last" href="/pt/">PORTUGU&Ecirc;S</a>
                         </div>
                     </div>
-                </div>
+                </div>-->
                 <ul class="navbar navbar-right">
                     <li>
                         <a id="logout-link" class="logout" href="/penguin/logout">
@@ -73,5 +76,117 @@
         </p>
         <p id="footer-legal">Club Penguin Infinite is a fanmade recreation of Club Penguin; it is not affiliated with Walt Disney or related companies.</p>
     </footer>
+    <div id="rules-overlay">
+        <div id="rules-modal">
+            <div class="rules-copy">
+                <h1>Club Penguin Infinite Rules</h1>
+                <h3>Players found not following the Club Penguin Infinite rules risk being banned.</h3>
+                <div class="rules-list">
+                    <div class="rule-item">
+                        <h4>Respect Others</h4>
+                        <p>No bullying or being mean to others</p>
+                    </div>
+                    <div class="rule-item">
+                        <h4>Chat Nicely</h4>
+                        <p>No rude or inappropriate language</p>
+                    </div>
+                    <div class="rule-item">
+                        <h4>Stay Safe Online</h4>
+                        <p>No sharing of personal information</p>
+                    </div>
+                    <div class="rule-item">
+                        <h4>Play Fair</h4>
+                        <p>No cheating or use of third party programs</p>
+                    </div>
+                </div>
+            </div>
+            <img id="rules-table" src="/assets/sites/rules-table.png" alt="Table of rules">
+            <button id="rules-modal-close" type="button" aria-label="Close rules">Ok</button>
+        </div>
+    </div>
+    <script>
+        (function() {
+            var overlay = document.getElementById('rules-overlay');
+            var closeButton = document.getElementById('rules-modal-close');
+            var lastFocusedElement = null;
+            var openFrameId = null;
+
+            function setOverlayClosedState() {
+                if (!overlay) return;
+                overlay.classList.remove('is-open');
+                if ('inert' in overlay) overlay.inert = true;
+            }
+
+            function finalizeOverlayClose() {
+                if (!overlay) return;
+                overlay.classList.remove('is-visible');
+            }
+
+            function closeRulesOverlay() {
+                if (!overlay) return;
+                if (openFrameId !== null) {
+                    cancelAnimationFrame(openFrameId);
+                    openFrameId = null;
+                }
+
+                if (overlay.contains(document.activeElement)) {
+                    var target = null;
+
+                    if (lastFocusedElement && typeof lastFocusedElement.focus === 'function' && !overlay.contains(lastFocusedElement)) {
+                        target = lastFocusedElement;
+                    } else {
+                        target = document.getElementById('home-link') || document.getElementById('penguin-login');
+                    }
+
+                    if (target && typeof target.focus === 'function') {
+                        target.focus();
+                    } else if (document.activeElement && typeof document.activeElement.blur === 'function') {
+                        document.activeElement.blur();
+                    }
+                }
+
+                setOverlayClosedState();
+            }
+
+            if (closeButton) {
+                closeButton.addEventListener('click', closeRulesOverlay);
+            }
+
+            if (overlay) {
+                if ('inert' in overlay) overlay.inert = true;
+
+                overlay.classList.remove('is-open');
+                overlay.classList.remove('is-visible');
+                overlay.addEventListener('click', function(event) {
+                    if (event.target === overlay) closeRulesOverlay();
+                });
+                overlay.addEventListener('transitionend', function(event) {
+                    if (event.target !== overlay || event.propertyName !== 'opacity') return;
+                    if (!overlay.classList.contains('is-open')) finalizeOverlayClose();
+                });
+
+                window.openRulesOverlay = function() {
+                    lastFocusedElement = document.activeElement;
+                    if (openFrameId !== null) {
+                        cancelAnimationFrame(openFrameId);
+                        openFrameId = null;
+                    }
+
+                    if ('inert' in overlay) overlay.inert = false;
+                    overlay.classList.add('is-visible');
+
+                    // Wait one frame so opacity transition can run from 0 to 1.
+                    openFrameId = requestAnimationFrame(function() {
+                        overlay.classList.add('is-open');
+                        openFrameId = null;
+                    });
+
+                    if (closeButton && typeof closeButton.focus === 'function') closeButton.focus();
+                };
+
+                window.closeRulesOverlay = closeRulesOverlay;
+            }
+        })();
+    </script>
 </body>
 </html>
