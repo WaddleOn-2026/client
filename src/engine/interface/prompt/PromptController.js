@@ -5,6 +5,7 @@ import InputPrompt from '@scenes/interface/prompts/InputPrompt'
 import LoadingPrompt from '@scenes/interface/prompts/LoadingPrompt'
 import WindowPrompt from '@scenes/interface/prompts/WindowPrompt'
 import NotEnoughCoins from '@scenes/interface/prompts/NotEnoughCoins'
+import SecretPrompt from '@scenes/interface/prompts/SecretPrompt'
 
 import MailErrorPrompt from '@scenes/interface/prompts/MailErrorPrompt'
 import MailSuccessPrompt from '@scenes/interface/prompts/MailSuccessPrompt'
@@ -22,12 +23,13 @@ export default class PromptController {
         this.prompts = []
 
         this.coin = this.createPrompt(CoinPrompt)
-        this.error = this.createPrompt(ErrorPrompt)
+        this.secret = this.createPrompt(SecretPrompt)
         this.item = this.createPrompt(ItemPrompt)
+        this.notEnoughCoins = this.createPrompt(NotEnoughCoins)
+        this.error = this.createPrompt(ErrorPrompt)
         this.input = this.createPrompt(InputPrompt)
         this.loading = this.createPrompt(LoadingPrompt)
         this.window = this.createPrompt(WindowPrompt)
-        this.notEnoughCoins = this.createPrompt(NotEnoughCoins)
 
         this.mailError = this.createPrompt(MailErrorPrompt)
         this.mailSuccess = this.createPrompt(MailSuccessPrompt)
@@ -68,6 +70,14 @@ export default class PromptController {
 
     showFurniture(furniture) {
         this.item.showFurniture(furniture)
+    }
+
+    showSecretItem(item) {
+        this.secret.showItem(item)
+    }
+
+    showSecretFurniture(furniture) {
+        this.secret.showFurniture(furniture)
     }
 
     showIgloo(igloo) {

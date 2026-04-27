@@ -1,0 +1,79 @@
+{
+    "id": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+    "sceneType": "PREFAB",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "superClassName": "BaseContainer",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "911dfcef-7a4e-466b-9824-19748d284f0a",
+            "label": "container_1",
+            "y": -17,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "518684a6-4dca-4a30-89f0-c2de597b896b",
+                    "label": "buy",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "buy",
+                    "Button.callback": "() => this.showItem()",
+                    "texture": {
+                        "key": "prompt",
+                        "frame": "buy"
+                    },
+                    "y": 17
+                },
+                {
+                    "type": "Text",
+                    "id": "72ee664f-63b3-4479-a4c9-071cc1628206",
+                    "label": "item_cost",
+                    "scope": "CLASS",
+                    "x": -65,
+                    "y": 1,
+                    "text": "300",
+                    "fixedWidth": 145,
+                    "align": "center",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "26px",
+                    "fontStyle": "bold",
+                    "color": "#693300",
+                    "shadow.offsetX": 1,
+                    "shadow.offsetY": 1,
+                    "shadow.fill": true,
+                    "shadow.color": "#FFFFCC",
+                    "shadow.blur": 1
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "prefabProperties": [
+        {
+            "name": "itemId",
+            "label": "itemId",
+            "tooltip": "itemId",
+            "defValue": 0,
+            "customDefinition": false,
+            "type": {
+                "id": "number"
+            }
+        }
+    ]
+}
