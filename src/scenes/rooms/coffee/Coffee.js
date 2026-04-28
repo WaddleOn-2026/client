@@ -16,6 +16,8 @@ export default class Coffee extends RoomScene {
         this.cash1;
         /** @type {Phaser.GameObjects.Sprite} */
         this.fruit;
+        /** @type {Phaser.GameObjects.Image} */
+        this.smoothie_light;
         /** @type {Array<Phaser.GameObjects.Image|Phaser.GameObjects.Sprite|Phaser.GameObjects.Container>} */
         this.sort;
 
@@ -26,7 +28,7 @@ export default class Coffee extends RoomScene {
             'town': () => this.triggerRoom(100, 580, 520),
             'beans': () => this.triggerGame(901),
             'book': () => this.triggerRoom(111, 1250, 490),
-            'smoothie': null
+            'smoothie': () => this.triggerGame(959)
         }
 
         this.music = '1'
@@ -172,6 +174,13 @@ export default class Coffee extends RoomScene {
         const foreground = this.add.image(1588, 985.5, "coffee", "foreground");
         foreground.setOrigin(1, 1);
 
+        // smoothie_hit
+        const smoothie_hit = this.add.polygon(265.0117141597535, 693.225920268907, "-98.55054462533718 -197.50431162233804 200.5111178680727 -194.84748714519708 201.48908727947006 166.61866612031793 49.11268257927554 342.4035396882866 -100.06882421143254 342.84950860349227");
+        smoothie_hit.setOrigin(0.8880239792546607, 0.45785337576320384);
+        smoothie_hit.isFilled = true;
+        smoothie_hit.fillColor = 1690752;
+        smoothie_hit.fillAlpha = 0.5;
+
         // cash_hit
         const cash_hit = this.add.rectangle(898, 448, 84, 60);
         cash_hit.isFilled = true;
@@ -240,17 +249,16 @@ export default class Coffee extends RoomScene {
         fruitAnimation.end = 60;
         fruitAnimation.autoPlay = false;
 
-        // smoothie_light (components)
-        const smoothie_lightShowHint = new ShowHint(smoothie_light);
-        smoothie_lightShowHint.text = "smoothie_hint";
-        const smoothie_lightButton = new Button(smoothie_light);
-        smoothie_lightButton.spriteName = "smoothie_light";
-        smoothie_lightButton.hoverCallback = () => this.onSmoothieHover();
-        smoothie_lightButton.hoverOutCallback = () => this.onSmoothieOut();
-        smoothie_lightButton.activeFrame = false;
-        const smoothie_lightMoveTo = new MoveTo(smoothie_light);
-        smoothie_lightMoveTo.x = 136;
-        smoothie_lightMoveTo.y = 650;
+        // smoothie_hit (components)
+        const smoothie_hitZone = new Zone(smoothie_hit);
+        smoothie_hitZone.hoverCallback = () => this.onSmoothieHover();
+        smoothie_hitZone.hoverOutCallback = () => this.onSmoothieOut();
+        smoothie_hitZone.isPolygon = true;
+        const smoothie_hitShowHint = new ShowHint(smoothie_hit);
+        smoothie_hitShowHint.text = "smoothie_hint";
+        const smoothie_hitMoveTo = new MoveTo(smoothie_hit);
+        smoothie_hitMoveTo.x = 136;
+        smoothie_hitMoveTo.y = 650;
 
         // cash_hit (components)
         const cash_hitZone = new Zone(cash_hit);
@@ -265,6 +273,7 @@ export default class Coffee extends RoomScene {
         this.cash = cash;
         this.cash1 = cash1;
         this.fruit = fruit;
+        this.smoothie_light = smoothie_light;
         this.sort = sort;
 
         this.events.emit("scene-awake");
@@ -280,10 +289,12 @@ export default class Coffee extends RoomScene {
     }
 
     onSmoothieHover() {
+        this.smoothie_light.setFrame('smoothie_light-hover');
         this.fruit.__Animation.play();
     }
 
     onSmoothieOut() {
+        this.smoothie_light.setFrame('smoothie_light');
         this.fruit.__Animation.stop();
     }
 

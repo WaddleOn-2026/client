@@ -48,7 +48,7 @@
         "y": 560
     },
     "212": {
-        "key": "agentlobbymulti",
+        "key": "AgentLobbyMulti",
         "path": "agentlobbymulti/AgentLobbyMulti",
         "x": 1000,
         "y": 560
@@ -95,6 +95,12 @@
         "x": 780,
         "y": 790
     },
+    "323": {
+        "key": "AgentCom",
+        "path": "agentcom/AgentCom",
+        "x": 780,
+        "y": 400
+    },
     "330": {
         "key": "Pizza",
         "path": "pizza/Pizza",
@@ -108,19 +114,19 @@
         "y": 680
     },
     "410": {
-        "key": "light",
+        "key": "Light",
         "path": "light/Light",
         "x": 840,
         "y": 680
     },
     "411": {
-        "key": "beacon",
+        "key": "Beacon",
         "path": "beacon/Beacon",
         "x": 840,
         "y": 680
     },
     "436": {
-        "key": "pufflewild",
+        "key": "PuffleWild",
         "path": "pufflewild/PuffleWild",
         "x": 840,
         "y": 680
@@ -150,7 +156,7 @@
         "y": 720
     },
     "804": {
-        "key": "boiler",
+        "key": "Boiler",
         "path": "boiler/Boiler",
         "x": 780,
         "y": 400

@@ -8,6 +8,12 @@
             },
             {
                 "type": "multiatlas",
+                "url": "assets/media/interface/menus/login/create.json",
+                "path": "assets/media/interface/menus/login/",
+                "key": "create"
+            },
+            {
+                "type": "multiatlas",
                 "url": "assets/media/interface/game/iglooedit/iglooedit.json",
                 "path": "assets/media/interface/game/iglooedit/",
                 "key": "iglooedit"
@@ -45,6 +51,12 @@
                 "url": "assets/media/interface/game/main/main-anims.json",
                 "type": "animation",
                 "key": "main-anims"
+            },
+            {
+                "type": "multiatlas",
+                "url": "assets/media/interface/windows/notenoughcoins/notenoughcoins.json",
+                "path": "assets/media/interface/windows/notenoughcoins",
+                "key": "notenoughcoins"
             },
             {
                 "type": "multiatlas",

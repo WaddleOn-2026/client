@@ -872,6 +872,7 @@ export default class Map extends BaseDynamicWidget {
         // games_pizza (components)
         const games_pizzaButton = new Button(games_pizza);
         games_pizzaButton.spriteName = "games/pizza";
+        games_pizzaButton.callback = () => this.onRoomClick(330);
         games_pizzaButton.activeFrame = false;
         const games_pizzaShowHint = new ShowHint(games_pizza);
         games_pizzaShowHint.text = "pizzatron";
@@ -1210,7 +1211,7 @@ export default class Map extends BaseDynamicWidget {
             if (section === 'pets') {
                 this.nav_puffle.setVisible(false);
             }
-            
+
             this.tint.setVisible(false);
 
             return;

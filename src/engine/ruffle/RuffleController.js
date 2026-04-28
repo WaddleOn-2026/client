@@ -7,6 +7,7 @@ const gamesPath = `${basePath}games/`
 const keys = [
     'getGamesPath',
     'getMyPlayer',
+    'getMyPlayerNickname',
     'getMyPlayerHex',
     'getMyPlayerId',
     'getPlayerObjectById',
@@ -26,9 +27,11 @@ export default class RuffleController extends BaseScene {
         this.container = null
 
         this.path = ''
-        this.gameRoomId = null
-        this.gameSessionId = null
-        this.pendingGameStart = null
+        this.as3 = null
+        this.gameStartParams = {}
+        this.loadGameStartTime = 0
+        this.gameName = ''
+        this.myStampsByIds = []
 
         // Object accessed from Flash ExternalInterface
         window.ruffle = {
@@ -50,6 +53,10 @@ export default class RuffleController extends BaseScene {
 
             getMyPlayer: () => {
                 return this.clientObject
+            },
+
+            getMyPlayerNickname: () => {
+                return this.client.penguin.username
             },
 
             getMyPlayerHex: () => {
@@ -78,18 +85,9 @@ export default class RuffleController extends BaseScene {
                 return true
             },
 
-            sendGameOver: (obj = {}) => {
-                const coins = this.getGameOverCoins(obj)
-
-                if (coins === null) {
-                    return
-                }
-
-                this.network.send('game_over', {
-                    sessionId: this.gameSessionId,
-                    roomId: this.gameRoomId,
-                    coins: coins
-                })
+            sendGameOver: (obj) => {
+                const coins = obj.coins ? obj.coins : obj[0] / 10
+                this.network.send('game_over', { coins: this.as3 ? coins / 10 : coins })
             },
 
             sendJoinLastRoom: () => {
@@ -138,6 +136,22 @@ export default class RuffleController extends BaseScene {
                 this.load.once(`filecomplete-audio-${music}`, () => {
                     this.playMusic(music)
                 })
+            },
+
+            getGameData: () => {
+                return {
+                    gameStartParams: this.gameStartParams,
+                    gamePath: this.path,
+                    isMusicMuted: this.soundManager?.muteMusic ?? false,
+                    loadGameStartTime: this.loadGameStartTime,
+                    gameName: this.gameName,
+                    assetsPath: window.location.origin + "/assets/media/flash",
+                    myStampsByIds: this.myStampsByIds,
+                }
+            },
+
+            getString: (string) => {
+                return this.getString(string)
             }
         }
     }
@@ -163,7 +177,7 @@ export default class RuffleController extends BaseScene {
         this.container.visible = false
 
         if (data?.path) {
-            this.bootGame(data.path, data.music, data.gameId)
+            this.bootGame(data.path, data.music, data.as3)
         }
     }
 
@@ -176,56 +190,15 @@ export default class RuffleController extends BaseScene {
         }
     }
 
-    bootGame(path, music, gameRoomId) {
+    bootGame(path, music, as3 = false) {
         this.path = `${gamesPath}${path}`
         this.music = music || 0
-        this.gameRoomId = gameRoomId
-
-        this.startGameSession()
+        this.as3 = as3
+        this.gameStartParams = {}
+        this.loadGameStartTime = Date.now()
+        this.gameName = path.split('/').pop()?.replace(/\.swf$/i, '') || ''
 
         this.events.once('update', () => this.boot())
-    }
-
-    startGameSession() {
-        this.gameSessionId = null
-
-        if (this.pendingGameStart) {
-            this.network.events.off('game_start', this.pendingGameStart)
-        }
-
-        this.pendingGameStart = (args) => {
-            if (args.roomId !== this.gameRoomId) {
-                return
-            }
-
-            this.gameSessionId = args.sessionId
-            this.pendingGameStart = null
-        }
-
-        this.network.events.once('game_start', this.pendingGameStart)
-        this.network.send('game_start', { roomId: this.gameRoomId })
-    }
-
-    getGameOverCoins(obj) {
-        let coins = null
-
-        if (obj && Object.prototype.hasOwnProperty.call(obj, 'coins')) {
-            coins = obj.coins
-        } else if (Array.isArray(obj) && obj.length) {
-            coins = obj[0] / 10
-        } else if (typeof obj === 'number') {
-            coins = obj
-        }
-
-        coins = Number(coins)
-
-        if (!Number.isFinite(coins)) {
-            return null
-        }
-
-        coins = Math.floor(coins)
-
-        return coins >= 0 ? coins : null
     }
 
     boot() {
@@ -235,7 +208,7 @@ export default class RuffleController extends BaseScene {
         this.container.setElement(this.player, this.playerStyle)
 
         this.player.load({
-            url: `${basePath}boot.swf`,
+            url: this.as3 ? `${basePath}game_launcher.swf` : `${basePath}boot.swf`,
             allowScriptAccess: true,
             menu: false,
             contextMenu: 'off',
@@ -254,13 +227,11 @@ export default class RuffleController extends BaseScene {
 
         this.path = null
         this.music = null
-        this.gameRoomId = null
-        this.gameSessionId = null
-
-        if (this.pendingGameStart) {
-            this.network.events.off('game_start', this.pendingGameStart)
-            this.pendingGameStart = null
-        }
+        this.as3 = null
+        this.gameStartParams = {}
+        this.loadGameStartTime = 0
+        this.gameName = ''
+        this.myStampsByIds = []
 
         this.removePlayer()
         this.resetDepth()

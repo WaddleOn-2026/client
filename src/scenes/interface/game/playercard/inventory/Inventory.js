@@ -15,12 +15,12 @@ export default class Inventory extends BaseContainer {
     constructor(scene, x, y) {
         super(scene, x ?? 760, y ?? 460);
 
-        /** @type {Phaser.GameObjects.Container} */
-        this.container;
         /** @type {Phaser.GameObjects.Image} */
         this.inventory_bg;
         /** @type {Phaser.GameObjects.Text} */
         this.active_text;
+        /** @type {Phaser.GameObjects.Container} */
+        this.container;
         /** @type {Phaser.GameObjects.Image} */
         this.arrow;
         /** @type {Phaser.GameObjects.Image[]} */
@@ -106,14 +106,14 @@ export default class Inventory extends BaseContainer {
         container.add(slot_1);
 
         // inventory_sort_button
-        const inventory_sort_button = scene.add.image(131, 553, "main", "inventory/sort-button");
+        const inventory_sort_button = scene.add.image(151, 553, "main", "inventory/sort-button");
         container.add(inventory_sort_button);
 
         // active_text
-        const active_text = scene.add.text(130, 553, "", {});
+        const active_text = scene.add.text(150, 553, "", {});
         active_text.setOrigin(0.5, 0.5);
         active_text.text = "All Items";
-        active_text.setStyle({ "align": "center", "color": "#000000ff", "fixedWidth":268,"fontFamily": "Arial", "fontSize": "24px" });
+        active_text.setStyle({ "align": "center", "color": "#000000ff", "fixedWidth": 268, "fontFamily": "Burbank Small", "fontSize": "23px" });
         container.add(active_text);
 
         // tab
@@ -225,9 +225,9 @@ export default class Inventory extends BaseContainer {
         const tab_handleSimpleButton = new SimpleButton(tab_handle);
         tab_handleSimpleButton.callback = () => { this.onTabClick() };
 
-        this.container = container;
         this.inventory_bg = inventory_bg;
         this.active_text = active_text;
+        this.container = container;
         this.arrow = arrow;
         this.slots = slots;
 

@@ -23,9 +23,10 @@
                     "type": "Image",
                     "id": "4de51a03-4141-4fa4-808a-259799e1861e",
                     "label": "notification",
+                    "scope": "CLASS",
                     "texture": {
                         "key": "main",
-                        "frame": "mail-new"
+                        "frame": "alert-new"
                     }
                 },
                 {
@@ -33,7 +34,7 @@
                     "id": "64cc240f-1180-4bd4-8101-30a53b99da92",
                     "label": "count",
                     "scope": "CLASS",
-                    "y": -2,
+                    "x": 4,
                     "originX": 0.5,
                     "originY": 0.5,
                     "fixedWidth": 40,
@@ -47,8 +48,8 @@
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
         "version": 5
     }

@@ -73,8 +73,8 @@ export default class AgentLobbyMulti extends RoomScene {
 		/* START-USER-CTR-CODE */
 		this.roomTriggers = {
             'village': () => this.triggerRoom(200, 1140, 610),
-			'phone': () => !this.isEPFAgent ? null : null, // this.interface.loadWidget('EPFRecluitment')
-			'agentcom': () => this.isEPFAgent ? null : null // this.triggerRoom(323, 1260, 380)
+			'phone': () => !this.isEPFAgent ? this.phoneTrigger() : null,
+			'agentcom': () => this.isEPFAgent ? this.triggerRoom(323, 1260, 380) : null
         }
 
 		this.tvClick = 0;
@@ -83,6 +83,8 @@ export default class AgentLobbyMulti extends RoomScene {
 		this.phonePendingClose = false;
 
 		this.EPFisOpening = false;
+		this.EPFisFirstOpening = false;
+		this.EPFisFirstOpeningDone = false;
 		this.EPFisClosing = false;
 		this.EPFisHovering = false;
 		/* END-USER-CTR-CODE */
@@ -633,7 +635,7 @@ export default class AgentLobbyMulti extends RoomScene {
 	/* START-USER-CODE */
 
 	get isEPFAgent() {
-		return this.world.client.agentStatus === 1;
+		return this.world.client.agentStatus
 	}
 
 	create() {
@@ -654,7 +656,47 @@ export default class AgentLobbyMulti extends RoomScene {
 			this.phone_hit.visible = false;
 		}
 
+		this.events.on('update', this.onUpdateLockPhone, this);
 		this.animateDots();
+	}
+
+	phoneTrigger() {
+		this.wall.stop();
+		this.phone1.stop();
+		this.wall.setFrame("wall/wall0001");
+		this.phone1.setFrame("phone1/phone10001");
+		this.pinPhoneToOpenFrame();
+		this.interface.loadWidget('EPFRecruitment');
+	}
+
+	onEPFRecruitmentDeclined() {
+		this.wall.play('phoneWall');
+		this.phone1.play('phoneOn');
+		this.startClosing('screenClosing');
+	}
+
+	onEPFRecruitmentAccepted() {
+		this.wall.stop();
+		this.phone1.stop();
+		this.phone_hit.visible = false;
+		this.epf_hit.visible = true;
+		this.phone1_overlay.visible = false;
+		this.startClosing('screenClosing');
+		this.EPFisFirstOpening = true;
+		this.EPFisOpening = true;
+
+		this.phone2.play('bushOpeningFirstTime');
+		this.phone3_top.play('secretOpeningFirstTime');
+		this.phone3_middle_overlay.play('secretOpeningFirstTime2');
+		this.phone3_middle.play('secretOpeningFirstTime1');
+
+		this.phone2.once('animationcomplete', () => {
+			this.EPFisFirstOpening = false;
+			this.EPFisFirstOpeningDone = true;
+			this.EPFisOpening = false;
+			this.setOpenFrame();
+			this.phone3_middle_overlay.visible = true;
+		})
 	}
 
 	animateDots() {
@@ -702,9 +744,31 @@ export default class AgentLobbyMulti extends RoomScene {
 
 	// epf functions
 
+	getEPFFrameNumber() {
+		return parseInt(this.phone2.frame.name.slice(-4));
+	}
+
+	isEPFOpenFrame() {
+		return this.getEPFFrameNumber() === 75;
+	}
+
+	isEPFClosedFrame() {
+		const frame = this.getEPFFrameNumber();
+		return frame <= 11 || frame >= 210;
+	}
+
 	onEPFOver() {
+		if (this.EPFisFirstOpening) {
+			this.EPFisHovering = true;
+			this.phone3_middle_overlay.visible = false;
+			return;
+		}
+
 		this.EPFisHovering = true;
 		this.phone3_middle_overlay.visible = false;
+		if (this.EPFisFirstOpeningDone) {
+			if (!this.EPFisClosing && !this.EPFisOpening && this.isEPFOpenFrame()) return;
+		}
 
 		if (this.EPFisClosing) {
 			const frame = parseInt(this.phone3_top.frame.name.slice(-4));
@@ -776,7 +840,6 @@ export default class AgentLobbyMulti extends RoomScene {
 
 		this.phone2.once('animationcomplete', () => {
 			this.EPFisOpening = false;
-
 			if (this.EPFisHovering) {
 				this.setOpenFrame();
 				return;
@@ -791,6 +854,7 @@ export default class AgentLobbyMulti extends RoomScene {
 		this.phone3_middle_overlay.visible = true;
 
 		if (this.EPFisOpening) return;
+		if (!this.EPFisClosing && this.isEPFClosedFrame()) return;
 		this.playClosing();
 	}
 
@@ -817,6 +881,11 @@ export default class AgentLobbyMulti extends RoomScene {
 	// phone functions
 
 	onPhoneOver() {
+		if (this.isEPFRecruitmentVisible()) {
+			this.pinPhoneToOpenFrame();
+			return;
+		}
+
 		this.phone1_overlay.visible = true;
 		this.phone_overlay.visible = true;
 		this.phonePendingClose = false;
@@ -881,16 +950,28 @@ export default class AgentLobbyMulti extends RoomScene {
 	}
 
 	onPhoneOut() {
+		if (this.isEPFRecruitmentVisible()) {
+			this.pinPhoneToOpenFrame();
+			return;
+		}
+
 		this.phone1_overlay.visible = false;
 		this.phone_overlay.visible = false;
 		this.phonePendingClose = true;
 		if (this.phoneState === 'open') this.startClosing();
 	}
 
-	startClosing() {
+	startClosing(preferredAnim = 'screenClosingSoon') {
+		if (this.isEPFRecruitmentVisible()) {
+			this.pinPhoneToOpenFrame();
+			return;
+		}
+
 		this.phoneState = 'closing';
 		this.clearAnimEvents();
-		this.syncPlay('screenClosingSoon');
+
+		const closingAnim = this.anims.exists(preferredAnim) ? preferredAnim : 'screenClosingSoon';
+		this.syncPlay(closingAnim);
 		this.phone.once('animationcomplete', () => {
 			this.phoneState = 'closed';
 			this.phonePendingClose = false;
@@ -928,6 +1009,26 @@ export default class AgentLobbyMulti extends RoomScene {
 	clearAnimEvents() {
 		this.phone.off('animationcomplete');
 		this.phone_overlay.off('animationcomplete');
+	}
+
+	onUpdateLockPhone() {
+		if (this.isEPFRecruitmentVisible()) {
+			this.pinPhoneToOpenFrame();
+		}
+	}
+
+	pinPhoneToOpenFrame() {
+		this.phonePendingClose = false;
+		this.phoneState = 'open';
+		this.clearAnimEvents();
+		this.phone.stop();
+		this.phone_overlay.stop();
+		this.syncFrame('phone/phone0044');
+	}
+
+	isEPFRecruitmentVisible() {
+		const widget = this.interface.widgets.getWidget('EPFRecruitment');
+		return !!widget?.visible;
 	}
 
 	/* END-USER-CODE */

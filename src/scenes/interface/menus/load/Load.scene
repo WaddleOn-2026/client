@@ -34,70 +34,119 @@
             "id": "cc4e3627-2803-4fac-b06d-a576ca441cee",
             "label": "text",
             "scope": "CLASS",
-            "components": [],
             "x": 760,
-            "y": 520,
+            "y": 633,
             "originX": 0.5,
             "fixedWidth": 800,
             "fixedHeight": 40,
             "align": "center",
-            "fontFamily": "Arial",
+            "fontFamily": "Burbank Small",
             "fontSize": "32px"
+        },
+        {
+            "type": "Sprite",
+            "id": "29289e9e-4c9f-49eb-aa2e-e112c7cd1778",
+            "label": "cart_surfer",
+            "scope": "CLASS",
+            "texture": {
+                "key": "load",
+                "frame": "cart_surfer/cart_surfer0001"
+            },
+            "x": 765,
+            "y": 368
+        },
+        {
+            "type": "Sprite",
+            "id": "791afb02-043c-4a3a-b7c8-bc1fb7e680c8",
+            "label": "pizza_toss",
+            "scope": "CLASS",
+            "texture": {
+                "key": "load",
+                "frame": "pizza_toss/pizza_toss0054"
+            },
+            "x": 755,
+            "y": 296,
+            "visible": false
+        },
+        {
+            "type": "Sprite",
+            "id": "fe573d01-6ef5-4495-98cb-be90f0f8eff3",
+            "label": "snow_shovel",
+            "scope": "CLASS",
+            "texture": {
+                "key": "load",
+                "frame": "snow_shovel/snow_shovel0001"
+            },
+            "x": 824,
+            "y": 401.5,
+            "visible": false
+        },
+        {
+            "type": "Image",
+            "id": "71d96aed-99cb-444b-b880-a66d310d4095",
+            "label": "logo",
+            "scope": "CLASS",
+            "texture": {
+                "key": "load",
+                "frame": "logo"
+            },
+            "x": 760,
+            "y": 480,
+            "visible": false
         },
         {
             "type": "Container",
             "id": "f544c8c5-65b2-4a7c-bba8-f46f0d094bb3",
             "label": "bar",
             "scope": "CLASS",
-            "components": [],
-            "x": 760,
-            "y": 480,
+            "x": 768,
+            "y": 553,
             "list": [
                 {
-                    "type": "Rectangle",
-                    "id": "e1f7ce5b-a300-4482-9247-33e878e7212e",
+                    "type": "Image",
+                    "id": "7d303d64-f6b5-4a10-a5cc-d8e62832e808",
                     "label": "outline",
-                    "components": [],
-                    "strokeColor": "#006699",
-                    "lineWidth": 4,
-                    "isStroked": true,
-                    "width": 200,
-                    "height": 40
+                    "texture": {
+                        "key": "load",
+                        "frame": "outline"
+                    },
+                    "x": -8,
+                    "y": 43
                 },
                 {
-                    "type": "Rectangle",
-                    "id": "2a6d34d0-56ad-44c0-8657-af8aa9ad2e9c",
+                    "type": "Image",
+                    "id": "50cdab11-3d91-4f3d-b44b-0e485fd6c112",
                     "label": "progress",
                     "scope": "CLASS",
-                    "components": [],
-                    "x": -90,
+                    "texture": {
+                        "key": "load",
+                        "frame": "progress"
+                    },
+                    "x": -71.5,
+                    "y": 41.5,
                     "scaleX": 0,
-                    "originX": 0,
-                    "isFilled": true,
-                    "width": 180,
-                    "height": 20
+                    "originX": 0
+                },
+                {
+                    "type": "Image",
+                    "id": "fab30d32-77eb-4780-941d-dba5444c50bc",
+                    "label": "spinner",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "load",
+                        "frame": "spinner"
+                    },
+                    "x": -93.5,
+                    "y": 43
                 }
             ]
-        },
-        {
-            "type": "Image",
-            "id": "fab30d32-77eb-4780-941d-dba5444c50bc",
-            "label": "spinner",
-            "scope": "CLASS",
-            "components": [],
-            "texture": {
-                "key": "load",
-                "frame": "spinner"
-            },
-            "x": 760,
-            "y": 400
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     }
 }

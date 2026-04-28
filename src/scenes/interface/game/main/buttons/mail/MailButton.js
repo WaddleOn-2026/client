@@ -20,7 +20,7 @@ export default class MailButton extends BaseContainer {
         this.add(button);
 
         // notification
-        const notification = new MailNotification(scene, 30, -17);
+        const notification = new MailNotification(scene, 25, -16);
         notification.visible = false;
         this.add(notification);
 

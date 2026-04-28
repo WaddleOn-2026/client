@@ -21,7 +21,7 @@
                 "Button"
             ],
             "Button.spriteName": "buy2",
-            "Button.callback": "() => this.interface.prompt.showItem(this.item)",
+            "Button.callback": "() => this.showItem()",
             "texture": {
                 "key": "clothingcatalog",
                 "frame": "buy2"
@@ -32,10 +32,10 @@
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     },
     "prefabProperties": [
         {

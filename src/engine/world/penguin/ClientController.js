@@ -20,6 +20,8 @@ export default class ClientController {
         this.joinTime = user.joinTime
         this.agentStatus = user.agentStatus
 
+        this.connectDisneyFriendsEarly()
+
         this.iglooOpen = false
 
         this.lastRoom
@@ -56,10 +58,20 @@ export default class ClientController {
         }
 
         this.lockRotation = false
+        this.lastDisneyPointerDown = false
 
         this.input.on('pointermove', (pointer) => this.onPointerMove(pointer))
 
         this.input.keyboard.on('keydown', (event) => this.onKeyDown(event))
+
+        // Listen for HUD pointer events to prevent movement blocking
+        document.addEventListener('disneyUIPointerDown', (e) => {
+            this.lastDisneyPointerDown = e.detail?.isDisneyClick || false
+        }, true)
+    }
+
+    connectDisneyFriendsEarly() {
+        this.interface.buddies?.connectDisneyFriendsEarly(this.id, this.buddies)
     }
 
     get isTweening() {
@@ -139,6 +151,12 @@ export default class ClientController {
             return
         }
 
+        // Don't move if clicking on HUD elements
+        if (this.lastDisneyPointerDown) {
+            this.lastDisneyPointerDown = false
+            return
+        }
+
         // Block movement when clicking a button
         if (target[0] && target[0].isButton) {
             return
@@ -148,6 +166,18 @@ export default class ClientController {
     }
 
     onKeyDown(event) {
+        const activeElement = document.activeElement
+
+        if (activeElement) {
+            const tagName = activeElement.tagName?.toLowerCase?.() || ''
+            const isEditable = activeElement.isContentEditable || ['input', 'textarea', 'select', 'button'].includes(tagName)
+            const isDisneyUi = activeElement.closest?.('#D_F') || activeElement.closest?.('#D_F_AddFriendPanel') || activeElement.closest?.('#D_F_FriendSection')
+
+            if (isEditable || isDisneyUi) {
+                return
+            }
+        }
+
         let key = event.key.toLowerCase()
 
         if (this.emoteKeyPressed) {

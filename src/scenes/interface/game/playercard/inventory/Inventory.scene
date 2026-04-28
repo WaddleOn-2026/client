@@ -19,7 +19,6 @@
             "type": "Container",
             "id": "756cf99e-60b7-437d-b065-1538e6f59923",
             "label": "container_1",
-            "components": [],
             "x": 760,
             "y": 460,
             "list": [
@@ -28,7 +27,6 @@
                     "id": "eae4d995-d616-4c16-8c52-98e843ce92a3",
                     "label": "container",
                     "scope": "CLASS",
-                    "components": [],
                     "x": -56,
                     "y": -272,
                     "visible": false,
@@ -38,7 +36,6 @@
                             "id": "f20da11a-78aa-4baf-ac70-37e03e3cd66c",
                             "label": "inventory_bg",
                             "scope": "CLASS",
-                            "components": [],
                             "texture": {
                                 "key": "main",
                                 "frame": "inventory/bg"
@@ -50,7 +47,6 @@
                             "type": "Image",
                             "id": "d4dec657-fcbd-4344-a016-ccc04f1a99d9",
                             "label": "inventory_scroll",
-                            "components": [],
                             "texture": {
                                 "key": "main",
                                 "frame": "inventory/scroll"
@@ -78,7 +74,6 @@
                             "type": "Image",
                             "id": "bf4588bb-b113-44cd-9dc1-06f94cb2d3bc",
                             "label": "grey_arrow_1",
-                            "components": [],
                             "texture": {
                                 "key": "main",
                                 "frame": "grey-arrow"
@@ -107,7 +102,6 @@
                             "type": "Image",
                             "id": "d6e0be58-df01-418e-a4ca-3f1654bbdfd8",
                             "label": "grey_arrow",
-                            "components": [],
                             "texture": {
                                 "key": "main",
                                 "frame": "grey-arrow"
@@ -328,7 +322,7 @@
                                 "key": "main",
                                 "frame": "inventory/sort-button"
                             },
-                            "x": 131,
+                            "x": 151,
                             "y": 553
                         },
                         {
@@ -336,16 +330,15 @@
                             "id": "4b101eea-f513-4768-87a2-2fc527df43e5",
                             "label": "active_text",
                             "scope": "CLASS",
-                            "components": [],
-                            "x": 130,
+                            "x": 150,
                             "y": 553,
                             "originX": 0.5,
                             "originY": 0.5,
                             "text": "All Items",
                             "fixedWidth": 268,
                             "align": "center",
-                            "fontFamily": "Arial",
-                            "fontSize": "24px",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "23px",
                             "color": "#000000ff"
                         }
                     ]
@@ -354,7 +347,6 @@
                     "type": "Container",
                     "id": "e8832f40-f7c5-4dcc-a31d-a8c8c5488162",
                     "label": "tab",
-                    "components": [],
                     "x": 369,
                     "y": -156,
                     "list": [
@@ -379,7 +371,6 @@
                             "id": "52c457ab-fc2c-4c34-8c62-d5a976701bdd",
                             "label": "arrow",
                             "scope": "CLASS",
-                            "components": [],
                             "texture": {
                                 "key": "main",
                                 "frame": "tab-arrow"
@@ -393,10 +384,10 @@
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     },
     "lists": [
         {

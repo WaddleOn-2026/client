@@ -93,8 +93,8 @@
                     ],
                     "label": "buttons",
                     "scope": "CLASS",
-                    "x": 0,
-                    "y": 255,
+                    "x": -30,
+                    "y": 263,
                     "visible": false
                 },
                 {
@@ -104,8 +104,35 @@
                     "scope": "CLASS",
                     "x": -13,
                     "y": 255,
-                    "visible": false,
                     "list": [
+                        {
+                            "type": "Image",
+                            "id": "d46b469b-3080-45c5-b89f-083494f8c07b",
+                            "label": "stamps_button",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "blue-button",
+                            "ShowHint.text": "stamp_book_hint",
+                            "texture": {
+                                "key": "main",
+                                "frame": "blue-button"
+                            },
+                            "x": -167,
+                            "y": 28
+                        },
+                        {
+                            "type": "Image",
+                            "id": "fd6ab23e-b361-40de-8fad-43dd22a8526c",
+                            "label": "stamps_icon",
+                            "texture": {
+                                "key": "main",
+                                "frame": "stamps-icon"
+                            },
+                            "x": -167,
+                            "y": 28
+                        },
                         {
                             "type": "Image",
                             "id": "6e0b3192-1f75-484c-ba84-d76ccd3a3345",
@@ -114,20 +141,37 @@
                                 "key": "main",
                                 "frame": "card-coin"
                             },
-                            "x": 177
+                            "x": -168,
+                            "y": -26
                         },
                         {
                             "type": "Text",
                             "id": "41323b7b-a2e7-4992-b3c1-b2c6e3078c0e",
                             "label": "coins",
                             "scope": "CLASS",
+                            "x": 17,
+                            "y": -19,
                             "originX": 0.5,
                             "originY": 0.5,
                             "text": "Your Coins: 000000",
                             "fixedWidth": 300,
-                            "align": "right",
-                            "fontFamily": "Arial",
-                            "fontSize": "24px",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "21.4px",
+                            "color": "#000000ff"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "3c49820f-cacb-4d22-a9b1-ef45110198fa",
+                            "label": "stamps",
+                            "scope": "CLASS",
+                            "x": 17,
+                            "y": 27,
+                            "originX": 0.5,
+                            "originY": 0.5,
+                            "text": "Your Stamps: 355/355",
+                            "fixedWidth": 300,
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "21.4px",
                             "color": "#000000ff"
                         }
                     ]
@@ -140,12 +184,11 @@
                     "y": -238,
                     "originX": 0.5,
                     "originY": 0.5,
-                    "text": "Username",
+                    "text": "Nickname",
                     "fixedWidth": 360,
                     "align": "center",
-                    "fontFamily": "Arial",
-                    "fontSize": "32px",
-                    "fontStyle": "bold",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "35px",
                     "color": "#000000ff"
                 },
                 {
@@ -161,8 +204,8 @@
                         "key": "main",
                         "frame": "blue-button"
                     },
-                    "x": 177,
-                    "y": -237
+                    "x": 176,
+                    "y": -239
                 },
                 {
                     "type": "Image",
@@ -172,8 +215,8 @@
                         "key": "main",
                         "frame": "blue-x"
                     },
-                    "x": 177,
-                    "y": -239
+                    "x": 176,
+                    "y": -241
                 },
                 {
                     "prefabId": "676b9d5e-1fcd-4a27-8667-0f19254fc582",
@@ -185,7 +228,7 @@
                     ],
                     "label": "inventorySort",
                     "scope": "CLASS",
-                    "x": 434,
+                    "x": 456,
                     "y": 315,
                     "visible": false
                 },
@@ -208,7 +251,7 @@
                     "id": "0270725c-cb9f-492d-a380-eccdd9275d1a",
                     "label": "badge",
                     "scope": "CLASS",
-                    "x": -153,
+                    "x": -156,
                     "y": -240,
                     "list": [
                         {

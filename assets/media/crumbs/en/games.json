@@ -22,8 +22,8 @@
         "music": 103
     },
     "905": {
-        "key": "mine",
-        "path": "mine/bootstrap.swf",
+        "key": "cart",
+        "path": "cart/bootstrap.swf",
         "music": 105
     },
     "906": {
@@ -92,9 +92,22 @@
         "key": "mission11",
         "path": "quests/q11/quest.swf"
     },
+    "928": {
+        "key": "rescue",
+        "path": "rescue/bootstrap.swf"
+    },
     "951": {
         "key": "Sensei",
         "path": "sensei/Sensei"
+    },
+    "952": {
+        "key": "dancing",
+        "path": "dancing/dance.swf"
+    },
+    "959": {
+        "key": "smoothie",
+        "path": "smoothie/smoothie.swf",
+        "as3": true
     },
     "998": {
         "key": "card",

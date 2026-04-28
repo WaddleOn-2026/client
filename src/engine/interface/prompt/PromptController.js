@@ -4,6 +4,7 @@ import ItemPrompt from '@scenes/interface/prompts/ItemPrompt'
 import InputPrompt from '@scenes/interface/prompts/InputPrompt'
 import LoadingPrompt from '@scenes/interface/prompts/LoadingPrompt'
 import WindowPrompt from '@scenes/interface/prompts/WindowPrompt'
+import NotEnoughCoins from '@scenes/interface/prompts/NotEnoughCoins'
 
 import MailErrorPrompt from '@scenes/interface/prompts/MailErrorPrompt'
 import MailSuccessPrompt from '@scenes/interface/prompts/MailSuccessPrompt'
@@ -26,6 +27,7 @@ export default class PromptController {
         this.input = this.createPrompt(InputPrompt)
         this.loading = this.createPrompt(LoadingPrompt)
         this.window = this.createPrompt(WindowPrompt)
+        this.notEnoughCoins = this.createPrompt(NotEnoughCoins)
 
         this.mailError = this.createPrompt(MailErrorPrompt)
         this.mailSuccess = this.createPrompt(MailSuccessPrompt)
@@ -50,6 +52,10 @@ export default class PromptController {
 
     showCoin(coins = 0) {
         this.coin.show(coins)
+    }
+
+    showNotEnoughCoins() {
+        this.notEnoughCoins.show()
     }
 
     showError(text, buttonText = 'Okay', callback = () => this.error.close()) {

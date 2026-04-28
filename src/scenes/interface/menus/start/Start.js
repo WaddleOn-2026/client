@@ -34,16 +34,10 @@ export default class Start extends BaseScene {
         const blogButton = this.add.image(364, 812, "start", "blog");
 
         // createButton
-        const createButton = this.add.image(1115, 777, "start", "create-button");
-
-        // memberButton
-        const memberButton = this.add.image(1115, 861, "start", "member-button");
+        const createButton = this.add.image(1115, 826, "start", "create-button");
 
         // penguin_1
-        this.add.image(1281, 771, "start", "penguin-1");
-
-        // penguin_2
-        this.add.image(1274, 855, "start", "penguin-2");
+        this.add.image(1281, 820, "start", "penguin-1");
 
         // startButton
         const startButton = this.add.sprite(760, 826, "start", "start-button");
@@ -52,7 +46,9 @@ export default class Start extends BaseScene {
         this.add.image(760, 826, "start", "start-text");
 
         // logo
-        this.add.image(760, 682, "start", "logo");
+        const logo = this.add.image(760, 682, "load", "logo");
+        logo.scaleX = 0.35;
+        logo.scaleY = 0.35;
 
         // blogButton (components)
         const blogButtonSimpleButton = new SimpleButton(blogButton);
@@ -63,11 +59,6 @@ export default class Start extends BaseScene {
         createButtonButton.spriteName = "create-button";
         createButtonButton.callback = () => this.onCreateClick();
         createButtonButton.activeFrame = false;
-
-        // memberButton (components)
-        const memberButtonButton = new Button(memberButton);
-        memberButtonButton.spriteName = "member-button";
-        memberButtonButton.activeFrame = false;
 
         // startButton (components)
         const startButtonButton = new Button(startButton);
@@ -90,7 +81,7 @@ export default class Start extends BaseScene {
     }
 
     onCreateClick() {
-        window.location.href = '/create'
+        this.scene.start('Create')
     }
 
     /* END-USER-CODE */

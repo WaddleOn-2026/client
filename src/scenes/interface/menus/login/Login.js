@@ -207,7 +207,8 @@ export default class Login extends BaseScene {
     }
 
     onCreateClick() {
-        window.location.href = '/create'
+        this.network.disconnect()
+        this.scene.start('Create')
     }
 
     onBackClick() {

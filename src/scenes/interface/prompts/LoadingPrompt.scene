@@ -17,7 +17,6 @@
             "type": "Container",
             "id": "0dbce095-60e3-4417-b7f4-134ce284e792",
             "label": "container_1",
-            "components": [],
             "x": 760,
             "y": 480,
             "visible": false,
@@ -70,7 +69,6 @@
                     "type": "Image",
                     "id": "96a157d2-67c9-4770-9590-c2e44605885c",
                     "label": "blueX",
-                    "components": [],
                     "texture": {
                         "key": "main",
                         "frame": "blue-x"
@@ -79,73 +77,73 @@
                     "y": -275
                 },
                 {
-                    "type": "Container",
-                    "id": "578b374e-371d-43b9-9898-9e203a556891",
-                    "label": "bar",
-                    "scope": "CLASS",
-                    "components": [],
-                    "y": -21,
-                    "list": [
-                        {
-                            "type": "Rectangle",
-                            "id": "0740f5e9-0961-4c9d-bbde-926a6ac50726",
-                            "label": "outline",
-                            "components": [],
-                            "strokeColor": "#006699",
-                            "lineWidth": 4,
-                            "isStroked": true,
-                            "width": 200,
-                            "height": 40
-                        },
-                        {
-                            "type": "Rectangle",
-                            "id": "6f6dacbc-3648-4ba1-955b-1638f5db2b86",
-                            "label": "progress",
-                            "scope": "CLASS",
-                            "components": [],
-                            "x": -90,
-                            "scaleX": 0,
-                            "originX": 0,
-                            "isFilled": true,
-                            "width": 180,
-                            "height": 20
-                        }
-                    ]
-                },
-                {
                     "type": "Text",
                     "id": "aa6732d4-6cf7-46f1-bfd1-bfae968b52f7",
                     "label": "text",
                     "scope": "CLASS",
-                    "components": [],
                     "y": 19,
                     "originX": 0.5,
                     "fixedWidth": 800,
                     "fixedHeight": 40,
                     "align": "center",
-                    "fontFamily": "Arial",
+                    "fontFamily": "Burbank Small",
                     "fontSize": "32px"
                 },
                 {
-                    "type": "Image",
-                    "id": "3249e9f3-3394-4340-be97-9c6fe1f04575",
-                    "label": "spinner",
+                    "type": "Container",
+                    "id": "bb06d6b3-7d64-4e70-8615-deedcc0b3a6f",
+                    "label": "bar",
                     "scope": "CLASS",
-                    "components": [],
-                    "texture": {
-                        "key": "load",
-                        "frame": "spinner"
-                    },
-                    "y": -101
+                    "x": 8,
+                    "y": -78,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "3e2591b3-95c9-40cc-ae3b-bb306ccdfe5c",
+                            "label": "outline",
+                            "texture": {
+                                "key": "load",
+                                "frame": "outline"
+                            },
+                            "x": -8,
+                            "y": 43
+                        },
+                        {
+                            "type": "Image",
+                            "id": "436f7ba4-4568-4b6f-8f9b-344d8a78fd51",
+                            "label": "progress",
+                            "scope": "CLASS",
+                            "texture": {
+                                "key": "load",
+                                "frame": "progress"
+                            },
+                            "x": -71.5,
+                            "y": 41.5,
+                            "scaleX": 0,
+                            "originX": 0
+                        },
+                        {
+                            "type": "Image",
+                            "id": "f182f6d4-b31a-4752-bf4d-996481738155",
+                            "label": "spinner",
+                            "scope": "CLASS",
+                            "texture": {
+                                "key": "load",
+                                "frame": "spinner"
+                            },
+                            "x": -93.5,
+                            "y": 43
+                        }
+                    ]
                 }
             ]
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     }
 }

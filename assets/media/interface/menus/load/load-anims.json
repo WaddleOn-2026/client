@@ -1,0 +1,896 @@
+{
+    "anims": [
+        {
+            "key": "cart_surfer",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0021",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0041",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0042",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0043",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0044",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0045",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0046",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0047",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0048",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0049",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0050",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0051",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0052",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0053",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "cart_surfer/cart_surfer0054",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "snow_shovel",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "snow_shovel/snow_shovel0016",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "pizza_toss",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0021",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0041",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0042",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0043",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0044",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0045",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0046",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0047",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0048",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0049",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0050",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0051",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0052",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0053",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0054",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0055",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0056",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0057",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0058",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0059",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0060",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0061",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0062",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0063",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0064",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0065",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0066",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0067",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0068",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0069",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0070",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0071",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "load",
+                    "frame": "pizza_toss/pizza_toss0072",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        }
+    ],
+    "globalTimeScale": 1,
+    "meta": {
+        "app": "Phaser Editor 2D v3",
+        "contentType": "Phaser v3 Animations"
+    },
+    "settings": {
+        "sourceLang": "JAVA_SCRIPT",
+        "esModule": false,
+        "generateCode": false
+    }
+}

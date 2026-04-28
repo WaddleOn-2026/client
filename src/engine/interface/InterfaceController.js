@@ -5,6 +5,7 @@ import Hint from '@scenes/interface/game/hint/Hint'
 import PromptController from './prompt/PromptController'
 import WidgetManager from './widget/WidgetManager'
 import PaperDollLoader from '@engine/loaders/PaperDollLoader'
+import BuddiesController from './buddies/BuddiesController'
 
 
 const Status = Phaser.Scenes
@@ -21,6 +22,8 @@ export default class InterfaceController extends BaseScene {
 
         this.widgets = new WidgetManager(this)
         this.add.existing(this.widgets)
+
+        this.buddies = new BuddiesController(this)
 
         drawFrame(this)
 
@@ -42,13 +45,18 @@ export default class InterfaceController extends BaseScene {
         return this.scene.get('IglooEdit')
     }
 
-    showLoading(text = '', showBar = false) {
+    showLoading(text = '', showBar = false, isLogoScreen = false) {
         if (this.scene.isActive(this.loading)) {
-            this.loading.setContent(text, showBar)
+            this.loading.setContent(text, showBar, isLogoScreen)
 
         } else {
             this.hideInterface()
-            this.runScene(this.loading, { text, showBar })
+
+            if (isLogoScreen) {
+                this.loading.logoRequested = true
+            }
+
+            this.runScene(this.loading, { text, showBar, isLogoScreen })
         }
     }
 
@@ -151,7 +159,6 @@ export default class InterfaceController extends BaseScene {
     updateBuddies() {
         if (this.main.scene.isActive()) {
             this.main.playerCard.updateButtons()
-            this.main.buddy.showPage()
         }
     }
 

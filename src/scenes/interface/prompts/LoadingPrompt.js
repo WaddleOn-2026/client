@@ -12,14 +12,14 @@ export default class LoadingPrompt extends BaseContainer {
 
         /** @type {Phaser.GameObjects.Rectangle} */
         this.bg;
-        /** @type {Phaser.GameObjects.Container} */
-        this.bar;
-        /** @type {Phaser.GameObjects.Rectangle} */
-        this.progress;
         /** @type {Phaser.GameObjects.Text} */
         this.text;
         /** @type {Phaser.GameObjects.Image} */
+        this.progress;
+        /** @type {Phaser.GameObjects.Image} */
         this.spinner;
+        /** @type {Phaser.GameObjects.Container} */
+        this.bar;
 
 
         this.visible = false;
@@ -45,33 +45,29 @@ export default class LoadingPrompt extends BaseContainer {
         const blueX = scene.add.image(295, -275, "main", "blue-x");
         this.add(blueX);
 
-        // bar
-        const bar = scene.add.container(0, -21);
-        this.add(bar);
-
-        // outline
-        const outline = scene.add.rectangle(0, 0, 200, 40);
-        outline.isStroked = true;
-        outline.strokeColor = 26265;
-        outline.lineWidth = 4;
-        bar.add(outline);
-
-        // progress
-        const progress = scene.add.rectangle(-90, 0, 180, 20);
-        progress.scaleX = 0;
-        progress.setOrigin(0, 0.5);
-        progress.isFilled = true;
-        bar.add(progress);
-
         // text
         const text = scene.add.text(0, 19, "", {});
         text.setOrigin(0.5, 0);
-        text.setStyle({ "align": "center", "fixedWidth":800,"fixedHeight":40,"fontFamily": "Arial", "fontSize": "32px" });
+        text.setStyle({ "align": "center", "fixedWidth": 800, "fixedHeight": 40, "fontFamily": "Burbank Small", "fontSize": "32px" });
         this.add(text);
 
+        // bar
+        const bar = scene.add.container(8, -78);
+        this.add(bar);
+
+        // outline
+        const outline = scene.add.image(-8, 43, "load", "outline");
+        bar.add(outline);
+
+        // progress
+        const progress = scene.add.image(-71.5, 41.5, "load", "progress");
+        progress.scaleX = 0;
+        progress.setOrigin(0, 0.5);
+        bar.add(progress);
+
         // spinner
-        const spinner = scene.add.image(0, -101, "load", "spinner");
-        this.add(spinner);
+        const spinner = scene.add.image(-93.5, 43, "load", "spinner");
+        bar.add(spinner);
 
         // block (components)
         new Interactive(block);
@@ -86,10 +82,10 @@ export default class LoadingPrompt extends BaseContainer {
         blueButtonButton.callback = () => this.close();
 
         this.bg = bg;
-        this.bar = bar;
-        this.progress = progress;
         this.text = text;
+        this.progress = progress;
         this.spinner = spinner;
+        this.bar = bar;
 
         /* START-USER-CTR-CODE */
 
