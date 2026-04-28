@@ -51,9 +51,13 @@ export default class RoomManager {
     addFlashGame(gameId, path, music) {
         this.removeCurrent()
 
-        this.scene.scene.run(this.scene.ruffle)
+        const ruffle = this.scene.ruffle
 
-        this.scene.ruffle.bootGame(path, music, gameId)
+        if (ruffle.scene.isActive()) {
+            ruffle.bootGame(path, music, gameId)
+        } else {
+            this.scene.scene.run('RuffleController', { path, music, gameId })
+        }
     }
 
     removeCurrent() {

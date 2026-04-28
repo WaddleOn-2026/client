@@ -150,7 +150,7 @@ export default class RuffleController extends BaseScene {
         return this.client.penguin.items.flat
     }
 
-    create() {
+    create(data) {
         window.RufflePlayer = window.RufflePlayer || {}
 
         this.playerStyle = {
@@ -161,6 +161,10 @@ export default class RuffleController extends BaseScene {
 
         this.container = this.add.dom(760, 480)
         this.container.visible = false
+
+        if (data?.path) {
+            this.bootGame(data.path, data.music, data.gameId)
+        }
     }
 
     update() {
