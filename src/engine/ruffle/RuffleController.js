@@ -87,7 +87,7 @@ export default class RuffleController extends BaseScene {
 
             sendGameOver: (obj) => {
                 const coins = obj.coins ? obj.coins : obj[0] / 10
-                this.network.send('game_over', { coins: this.as3 ? coins / 10 : coins  })
+                this.network.send('game_over', { coins: this.as3 ? coins / 10 : coins })
             },
 
             sendJoinLastRoom: () => {
@@ -140,13 +140,13 @@ export default class RuffleController extends BaseScene {
 
             getGameData: () => {
                 return {
-                    gameStartParams: this.gameStartParams, // add params in crumbs
+                    gameStartParams: this.gameStartParams,
                     gamePath: this.path,
                     isMusicMuted: this.soundManager?.muteMusic ?? false,
                     loadGameStartTime: this.loadGameStartTime,
                     gameName: this.gameName,
                     assetsPath: window.location.origin + "/assets/media/flash",
-                    myStampsByIds: this.myStampsByIds, // TODO: send minigame stamps
+                    myStampsByIds: this.myStampsByIds,
                 }
             },
 
@@ -164,7 +164,7 @@ export default class RuffleController extends BaseScene {
         return this.client.penguin.items.flat
     }
 
-    create() {
+    create(data) {
         window.RufflePlayer = window.RufflePlayer || {}
 
         this.playerStyle = {
@@ -175,6 +175,10 @@ export default class RuffleController extends BaseScene {
 
         this.container = this.add.dom(760, 480)
         this.container.visible = false
+
+        if (data?.path) {
+            this.bootGame(data.path, data.music, data.as3)
+        }
     }
 
     update() {

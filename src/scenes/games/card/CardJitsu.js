@@ -141,7 +141,7 @@ export default class CardJitsu extends GameScene {
         this.container = this.add.dom(760, 480)
         this.container.visible = false
 
-        this.battlesPath = 'assets/media/games/card/battles/'
+        this.battlesPath = '/assets/media/games/card/battles/'
 
         this.events.once('emulator_ready', this.onEmulatorReady, this)
 
@@ -222,14 +222,21 @@ export default class CardJitsu extends GameScene {
             pointerEvents: 'auto'
         })
 
-        // Position dom below canvas
-        this.game.domContainer.style.zIndex = -10
+        this.previousCanvasStyles = {
+            position: this.game.canvas.style.position,
+            zIndex: this.game.canvas.style.zIndex,
+            domZIndex: this.game.domContainer.style.zIndex
+        }
+
+        this.game.canvas.style.position = 'relative'
+        this.game.canvas.style.zIndex = 1
+        this.game.domContainer.style.zIndex = 0
 
         await player.load({
-            url: 'assets/media/games/card/battle.swf',
+            url: '/assets/media/games/card/battle.swf',
             allowScriptAccess: true,
             menu: false,
-            contextMenu: false,
+            contextMenu: 'off',
             scale: 'noborder',
             autoplay: 'on',
 
@@ -244,7 +251,16 @@ export default class CardJitsu extends GameScene {
         this.bg.visible = false
         this.container.visible = true
 
-        this.network.send('start_game')
+        this.startWhenBattleLoaderReady()
+    }
+
+    startWhenBattleLoaderReady(attempts = 20) {
+        if (typeof this.player?.loadBattle === 'function' || attempts <= 0) {
+            this.network.send('start_game')
+            return
+        }
+
+        this.time.delayedCall(50, () => this.startWhenBattleLoaderReady(attempts - 1))
     }
 
     getBattlesPath() {
@@ -491,7 +507,13 @@ export default class CardJitsu extends GameScene {
     }
 
     playBattle(battle, winSeat = null) {
-        this.player.loadBattle(battle, winSeat)
+        if (typeof this.player?.loadBattle === 'function') {
+            return this.player.loadBattle(battle, winSeat)
+        }
+
+        if (this.player?.ruffle) {
+            return this.player.ruffle().callExternalInterface('loadBattle', battle, winSeat)
+        }
     }
 
     createCard() {
@@ -647,7 +669,13 @@ export default class CardJitsu extends GameScene {
         this.events.off('remove_pick')
         this.events.off('powers_complete')
 
-        this.game.domContainer.style.zIndex = 'auto'
+        if (this.previousCanvasStyles) {
+            this.game.canvas.style.position = this.previousCanvasStyles.position
+            this.game.canvas.style.zIndex = this.previousCanvasStyles.zIndex
+            this.game.domContainer.style.zIndex = this.previousCanvasStyles.domZIndex
+        } else {
+            this.game.domContainer.style.zIndex = 'auto'
+        }
 
         this.world.client.sendJoinLastRoom()
     }

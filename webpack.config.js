@@ -2,6 +2,7 @@ const fs = require('fs')
 const path = require('path')
 
 const BannerPlugin = require('./webpack_plugins/BannerPlugin')
+const createAccountHandler = require('./utils/create-account-handler')
 const DefinePlugin = require('webpack').DefinePlugin
 const HtmlWebpackPlugin = require('html-webpack-plugin')
 const MiniCssExtractPlugin = require('mini-css-extract-plugin')
@@ -47,6 +48,11 @@ let config = {
                 ws: true
             }
         ],
+        setupMiddlewares: (middlewares, devServer) => {
+            devServer.app.post('/create/scripts/php/create.php', createAccountHandler())
+
+            return middlewares
+        },
         client: {
             overlay: false
         },
