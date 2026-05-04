@@ -49,7 +49,7 @@ export default class Preload extends BaseScene {
 
         this.scene.start('InterfaceController')
         this.scene.start('MemoryManager')
-        this.scene.start('Start')
+        this.scene.start('Login')
 
         this.interface.bringToTop()
     }
