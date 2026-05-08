@@ -11,7 +11,7 @@ export default class BuyButton extends BaseContainer {
         /** @type {Phaser.GameObjects.Text} */
         this.item_cost;
         /** @type {number} */
-        this.itemId = 0;
+        this._itemId = 0;
 
 
         // buy
@@ -28,12 +28,13 @@ export default class BuyButton extends BaseContainer {
         const buyButton = new Button(buy);
         buyButton.spriteName = "buy";
         buyButton.callback = () => this.showItem();
+        buyButton.pixelPerfect = true;
 
         this.item_cost = item_cost;
 
         /* START-USER-CTR-CODE */
 
-        this.updateItemData();
+        this.scene.events.once('update', () => this.updateItemData());
 
         /* END-USER-CTR-CODE */
     }
@@ -47,17 +48,25 @@ export default class BuyButton extends BaseContainer {
 
     set item(value) {
         this.itemId = value;
+    }
+
+    get itemId() {
+        return this._itemId;
+    }
+
+    set itemId(value) {
+        this._itemId = value;
         this.updateItemData();
     }
 
     updateItemData() {
-        this.itemData = this.crumbs.items[this.itemId];
-        if (this.itemData) this.item_cost.text = this.itemData.cost.toString();
+        this.itemData = this.crumbs.items[this._itemId];
+        this.item_cost.text = this.itemData.cost.toString();
     }
 
     showItem() {
         if (this.itemData.cost > this.world.client.coins) return this.interface.prompt.showNotEnoughCoins();
-        this.interface.prompt.showItem(this.item);
+        this.interface.prompt.showItem(this._itemId);
     }
 
     /* END-USER-CODE */

@@ -28,6 +28,7 @@
                     ],
                     "Button.spriteName": "buy",
                     "Button.callback": "() => this.showItem()",
+                    "Button.pixelPerfect": true,
                     "texture": {
                         "key": "prompt",
                         "frame": "buy"
@@ -66,7 +67,7 @@
     },
     "prefabProperties": [
         {
-            "name": "itemId",
+            "name": "_itemId",
             "label": "itemId",
             "tooltip": "itemId",
             "defValue": 0,

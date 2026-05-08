@@ -388,6 +388,7 @@
                 "Button"
             ],
             "Button.spriteName": "catalog",
+            "Button.callback": "() => this.interface.loadWidget('LightCatalog')",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
             "texture": {

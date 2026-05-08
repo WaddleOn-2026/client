@@ -196,6 +196,7 @@ export default class Light extends RoomScene {
 		// catalog (components)
 		const catalogButton = new Button(catalog);
 		catalogButton.spriteName = "catalog";
+		catalogButton.callback = () => this.interface.loadWidget('LightCatalog');
 		catalogButton.activeFrame = false;
 		catalogButton.pixelPerfect = true;
 
@@ -245,7 +246,7 @@ export default class Light extends RoomScene {
 
     update() {
 		this.playingPlayers = {}
-		
+
 		for (let p of Object.values(this.penguins)) {
 			if (p.frame !== 26) continue
 

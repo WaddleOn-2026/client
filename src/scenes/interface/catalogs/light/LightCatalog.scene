@@ -1,0 +1,600 @@
+{
+    "id": "f50fb026-c71d-4ed5-9676-191dfe5eb0cb",
+    "sceneType": "PREFAB",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "superClassName": "BookContainer",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "5e5cb261-451e-4fca-a326-e140b7c3c467",
+            "label": "container_1",
+            "list": [
+                {
+                    "type": "Rectangle",
+                    "id": "696b64e6-5c90-4dba-8c9e-5073ec399222",
+                    "label": "block",
+                    "components": [
+                        "Interactive"
+                    ],
+                    "x": 760,
+                    "y": 480,
+                    "isFilled": true,
+                    "fillColor": "#000000",
+                    "fillAlpha": 0.2,
+                    "width": 1520,
+                    "height": 960
+                },
+                {
+                    "type": "Container",
+                    "id": "8adbe9b0-bcb2-4d88-9adb-bbcbb9dc5f77",
+                    "label": "page4",
+                    "visible": false,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "29465ca5-48ce-475b-a75c-2f8406399dab",
+                            "label": "pages_page0004",
+                            "texture": {
+                                "key": "lightcatalog",
+                                "frame": "pages/page0004"
+                            },
+                            "x": 756,
+                            "y": 478
+                        },
+                        {
+                            "type": "Image",
+                            "id": "ec11a52d-03d9-474d-8461-25d6bf41b449",
+                            "label": "prev_page_1",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "prev_page",
+                            "Button.callback": "() => this.prevPage()",
+                            "texture": {
+                                "key": "lightcatalog",
+                                "frame": "prev_page"
+                            },
+                            "x": 520,
+                            "y": 739
+                        },
+                        {
+                            "type": "Image",
+                            "id": "0cbbed73-0ccc-47a0-b6cb-ab08123e705f",
+                            "label": "close_2",
+                            "components": [
+                                "SimpleButton"
+                            ],
+                            "SimpleButton.callback": "() => this.close()",
+                            "texture": {
+                                "key": "lightcatalog",
+                                "frame": "close"
+                            },
+                            "x": 1149,
+                            "y": 72
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "1ce8436a-bbf2-4281-882c-17a3bc415b3b",
+                    "label": "page3",
+                    "visible": false,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "d59987c6-c34b-4af2-b4d2-9998b5a4d510",
+                            "label": "pages_page0003",
+                            "texture": {
+                                "key": "lightcatalog",
+                                "frame": "pages/page0003"
+                            },
+                            "x": 756,
+                            "y": 478
+                        },
+                        {
+                            "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                            "id": "36df0946-4d4f-446c-a891-28b3146cf947",
+                            "unlock": [
+                                "x",
+                                "y",
+                                "itemId",
+                                "_itemId"
+                            ],
+                            "label": "buyButton_3",
+                            "_itemId": 729,
+                            "x": 313,
+                            "y": 204
+                        },
+                        {
+                            "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                            "id": "662b364b-0976-4d74-b6f2-f5eed505dd70",
+                            "unlock": [
+                                "x",
+                                "y",
+                                "itemId",
+                                "_itemId"
+                            ],
+                            "label": "buyButton_4",
+                            "_itemId": 5066,
+                            "x": 848,
+                            "y": 164
+                        },
+                        {
+                            "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                            "id": "cdc61625-1cda-40c1-aed6-0438fad610c6",
+                            "unlock": [
+                                "x",
+                                "y",
+                                "itemId",
+                                "_itemId"
+                            ],
+                            "label": "buyButton_5",
+                            "_itemId": 340,
+                            "x": 1059,
+                            "y": 195
+                        },
+                        {
+                            "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                            "id": "6d996b39-6350-4b53-b0ba-4bba4190d288",
+                            "unlock": [
+                                "x",
+                                "y",
+                                "itemId",
+                                "_itemId"
+                            ],
+                            "label": "buyButton_6",
+                            "_itemId": 180,
+                            "x": 1256,
+                            "y": 128
+                        },
+                        {
+                            "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                            "id": "33a6a696-f8bd-460c-a1f7-6e8ccf0d0ebd",
+                            "unlock": [
+                                "x",
+                                "y",
+                                "itemId",
+                                "_itemId"
+                            ],
+                            "label": "buyButton_7",
+                            "_itemId": 5014,
+                            "x": 1138,
+                            "y": 406
+                        },
+                        {
+                            "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                            "id": "fb6c2245-9128-4b7d-bfce-213669d5a675",
+                            "unlock": [
+                                "x",
+                                "y",
+                                "itemId",
+                                "_itemId"
+                            ],
+                            "label": "buyButton_8",
+                            "_itemId": 5064,
+                            "x": 476,
+                            "y": 751
+                        },
+                        {
+                            "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                            "id": "785ccc01-6542-4313-99a2-df77ffa814dd",
+                            "unlock": [
+                                "x",
+                                "y",
+                                "itemId",
+                                "_itemId"
+                            ],
+                            "label": "buyButton_9",
+                            "_itemId": 234,
+                            "x": 1060,
+                            "y": 741
+                        },
+                        {
+                            "type": "Text",
+                            "id": "12e5ad84-b00b-41be-91b4-02388cd39b95",
+                            "label": "text_4",
+                            "x": 192,
+                            "y": 160,
+                            "text": "Blue Electric Bass",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px",
+                            "fontStyle": "bold"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "d98ed302-0bab-4900-a610-c248f75727e1",
+                            "label": "text_5",
+                            "x": 771,
+                            "y": 120,
+                            "text": "Green Keytar",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px",
+                            "fontStyle": "bold"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "86cb383c-8966-4e47-a235-2c3783befaca",
+                            "label": "text_6",
+                            "x": 985,
+                            "y": 152,
+                            "text": "Drumsticks",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px",
+                            "fontStyle": "bold"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "8e78d689-e8d3-4596-b859-803edabe1aad",
+                            "label": "text_7",
+                            "x": 1181,
+                            "y": 88,
+                            "text": "Snare Drum",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px",
+                            "fontStyle": "bold"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "0130a18d-43f5-42da-a614-d3da132dcca7",
+                            "label": "text_8",
+                            "x": 1090,
+                            "y": 362,
+                            "text": "Trumpet",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px",
+                            "fontStyle": "bold"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "77575726-9d88-4284-910a-3c6f69259852",
+                            "label": "text_9",
+                            "x": 379,
+                            "y": 671,
+                            "text": "Orange Double\nNecked Guitar",
+                            "lineSpacing": -3,
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px",
+                            "fontStyle": "bold"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "89d114d2-96f7-4cbf-95ba-ab4c7fe609e9",
+                            "label": "text_10",
+                            "x": 960,
+                            "y": 698,
+                            "text": "Acoustic Guitar",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px",
+                            "fontStyle": "bold"
+                        },
+                        {
+                            "type": "Sprite",
+                            "id": "cfee0d48-dc58-4472-8673-8ae0f976d91e",
+                            "label": "secret",
+                            "scope": "CLASS",
+                            "components": [
+                                "Animation",
+                                "SimpleButton"
+                            ],
+                            "Animation.key": "secret/secret",
+                            "Animation.end": 50,
+                            "Animation.autoPlay": false,
+                            "Animation.onHover": true,
+                            "SimpleButton.callback": "() => this.interface.prompt.showSecretItem(343)",
+                            "texture": {
+                                "key": "lightcatalog",
+                                "frame": "secret/secret0001"
+                            },
+                            "x": 603,
+                            "y": 97
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "91d68dc8-24ee-473a-ad80-4f00ca436432",
+                    "label": "page2",
+                    "visible": false,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "03199214-5043-4a7a-a7ca-edfdf8ff8e8c",
+                            "label": "pages_page0002",
+                            "texture": {
+                                "key": "lightcatalog",
+                                "frame": "pages/page0002"
+                            },
+                            "x": 756,
+                            "y": 478
+                        },
+                        {
+                            "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                            "id": "ffe1d4ba-5f10-4ef0-b50b-925c5767a71f",
+                            "unlock": [
+                                "x",
+                                "y",
+                                "itemId",
+                                "_itemId"
+                            ],
+                            "label": "buyButton",
+                            "_itemId": 5063,
+                            "x": 422,
+                            "y": 654
+                        },
+                        {
+                            "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                            "id": "cbb0daba-e284-4697-80bf-285174a826e0",
+                            "unlock": [
+                                "x",
+                                "y",
+                                "itemId",
+                                "_itemId"
+                            ],
+                            "label": "buyButton_1",
+                            "_itemId": 233,
+                            "x": 252,
+                            "y": 421
+                        },
+                        {
+                            "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                            "id": "2306d369-d9f9-456e-80cb-788db816a424",
+                            "unlock": [
+                                "x",
+                                "y",
+                                "itemId",
+                                "_itemId"
+                            ],
+                            "label": "buyButton_2",
+                            "_itemId": 293,
+                            "x": 256,
+                            "y": 164
+                        },
+                        {
+                            "type": "Text",
+                            "id": "df696235-d226-49ba-91b6-a1897878f577",
+                            "label": "text_2",
+                            "x": 231,
+                            "y": 122,
+                            "text": "Tuba",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px",
+                            "fontStyle": "bold"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "cb5c0e03-03e4-4790-b5c6-dd0fcafe1605",
+                            "label": "text",
+                            "x": 125,
+                            "y": 378,
+                            "text": "Red Electric Guitar",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px",
+                            "fontStyle": "bold"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "ae4565e1-7f08-4215-86dd-81384da6ddb8",
+                            "label": "text_3",
+                            "x": 287,
+                            "y": 612,
+                            "text": "Blue Electric Guitar",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "30px",
+                            "fontStyle": "bold"
+                        },
+                        {
+                            "type": "Sprite",
+                            "id": "e73bd216-d822-4dcd-96fb-c2517cd3c816",
+                            "label": "secret_1",
+                            "scope": "CLASS",
+                            "components": [
+                                "Animation",
+                                "SimpleButton"
+                            ],
+                            "Animation.key": "secret/secret",
+                            "Animation.end": 50,
+                            "Animation.autoPlay": false,
+                            "Animation.onHover": true,
+                            "SimpleButton.callback": "() => this.interface.prompt.showSecretItem(732)",
+                            "texture": {
+                                "key": "lightcatalog",
+                                "frame": "secret/secret0001"
+                            },
+                            "x": 477,
+                            "y": 129
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "3e43227b-8841-4a54-8b1e-78c8267ebbf0",
+                    "label": "page1",
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "4620a82c-b5dd-44a2-a4e0-b670261e5a53",
+                            "label": "pages_page0001",
+                            "texture": {
+                                "key": "lightcatalog",
+                                "frame": "pages/page0001"
+                            },
+                            "x": 760,
+                            "y": 480
+                        },
+                        {
+                            "type": "Text",
+                            "id": "05a05abe-2a01-4128-b723-500a679540f7",
+                            "label": "title",
+                            "x": 439,
+                            "y": 118,
+                            "text": "Music Catalog",
+                            "fixedWidth": 680,
+                            "align": "center",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "68px",
+                            "fontStyle": "bold italic",
+                            "shadow.offsetX": 4,
+                            "shadow.offsetY": 4,
+                            "shadow.stroke": true,
+                            "shadow.fill": true,
+                            "shadow.color": "#000000"
+                        },
+                        {
+                            "type": "Image",
+                            "id": "c6895b14-b7fe-46dc-bb41-d26b1d346f0d",
+                            "label": "next_page_1",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "next_page",
+                            "Button.callback": "() => this.nextPage()",
+                            "texture": {
+                                "key": "lightcatalog",
+                                "frame": "next_page"
+                            },
+                            "x": 1059,
+                            "y": 736
+                        },
+                        {
+                            "type": "Image",
+                            "id": "4b0f81bd-05d3-46be-857a-bd2c40074c88",
+                            "label": "close_1",
+                            "components": [
+                                "SimpleButton"
+                            ],
+                            "SimpleButton.callback": "() => this.close()",
+                            "texture": {
+                                "key": "lightcatalog",
+                                "frame": "close"
+                            },
+                            "x": 1128,
+                            "y": 51
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "a4914e1e-847b-4d78-8036-28fa3b84bb1f",
+                    "label": "buttons",
+                    "scope": "CLASS",
+                    "visible": false,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "73ee6aea-8754-43af-b4fa-e0542d001efd",
+                            "label": "next_page",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "next_page",
+                            "Button.callback": "() => this.nextPage()",
+                            "texture": {
+                                "key": "lightcatalog",
+                                "frame": "next_page"
+                            },
+                            "x": 1381,
+                            "y": 735
+                        },
+                        {
+                            "type": "Image",
+                            "id": "1037646e-9cb2-49b8-9789-dbe52869a847",
+                            "label": "prev_page",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "prev_page",
+                            "Button.callback": "() => this.prevPage()",
+                            "texture": {
+                                "key": "lightcatalog",
+                                "frame": "prev_page"
+                            },
+                            "x": 132,
+                            "y": 735
+                        },
+                        {
+                            "type": "Text",
+                            "id": "49663576-17af-4d37-8df5-ee480e2011d5",
+                            "label": "text_1",
+                            "x": 808,
+                            "y": 865,
+                            "angle": -7,
+                            "text": "Your Coins:",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "26px",
+                            "fontStyle": "bold italic",
+                            "color": "#312412",
+                            "shadow.offsetX": 1,
+                            "shadow.offsetY": 1,
+                            "shadow.stroke": true,
+                            "shadow.fill": true,
+                            "shadow.color": "#FFFFFF"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "6e40d62a-2bcb-45ce-a01f-dcb1ba13d9bc",
+                            "label": "coins",
+                            "scope": "CLASS",
+                            "x": 817,
+                            "y": 898,
+                            "angle": -7,
+                            "text": "1,000,000",
+                            "fixedWidth": 180,
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "26px",
+                            "fontStyle": "bold italic",
+                            "color": "#312412",
+                            "shadow.offsetX": 1,
+                            "shadow.offsetY": 1,
+                            "shadow.stroke": true,
+                            "shadow.fill": true,
+                            "shadow.color": "#FFFFFF"
+                        },
+                        {
+                            "type": "Image",
+                            "id": "b85bcc8b-8c1d-4e0b-bb66-7ecc7aeaca63",
+                            "label": "close",
+                            "components": [
+                                "SimpleButton"
+                            ],
+                            "SimpleButton.callback": "() => this.close()",
+                            "texture": {
+                                "key": "lightcatalog",
+                                "frame": "close"
+                            },
+                            "x": 1439,
+                            "y": 49
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "lists": [
+        {
+            "id": "b780e175-b22b-495f-905b-6c514ad4b1fc",
+            "label": "pages",
+            "objectIds": [
+                "3e43227b-8841-4a54-8b1e-78c8267ebbf0",
+                "91d68dc8-24ee-473a-ad80-4f00ca436432",
+                "1ce8436a-bbf2-4281-882c-17a3bc415b3b",
+                "8adbe9b0-bcb2-4d88-9adb-bbcbb9dc5f77"
+            ]
+        }
+    ]
+}

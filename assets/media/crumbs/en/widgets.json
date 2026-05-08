@@ -120,5 +120,12 @@
             "key": "epfrecruitment-pack",
             "url": "assets/media/interface/close_ups/epfrecruitment/epfrecruitment-pack.json"
         }
+    },
+    "LightCatalog": {
+        "path": "interface/catalogs/light/LightCatalog",
+        "preload": {
+            "key": "lightcatalog-pack",
+            "url": "assets/media/interface/catalogs/light/lightcatalog-pack.json"
+        }
     }
 }
