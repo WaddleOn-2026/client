@@ -92,6 +92,7 @@ let config = {
             inject: false,
             template: 'index.ejs',
             templateParameters: {
+                baseDomain: process.env.BASE_DOMAIN || "https://www.cpinfinite.com",
                 timestamp: timestamp
             }
         })

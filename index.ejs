@@ -1,45 +1,48 @@
 <!-- This is a template file used by webpack -->
+<%
+const { baseDomain, timestamp } = htmlWebpackPlugin.options.templateParameters;
+%>
 
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <link rel="shortcut icon" href="/assets/sites/play.clubpenguin.com/themes/snowball/favicon.ico?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>" type="image/vnd.microsoft.icon" />
+    <link rel="shortcut icon" href="/assets/sites/play.clubpenguin.com/themes/snowball/favicon.ico?v=<%= timestamp %>" type="image/vnd.microsoft.icon" />
     <title>Play Now! | Club Penguin Infinite</title>
 
     <!-- Game styles -->
-    <link rel="stylesheet" href="/assets/styles/rules.css?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>" type="text/css">
-    <link rel="stylesheet" href="/assets/styles/styles.css?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>" type="text/css">
+    <link rel="stylesheet" href="/assets/styles/rules.css?v=<%= timestamp %>" type="text/css">
+    <link rel="stylesheet" href="/assets/styles/styles.css?v=<%= timestamp %>" type="text/css">
 
     <!-- Fonts -->
-    <script src="/assets/scripts/lib/webfont.js?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>"></script>
+    <script src="/assets/scripts/lib/webfont.js?v=<%= timestamp %>"></script>
 
     <!-- Phaser -->
-    <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>"></script>
-    <script src="/assets/scripts/lib/phaser-cachebuster.min.js?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>"></script>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js?v=<%= timestamp %>"></script>
+    <script src="/assets/scripts/lib/phaser-cachebuster.min.js?v=<%= timestamp %>"></script>
 
     <!-- Ruffle -->
-    <script src="https://cdn.jsdelivr.net/npm/@ruffle-rs/ruffle/ruffle.min.js?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@ruffle-rs/ruffle/ruffle.min.js?v=<%= timestamp %>"></script>
 
     <!-- Game scripts -->
-    <script src="/assets/scripts/client/play.bundle.js?v=<%= htmlWebpackPlugin.options.templateParameters.timestamp %>"></script>
+    <script src="/assets/scripts/client/play.bundle.js?v=<%= timestamp %>"></script>
     <script src="/assets/sites/js/disney-friends-ostrta-min.js?v=1.3.57"></script>
 </head>
 <body>
     <div class="page clearfix" id="page">
         <header id="section-header" class="section section-header">
             <div id="affiliate-header" style="display: none;">
-                <a id="affiliate-header-link" href="/">
+                <a id="affiliate-header-link" href="<%= baseDomain %>/">
                     <img src="/assets/sites/play.clubpenguin.com/themes/snowball/img/affiliate-cp-logo.png">
                 </a>
             </div>
             <nav>
-                <a id="home-link" href="/">Home</a>
+                <a id="home-link" href="<%= baseDomain %>/">Home</a>
                 <ul class="mainnav" itemscope="itemscope">
-                    <li itemprop="name"><a itemprop="url" href="/#/whats-new" class="cpmenu" target="_blank">What's New</a></li>
-                    <li itemprop="name"><a itemprop="url" href="/#/community" class="cpmenu" target="_blank">Community</a></li>
-                    <li itemprop="name"><a itemprop="url" href="/#/help" class="cpmenu" target="_blank">Help</a></li>
+                    <li itemprop="name"><a itemprop="url" href="<%= baseDomain %>/whats-new" class="cpmenu" target="_blank">What's New</a></li>
+                    <li itemprop="name"><a itemprop="url" href="<%= baseDomain %>/community" class="cpmenu" target="_blank">Community</a></li>
+                    <li itemprop="name"><a itemprop="url" href="<%= baseDomain %>/help" class="cpmenu" target="_blank">Help</a></li>
                 </ul>
                 <!--<div id="language-select">
                     <div>
@@ -68,11 +71,11 @@
     <footer id="section-footer" class="section section-footer">
         <p id="name">Club Penguin Infinite - 2026</p>
         <p id="footer-updated">
-            <a target="_blank" href="/#/help">Help</a>
+            <a target="_blank" href="<%= baseDomain %>/help">Help</a>
             &nbsp;| &nbsp;
-            <a target="_blank" href="/#/terms-of-use">Terms of Use</a>
+            <a target="_blank" href="<%= baseDomain %>/terms-of-use">Terms of Use</a>
             &nbsp;| &nbsp;
-            <a target="_blank" href="/#/privacy-policy">Privacy Policy</a>
+            <a target="_blank" href="<%= baseDomain %>/privacy-policy">Privacy Policy</a>
         </p>
         <p id="footer-legal">Club Penguin Infinite is a fanmade recreation of Club Penguin; it is not affiliated with Walt Disney or related companies.</p>
     </footer>
