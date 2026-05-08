@@ -40,12 +40,12 @@ export default class Phone extends BaseWidget {
 
         // close (components)
         const closeSimpleButton = new SimpleButton(close);
-        closeSimpleButton.callback = () => this.close();
+        closeSimpleButton.callback = () => this.closePhone();
 
         // home (components)
         const homeButton = new Button(home);
         homeButton.spriteName = "phone/home";
-        homeButton.callback = () => this.close();
+        homeButton.callback = () => this.closePhone();
 
         /* START-USER-CTR-CODE */
         this.defaultX = this.x
@@ -75,7 +75,7 @@ export default class Phone extends BaseWidget {
         })
     }
 
-    close() {
+    closePhone() {
         this.scene.tweens.killTweensOf(this)
 
         this.scene.tweens.add({

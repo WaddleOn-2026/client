@@ -54,7 +54,7 @@
                     "components": [
                         "SimpleButton"
                     ],
-                    "SimpleButton.callback": "() => this.close()",
+                    "SimpleButton.callback": "() => this.closePhone()",
                     "texture": {
                         "key": "main",
                         "frame": "phone/close"
@@ -70,7 +70,7 @@
                         "Button"
                     ],
                     "Button.spriteName": "phone/home",
-                    "Button.callback": "() => this.close()",
+                    "Button.callback": "() => this.closePhone()",
                     "texture": {
                         "key": "main",
                         "frame": "phone/home"
