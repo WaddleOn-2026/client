@@ -5,7 +5,6 @@ const BannerPlugin = require('./webpack_plugins/BannerPlugin')
 const createAccountHandler = require('./utils/create-account-handler')
 const DefinePlugin = require('webpack').DefinePlugin
 const HtmlWebpackPlugin = require('html-webpack-plugin')
-const MiniCssExtractPlugin = require('mini-css-extract-plugin')
 const TerserPlugin = require('terser-webpack-plugin')
 const WebpackObfuscator = require('webpack-obfuscator')
 
@@ -15,7 +14,6 @@ const timestamp = + Date.now()
 let config = {
     mode: 'development',
     entry: {
-        main: './pages/main/main.js',
         play: './src/Game.js'
     },
     output: {
@@ -29,7 +27,8 @@ let config = {
     devServer: {
         static: {
             directory: path.resolve(__dirname),
-            publicPath: '/'
+            publicPath: '/',
+            watch: false
         },
         devMiddleware: {
             writeToDisk: true
@@ -65,12 +64,8 @@ let config = {
             '@engine': path.resolve(__dirname, 'src/engine'),
             '@scenes': path.resolve(__dirname, 'src/scenes'),
             '@components': path.resolve(__dirname, 'src/scenes/components'),
-            '@igloos': path.resolve(__dirname, 'src/scenes/igloos'),
-            svelte: path.resolve(__dirname, 'node_modules', 'svelte/src/runtime')
-        },
-        extensions: ['.mjs', '.js', '.svelte'],
-        mainFields: ['svelte', 'browser', 'module', 'main'],
-        conditionNames: ['svelte', 'browser', 'import']
+            '@igloos': path.resolve(__dirname, 'src/scenes/igloos')
+        }
     },
     module: {
         rules: [
@@ -82,54 +77,20 @@ let config = {
                 }
             },
             {
-                test: /\.svelte$/,
-                use: {
-                    loader: 'svelte-loader',
-                    options: {
-                        emitCss: true
-                    }
-                }
-            },
-            {
                 test: /\.css$/i,
-                use: [
-                    MiniCssExtractPlugin.loader,
-                    {
-                        loader: 'css-loader',
-                        options: {
-                            url: false
-                        }
-                    }
-                ]
-            },
-            {
-                test: /node_modules\/svelte\/.*\.mjs$/,
-                resolve: {
-                    fullySpecified: false
-                }
+                use: ['style-loader', 'css-loader']
             }
         ]
     },
     plugins: [
-        new MiniCssExtractPlugin(),
         new DefinePlugin({
             VERSION: JSON.stringify(require('./package.json').version),
             TIMESTAMP: timestamp
         }),
         new HtmlWebpackPlugin({
             filename: 'index.html',
-            inject: true,
-            template: 'pages/main/index.ejs',
-            chunks: ['main'],
-            templateParameters: {
-                timestamp: timestamp
-            }
-        }),
-        new HtmlWebpackPlugin({
-            filename: 'play',
             inject: false,
-            template: 'pages/play/index.ejs',
-            chunks: ['play'],
+            template: 'index.ejs',
             templateParameters: {
                 timestamp: timestamp
             }
