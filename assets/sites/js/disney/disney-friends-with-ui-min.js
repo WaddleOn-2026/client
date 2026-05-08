@@ -188,7 +188,7 @@ var Disney = Disney || {};
     FRIENDS_BASE_URL: window.location.protocol + "//" + window.location.host,
     CLUBPENGUIN_CONTENT_URL: window.location.protocol + "//" + window.location.host,
     BOSH_PATH: "/friends/bind",
-    CLUB_PENGUIN_AVATAR_URL: "https://api.waddleon.org/avatar",
+    CLUB_PENGUIN_AVATAR_URL: "https://api.cpinfinite.com/avatar",
     PRESENCE_LIMIT_CONFIG: "true",
     PRESENCE_LIMIT: !1,
     PRESENCE_TIME_PERIOD: "120",
