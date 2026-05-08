@@ -49,7 +49,12 @@ export default class Preload extends BaseScene {
 
         this.scene.start('InterfaceController')
         this.scene.start('MemoryManager')
-        this.scene.start('Login')
+
+        if (this.network.isSavedPenguins) {
+            this.scene.start('PenguinSelect')
+        } else {
+            this.scene.start('Login')
+        }
 
         this.interface.bringToTop()
     }
