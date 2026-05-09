@@ -2,15 +2,15 @@
     "section1": {
         "files": [
             {
-                "url": "assets/media/crumbs/en/crumbs.json",
-                "type": "json",
-                "key": "crumbs"
-            },
-            {
                 "type": "multiatlas",
                 "url": "assets/media/interface/menus/login/create.json",
                 "path": "assets/media/interface/menus/login/",
                 "key": "create"
+            },
+            {
+                "url": "assets/media/crumbs/en/crumbs.json",
+                "type": "json",
+                "key": "crumbs"
             },
             {
                 "type": "multiatlas",
@@ -21,7 +21,7 @@
             {
                 "type": "multiatlas",
                 "url": "assets/media/interface/menus/login/login.json",
-                "path": "assets/media/interface/menus/login/",
+                "path": "assets/media/interface/menus/login",
                 "key": "login"
             },
             {

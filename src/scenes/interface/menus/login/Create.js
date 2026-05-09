@@ -54,10 +54,10 @@ export default class Create extends BaseScene {
         backText.setLineSpacing(25);
 
         // username
-        this.add.image(815, 298, "login", "input");
+        this.add.image(832, 298, "login", "input");
 
         // password
-        this.add.image(815, 356, "login", "input");
+        this.add.image(832, 356, "login", "input");
 
         // note
         this.add.image(1182, 556, "login", "note");
@@ -77,7 +77,7 @@ export default class Create extends BaseScene {
         passwordText.setLineSpacing(25);
 
         // email
-        this.add.image(815, 240, "login", "input");
+        this.add.image(832, 240, "login", "input");
 
         // emailText
         const emailText = this.add.text(455, 240, "", {});

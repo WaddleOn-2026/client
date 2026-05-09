@@ -17,7 +17,6 @@
             "type": "Container",
             "id": "6af7db11-f947-49f8-acb1-1c9b5cbb87fb",
             "label": "container_1",
-            "components": [],
             "x": 760,
             "y": 480,
             "list": [
@@ -40,7 +39,6 @@
                     "type": "Image",
                     "id": "0beddcfb-533b-4b7b-8b7b-2d4846cfebc4",
                     "label": "bar_5",
-                    "components": [],
                     "texture": {
                         "key": "servers",
                         "frame": "bar_empty"
@@ -54,7 +52,6 @@
                     "type": "Image",
                     "id": "944bf383-8195-423f-af1f-dc5d20e30348",
                     "label": "bar_4",
-                    "components": [],
                     "texture": {
                         "key": "servers",
                         "frame": "bar_empty"
@@ -68,7 +65,6 @@
                     "type": "Image",
                     "id": "1e645747-e731-4af5-a4aa-d34917b0581a",
                     "label": "bar_3",
-                    "components": [],
                     "texture": {
                         "key": "servers",
                         "frame": "bar_empty"
@@ -82,7 +78,6 @@
                     "type": "Image",
                     "id": "a32b7b1a-b9f9-4898-a387-ff92538a010d",
                     "label": "bar_2",
-                    "components": [],
                     "texture": {
                         "key": "servers",
                         "frame": "bar_empty"
@@ -96,7 +91,6 @@
                     "type": "Image",
                     "id": "7af4d2f7-a137-4126-976b-827dcf54d0c5",
                     "label": "bar_1",
-                    "components": [],
                     "texture": {
                         "key": "servers",
                         "frame": "bar_full"
@@ -111,21 +105,20 @@
                     "id": "f77f2ff1-4b58-4129-984e-628a3c494d57",
                     "label": "buddy",
                     "scope": "CLASS",
-                    "components": [],
                     "texture": {
                         "key": "servers",
-                        "frame": "offline"
+                        "frame": "online"
                     },
                     "x": -338,
                     "originX": 0.509090909090909,
-                    "originY": 0.509090909090909
+                    "originY": 0.509090909090909,
+                    "visible": false
                 },
                 {
                     "type": "Image",
                     "id": "a0b2fc27-8081-43f5-bb77-799ea153b4c2",
                     "label": "safe",
                     "scope": "CLASS",
-                    "components": [],
                     "texture": {
                         "key": "servers",
                         "frame": "safe"
@@ -140,12 +133,11 @@
                     "id": "e7d8aaec-7a53-4157-9997-d6998ce047bc",
                     "label": "name",
                     "scope": "CLASS",
-                    "components": [],
                     "x": -125,
                     "originX": 0.5,
                     "originY": 0.5,
                     "fixedWidth": 350,
-                    "fontFamily": "Arial",
+                    "fontFamily": "Burbank Small",
                     "fontSize": "50px"
                 },
                 {
@@ -153,7 +145,6 @@
                     "id": "8d848832-3ab6-49cf-9c4b-7e92f8e9dcdd",
                     "label": "full",
                     "scope": "CLASS",
-                    "components": [],
                     "texture": {
                         "key": "servers",
                         "frame": "full"
@@ -167,10 +158,10 @@
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     },
     "lists": [
         {

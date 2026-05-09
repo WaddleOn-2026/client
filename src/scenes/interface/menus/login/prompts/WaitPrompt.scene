@@ -16,7 +16,6 @@
             "type": "Container",
             "id": "9244c573-84b8-456c-8da8-e7103c11b56a",
             "label": "container_1",
-            "components": [],
             "x": 760,
             "y": 480,
             "list": [
@@ -84,7 +83,6 @@
                     "type": "Text",
                     "id": "50fe41ab-9314-4cbd-8adc-dc72f1e935a1",
                     "label": "text",
-                    "components": [],
                     "y": -70,
                     "originX": 0.5,
                     "originY": 0.5,
@@ -92,14 +90,12 @@
                     "fixedWidth": 600,
                     "align": "center",
                     "fontFamily": "Burbank Small",
-                    "fontSize": "36px",
-                    "fontStyle": "bold"
+                    "fontSize": "36px"
                 },
                 {
                     "type": "Text",
                     "id": "822ed487-c5c5-4121-9a0e-5f4236601f74",
                     "label": "text_1",
-                    "components": [],
                     "x": -140,
                     "y": 95,
                     "originX": 0.5,
@@ -115,7 +111,6 @@
                     "type": "Text",
                     "id": "4a203440-e971-483e-b6b0-50819551bead",
                     "label": "text_2",
-                    "components": [],
                     "x": 140,
                     "y": 95,
                     "originX": 0.5,
@@ -132,9 +127,9 @@
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     }
 }

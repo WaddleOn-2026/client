@@ -17,47 +17,12 @@
             "type": "Image",
             "id": "385f13f1-fb27-4bc9-8d86-2ea5ae428468",
             "label": "bg",
-            "components": [],
             "texture": {
                 "key": "load",
                 "frame": "bg"
             },
             "originX": 0,
             "originY": 0
-        },
-        {
-            "prefabId": "ad6f3593-431e-4451-9b81-a589ddd72242",
-            "id": "6a557e30-f782-45f1-bb56-983d09b9eea0",
-            "unlock": [
-                "x",
-                "y"
-            ],
-            "label": "container",
-            "scope": "CLASS",
-            "components": [],
-            "x": 475,
-            "y": 430,
-            "nestedPrefabs": []
-        },
-        {
-            "type": "Sprite",
-            "id": "af01790b-a65f-401e-ba68-c56b37148b86",
-            "label": "backButton",
-            "components": [
-                "SimpleButton",
-                "Animation"
-            ],
-            "SimpleButton.callback": "() => this.onBackClick()",
-            "Animation.key": "small-button",
-            "Animation.end": 3,
-            "Animation.repeat": 0,
-            "Animation.onHover": true,
-            "texture": {
-                "key": "login",
-                "frame": "larger-button"
-            },
-            "x": 760,
-            "y": 876
         },
         {
             "type": "Sprite",
@@ -68,16 +33,16 @@
                 "Animation"
             ],
             "SimpleButton.callback": "() => this.onForgetClick()",
-            "Animation.key": "small-button",
+            "Animation.key": "back-button",
             "Animation.end": 3,
             "Animation.repeat": 0,
             "Animation.onHover": true,
             "texture": {
                 "key": "login",
-                "frame": "small-button"
+                "frame": "back-button"
             },
-            "x": 955,
-            "y": 661
+            "x": 930,
+            "y": 665
         },
         {
             "type": "Sprite",
@@ -87,64 +52,90 @@
                 "SimpleButton",
                 "Animation"
             ],
-            "Animation.key": "small-button",
+            "Animation.key": "back-button",
             "Animation.end": 3,
             "Animation.repeat": 0,
             "Animation.onHover": true,
             "texture": {
                 "key": "login",
-                "frame": "small-button"
+                "frame": "back-button"
             },
-            "x": 955,
+            "x": 930,
             "y": 604
         },
         {
+            "prefabId": "ad6f3593-431e-4451-9b81-a589ddd72242",
+            "id": "6a557e30-f782-45f1-bb56-983d09b9eea0",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "container",
+            "scope": "CLASS",
+            "x": 475,
+            "y": 430
+        },
+        {
+            "type": "Sprite",
+            "id": "ff31ce29-744a-4129-b7b6-f22cae5781c0",
+            "label": "backButton",
+            "components": [
+                "SimpleButton",
+                "Animation"
+            ],
+            "SimpleButton.callback": "() => this.onBackClick()",
+            "Animation.key": "back-button",
+            "Animation.end": 3,
+            "Animation.repeat": 0,
+            "Animation.onHover": true,
+            "texture": {
+                "key": "login",
+                "frame": "back-button"
+            },
+            "x": 750,
+            "y": 875
+        },
+        {
             "type": "Text",
-            "id": "78099562-cddb-4cc7-8fc5-29bb4ba6fb42",
+            "id": "1a0239c5-6487-4bba-bfcb-5db3bd2a2f08",
             "label": "backText",
-            "components": [],
-            "x": 760,
+            "x": 758,
             "y": 876,
             "originX": 0.5,
             "originY": 0.5,
             "text": "Login as a different penguin",
-            "fixedWidth": 400,
             "lineSpacing": 25,
             "align": "center",
-            "fontFamily": "Arial Narrow",
-            "fontSize": "30px",
+            "fontFamily": "Burbank Small",
+            "fontSize": "32px",
             "color": "#ffffffff"
         },
         {
             "type": "Text",
             "id": "35ff102a-44af-41b7-b6b0-fba01c4e47ae",
             "label": "forgotText_1",
-            "components": [],
-            "x": 929,
-            "y": 661,
+            "x": 919,
+            "y": 664,
             "originX": 0.5,
             "originY": 0.5,
             "text": "Forget my penguin",
-            "fixedWidth": 300,
             "lineSpacing": 25,
-            "fontFamily": "Arial Narrow",
-            "fontSize": "30px",
+            "fontFamily": "Burbank Small",
+            "fontSize": "32px",
             "color": "#ffffffff"
         },
         {
             "type": "Text",
             "id": "f5278893-baa5-40e6-89e8-ef1e7c0a142c",
             "label": "forgotText",
-            "components": [],
-            "x": 929,
+            "x": 951,
             "y": 604,
             "originX": 0.5,
             "originY": 0.5,
             "text": "Forgot your password?",
-            "fixedWidth": 300,
             "lineSpacing": 25,
-            "fontFamily": "Arial Narrow",
-            "fontSize": "30px",
+            "fontFamily": "Burbank Small",
+            "fontSize": "32px",
             "color": "#ffffffff"
         },
         {
@@ -160,64 +151,49 @@
                 "key": "login",
                 "frame": "login-button"
             },
-            "x": 935,
-            "y": 487
+            "x": 940,
+            "y": 485
         },
         {
             "type": "Text",
             "id": "a976a534-7052-4d70-b43d-afa82f6d59a5",
             "label": "loginText",
-            "components": [],
-            "x": 935,
-            "y": 487,
+            "x": 941,
+            "y": 486,
             "originX": 0.5,
             "originY": 0.5,
             "text": "Login",
             "fixedWidth": 100,
             "lineSpacing": 25,
             "align": "center",
-            "fontFamily": "Arial Narrow",
-            "fontSize": "38px",
+            "fontFamily": "Burbank Small",
+            "fontSize": "40px",
             "color": "#ffffffff"
         },
         {
             "type": "Text",
             "id": "296f7e91-ccad-47b4-8fe7-e836c097a613",
             "label": "passwordText",
-            "components": [],
-            "x": 783,
-            "y": 194,
+            "x": 792,
+            "y": 183,
             "originY": 0.5,
             "text": "Password:",
             "lineSpacing": 25,
             "align": "right",
-            "fontFamily": "Arial Narrow",
-            "fontSize": "30px",
+            "fontFamily": "Burbank Small",
+            "fontSize": "32px",
             "color": "#000000ff"
-        },
-        {
-            "type": "Image",
-            "id": "475b6711-c774-497a-8474-54d19949497c",
-            "label": "input",
-            "components": [],
-            "texture": {
-                "key": "login",
-                "frame": "input"
-            },
-            "x": 973,
-            "y": 249
         },
         {
             "type": "Image",
             "id": "fe0fb835-ffd2-4d00-a7f3-f729e0826de1",
             "label": "note",
-            "components": [],
             "texture": {
                 "key": "login",
                 "frame": "note"
             },
-            "x": 1258,
-            "y": 760
+            "x": 1295,
+            "y": 775
         },
         {
             "prefabId": "1a09293b-d8f0-454f-ad6c-dc0364729549",
@@ -228,10 +204,21 @@
             ],
             "label": "checks",
             "scope": "CLASS",
-            "components": [],
-            "x": 806,
-            "y": 330,
-            "nestedPrefabs": []
+            "x": 815,
+            "y": 322
+        },
+        {
+            "type": "Rectangle",
+            "id": "bde79a76-3a30-4386-a376-e95059737ee4",
+            "label": "input",
+            "x": 991,
+            "y": 241,
+            "isFilled": true,
+            "strokeColor": "#000000",
+            "lineWidth": 2,
+            "isStroked": true,
+            "width": 406,
+            "height": 56
         },
         {
             "prefabId": "4a66782f-1b3a-41da-b0c3-3d9d3c24217c",
@@ -243,11 +230,9 @@
             ],
             "label": "savePrompt",
             "scope": "CLASS",
-            "components": [],
             "x": 760,
             "y": 480,
-            "visible": false,
-            "nestedPrefabs": []
+            "visible": false
         },
         {
             "prefabId": "b1f49bb5-b7f5-4eb9-81d7-21aa125e487f",
@@ -259,18 +244,16 @@
             ],
             "label": "waitPrompt",
             "scope": "CLASS",
-            "components": [],
             "x": 760,
             "y": 480,
-            "visible": false,
-            "nestedPrefabs": []
+            "visible": false
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     }
 }

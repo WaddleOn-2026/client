@@ -17,7 +17,6 @@
             "type": "Image",
             "id": "b0ba7909-2225-4c6d-844f-fcab09ff0a6d",
             "label": "bg",
-            "components": [],
             "texture": {
                 "key": "load",
                 "frame": "bg"
@@ -35,16 +34,36 @@
                 "Animation"
             ],
             "SimpleButton.callback": "() => this.onBackClick()",
-            "Animation.key": "small-button",
+            "Animation.key": "back-button",
             "Animation.end": 3,
             "Animation.repeat": 0,
             "Animation.onHover": true,
             "texture": {
                 "key": "login",
-                "frame": "small-button"
+                "frame": "back-button"
             },
             "x": 760,
-            "y": 876
+            "y": 877
+        },
+        {
+            "type": "Sprite",
+            "id": "d039a706-4574-4fbe-9bb2-eedcc17a2e98",
+            "label": "rulesButton",
+            "components": [
+                "SimpleButton",
+                "Animation"
+            ],
+            "SimpleButton.callback": "() => this.onRulesClick()",
+            "Animation.key": "rules-button",
+            "Animation.end": 3,
+            "Animation.repeat": 0,
+            "Animation.onHover": true,
+            "texture": {
+                "key": "login",
+                "frame": "rules-button"
+            },
+            "x": 760,
+            "y": 776
         },
         {
             "type": "Sprite",
@@ -55,16 +74,16 @@
                 "Animation"
             ],
             "SimpleButton.callback": "() => this.onCreateClick()",
-            "Animation.key": "large-button",
+            "Animation.key": "create-button",
             "Animation.end": 3,
             "Animation.repeat": 0,
             "Animation.onHover": true,
             "texture": {
                 "key": "login",
-                "frame": "large-button"
+                "frame": "create-button"
             },
             "x": 760,
-            "y": 728
+            "y": 664
         },
         {
             "type": "Sprite",
@@ -74,91 +93,102 @@
                 "SimpleButton",
                 "Animation"
             ],
-            "Animation.key": "small-button",
+            "Animation.key": "forgot-button",
             "Animation.end": 3,
             "Animation.repeat": 0,
             "Animation.onHover": true,
             "texture": {
                 "key": "login",
-                "frame": "small-button"
+                "frame": "forgot-button"
             },
             "x": 760,
-            "y": 604
+            "y": 547,
+            "scaleX": 1.1457952085489562
         },
         {
             "type": "Image",
             "id": "b92b7009-e006-476e-a579-f883f6ec6feb",
             "label": "note",
-            "components": [],
             "texture": {
                 "key": "login",
                 "frame": "note"
             },
-            "x": 1182,
-            "y": 556
+            "x": 1183,
+            "y": 493
         },
         {
             "type": "Text",
             "id": "5d9ec495-590b-4df6-80bb-0fffebb15251",
             "label": "backText",
-            "components": [],
-            "x": 760,
-            "y": 876,
+            "x": 758,
+            "y": 880,
             "originX": 0.5,
             "originY": 0.5,
             "text": "Back",
             "lineSpacing": 25,
             "align": "right",
-            "fontFamily": "Arial Narrow",
-            "fontSize": "30px",
+            "fontFamily": "Burbank Small",
+            "fontSize": "32px",
+            "color": "#ffffffff"
+        },
+        {
+            "type": "Text",
+            "id": "936dc4a7-a2c4-4abc-b768-d1311b1224e5",
+            "label": "rulesText",
+            "x": 760,
+            "y": 777,
+            "originX": 0.5,
+            "originY": 0.5,
+            "text": "Club Penguin Infinite Rules",
+            "lineSpacing": 25,
+            "align": "right",
+            "fontFamily": "Burbank Small",
+            "fontSize": "34px",
             "color": "#ffffffff"
         },
         {
             "type": "Text",
             "id": "6e080082-1f94-49de-93ac-a33f0a579e66",
             "label": "registerText2",
-            "components": [],
-            "x": 760,
-            "y": 747,
+            "x": 759,
+            "y": 690,
             "originX": 0.5,
             "originY": 0.5,
             "text": "Create a free account now",
             "lineSpacing": 25,
             "align": "right",
-            "fontFamily": "Arial Narrow",
-            "fontSize": "35px",
+            "fontFamily": "Burbank Small",
+            "fontSize": "34px",
             "color": "#ffffffff"
         },
         {
             "type": "Text",
             "id": "d7f0475d-0213-4ab6-bab2-d8be86122e35",
             "label": "registerText",
-            "components": [],
-            "x": 760,
-            "y": 713,
+            "x": 764,
+            "y": 639,
             "originX": 0.5,
             "originY": 0.5,
             "text": "Don't have a penguin?",
             "lineSpacing": 25,
             "align": "right",
-            "fontFamily": "Arial Narrow",
-            "fontSize": "30px",
+            "fontFamily": "Burbank Small",
+            "fontSize": "32px",
             "color": "#000000ff"
         },
         {
             "type": "Text",
             "id": "731adc13-a878-47cf-866b-555084400e4c",
             "label": "forgotText",
-            "components": [],
-            "x": 760,
-            "y": 604,
+            "x": 758,
+            "y": 548,
             "originX": 0.5,
             "originY": 0.5,
             "text": "Forgot your password?",
             "lineSpacing": 25,
             "align": "right",
-            "fontFamily": "Arial Narrow",
-            "fontSize": "30px",
+            "fontFamily": "Burbank Small",
+            "fontSize": "32px",
             "color": "#ffffffff"
         },
         {
@@ -174,78 +204,77 @@
                 "key": "login",
                 "frame": "login-button"
             },
-            "x": 760,
-            "y": 483
+            "x": 763,
+            "y": 427
         },
         {
             "type": "Text",
             "id": "ad2e73b7-d14d-456d-8cb0-7ea3cf7a150b",
             "label": "loginText",
-            "components": [],
-            "x": 760,
-            "y": 483,
+            "x": 764,
+            "y": 429,
             "originX": 0.5,
             "originY": 0.5,
             "text": "Login",
             "lineSpacing": 25,
             "align": "right",
-            "fontFamily": "Arial Narrow",
-            "fontSize": "38px",
+            "fontFamily": "Burbank Small",
+            "fontSize": "41px",
             "color": "#ffffffff"
         },
         {
             "type": "Text",
             "id": "6ff586b9-fbe0-49f6-9801-71f273c1df58",
             "label": "passwordText",
-            "components": [],
-            "x": 503,
-            "y": 258,
+            "x": 470,
+            "y": 207,
             "originY": 0.5,
             "text": "Password:",
             "lineSpacing": 25,
             "align": "right",
-            "fontFamily": "Arial Narrow",
-            "fontSize": "30px",
+            "fontFamily": "Burbank Small",
+            "fontSize": "32px",
             "color": "#000000ff"
         },
         {
             "type": "Text",
             "id": "dfe772c9-e24b-4230-a416-f95f1b14b3b3",
             "label": "usernameText",
-            "components": [],
-            "x": 448,
-            "y": 200,
+            "x": 403,
+            "y": 145,
             "originY": 0.5,
             "text": "Penguin Name:",
             "lineSpacing": 25,
             "align": "right",
-            "fontFamily": "Arial Narrow",
-            "fontSize": "30px",
+            "fontFamily": "Burbank Small",
+            "fontSize": "32px",
             "color": "#000000ff"
         },
         {
-            "type": "Image",
-            "id": "ffeb45b6-13e0-49b0-ad82-294a535c3ac4",
+            "type": "Rectangle",
+            "id": "85ea9bb8-0a2a-4686-bb2b-d5870fa923a1",
             "label": "password",
-            "components": [],
-            "texture": {
-                "key": "login",
-                "frame": "input"
-            },
-            "x": 815,
-            "y": 258
+            "x": 835,
+            "y": 204,
+            "isFilled": true,
+            "strokeColor": "#000000",
+            "lineWidth": 2,
+            "isStroked": true,
+            "width": 406,
+            "height": 56
         },
         {
-            "type": "Image",
-            "id": "f3dd63e7-4704-47f4-913d-b0daebe09d24",
+            "type": "Rectangle",
+            "id": "06b9091a-7407-4926-8775-5934bfb58fce",
             "label": "username",
-            "components": [],
-            "texture": {
-                "key": "login",
-                "frame": "input"
-            },
-            "x": 815,
-            "y": 200
+            "x": 835,
+            "y": 144,
+            "isFilled": true,
+            "strokeColor": "#000000",
+            "lineWidth": 2,
+            "isStroked": true,
+            "width": 406,
+            "height": 56
         },
         {
             "prefabId": "1a09293b-d8f0-454f-ad6c-dc0364729549",
@@ -256,10 +285,8 @@
             ],
             "label": "checks",
             "scope": "CLASS",
-            "components": [],
-            "x": 568,
-            "y": 328,
-            "nestedPrefabs": []
+            "x": 566,
+            "y": 266
         },
         {
             "prefabId": "b1f49bb5-b7f5-4eb9-81d7-21aa125e487f",
@@ -271,11 +298,9 @@
             ],
             "label": "waitPrompt",
             "scope": "CLASS",
-            "components": [],
             "x": 760,
             "y": 480,
-            "visible": false,
-            "nestedPrefabs": []
+            "visible": false
         },
         {
             "prefabId": "4a66782f-1b3a-41da-b0c3-3d9d3c24217c",
@@ -287,18 +312,16 @@
             ],
             "label": "savePrompt",
             "scope": "CLASS",
-            "components": [],
             "x": 760,
             "y": 480,
-            "visible": false,
-            "nestedPrefabs": []
+            "visible": false
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     }
 }

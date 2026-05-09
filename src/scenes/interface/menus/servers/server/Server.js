@@ -58,8 +58,9 @@ export default class Server extends BaseContainer {
         this.add(bar_1);
 
         // buddy
-        const buddy = scene.add.image(-338, 0, "servers", "offline");
+        const buddy = scene.add.image(-338, 0, "servers", "online");
         buddy.setOrigin(0.509090909090909, 0.509090909090909);
+        buddy.visible = false;
         this.add(buddy);
 
         // safe
@@ -70,7 +71,7 @@ export default class Server extends BaseContainer {
         // name
         const name = scene.add.text(-125, 0, "", {});
         name.setOrigin(0.5, 0.5);
-        name.setStyle({ "fixedWidth":350,"fontFamily": "Arial", "fontSize": "50px" });
+        name.setStyle({ "fixedWidth": 350, "fontFamily": "Burbank Small", "fontSize": "50px" });
         this.add(name);
 
         // full

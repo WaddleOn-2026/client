@@ -17,23 +17,23 @@ export default class Checks extends BaseContainer {
 
 
         // text_2
-        const text_2 = scene.add.text(34, 56, "", {});
+        const text_2 = scene.add.text(36, 55, "", {});
         text_2.setOrigin(0, 0.5);
         text_2.text = "Remember my password";
-        text_2.setStyle({ "align": "right", "color": "#000000ff", "fontFamily": "Arial Narrow", "fontSize": "30px" });
+        text_2.setStyle({ "align": "right", "color": "#000000ff", "fontFamily": "Burbank Small", "fontSize": "32px" });
         text_2.setLineSpacing(25);
         this.add(text_2);
 
         // text_1
-        const text_1 = scene.add.text(34, 1, "", {});
+        const text_1 = scene.add.text(36, 3, "", {});
         text_1.setOrigin(0, 0.5);
         text_1.text = "Remember me on this computer";
-        text_1.setStyle({ "align": "right", "color": "#000000ff", "fontFamily": "Arial Narrow", "fontSize": "30px" });
+        text_1.setStyle({ "align": "right", "color": "#000000ff", "fontFamily": "Burbank Small", "fontSize": "32px" });
         text_1.setLineSpacing(25);
         this.add(text_1);
 
         // password
-        const password = scene.add.image(0, 55, "login", "checkbox");
+        const password = scene.add.image(0, 56, "login", "checkbox");
         password.setOrigin(0.41509434, 0.58490566);
         this.add(password);
 

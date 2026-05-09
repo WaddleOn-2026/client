@@ -46,13 +46,13 @@ export default class PenguinSelect extends BaseScene {
         smallBg.fillColor = 164045;
 
         // backButton
-        const backButton = this.add.sprite(760, 876, "login", "larger-button");
+        const backButton = this.add.sprite(750, 875, "login", "back-button");
 
         // backText
-        const backText = this.add.text(760, 876, "", {});
+        const backText = this.add.text(758, 876, "", {});
         backText.setOrigin(0.5, 0.5);
         backText.text = "Login as a different penguin";
-        backText.setStyle({ "align": "center", "color": "#ffffffff", "fixedWidth":400,"fontFamily": "Arial Narrow", "fontSize": "30px" });
+        backText.setStyle({ "align": "center", "color": "#ffffffff", "fontFamily": "Burbank Small", "fontSize": "32px" });
         backText.setLineSpacing(25);
 
         // container
@@ -70,7 +70,7 @@ export default class PenguinSelect extends BaseScene {
         const backButtonSimpleButton = new SimpleButton(backButton);
         backButtonSimpleButton.callback = () => this.onBackClick();
         const backButtonAnimation = new Animation(backButton);
-        backButtonAnimation.key = "small-button";
+        backButtonAnimation.key = "back-button";
         backButtonAnimation.end = 3;
         backButtonAnimation.repeat = 0;
         backButtonAnimation.onHover = true;

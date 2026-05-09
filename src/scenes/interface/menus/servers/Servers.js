@@ -22,35 +22,35 @@ export default class Servers extends BaseScene {
         bg.setOrigin(0, 0);
 
         // text_2
-        const text_2 = this.add.text(1095, 908, "", {});
+        const text_2 = this.add.text(1056, 912, "", {});
         text_2.setOrigin(0, 0.5);
         text_2.text = "Ultimate safe chat";
-        text_2.setStyle({ "fixedWidth":200,"fontFamily": "Arial Narrow", "fontSize": "28px" });
+        text_2.setStyle({ "fontFamily": "Burbank Small", "fontSize": "28px" });
 
         // safe_small
-        const safe_small = this.add.image(1070, 908, "servers", "safe_small");
+        const safe_small = this.add.image(1026, 914, "servers", "safe_small");
         safe_small.setOrigin(0.5, 0.5161290322580645);
 
         // text_1
-        const text_1 = this.add.text(645, 908, "", {});
+        const text_1 = this.add.text(587, 912, "", {});
         text_1.setOrigin(0, 0.5);
         text_1.text = "Amount of penguins online";
-        text_1.setStyle({ "fixedWidth":300,"fontFamily": "Arial Narrow", "fontSize": "28px" });
+        text_1.setStyle({ "fontFamily": "Burbank Small", "fontSize": "28px" });
 
         // bar_full_small
-        this.add.image(620, 908, "servers", "bar_full_small");
+        this.add.image(563, 909, "servers", "bar_full_small");
 
         // text
-        const text = this.add.text(277, 908, "", {});
+        const text = this.add.text(237, 912, "", {});
         text.setOrigin(0, 0.5);
         text.text = "Buddies online";
-        text.setStyle({ "fixedWidth":200,"fontFamily": "Arial Narrow", "fontSize": "28px" });
+        text.setStyle({ "fontFamily": "Burbank Small", "fontSize": "28px" });
 
         // online_small
-        this.add.image(252, 908, "servers", "online_small");
+        this.add.image(207, 909, "servers", "online_small");
 
         // more
-        const more = this.add.image(1300, 630, "servers", "more");
+        const more = this.add.image(1333, 601, "servers", "more");
         more.setOrigin(0.5, 0.5027322404371585);
         more.visible = false;
 
@@ -58,7 +58,11 @@ export default class Servers extends BaseScene {
         const suggested = this.add.text(760, 85, "", {});
         suggested.setOrigin(0.5, 0.5);
         suggested.text = "YOUR SUGGESTED SERVERS";
-        suggested.setStyle({ "align": "center", "fixedWidth":1200,"fontFamily": "CCFaceFront", "fontSize": "40px", "fontStyle": "bold italic", "stroke": "#003366", "strokeThickness":10,"shadow.color": "#000000ff" });
+        suggested.setStyle({ "align": "center", "fixedWidth": 1200, "fontFamily": "CCFaceFront", "fontSize": "40px", "fontStyle": "bold italic", "stroke": "#003366", "strokeThickness": 10, "shadow.color": "#000000ff" });
+
+        // redemption
+        const redemption = this.add.image(1406, 126, "servers", "redemption");
+        redemption.visible = false;
 
         this.events.emit("scene-awake");
     }

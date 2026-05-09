@@ -17,7 +17,6 @@
             "type": "Container",
             "id": "31eda64c-7714-49cd-a8c9-c60b5c4030e0",
             "label": "container_1",
-            "components": [],
             "x": 760,
             "y": 480,
             "list": [
@@ -25,30 +24,28 @@
                     "type": "Text",
                     "id": "ce42702b-eee2-4d27-93fd-ad4abd13fa72",
                     "label": "text_2",
-                    "components": [],
-                    "x": 34,
-                    "y": 56,
+                    "x": 36,
+                    "y": 55,
                     "originY": 0.5,
                     "text": "Remember my password",
                     "lineSpacing": 25,
                     "align": "right",
-                    "fontFamily": "Arial Narrow",
-                    "fontSize": "30px",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "32px",
                     "color": "#000000ff"
                 },
                 {
                     "type": "Text",
                     "id": "10506aaa-25e4-4548-bc18-5792a4555f46",
                     "label": "text_1",
-                    "components": [],
-                    "x": 34,
-                    "y": 1,
+                    "x": 36,
+                    "y": 3,
                     "originY": 0.5,
                     "text": "Remember me on this computer",
                     "lineSpacing": 25,
                     "align": "right",
-                    "fontFamily": "Arial Narrow",
-                    "fontSize": "30px",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "32px",
                     "color": "#000000ff"
                 },
                 {
@@ -64,7 +61,7 @@
                         "key": "login",
                         "frame": "checkbox"
                     },
-                    "y": 55,
+                    "y": 56,
                     "originX": 0.41509434,
                     "originY": 0.58490566
                 },
@@ -89,9 +86,9 @@
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     }
 }

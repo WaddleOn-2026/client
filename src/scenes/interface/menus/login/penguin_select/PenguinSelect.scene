@@ -70,31 +70,30 @@
                 "Animation"
             ],
             "SimpleButton.callback": "() => this.onBackClick()",
-            "Animation.key": "small-button",
+            "Animation.key": "back-button",
             "Animation.end": 3,
             "Animation.repeat": 0,
             "Animation.onHover": true,
             "texture": {
                 "key": "login",
-                "frame": "larger-button"
+                "frame": "back-button"
             },
-            "x": 760,
-            "y": 876
+            "x": 750,
+            "y": 875
         },
         {
             "type": "Text",
             "id": "f1807514-ce92-475e-b6b2-55aa3fbe0629",
             "label": "backText",
-            "x": 760,
+            "x": 758,
             "y": 876,
             "originX": 0.5,
             "originY": 0.5,
             "text": "Login as a different penguin",
-            "fixedWidth": 400,
             "lineSpacing": 25,
             "align": "center",
-            "fontFamily": "Arial Narrow",
-            "fontSize": "30px",
+            "fontFamily": "Burbank Small",
+            "fontSize": "32px",
             "color": "#ffffffff"
         },
         {
@@ -108,8 +107,8 @@
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
         "version": 5
     }
