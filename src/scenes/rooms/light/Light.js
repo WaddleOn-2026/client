@@ -167,6 +167,7 @@ export default class Light extends RoomScene {
 		// instruments (components)
 		const instrumentsButton = new Button(instruments);
 		instrumentsButton.spriteName = "instruments";
+		instrumentsButton.callback = () => this.openMusicCatalog();
 		instrumentsButton.activeFrame = false;
 		instrumentsButton.pixelPerfect = true;
 
@@ -196,7 +197,7 @@ export default class Light extends RoomScene {
 		// catalog (components)
 		const catalogButton = new Button(catalog);
 		catalogButton.spriteName = "catalog";
-		catalogButton.callback = () => this.interface.loadWidget('LightCatalog');
+		catalogButton.callback = () => this.openMusicCatalog();
 		catalogButton.activeFrame = false;
 		catalogButton.pixelPerfect = true;
 
@@ -292,6 +293,10 @@ export default class Light extends RoomScene {
 			// TODO: stamp 24
 			console.log("Stamp earned: PLAY IT LOUD")
 		}
+	}
+
+	openMusicCatalog() {
+		this.interface.loadWidget('LightCatalog')
 	}
 
     /* END-USER-CODE */

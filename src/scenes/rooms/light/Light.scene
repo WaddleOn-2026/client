@@ -301,6 +301,7 @@
                 "Button"
             ],
             "Button.spriteName": "instruments",
+            "Button.callback": "() => this.openMusicCatalog()",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
             "texture": {
@@ -388,7 +389,7 @@
                 "Button"
             ],
             "Button.spriteName": "catalog",
-            "Button.callback": "() => this.interface.loadWidget('LightCatalog')",
+            "Button.callback": "() => this.openMusicCatalog()",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
             "texture": {
