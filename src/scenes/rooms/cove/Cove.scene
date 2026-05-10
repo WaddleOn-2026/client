@@ -522,6 +522,7 @@
                 "SimpleButton",
                 "Animation"
             ],
+            "SimpleButton.callback": "() => this.openCoveCatalog()",
             "SimpleButton.pixelPerfect": true,
             "Animation.key": "catalog_obj",
             "Animation.end": 7,
@@ -547,6 +548,7 @@
                 "Button"
             ],
             "Button.spriteName": "catalog",
+            "Button.callback": "() => this.openCoveCatalog()",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
             "texture": {

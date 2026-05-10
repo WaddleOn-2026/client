@@ -1,0 +1,104 @@
+{
+	"textures": [
+		{
+			"image": "dockcatalog.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1426,
+				"h": 1818
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "dock-es",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1520,
+						"h": 960
+					},
+					"spriteSourceSize": {
+						"x": 415,
+						"y": 6,
+						"w": 711,
+						"h": 907
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 711,
+						"h": 907
+					}
+				},
+				{
+					"filename": "dock-pt",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1520,
+						"h": 960
+					},
+					"spriteSourceSize": {
+						"x": 415,
+						"y": 6,
+						"w": 711,
+						"h": 907
+					},
+					"frame": {
+						"x": 714,
+						"y": 1,
+						"w": 711,
+						"h": 907
+					}
+				},
+				{
+					"filename": "dock",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1520,
+						"h": 960
+					},
+					"spriteSourceSize": {
+						"x": 415,
+						"y": 6,
+						"w": 711,
+						"h": 907
+					},
+					"frame": {
+						"x": 1,
+						"y": 910,
+						"w": 711,
+						"h": 907
+					}
+				},
+				{
+					"filename": "close",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 66,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 2,
+						"w": 53,
+						"h": 53
+					},
+					"frame": {
+						"x": 714,
+						"y": 910,
+						"w": 53,
+						"h": 53
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:b25752b94e31a5401ac05410a6f1e985:8034bdcdf236d2f138c367df4ad3c437:3af222764322c2e2f57e7d5e5589da80$"
+	}
+}

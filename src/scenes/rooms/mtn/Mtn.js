@@ -165,11 +165,13 @@ export default class Mtn extends RoomScene {
         catalog_objAnimation.autoPlay = false;
         catalog_objAnimation.onHover = true;
         const catalog_objSimpleButton = new SimpleButton(catalog_obj);
+        catalog_objSimpleButton.callback = () => this.openMtnCatalog();
         catalog_objSimpleButton.pixelPerfect = true;
 
         // catalog (components)
         const catalogButton = new Button(catalog);
         catalogButton.spriteName = "catalog";
+        catalogButton.callback = () => this.openMtnCatalog();
         catalogButton.activeFrame = false;
         catalogButton.pixelPerfect = true;
 
@@ -227,6 +229,10 @@ export default class Mtn extends RoomScene {
 
             this.interface.prompt.window.visible = false
         })
+    }
+
+    openMtnCatalog() {
+        this.interface.loadWidget("MtnCatalog");
     }
 
     /* END-USER-CODE */

@@ -222,6 +222,7 @@ export default class Cove extends RoomScene {
 
         // catalog_obj (components)
         const catalog_objSimpleButton = new SimpleButton(catalog_obj);
+        catalog_objSimpleButton.callback = () => this.openCoveCatalog();
         catalog_objSimpleButton.pixelPerfect = true;
         const catalog_objAnimation = new Animation(catalog_obj);
         catalog_objAnimation.key = "catalog_obj";
@@ -233,6 +234,7 @@ export default class Cove extends RoomScene {
         // catalog (components)
         const catalogButton = new Button(catalog);
         catalogButton.spriteName = "catalog";
+        catalogButton.callback = () => this.openCoveCatalog();
         catalogButton.activeFrame = false;
         catalogButton.pixelPerfect = true;
 
@@ -244,6 +246,11 @@ export default class Cove extends RoomScene {
 
 
     /* START-USER-CODE */
+
+    openCoveCatalog() {
+        this.interface.loadWidget("CoveCatalog");
+    }
+
     /* END-USER-CODE */
 }
 

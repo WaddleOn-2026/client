@@ -77,6 +77,13 @@
                 "key": "prompt"
             },
             {
+                "url": [
+                    "assets/media/sounds/secret.mp3"
+                ],
+                "type": "audio",
+                "key": "secret"
+            },
+            {
                 "type": "multiatlas",
                 "url": "assets/media/interface/menus/servers/servers.json",
                 "path": "assets/media/interface/menus/servers/",

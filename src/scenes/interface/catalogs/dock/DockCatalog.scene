@@ -1,0 +1,117 @@
+{
+    "id": "ecd961a5-5af3-4e6d-9496-90fac34ff4db",
+    "sceneType": "PREFAB",
+    "settings": {
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "BaseDynamicWidget",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "79d425b1-fe7c-4c9c-8f8d-066362cd04c4",
+            "label": "container_1",
+            "x": 760,
+            "y": 480,
+            "list": [
+                {
+                    "type": "Rectangle",
+                    "id": "386b3ee5-d456-4294-a413-281f8ed7eb9e",
+                    "label": "rectangle",
+                    "components": [
+                        "Interactive"
+                    ],
+                    "isFilled": true,
+                    "fillAlpha": 0.4,
+                    "width": 1520,
+                    "height": 960
+                },
+                {
+                    "type": "Image",
+                    "id": "8d59798e-2649-4acb-9379-da8e8e71449c",
+                    "label": "dock",
+                    "texture": {
+                        "key": "dockcatalog",
+                        "frame": "dock"
+                    }
+                },
+                {
+                    "type": "Text",
+                    "id": "5741bd98-aa17-466c-a424-140bc3850331",
+                    "label": "coins_txt",
+                    "x": -148,
+                    "y": 419,
+                    "text": "Your Coins: 0000000",
+                    "align": "center",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "30px",
+                    "fontStyle": "bold",
+                    "color": "#000000ff"
+                },
+                {
+                    "type": "Image",
+                    "id": "5307825c-651d-4fbf-8b9c-31de7f8ec59f",
+                    "label": "close",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.close()",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "dockcatalog",
+                        "frame": "close"
+                    },
+                    "x": 340,
+                    "y": -460
+                },
+                {
+                    "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                    "id": "9d5ecd46-8e33-46e9-b310-5f81be220a9d",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "scaleX",
+                        "scaleY",
+                        "_itemId"
+                    ],
+                    "label": "buyButton",
+                    "_itemId": 712,
+                    "x": 190,
+                    "y": 24,
+                    "scaleX": 0.79,
+                    "scaleY": 0.79
+                },
+                {
+                    "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                    "id": "ac719418-7893-42c7-a508-a5f39c49d7e9",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "scaleX",
+                        "scaleY",
+                        "_itemId"
+                    ],
+                    "label": "buyButton_1",
+                    "_itemId": 711,
+                    "x": 45,
+                    "y": 24,
+                    "scaleX": 0.79,
+                    "scaleY": 0.79
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

@@ -127,5 +127,33 @@
             "key": "lightcatalog-pack",
             "url": "assets/media/interface/catalogs/light/lightcatalog-pack.json"
         }
+    },
+    "CoveCatalog": {
+        "path": "interface/catalogs/cove/CoveCatalog",
+        "preload": {
+            "key": "covecatalog-pack",
+            "url": "assets/media/interface/catalogs/cove/covecatalog-pack.json"
+        }
+    },
+    "DockCatalog": {
+        "path": "interface/catalogs/dock/DockCatalog",
+        "preload": {
+            "key": "dockcatalog-pack",
+            "url": "assets/media/interface/catalogs/dock/dockcatalog-pack.json"
+        }
+    },
+    "LodgeCatalog": {
+        "path": "interface/catalogs/lodge/LodgeCatalog",
+        "preload": {
+            "key": "lodgecatalog-pack",
+            "url": "assets/media/interface/catalogs/lodge/lodgecatalog-pack.json"
+        }
+    },
+    "MtnCatalog": {
+        "path": "interface/catalogs/mtn/MtnCatalog",
+        "preload": {
+            "key": "mtncatalog-pack",
+            "url": "assets/media/interface/catalogs/mtn/mtncatalog-pack.json"
+        }
     }
 }

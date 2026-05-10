@@ -1,0 +1,135 @@
+{
+    "id": "d7fcb331-9fe0-4bf4-98d8-1952904645ef",
+    "sceneType": "PREFAB",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "BaseDynamicWidget",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "a7ab5b57-c623-4d42-9340-77d1ad88e3b2",
+            "label": "container_1",
+            "x": 760,
+            "y": 480,
+            "list": [
+                {
+                    "type": "Rectangle",
+                    "id": "193b45ff-0dc7-4d96-b52b-235d1f58b78e",
+                    "label": "rectangle",
+                    "components": [
+                        "Interactive"
+                    ],
+                    "isFilled": true,
+                    "fillAlpha": 0.4,
+                    "width": 1520,
+                    "height": 960
+                },
+                {
+                    "type": "Image",
+                    "id": "72d5ebfd-81a2-4a5e-bc6b-cfe44691272d",
+                    "label": "mtn",
+                    "texture": {
+                        "key": "mtncatalog",
+                        "frame": "mtn"
+                    }
+                },
+                {
+                    "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                    "id": "56824b8e-056e-475f-b774-9175b04baed8",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "scaleX",
+                        "scaleY",
+                        "_itemId"
+                    ],
+                    "label": "buyButton",
+                    "_itemId": 5021,
+                    "x": 198,
+                    "y": 63,
+                    "scaleX": 0.79,
+                    "scaleY": 0.79
+                },
+                {
+                    "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                    "id": "c002f624-5023-4d9e-b72e-c8affed0d7db",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "scaleX",
+                        "scaleY",
+                        "_itemId"
+                    ],
+                    "label": "buyButton_1",
+                    "_itemId": 5047,
+                    "x": -123,
+                    "y": 126,
+                    "scaleX": 0.79,
+                    "scaleY": 0.79
+                },
+                {
+                    "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                    "id": "8e3bae98-a8ba-4f67-92e5-b209ef175975",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "scaleX",
+                        "scaleY",
+                        "_itemId"
+                    ],
+                    "label": "buyButton_2",
+                    "_itemId": 5046,
+                    "x": 53,
+                    "y": 303,
+                    "scaleX": 0.79,
+                    "scaleY": 0.79
+                },
+                {
+                    "type": "Image",
+                    "id": "cb65f910-0a5c-4d7f-9452-1cf0bde0b986",
+                    "label": "close",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.close()",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "mtncatalog",
+                        "frame": "close"
+                    },
+                    "x": 335,
+                    "y": -460
+                },
+                {
+                    "type": "Text",
+                    "id": "56ad3c0d-b51a-4553-92ef-2c0819b227e2",
+                    "label": "coins_txt",
+                    "x": -159,
+                    "y": 418,
+                    "text": "Your Coins: 0000000",
+                    "align": "center",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "30px",
+                    "fontStyle": "bold",
+                    "color": "#000000ff"
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

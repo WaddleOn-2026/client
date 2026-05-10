@@ -1,0 +1,104 @@
+{
+	"textures": [
+		{
+			"image": "mtncatalog.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1428,
+				"h": 1812
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "mtn-es",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1520,
+						"h": 960
+					},
+					"spriteSourceSize": {
+						"x": 414,
+						"y": 5,
+						"w": 712,
+						"h": 904
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 712,
+						"h": 904
+					}
+				},
+				{
+					"filename": "mtn-pt",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1520,
+						"h": 960
+					},
+					"spriteSourceSize": {
+						"x": 414,
+						"y": 5,
+						"w": 712,
+						"h": 904
+					},
+					"frame": {
+						"x": 715,
+						"y": 1,
+						"w": 712,
+						"h": 904
+					}
+				},
+				{
+					"filename": "mtn",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1520,
+						"h": 960
+					},
+					"spriteSourceSize": {
+						"x": 414,
+						"y": 5,
+						"w": 712,
+						"h": 904
+					},
+					"frame": {
+						"x": 1,
+						"y": 907,
+						"w": 712,
+						"h": 904
+					}
+				},
+				{
+					"filename": "close",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 66,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 2,
+						"w": 53,
+						"h": 53
+					},
+					"frame": {
+						"x": 715,
+						"y": 907,
+						"w": 53,
+						"h": 53
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:d9aa1a2731afed1592466034afa89b9b:f3f7d1463e41e5cc007bc7311ce9cbbc:2813e7f9399a08ebfdc07d9b503b8ee9$"
+	}
+}

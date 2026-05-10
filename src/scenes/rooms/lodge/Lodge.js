@@ -237,6 +237,7 @@ export default class Lodge extends RoomScene {
         // catalog (components)
         const catalogButton = new Button(catalog);
         catalogButton.spriteName = "catalog";
+        catalogButton.callback = () => this.openLodgeCatalog();
         catalogButton.activeFrame = false;
         catalogButton.pixelPerfect = true;
 
@@ -285,6 +286,10 @@ export default class Lodge extends RoomScene {
         if ((minutes === 0 || minutes === 30) && seconds === 0) {
             this.fred.__Animation.play()
         }
+    }
+
+    openLodgeCatalog() {
+        this.interface.loadWidget("LodgeCatalog");
     }
 
     /* END-USER-CODE */

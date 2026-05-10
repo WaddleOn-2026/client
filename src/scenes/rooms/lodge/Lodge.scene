@@ -472,6 +472,7 @@
                 "Button"
             ],
             "Button.spriteName": "catalog",
+            "Button.callback": "() => this.openLodgeCatalog()",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
             "texture": {

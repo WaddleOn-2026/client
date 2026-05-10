@@ -19,6 +19,7 @@ export default class PromptController {
         this.crumbs = this.interface.crumbs
         this.network = this.interface.network
         this.world = this.interface.world
+        this.soundManager = this.interface.soundManager
 
         this.prompts = []
 
@@ -73,10 +74,12 @@ export default class PromptController {
     }
 
     showSecretItem(item) {
+        this.soundManager.play("secret")
         this.secret.showItem(item)
     }
 
     showSecretFurniture(furniture) {
+        this.soundManager.play("secret")
         this.secret.showFurniture(furniture)
     }
 

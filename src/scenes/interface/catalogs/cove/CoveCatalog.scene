@@ -1,0 +1,211 @@
+{
+    "id": "fbd7688a-1b51-4ae0-ab52-91438f1b77cb",
+    "sceneType": "PREFAB",
+    "settings": {
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "BaseDynamicWidget",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "4916d592-864d-4af3-b2ef-fbfe67d3d928",
+            "label": "container_1",
+            "x": 760,
+            "y": 480,
+            "list": [
+                {
+                    "type": "Rectangle",
+                    "id": "ebdc1ff9-8a51-4753-bdcd-a28c27762a81",
+                    "label": "rectangle_1",
+                    "components": [
+                        "Interactive"
+                    ],
+                    "isFilled": true,
+                    "fillAlpha": 0.4,
+                    "width": 1520,
+                    "height": 960
+                },
+                {
+                    "type": "Image",
+                    "id": "02ec2ce4-c9c5-4d22-9291-b3181e6e266a",
+                    "label": "cove",
+                    "texture": {
+                        "key": "covecatalog",
+                        "frame": "cove"
+                    }
+                },
+                {
+                    "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                    "id": "9b9051b3-6cd6-468c-bbfe-af57b17a99e2",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "scaleX",
+                        "scaleY",
+                        "_itemId"
+                    ],
+                    "label": "buyButton",
+                    "_itemId": 701,
+                    "x": 190,
+                    "y": 43,
+                    "scaleX": 0.79,
+                    "scaleY": 0.79
+                },
+                {
+                    "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                    "id": "b2d98bb6-1294-4494-ab1d-7a03762ea375",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "scaleX",
+                        "scaleY",
+                        "_itemId"
+                    ],
+                    "label": "buyButton_1",
+                    "_itemId": 702,
+                    "x": 26,
+                    "y": 43,
+                    "scaleX": 0.79,
+                    "scaleY": 0.79
+                },
+                {
+                    "type": "Image",
+                    "id": "ea215056-5f63-45a6-a920-05ee2bdbaffe",
+                    "label": "close",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.close()",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "covecatalog",
+                        "frame": "close"
+                    },
+                    "x": 330,
+                    "y": -450
+                },
+                {
+                    "type": "Sprite",
+                    "id": "e0ef54b1-d277-4c50-ab9a-4df6b1a4aee1",
+                    "label": "secret",
+                    "components": [
+                        "SimpleButton",
+                        "Animation"
+                    ],
+                    "SimpleButton.callback": "() => this.openSecret()",
+                    "Animation.key": "secret/secret",
+                    "Animation.end": 50,
+                    "Animation.autoPlay": false,
+                    "Animation.onHover": true,
+                    "texture": {
+                        "key": "covecatalog",
+                        "frame": "secret/secret0001"
+                    },
+                    "x": 67,
+                    "y": -403
+                },
+                {
+                    "type": "Container",
+                    "id": "fdd869e0-16af-43f1-9d03-d7dd4c038455",
+                    "label": "secret_container",
+                    "scope": "CLASS",
+                    "x": -71,
+                    "y": -241,
+                    "visible": false,
+                    "list": [
+                        {
+                            "type": "Rectangle",
+                            "id": "b0f8fbc6-294c-45aa-aa6f-80f9e2417c4c",
+                            "label": "rectangle",
+                            "components": [
+                                "Interactive"
+                            ],
+                            "x": 71,
+                            "y": 241,
+                            "isFilled": true,
+                            "fillAlpha": 0.4,
+                            "width": 1520,
+                            "height": 960
+                        },
+                        {
+                            "type": "Image",
+                            "id": "09dbea0d-b075-4879-9a00-49edeff64be1",
+                            "label": "secret_bg",
+                            "components": [
+                                "SimpleButton"
+                            ],
+                            "SimpleButton.callback": "() => this.secret_container.visible = false",
+                            "SimpleButton.pixelPerfect": true,
+                            "texture": {
+                                "key": "covecatalog",
+                                "frame": "secret_bg"
+                            },
+                            "x": 71,
+                            "y": 241
+                        },
+                        {
+                            "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                            "id": "7becdd44-90e2-4e50-9f61-7ba1ce9425d1",
+                            "unlock": [
+                                "x",
+                                "y",
+                                "_itemId",
+                                "scaleX",
+                                "scaleY"
+                            ],
+                            "label": "buyButton_2",
+                            "_itemId": 703,
+                            "x": 0,
+                            "y": 398,
+                            "scaleX": 0.79,
+                            "scaleY": 0.79
+                        },
+                        {
+                            "type": "Image",
+                            "id": "ee7b9d79-cffb-47a9-97da-5868c44975fc",
+                            "label": "secret_button",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "secret-button",
+                            "Button.callback": "() => this.secret_container.visible = false",
+                            "Button.pixelPerfect": true,
+                            "texture": {
+                                "key": "covecatalog",
+                                "frame": "secret-button"
+                            },
+                            "x": 235
+                        }
+                    ]
+                },
+                {
+                    "type": "Text",
+                    "id": "1eadb3d5-010f-471d-b644-70de334a9bf0",
+                    "label": "coins_txt",
+                    "x": -148,
+                    "y": 429,
+                    "text": "Your Coins: 0000000",
+                    "align": "center",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "30px",
+                    "fontStyle": "bold",
+                    "color": "#000000ff"
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

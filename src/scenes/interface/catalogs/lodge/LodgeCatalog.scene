@@ -1,0 +1,101 @@
+{
+    "id": "03b1933a-d077-45e4-95f6-9b9833d647ef",
+    "sceneType": "PREFAB",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "BaseDynamicWidget",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "95e1da02-d6b1-457f-8bda-8600ad258658",
+            "label": "container_1",
+            "x": 760,
+            "y": 480,
+            "list": [
+                {
+                    "type": "Rectangle",
+                    "id": "d3bb7ed0-2169-47d7-b4a2-3647bf03cba4",
+                    "label": "rectangle",
+                    "components": [
+                        "Interactive"
+                    ],
+                    "isFilled": true,
+                    "fillAlpha": 0.4,
+                    "width": 1520,
+                    "height": 960
+                },
+                {
+                    "type": "Image",
+                    "id": "8d8641c7-1df3-4380-b76e-c02fdaa5a13a",
+                    "label": "lodge",
+                    "texture": {
+                        "key": "lodgecatalog",
+                        "frame": "lodge"
+                    }
+                },
+                {
+                    "type": "Image",
+                    "id": "36546b8e-4580-464b-89c6-6026b11f4f04",
+                    "label": "close",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.close()",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "lodgecatalog",
+                        "frame": "close"
+                    },
+                    "x": 335,
+                    "y": -460
+                },
+                {
+                    "prefabId": "aa23c3cd-45ed-4ae0-b526-201e4db6c0f4",
+                    "id": "73663d2b-4015-4c5f-abc4-46bf03473c92",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "scaleX",
+                        "scaleY",
+                        "_itemId"
+                    ],
+                    "label": "buyButton",
+                    "_itemId": 321,
+                    "x": -71,
+                    "y": 0,
+                    "scaleX": 0.79,
+                    "scaleY": 0.79
+                },
+                {
+                    "type": "Text",
+                    "id": "261ab668-9825-4540-8959-b24498aa8075",
+                    "label": "coins_txt",
+                    "x": -162,
+                    "y": 424,
+                    "text": "Your Coins: 0000000",
+                    "align": "center",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "30px",
+                    "fontStyle": "bold",
+                    "color": "#000000ff"
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

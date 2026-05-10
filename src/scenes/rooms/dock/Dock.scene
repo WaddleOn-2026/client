@@ -70,6 +70,7 @@
                     "Animation.repeat": 0,
                     "Animation.autoPlay": false,
                     "Animation.onHover": true,
+                    "SimpleButton.callback": "() => this.openDockCatalog()",
                     "SimpleButton.pixelPerfect": true,
                     "texture": {
                         "key": "dock",
@@ -250,6 +251,7 @@
                 "Button"
             ],
             "Button.spriteName": "hydro_catalog",
+            "Button.callback": "() => this.openDockCatalog()",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
             "texture": {

@@ -125,6 +125,7 @@ export default class Dock extends RoomScene {
         hydro_objAnimation.autoPlay = false;
         hydro_objAnimation.onHover = true;
         const hydro_objSimpleButton = new SimpleButton(hydro_obj);
+        hydro_objSimpleButton.callback = () => this.openDockCatalog();
         hydro_objSimpleButton.pixelPerfect = true;
 
         // boat (components)
@@ -150,6 +151,7 @@ export default class Dock extends RoomScene {
         // hydro_catalog (components)
         const hydro_catalogButton = new Button(hydro_catalog);
         hydro_catalogButton.spriteName = "hydro_catalog";
+        hydro_catalogButton.callback = () => this.openDockCatalog();
         hydro_catalogButton.activeFrame = false;
         hydro_catalogButton.pixelPerfect = true;
 
@@ -180,6 +182,10 @@ export default class Dock extends RoomScene {
         const safeFrame = Phaser.Math.Clamp(currentFrame, 0, this.boat.anims.getTotalFrames() - 1);
 
         this.boat.play({ key: "boat", startFrame: safeFrame });
+    }
+
+    openDockCatalog() {
+        this.interface.loadWidget("DockCatalog");
     }
 
     /* END-USER-CODE */

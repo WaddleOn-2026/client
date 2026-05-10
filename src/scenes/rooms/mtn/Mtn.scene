@@ -179,6 +179,7 @@
             "Animation.repeat": 0,
             "Animation.autoPlay": false,
             "Animation.onHover": true,
+            "SimpleButton.callback": "() => this.openMtnCatalog()",
             "SimpleButton.pixelPerfect": true,
             "texture": {
                 "key": "mtn",
@@ -315,6 +316,7 @@
                 "Button"
             ],
             "Button.spriteName": "catalog",
+            "Button.callback": "() => this.openMtnCatalog()",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
             "texture": {
