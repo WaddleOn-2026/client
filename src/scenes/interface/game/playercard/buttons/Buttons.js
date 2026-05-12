@@ -286,6 +286,8 @@ export default class Buttons extends BaseContainer {
     onReportClick() {
         if (this.world.client.isModerator) {
             this.showBan()
+        } else {
+            this.showReport()
         }
     }
 
@@ -356,6 +358,20 @@ export default class Buttons extends BaseContainer {
             this.network.send('ban_player', { id: this.parentContainer.id })
 
             this.interface.prompt.window.visible = false
+        })
+    }
+
+    showReport() {
+        let text = `Report ${this.username} to a moderator?`
+
+        this.interface.prompt.showWindow(text, 'dual', () => {
+            this.network.send('report_player', {
+                id: this.parentContainer.id,
+                category: 'other',
+                message: 'Player card report.'
+            })
+
+            this.interface.prompt.showWindow('Report Sent', 'single')
         })
     }
 
