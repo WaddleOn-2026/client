@@ -28,6 +28,10 @@ export default class RuffleController extends BaseScene {
 
         this.path = ''
         this.as3 = null
+        this.gameRoomId = null
+        this.gameSessionId = null
+        this.pendingGameStart = null
+        this.pendingGameOver = null
         this.gameStartParams = {}
         this.loadGameStartTime = 0
         this.gameName = ''
@@ -85,9 +89,14 @@ export default class RuffleController extends BaseScene {
                 return true
             },
 
-            sendGameOver: (obj) => {
-                const coins = obj.coins ? obj.coins : obj[0] / 10
-                this.network.send('game_over', { coins: this.as3 ? coins / 10 : coins })
+            sendGameOver: (obj = {}) => {
+                const coins = this.getGameOverCoins(obj)
+
+                if (coins === null) {
+                    return
+                }
+
+                this.sendGameOver(coins)
             },
 
             sendJoinLastRoom: () => {
@@ -177,7 +186,7 @@ export default class RuffleController extends BaseScene {
         this.container.visible = false
 
         if (data?.path) {
-            this.bootGame(data.path, data.music, data.as3)
+            this.bootGame(data.path, data.music, data.as3, data.gameId)
         }
     }
 
@@ -190,15 +199,86 @@ export default class RuffleController extends BaseScene {
         }
     }
 
-    bootGame(path, music, as3 = false) {
+    bootGame(path, music, as3 = false, gameRoomId = null) {
         this.path = `${gamesPath}${path}`
         this.music = music || 0
         this.as3 = as3
+        this.gameRoomId = gameRoomId
         this.gameStartParams = {}
         this.loadGameStartTime = Date.now()
         this.gameName = path.split('/').pop()?.replace(/\.swf$/i, '') || ''
 
+        this.startGameSession()
+
         this.events.once('update', () => this.boot())
+    }
+
+    startGameSession() {
+        this.gameSessionId = null
+        this.pendingGameOver = null
+
+        if (!this.gameRoomId) {
+            return
+        }
+
+        if (this.pendingGameStart) {
+            this.network.events.off('game_start', this.pendingGameStart)
+        }
+
+        this.pendingGameStart = (args) => {
+            if (args.roomId !== this.gameRoomId) {
+                return
+            }
+
+            this.gameSessionId = args.sessionId
+            this.network.events.off('game_start', this.pendingGameStart)
+            this.pendingGameStart = null
+
+            if (this.pendingGameOver !== null) {
+                const coins = this.pendingGameOver
+                this.pendingGameOver = null
+                this.sendGameOver(coins)
+            }
+        }
+
+        this.network.events.on('game_start', this.pendingGameStart)
+        this.network.send('game_start', { roomId: this.gameRoomId })
+    }
+
+    getGameOverCoins(obj) {
+        let coins = null
+
+        if (obj && Object.prototype.hasOwnProperty.call(obj, 'coins')) {
+            coins = obj.coins
+        } else if (Array.isArray(obj) && obj.length) {
+            coins = obj[0] / 10
+        } else if (typeof obj === 'number') {
+            coins = obj
+        }
+
+        coins = Number(coins)
+
+        if (!Number.isFinite(coins)) {
+            return null
+        }
+
+        coins = this.as3 ? coins / 10 : coins
+        coins = Math.floor(coins)
+
+        return coins >= 0 ? coins : null
+    }
+
+    sendGameOver(coins) {
+        if (!this.gameSessionId) {
+            this.pendingGameOver = coins
+            return
+        }
+
+        this.network.send('game_over', {
+            sessionId: this.gameSessionId,
+            roomId: this.gameRoomId,
+            coins: coins
+        })
     }
 
     boot() {
@@ -228,10 +308,18 @@ export default class RuffleController extends BaseScene {
         this.path = null
         this.music = null
         this.as3 = null
+        this.gameRoomId = null
+        this.gameSessionId = null
+        this.pendingGameOver = null
         this.gameStartParams = {}
         this.loadGameStartTime = 0
         this.gameName = ''
         this.myStampsByIds = []
+
+        if (this.pendingGameStart) {
+            this.network.events.off('game_start', this.pendingGameStart)
+            this.pendingGameStart = null
+        }
 
         this.removePlayer()
         this.resetDepth()
