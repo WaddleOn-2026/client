@@ -117,6 +117,8 @@ export default class Create extends BaseScene {
         this.checks = checks;
         this.waitPrompt = waitPrompt;
         this.savePrompt = savePrompt;
+        this.createButton = createButton;
+        this.createText = createText;
 
         this.events.emit("scene-awake");
     }
@@ -130,8 +132,9 @@ export default class Create extends BaseScene {
         // Todo: change to depth component
         this.waitPrompt.depth = 1
         this.savePrompt.depth = 1
+        this.checks.visible = false
 
-        // Login form
+        // Create form
         let style = {
             width: 380,
             height: 53,
@@ -148,33 +151,187 @@ export default class Create extends BaseScene {
         }
 
         // TODO: increase username max length to 20 when we can better support it
-        this.emailInput = new TextInput(this, 815, 240, 'text', style, () => {}, 254, false)
-        this.usernameInput = new TextInput(this, 815, 298, 'text', style, () => {}, 12, false, /[^A-Za-z0-9 ]/)
-        this.passwordInput = new TextInput(this, 815, 356, 'password', passwordStyle, () => {}, 60, false, /[^A-Za-z0-9!@#$%^&*()_+\-=\[\]{};\':"\\\\|,.<>\/?`~ ]/)
+        this.add.image(815, 414, "login", "input")
+
+        const repeatText = this.add.text(431, 414, "Repeat Password:", {})
+        repeatText.setOrigin(0, 0.5)
+        repeatText.setStyle({ align: "right", color: "#000000ff", fontFamily: "Arial Narrow", fontSize: "30px" })
+        repeatText.setLineSpacing(25)
+
+        this.emailInput = new TextInput(this, 815, 240, 'text', style, () => this.onCreateSubmit(), 254, false)
+        this.usernameInput = new TextInput(this, 815, 298, 'text', style, () => this.onCreateSubmit(), 12, false, /[^A-Za-z0-9 ]/)
+        this.passwordInput = new TextInput(this, 815, 356, 'password', passwordStyle, () => this.onCreateSubmit(), 60, false, /[^A-Za-z0-9!@#$%^&*()_+\-=\[\]{};\':"\\\\|,.<>\/?`~ ]/)
+        this.passwordRepeatInput = new TextInput(this, 815, 414, 'password', passwordStyle, () => this.onCreateSubmit(), 60, false, /[^A-Za-z0-9!@#$%^&*()_+\-=\[\]{};\':"\\\\|,.<>\/?`~ ]/)
 
         this.add.existing(this.emailInput)
         this.add.existing(this.usernameInput)
         this.add.existing(this.passwordInput)
+        this.add.existing(this.passwordRepeatInput)
+
+        this.selectedColor = 1
+        this.createColorSelector()
+        this.createTermsToggle()
+
+        this.input.keyboard.on('keydown-ENTER', () => this.onCreateSubmit())
     }
 
-    onCreateSubmit() {
+    createColorSelector() {
+        const colors = this.crumbs.colors || [
+            '0x003366', '0x009900', '0xFF3399', '0x333333',
+            '0xCC0000', '0xFF6600', '0xFFCC00', '0x660099',
+            '0x996600', '0xFF6666', '0x006600', '0x0099CC',
+            '0x8AE302', '0x93A0A4', '0x02A797', '0xF0F0D8'
+        ]
+
+        const label = this.add.text(455, 474, 'Penguin Color:', {})
+        label.setOrigin(0, 0.5)
+        label.setStyle({ align: 'right', color: '#000000ff', fontFamily: 'Arial Narrow', fontSize: '30px' })
+
+        this.colorSwatches = colors.slice(0, 16).map((color, index) => {
+            const swatch = this.add.rectangle(671 + (index % 8) * 38, 462 + Math.floor(index / 8) * 32, 26, 24, Number(color))
+            swatch.setStrokeStyle(index === 0 ? 4 : 2, index === 0 ? 0xffffff : 0x000000)
+            swatch.setInteractive({ useHandCursor: true })
+            swatch.on('pointerup', () => this.selectColor(index + 1))
+
+            return swatch
+        })
+    }
+
+    selectColor(color) {
+        this.selectedColor = color
+
+        for (let index = 0; index < this.colorSwatches.length; index++) {
+            this.colorSwatches[index].setStrokeStyle(index + 1 === color ? 4 : 2, index + 1 === color ? 0xffffff : 0x000000)
+        }
+    }
+
+    createTermsToggle() {
+        this.termsAccepted = false
+
+        this.termsCheckbox = this.add.image(596, 531, 'login', 'checkbox')
+        this.termsCheckbox.setInteractive({ useHandCursor: true })
+        this.termsCheckbox.on('pointerup', () => this.toggleTerms())
+
+        const termsText = this.add.text(626, 531, 'I accept the terms', {})
+        termsText.setOrigin(0, 0.5)
+        termsText.setStyle({ color: '#000000ff', fontFamily: 'Arial Narrow', fontSize: '28px' })
+        termsText.setInteractive({ useHandCursor: true })
+        termsText.on('pointerup', () => this.toggleTerms())
+    }
+
+    toggleTerms() {
+        this.termsAccepted = !this.termsAccepted
+        this.termsCheckbox.setTexture('login', this.termsAccepted ? 'checkbox-active' : 'checkbox')
+    }
+
+    async onCreateSubmit() {
         let username = this.usernameInput.text
         let password = this.passwordInput.text
+        let passwordRepeat = this.passwordRepeatInput.text
         let email = this.emailInput.text
-        let color = 1 // TODO: give this functionality
-        let captchaToken = '' // TODO: also give this functionality
+        let color = this.selectedColor
+        let errors = this.validateForm({ email, username, password, passwordRepeat, color, terms: this.termsAccepted })
+
+        if (errors.length) {
+            return this.showCreateError(errors[0])
+        }
 
         this.interface.showLoading('Creating your penguin')
         this.scene.stop()
 
-        this.network.connectLogin(this.checks.username.checked, this.checks.password.checked, () => {
-            this.network.send('register', {
-                email: email,
-                username: username,
-                password: password,
-                color: color,
-                captchaToken: captchaToken
+        try {
+            const response = await fetch(`${this.getApiBaseUrl()}/auth/register`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    email: email,
+                    username: username,
+                    password: password,
+                    passwordRepeat: passwordRepeat,
+                    color: color,
+                    terms: this.termsAccepted
+                })
             })
+
+            const result = await response.json()
+
+            if (!response.ok || !result.success) {
+                throw new Error(this.getRegisterError(result))
+            }
+
+            this.interface.hideLoading()
+            this.interface.prompt.showWindow(
+                `Account created.\nVerify your email before logging in.\nYour temporary name is ${result.username} while ${result.requestedUsername} is reviewed.`,
+                'single',
+                () => {
+                    this.interface.prompt.window.close()
+                    this.scene.start('Login')
+                }
+            )
+
+        } catch (error) {
+            this.interface.hideLoading()
+            this.events.once('create', () => this.showCreateError(error.message))
+            this.scene.start('Create')
+        }
+    }
+
+    validateForm({ email, username, password, passwordRepeat, color, terms }) {
+        const errors = []
+
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.trim() !== email) {
+            errors.push('Please provide a valid email address.')
+        }
+
+        if (!username || username.trim() !== username || username.length < 4 || username.length > 12 || !/^[A-Za-z0-9]+(?: [A-Za-z0-9]+)*$/.test(username)) {
+            errors.push('Please provide a valid penguin name.')
+        }
+
+        if (!password || password.trim() !== password || password.length < 8 || password.length > 60) {
+            errors.push('Password must be between 8 and 60 characters.')
+        }
+
+        if (passwordRepeat !== password) {
+            errors.push('Repeat password does not match password.')
+        }
+
+        if (!Number.isInteger(color) || color < 1 || color > 16) {
+            errors.push('Please choose a valid penguin color.')
+        }
+
+        if (!terms) {
+            errors.push('You must accept the terms.')
+        }
+
+        return errors
+    }
+
+    getRegisterError(result) {
+        if (result?.errors) {
+            return Object.values(result.errors)[0]
+        }
+
+        return result?.error || 'Account creation failed.'
+    }
+
+    getApiBaseUrl() {
+        if (window.WADDLE_API_URL) {
+            return window.WADDLE_API_URL.replace(/\/$/, '')
+        }
+
+        return window.location.port === '8080'
+            ? 'http://localhost:3001'
+            : ''
+    }
+
+    showCreateError(message) {
+        this.events.emit('hideinput')
+
+        this.interface.prompt.showError(message, 'Okay', () => {
+            this.events.emit('showinput')
+            this.interface.prompt.error.visible = false
         })
     }
 
