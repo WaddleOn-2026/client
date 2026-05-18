@@ -117,7 +117,7 @@ export default class RoomScene extends BaseUnloadableScene {
     }
 
     getPenguinByUsername(username) {
-        return Object.values(this.penguins).find(penguin => penguin.username === username)
+        return Object.values(this.penguins).find(penguin => penguin.username === username || penguin.displayName === username)
     }
 
     setTables(tables) {

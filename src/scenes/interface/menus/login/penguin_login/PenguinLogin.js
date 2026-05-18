@@ -2,6 +2,7 @@ import BaseScene from '@scenes/base/BaseScene'
 
 import { Animation, Button, SimpleButton } from '@components/components'
 import TextInput from '@engine/interface/text/TextInput'
+import { getDisplayName } from '@engine/utils/names'
 
 import Checks from '../checks/Checks'
 import PenguinLarge from '../card/PenguinLarge'
@@ -167,7 +168,7 @@ export default class PenguinLogin extends BaseScene {
         // Penguin
         this.penguin = data.penguin
         this.container.paperDoll.loadDoll(this.penguin)
-        this.container.username.text = this.penguin.username.toUpperCase()
+        this.container.username.text = getDisplayName(this.penguin).toUpperCase()
         this.container.button.callback = () => this.onBackClick(this.penguin)
 
         // Login form
@@ -207,7 +208,7 @@ export default class PenguinLogin extends BaseScene {
         let token = this.network.getToken(username)
         let onConnect
 
-        this.interface.showLoading(`Logging in ${username}`)
+        this.interface.showLoading(`Logging in ${getDisplayName(this.penguin) || username}`)
         this.scene.stop()
 
         if (token && !this.passwordEdited) {

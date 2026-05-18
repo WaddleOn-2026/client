@@ -71,7 +71,7 @@ export default class Start extends BaseScene {
     /* START-USER-CODE */
 
     onBlogClick() {
-
+        window.location.href = '/whats-new'
     }
 
     onStartClick() {

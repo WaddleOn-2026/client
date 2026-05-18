@@ -258,8 +258,9 @@ export default class EPFRecruitment extends BaseDynamicWidget {
 
         /* START-USER-CTR-CODE */
 
-        text.text = `${this.world.client.penguin.username}, the island needs you.\nBecome an agent and help protect Waddle On.\nWill you take up the challenge?`
-        text_1.text = `Welcome to the Elite Penguin Force Agent (${this.world.client.penguin.username}).\nHere's your spy phone - your most important tool.\nKeep it on you to receive your orders.`
+        const displayName = this.world.client.penguin.displayName || this.world.client.penguin.username
+        text.text = `${displayName}, the island needs you.\nBecome an agent and help protect Waddle On.\nWill you take up the challenge?`
+        text_1.text = `Welcome to the Elite Penguin Force Agent (${displayName}).\nHere's your spy phone - your most important tool.\nKeep it on you to receive your orders.`
 
         /* END-USER-CTR-CODE */
     }

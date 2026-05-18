@@ -1,4 +1,5 @@
 import BaseContainer from '@scenes/base/BaseContainer'
+import { getDisplayName } from '@engine/utils/names'
 
 
 export default class BasePostcard extends BaseContainer {
@@ -24,7 +25,7 @@ export default class BasePostcard extends BaseContainer {
         }
 
         if (this.receiverName) {
-            this.receiverName.text = this.world.client.penguin.username
+            this.receiverName.text = getDisplayName(this.world.client.penguin)
         }
     }
 

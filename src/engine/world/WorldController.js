@@ -115,7 +115,11 @@ export default class WorldController extends BaseScene {
     }
 
     isClientUsername(username) {
-        return username.toLowerCase() === this.client.penguin.username.toLowerCase()
+        const loginName = this.client.penguin.username?.toLowerCase()
+        const displayName = this.client.penguin.displayName?.toLowerCase()
+        const incomingName = username?.toLowerCase()
+
+        return incomingName === loginName || incomingName === displayName
     }
 
     getColor(id) {

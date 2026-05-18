@@ -2,6 +2,7 @@ import BaseScene from '@scenes/base/BaseScene'
 
 import { Animation, NineSlice, SimpleButton } from '@components/components'
 import { alignGrid, getCenteredStartPos } from '@engine/utils/grid/Grid'
+import { getDisplayName } from '@engine/utils/names'
 
 import PenguinLarge from '../card/PenguinLarge'
 import PenguinSmall from '../card/PenguinSmall'
@@ -140,7 +141,7 @@ export default class PenguinSelect extends BaseScene {
             let object = new size(this, 0, 0)
 
             object.paperDoll.loadDoll(penguin)
-            object.username.text = penguin.username.toUpperCase()
+            object.username.text = getDisplayName(penguin).toUpperCase()
             object.button.callback = () => this.onPenguinClick(penguin)
 
             if (hideBg) object.bg.visible = false

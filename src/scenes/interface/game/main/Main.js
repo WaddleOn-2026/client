@@ -478,7 +478,7 @@ export default class Main extends BaseScene {
     }
 
     onPlayerClick() {
-        const username = this.world.client?.penguin?.username
+        const username = this.world.client?.penguin?.displayName || this.world.client?.penguin?.username
         if (!username) return
 
         this.interface.showCard(this.world.client.id, username)

@@ -585,7 +585,7 @@ export default class Create extends BaseScene {
 
             this.interface.hideLoading()
             this.interface.prompt.showWindow(
-                `Account created.\nVerify your email before logging in.\nYour temporary name is ${result.username} while ${result.requestedUsername} is reviewed.`,
+                `Account created.\nVerify your email before logging in.\nYour temporary name is ${result.displayName || result.username} while ${result.requestedUsername} is reviewed.`,
                 'single',
                 () => {
                     this.interface.prompt.window.close()

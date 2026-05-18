@@ -187,7 +187,7 @@ export default class MailbookPreview extends BaseContainer {
             this.currentPrefab = new postcardClass(this.scene, this.postcardX, this.postcardY)
 
             this.currentPrefab.setText({
-                senderName: this.world.client.penguin.username
+                senderName: this.world.client.penguin.displayName || this.world.client.penguin.username
             })
 
             this.addAt(this.currentPrefab, 2)

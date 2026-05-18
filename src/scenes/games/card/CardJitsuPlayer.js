@@ -52,8 +52,8 @@ export default class CardJitsuPlayer extends BaseContainer {
     set(user) {
         this.seat = this.scene.players.indexOf(this)
 
-        this.username = user.username
-        this.usernameText.text = user.username.toUpperCase()
+        this.username = user.displayName || user.username
+        this.usernameText.text = this.username.toUpperCase()
 
         this.color = this.world.getColor(user.color)
 

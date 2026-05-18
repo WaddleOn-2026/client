@@ -59,7 +59,8 @@ export default class WaddleItem extends BaseContainer {
         if (username) {
             this.stopSpinner()
 
-            let texture = username.toLowerCase() == this.world.client.penguin.username.toLowerCase()
+            let clientName = this.world.client.penguin.displayName || this.world.client.penguin.username
+            let texture = username.toLowerCase() == clientName.toLowerCase()
                 ? 'player'
                 : 'none'
 

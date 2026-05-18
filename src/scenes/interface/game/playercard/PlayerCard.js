@@ -11,6 +11,7 @@ import InventorySort from "./inventory_sort/InventorySort";
 import Inventory from "./inventory/Inventory";
 import Animation from "../../../components/Animation";
 /* START-USER-IMPORTS */
+import { getDisplayName } from '@engine/utils/names'
 /* END-USER-IMPORTS */
 
 export default class PlayerCard extends BaseWidget {
@@ -238,14 +239,14 @@ export default class PlayerCard extends BaseWidget {
     }
 
     updatePlayer(player) {
-        const { id, username, joinTime, isClient } = player
+        const { id, joinTime, isClient } = player
 
         if (id !== this.id) {
             return
         }
 
         this.updateElements({
-            username,
+            username: getDisplayName(player),
             coins: isClient ? this.world.client.coins : 0,
             isClient
         })

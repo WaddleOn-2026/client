@@ -1,6 +1,7 @@
 const fs = require('fs')
 const path = require('path')
 const querystring = require('querystring')
+const crypto = require('crypto')
 
 
 const hcaptchaSecret = process.env.HCAPTCHA_SECRET || '0x0000000000000000000000000000000000000000'
@@ -38,23 +39,36 @@ function createAccountHandler() {
             let db = await connectDatabase()
 
             try {
-                if (await usernameExists(db.connection, fields.username)) {
+                if (!await requestedUsernameAvailable(db.connection, fields.username)) {
                     return sendJson(response, {
-                        username: 'That username is already taken.'
+                        username: 'That username is already taken or waiting for review.'
                     })
                 }
 
                 let password = await db.bcrypt.hash(fields.password, db.rounds)
                 password = password.replace('$2b$', '$2a$')
 
-                await insertUser(db.connection, {
-                    username: fields.username,
-                    email: fields.email,
-                    password,
-                    color: Number(fields.color),
-                    emailVerified: db.config.account?.requireEmailVerification === false,
-                    emailVerifiedAt: db.config.account?.requireEmailVerification === false ? new Date() : null
-                })
+                await db.connection.beginTransaction()
+
+                try {
+                    let temporaryDisplayName = await generateUnusedTemporaryUsername(db.connection)
+                    let userId = await insertUser(db.connection, {
+                        username: fields.username,
+                        displayName: temporaryDisplayName,
+                        email: fields.email,
+                        password,
+                        color: Number(fields.color),
+                        emailVerified: false,
+                        emailVerifiedAt: null
+                    })
+
+                    await insertNameApprovalRequest(db.connection, userId, fields.username)
+                    await db.connection.commit()
+
+                } catch (error) {
+                    await db.connection.rollback()
+                    throw error
+                }
 
                 return sendJson(response, {
                     success: true
@@ -202,6 +216,11 @@ function validateUsername(username, errors) {
 
     if (username.length > 12) {
         errors.username = 'Username must not exceed 12 characters.'
+        return
+    }
+
+    if (/^P\d{8}$/i.test(username)) {
+        errors.username = 'Usernames using the Pxxxxxxxx format are reserved.'
     }
 }
 
@@ -306,17 +325,55 @@ async function connectDatabase(options = {}) {
 
 async function usernameExists(connection, username) {
     let [rows] = await connection.execute(
-        'SELECT id FROM users WHERE username = ? LIMIT 1',
-        [username]
+        'SELECT id FROM users WHERE username = ? OR displayName = ? LIMIT 1',
+        [username, username]
     )
 
     return rows.length > 0
 }
 
+async function requestedUsernameAvailable(connection, username) {
+    if (await usernameExists(connection, username)) {
+        return false
+    }
+
+    let [rows] = await connection.execute(
+        'SELECT id FROM name_approval_requests WHERE requestedUsername = ? AND status IN (?, ?) LIMIT 1',
+        [username, 'pending', 'approved']
+    )
+
+    return rows.length === 0
+}
+
+function generateTemporaryUsername() {
+    return `P${crypto.randomInt(0, 100000000).toString().padStart(8, '0')}`
+}
+
+async function generateUnusedTemporaryUsername(connection) {
+    for (let attempts = 0; attempts < 50; attempts++) {
+        let username = generateTemporaryUsername()
+
+        if (!await usernameExists(connection, username)) {
+            return username
+        }
+    }
+
+    throw new Error('Unable to generate a temporary penguin name.')
+}
+
 async function insertUser(connection, user) {
+    let [result] = await connection.execute(
+        'INSERT INTO users (username, displayName, email, password, color, emailVerified, emailVerifiedAt) VALUES (?, ?, ?, ?, ?, ?, ?)',
+        [user.username, user.displayName, user.email, user.password, user.color, user.emailVerified, user.emailVerifiedAt]
+    )
+
+    return result.insertId
+}
+
+async function insertNameApprovalRequest(connection, userId, requestedUsername) {
     await connection.execute(
-        'INSERT INTO users (username, email, password, color, emailVerified, emailVerifiedAt) VALUES (?, ?, ?, ?, ?, ?)',
-        [user.username, user.email, user.password, user.color, user.emailVerified, user.emailVerifiedAt]
+        'INSERT INTO name_approval_requests (userId, requestedUsername, status) VALUES (?, ?, ?)',
+        [userId, requestedUsername, 'pending']
     )
 }
 

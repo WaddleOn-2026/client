@@ -132,7 +132,7 @@ export default class SenseiMatch extends BaseContainer {
     }
 
     handleJoinMatchmaking() {
-        this.myPlayer.setItem(this.world.client.penguin.username)
+        this.myPlayer.setItem(this.world.client.penguin.displayName || this.world.client.penguin.username)
     }
 
     handleTickMatchmaking(args) {

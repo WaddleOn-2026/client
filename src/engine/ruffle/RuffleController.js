@@ -60,7 +60,7 @@ export default class RuffleController extends BaseScene {
             },
 
             getMyPlayerNickname: () => {
-                return this.client.penguin.username
+                return this.client.penguin.displayName || this.client.penguin.username
             },
 
             getMyPlayerHex: () => {

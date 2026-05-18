@@ -1,4 +1,5 @@
 import PenguinSpriteFactory from './PenguinSpriteFactory'
+import { getDisplayName } from '@engine/utils/names'
 
 
 export default class PenguinLoader {
@@ -50,7 +51,7 @@ export default class PenguinLoader {
     addName(penguin) {
         let x = penguin.x
         let y = penguin.y + 40
-        let nameTag = penguin.room.add.text(x, y, penguin.username, penguin.id === this.world.client.id ? this.clientNameStyle : this.nameStyle)
+        let nameTag = penguin.room.add.text(x, y, getDisplayName(penguin), penguin.id === this.world.client.id ? this.clientNameStyle : this.nameStyle)
 
         nameTag.setOrigin(0.5)
         nameTag.depth = penguin.depth + 2000 // Keep nametag above everything else
@@ -67,7 +68,7 @@ export default class PenguinLoader {
             hitAreaCallback: Phaser.Geom.Ellipse.Contains
         })
 
-        penguin.on('pointerup', () => this.onPenguinClick(penguin.id, penguin.username))
+        penguin.on('pointerup', () => this.onPenguinClick(penguin.id, getDisplayName(penguin)))
     }
 
     onPenguinClick(id, username) {

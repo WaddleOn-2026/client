@@ -602,7 +602,7 @@ export default class IglooMap extends BaseContainer {
     updateClientIglooItem() {
         this.iglooClient.setItem({
             id: this.world.client.id,
-            username: this.world.client.penguin.username,
+            username: this.world.client.penguin.displayName || this.world.client.penguin.username,
             likes: this.world.client.likes ?? 0
         })
     }
