@@ -16,7 +16,7 @@ const { baseDomain, hcaptchaSiteKey, timestamp } = htmlWebpackPlugin.options.tem
     <link rel="stylesheet" href="/assets/styles/styles.css?v=<%= timestamp %>" type="text/css">
 
     <!-- Fonts -->
-    <script>window.HCAPTCHA_SITE_KEY = <%- hcaptchaSiteKey %>;</script>
+    <script>window.HCAPTCHA_SITE_KEY = <%= hcaptchaSiteKey %>;</script>
     <script src="/assets/scripts/lib/webfont.js?v=<%= timestamp %>"></script>
 
     <!-- Phaser -->
@@ -41,7 +41,7 @@ const { baseDomain, hcaptchaSiteKey, timestamp } = htmlWebpackPlugin.options.tem
             <nav>
                 <a id="home-link" href="<%= baseDomain %>/">Home</a>
                 <ul class="mainnav" itemscope="itemscope">
-                    <li itemprop="name"><a itemprop="url" href="<%= baseDomain %>/whats-new" class="cpmenu" target="_blank">What's New</a></li>
+                    <li itemprop="name"><a itemprop="url" href="/whats-new/" class="cpmenu">What's New</a></li>
                     <li itemprop="name"><a itemprop="url" href="<%= baseDomain %>/community" class="cpmenu" target="_blank">Community</a></li>
                     <li itemprop="name"><a itemprop="url" href="<%= baseDomain %>/help" class="cpmenu" target="_blank">Help</a></li>
                 </ul>

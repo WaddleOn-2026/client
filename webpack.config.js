@@ -3,6 +3,7 @@ const path = require('path')
 
 const BannerPlugin = require('./webpack_plugins/BannerPlugin')
 const createAccountHandler = require('./utils/create-account-handler')
+const createWhatsNewPostsHandler = require('./utils/whats-new-posts-handler')
 const DefinePlugin = require('webpack').DefinePlugin
 const HtmlWebpackPlugin = require('html-webpack-plugin')
 const TerserPlugin = require('terser-webpack-plugin')
@@ -50,6 +51,10 @@ let config = {
         setupMiddlewares: (middlewares, devServer) => {
             devServer.app.post('/auth/register', createAccountHandler())
             devServer.app.post('/create/scripts/php/create.php', createAccountHandler())
+            devServer.app.get('/api/whats-new/posts', createWhatsNewPostsHandler())
+            devServer.app.get('/whats-new/:slug([^/.]+)', (request, response) => {
+                response.sendFile(path.resolve(__dirname, 'whats-new', 'post.html'))
+            })
 
             return middlewares
         },
