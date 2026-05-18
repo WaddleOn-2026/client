@@ -113,6 +113,18 @@ export default class ClientController {
         return this.postcards.filter(postcard => !postcard.hasRead).length
     }
 
+    get camera() {
+        return this.penguin.scene.cameras.main
+    }
+
+    cameraX(x) {
+        return x + this.camera.scrollX
+    }
+
+    cameraY(y) {
+        return y + this.camera.scrollY
+    }
+
     initInventory() {
          // Generates object from slots in format: { color: [], head: [], ... }
         let inventory = Object.fromEntries(this.slots.map(slot => [slot, []]))
@@ -143,7 +155,7 @@ export default class ClientController {
             return
         }
 
-        this.penguin.rotate(pointer.x, pointer.y)
+        this.penguin.rotate(this.cameraX(pointer.x), this.cameraY(pointer.y))
     }
 
     onPointerUp(pointer, target) {
@@ -162,7 +174,7 @@ export default class ClientController {
             return
         }
 
-        this.sendMove(pointer.x, pointer.y)
+        this.sendMove(this.cameraX(pointer.x), this.cameraY(pointer.y))
     }
 
     onKeyDown(event) {
@@ -229,7 +241,7 @@ export default class ClientController {
 
         this.lockRotation = true
 
-        this.penguin.sit(pointer.x, pointer.y)
+        this.penguin.sit(this.cameraX(pointer.x), this.cameraY(pointer.y))
     }
 
     sendSnowball(x, y) {
@@ -239,8 +251,8 @@ export default class ClientController {
 
         this.lockRotation = true
 
-        this.interface.main.snowballFactory.throwBall(this.id, x, y)
-        this.network.send('snowball', { x: x, y: y })
+        this.interface.main.snowballFactory.throwBall(this.id, this.cameraX(x), this.cameraY(y))
+        this.network.send('snowball', { x: this.cameraX(x), y: this.cameraY(y) })
     }
 
     sendEmote(emote) {

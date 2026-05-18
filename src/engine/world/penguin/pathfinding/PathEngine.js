@@ -16,17 +16,15 @@ export default class PathEngine {
      * @param {object} penguin - Penguin object
      */
     static setStartPos(penguin) {
-        penguin.x = this.clampX(penguin.x)
-        penguin.y = this.clampY(penguin.y)
+        let room = this.getRoomData(penguin)
+
+        penguin.x = this.clampX(penguin.x, room)
+        penguin.y = this.clampY(penguin.y, room)
 
         if (!this.isBlocked(penguin)) return
 
-        let room = (penguin.room.isIgloo)
-            ? penguin.crumbs.igloos[penguin.room.args.type]
-            : penguin.crumbs.rooms[penguin.room.id]
-
         for (let i = 0; i < 25; i++) {
-            let random = this.getRandomPos(room.x, room.y, 80)
+            let random = this.getRandomPos(room.x, room.y, 80, room)
 
             if (!this.isBlocked(penguin, random.x, random.y)) {
                 return penguin.setPos(random.x, random.y)
@@ -73,7 +71,8 @@ export default class PathEngine {
      * @returns {object} Safe target
      */
     static getSafeTarget(penguin, pos, target) {
-        target = this.clampPos(target)
+        let room = this.getRoomData(penguin)
+        target = this.clampPos(target, room)
 
         let distance = Math.round(Phaser.Math.Distance.BetweenPoints(pos, target))
         let moveX = (target.x - pos.x) / distance
@@ -116,32 +115,40 @@ export default class PathEngine {
         return (direction > 8) ? 1 : direction
     }
 
-    static clampPos(pos) {
-        pos.x = this.clampX(pos.x)
-        pos.y = this.clampY(pos.y)
+    static clampPos(pos, room) {
+        pos.x = this.clampX(pos.x, room)
+        pos.y = this.clampY(pos.y, room)
 
         return pos
     }
 
-    static clampX(x) {
-        let clamped = Math.max(this.minX, Math.min(x, this.maxX))
+    static clampX(x, room) {
+        let maxX = room?.maxX ?? this.maxX
+        let clamped = Math.max(this.minX, Math.min(x, maxX))
         return Math.round(clamped)
     }
 
-    static clampY(y) {
-        let clamped = Math.max(this.minY, Math.min(y, this.maxY))
+    static clampY(y, room) {
+        let maxY = room?.maxY ?? this.maxY
+        let clamped = Math.max(this.minY, Math.min(y, maxY))
         return Math.round(clamped)
     }
 
-    static getRandomPos(x, y, range) {
-        let randX = this.clampX(x + Phaser.Math.Between(-range, range))
-        let randY = this.clampY(y + Phaser.Math.Between(-range, range))
+    static getRandomPos(x, y, range, room) {
+        let randX = this.clampX(x + Phaser.Math.Between(-range, range), room)
+        let randY = this.clampY(y + Phaser.Math.Between(-range, range), room)
 
         return { x: randX, y: randY }
     }
 
     static isBlocked(penguin, x = penguin.x, y = penguin.y) {
         return penguin.room.matter.containsPoint(penguin.room.block, x, y)
+    }
+
+    static getRoomData(penguin) {
+        return (penguin.room.isIgloo)
+            ? penguin.crumbs.igloos[penguin.room.args.type]
+            : penguin.crumbs.rooms[penguin.room.id]
     }
 
 }
