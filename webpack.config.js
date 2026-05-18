@@ -48,6 +48,7 @@ let config = {
             }
         ],
         setupMiddlewares: (middlewares, devServer) => {
+            devServer.app.post('/auth/register', createAccountHandler())
             devServer.app.post('/create/scripts/php/create.php', createAccountHandler())
 
             return middlewares
@@ -93,6 +94,7 @@ let config = {
             template: 'index.ejs',
             templateParameters: {
                 baseDomain: process.env.BASE_DOMAIN || "https://www.cpinfinite.com",
+                hcaptchaSiteKey: JSON.stringify(process.env.HCAPTCHA_SITE_KEY || '10000000-ffff-ffff-ffff-000000000001'),
                 timestamp: timestamp
             }
         })

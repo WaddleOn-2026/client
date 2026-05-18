@@ -1,6 +1,6 @@
 <!-- This is a template file used by webpack -->
 <%
-const { baseDomain, timestamp } = htmlWebpackPlugin.options.templateParameters;
+const { baseDomain, hcaptchaSiteKey, timestamp } = htmlWebpackPlugin.options.templateParameters;
 %>
 
 <html lang="en">
@@ -16,6 +16,7 @@ const { baseDomain, timestamp } = htmlWebpackPlugin.options.templateParameters;
     <link rel="stylesheet" href="/assets/styles/styles.css?v=<%= timestamp %>" type="text/css">
 
     <!-- Fonts -->
+    <script>window.HCAPTCHA_SITE_KEY = <%- hcaptchaSiteKey %>;</script>
     <script src="/assets/scripts/lib/webfont.js?v=<%= timestamp %>"></script>
 
     <!-- Phaser -->

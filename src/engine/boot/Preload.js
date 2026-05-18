@@ -1,7 +1,6 @@
 import BaseScene from '@scenes/base/BaseScene'
 
 import Start from '@scenes/interface/menus/start/Start'
-import Create from '@scenes/interface/menus/login/Create'
 import Login from '@scenes/interface/menus/login/Login'
 import PenguinSelect from '@scenes/interface/menus/login/penguin_select/PenguinSelect'
 import PenguinLogin from '@scenes/interface/menus/login/penguin_login/PenguinLogin'
@@ -25,7 +24,6 @@ export default class Preload extends BaseScene {
 
         this.scene.add('Start', Start)
         this.scene.add('Login', Login)
-        this.scene.add('Create', Create)
         this.scene.add('PenguinSelect', PenguinSelect)
         this.scene.add('PenguinLogin', PenguinLogin)
         this.scene.add('Servers', Servers)

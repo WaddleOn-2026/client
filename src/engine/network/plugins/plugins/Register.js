@@ -11,7 +11,7 @@ export default class Register extends Plugin {
     }
 
     get createScene() {
-        return this.scene.getScene('Create')
+        return null
     }
 
     register(args) {
@@ -21,18 +21,11 @@ export default class Register extends Plugin {
             return this.scene.start('Servers', args)
         }
 
-        let scene = this.scene.getScene('Create')
-
-        scene.events.once('create', () => this.onRegisterError(args.message))
-        this.scene.start('Create')
+        window.location.href = '/register'
     }
 
     onRegisterError(message) {
-        this.createScene.events.emit('hideinput')
-
         this.interface.prompt.showError(message, 'Okay', () => {
-            this.createScene.events.emit('showinput')
-
             this.interface.prompt.error.visible = false
         })
     }

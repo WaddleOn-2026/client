@@ -119,3 +119,4 @@ assets/desktop.ini
 
 # Webpack bundles (build output)
 assets/scripts/client/*.bundle.js
+.gstack/

@@ -81,7 +81,7 @@ export default class Start extends BaseScene {
     }
 
     onCreateClick() {
-        this.scene.start('Create')
+        window.location.href = '/register'
     }
 
     /* END-USER-CODE */

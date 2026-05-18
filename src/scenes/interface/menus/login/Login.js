@@ -237,7 +237,7 @@ export default class Login extends BaseScene {
 
     onCreateClick() {
         this.network.disconnect()
-        this.scene.start('Create')
+        window.location.href = '/register'
     }
 
     onRulesClick() {

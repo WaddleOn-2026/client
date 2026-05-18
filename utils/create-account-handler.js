@@ -1,11 +1,8 @@
 const fs = require('fs')
 const path = require('path')
-const crypto = require('crypto')
 const querystring = require('querystring')
 
 
-const minUserId = 1000000
-const maxUserId = 9999999
 const hcaptchaSecret = process.env.HCAPTCHA_SECRET || '0x0000000000000000000000000000000000000000'
 const rateLimits = new Map()
 
@@ -19,7 +16,7 @@ function createAccountHandler() {
                 }, 403)
             }
 
-            if (!checkRateLimit(`create:${getClientIp(request)}`, 5, 10 * 60 * 1000)) {
+            if (!checkRateLimit(`create:${getClientIp(request)}`, 3, 2 * 60 * 1000)) {
                 return sendJson(response, {
                     username: 'Please wait before trying again.'
                 }, 429)
@@ -51,11 +48,12 @@ function createAccountHandler() {
                 password = password.replace('$2b$', '$2a$')
 
                 await insertUser(db.connection, {
-                    id: await generateUserId(db.connection),
                     username: fields.username,
                     email: fields.email,
                     password,
-                    color: Number(fields.color)
+                    color: Number(fields.color),
+                    emailVerified: db.config.account?.requireEmailVerification === false,
+                    emailVerifiedAt: db.config.account?.requireEmailVerification === false ? new Date() : null
                 })
 
                 return sendJson(response, {
@@ -295,7 +293,8 @@ async function connectDatabase(options = {}) {
 
     let db = {
         connection,
-        rounds: config.crypto.rounds
+        rounds: config.crypto.rounds,
+        config
     }
 
     if (options.includeBcrypt !== false) {
@@ -314,31 +313,10 @@ async function usernameExists(connection, username) {
     return rows.length > 0
 }
 
-async function generateUserId(connection) {
-    for (let attempts = 0; attempts < 50; attempts++) {
-        let id = crypto.randomInt(minUserId, maxUserId + 1)
-
-        if (!await userIdExists(connection, id)) {
-            return id
-        }
-    }
-
-    throw new Error('Unable to generate a unique user id')
-}
-
-async function userIdExists(connection, id) {
-    let [rows] = await connection.execute(
-        'SELECT id FROM users WHERE id = ? LIMIT 1',
-        [id]
-    )
-
-    return rows.length > 0
-}
-
 async function insertUser(connection, user) {
     await connection.execute(
-        'INSERT INTO users (id, username, email, password, color) VALUES (?, ?, ?, ?, ?)',
-        [user.id, user.username, user.email, user.password, user.color]
+        'INSERT INTO users (username, email, password, color, emailVerified, emailVerifiedAt) VALUES (?, ?, ?, ?, ?, ?)',
+        [user.username, user.email, user.password, user.color, user.emailVerified, user.emailVerifiedAt]
     )
 }
 

@@ -1,0 +1,167 @@
+body.page-penguin-create {
+  min-height: 100vh;
+}
+
+#register-message {
+  display: none;
+  box-sizing: border-box;
+  margin: 14px auto 0;
+  max-width: 620px;
+  border-radius: 8px;
+  padding: 12px 16px;
+  color: #fff;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+}
+
+#register-message.is-visible {
+  display: block;
+}
+
+#register-message.is-error {
+  background: #d83636;
+  border: 2px solid #b51d1d;
+}
+
+#register-message.is-success {
+  background: #1d9a62;
+  border: 2px solid #087744;
+}
+
+#penguin-create-form.is-submitting #edit-submit {
+  cursor: wait;
+  opacity: 0.75;
+}
+
+#overlay.overlay-create input.form-text {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  color: #003f72;
+  font-family: 'proxima_nova_bold', Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: normal;
+}
+
+#overlay.overlay-create .form-item-name label,
+#overlay.overlay-create .form-item-pass label,
+#overlay.overlay-create .form-item-pass-confirm label,
+#overlay.overlay-create .form-item-email label {
+  pointer-events: none;
+  transition: opacity 120ms ease;
+}
+
+#overlay.overlay-create .form-item-name.is-focused label,
+#overlay.overlay-create .form-item-name.is-filled label,
+#overlay.overlay-create .form-item-pass.is-focused label,
+#overlay.overlay-create .form-item-pass.is-filled label,
+#overlay.overlay-create .form-item-pass-confirm.is-focused label,
+#overlay.overlay-create .form-item-pass-confirm.is-filled label,
+#overlay.overlay-create .form-item-email.is-focused label,
+#overlay.overlay-create .form-item-email.is-filled label {
+  opacity: 0;
+}
+
+#overlay.overlay-create input.form-text::placeholder {
+  color: rgba(0, 63, 114, 0.55);
+  font-family: 'proxima_nova_bold', Helvetica, Arial, sans-serif;
+  font-size: 18px;
+}
+
+#paperdoll-wrap.paperdoll-processed .loader-wrap {
+  display: none;
+}
+
+#penguin-paper-doll.is-ready {
+  opacity: 1;
+}
+
+#overlay.overlay-create #edit-color .form-radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+#overlay.overlay-create #edit-color label.option {
+  overflow: hidden;
+  text-indent: -9999px;
+  cursor: pointer;
+}
+
+#overlay.overlay-create #submit-wrapper .preventer {
+  display: none;
+}
+
+#overlay.overlay-create form input.form-submit:not(.disabled) {
+  opacity: 1;
+  cursor: pointer;
+}
+
+#overlay.overlay-create form input.form-submit.disabled,
+#overlay.overlay-create form input.form-submit:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+#overlay.overlay-create .form-item-terms .tou-text {
+  cursor: pointer;
+}
+
+#overlay.overlay-create #captcha-wrapper.hcaptcha-wrapper {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 620px;
+  margin: -5px auto 18px !important;
+  padding: 0 !important;
+  opacity: 1;
+  text-align: center;
+}
+
+#overlay.overlay-create #captcha-wrapper .row,
+#overlay.overlay-create #captcha-wrapper .form-type-hcaptcha,
+#overlay.overlay-create #captcha-wrapper .hcaptcha-container {
+  box-sizing: border-box;
+}
+
+#overlay.overlay-create #captcha-wrapper .row {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+
+#overlay.overlay-create #captcha-wrapper .row-label {
+  color: #fff;
+}
+
+#overlay.overlay-create #captcha-wrapper .form-type-hcaptcha {
+  position: static !important;
+  float: none !important;
+  display: flex !important;
+  justify-content: center !important;
+  width: 100% !important;
+  max-width: 302px;
+  min-height: 78px;
+  margin: 8px auto 0 !important;
+  padding: 0 !important;
+}
+
+#overlay.overlay-create #captcha-wrapper .hcaptcha-container,
+#overlay.overlay-create #captcha-wrapper .hcaptcha-container > div,
+#overlay.overlay-create #captcha-wrapper .h-captcha,
+#overlay.overlay-create #captcha-wrapper iframe {
+  margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+#overlay.overlay-create #captcha-wrapper .hcaptcha-container {
+  display: block;
+  width: 302px;
+  max-width: 100%;
+  min-height: 78px;
+}
