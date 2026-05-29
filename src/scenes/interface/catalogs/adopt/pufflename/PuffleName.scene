@@ -1,0 +1,224 @@
+{
+    "id": "c2412ac8-6e3b-4a5b-9782-f606ef68d458",
+    "sceneType": "PREFAB",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "BaseContainer",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "0523c180-3a77-41fd-9564-675f6c9b576c",
+            "label": "container_1",
+            "list": [
+                {
+                    "type": "Rectangle",
+                    "id": "b30cf4bf-c943-438c-89b9-6847cd7bce75",
+                    "label": "block",
+                    "components": [
+                        "Interactive"
+                    ],
+                    "x": 760,
+                    "y": 480,
+                    "isFilled": true,
+                    "fillColor": "#000000",
+                    "fillAlpha": 0.7,
+                    "width": 1520,
+                    "height": 960
+                },
+                {
+                    "type": "Image",
+                    "id": "3954be86-21b8-4751-81d5-6f3cb2df1f3c",
+                    "label": "wood1",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "wood1"
+                    },
+                    "x": 761,
+                    "y": 910
+                },
+                {
+                    "type": "Sprite",
+                    "id": "88c8a683-2e73-4d13-8f9b-595b998afc5a",
+                    "label": "puffle",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "black/black0001"
+                    },
+                    "x": 468,
+                    "y": 636,
+                    "scaleX": 2.5,
+                    "scaleY": 2.5
+                },
+                {
+                    "type": "Image",
+                    "id": "c859700d-c775-4fbf-b3ad-63bd1ade8fe9",
+                    "label": "clipboard_adopt",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "clipboard_adopt"
+                    },
+                    "x": 1113,
+                    "y": 547
+                },
+                {
+                    "type": "Image",
+                    "id": "a7b3a62b-3bef-492b-b7a5-bf0f4915596f",
+                    "label": "coin",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "coin"
+                    },
+                    "x": 1056,
+                    "y": 439,
+                    "scaleX": 1.5,
+                    "scaleY": 1.5
+                },
+                {
+                    "type": "Text",
+                    "id": "eb2fcd07-24d4-427a-9878-2f1720f70919",
+                    "label": "text_1",
+                    "x": 992,
+                    "y": 335,
+                    "text": "Ready to adopt\nyour new puffle?",
+                    "align": "center",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "30px",
+                    "color": "#000000ff"
+                },
+                {
+                    "type": "Text",
+                    "id": "d542f524-301e-49ed-abea-ae1a0cd67a60",
+                    "label": "coins_txt",
+                    "scope": "CLASS",
+                    "x": 1080,
+                    "y": 425,
+                    "text": "400",
+                    "fixedWidth": 100,
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "30px",
+                    "fontStyle": "bold italic",
+                    "color": "#000000ff"
+                },
+                {
+                    "type": "Image",
+                    "id": "1b233e82-464c-46f4-94e2-b2df205d7bb0",
+                    "label": "inputImage",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "input"
+                    },
+                    "x": 1100,
+                    "y": 535
+                },
+                {
+                    "type": "Image",
+                    "id": "7f2077ff-3742-4b15-adae-6909eafb34c3",
+                    "label": "iconImage",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "spinner"
+                    },
+                    "x": 1236.6325859514711,
+                    "y": 535.2734985351562,
+                    "originX": 0.4689235586145266,
+                    "originY": 0.5060771707598254,
+                    "visible": false
+                },
+                {
+                    "type": "Container",
+                    "id": "4e384e6f-bd70-49b2-ba0a-46e5cbbbe69d",
+                    "label": "message",
+                    "scope": "CLASS",
+                    "x": 950,
+                    "y": 432,
+                    "visible": false,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "f594139c-dfe4-4393-8259-6d08d6717f6d",
+                            "label": "error_bubble",
+                            "texture": {
+                                "key": "adopt",
+                                "frame": "error_bubble"
+                            },
+                            "x": 146,
+                            "y": 20
+                        },
+                        {
+                            "type": "Text",
+                            "id": "a095acc3-6e1a-4afb-8a01-f7b421b168fc",
+                            "label": "text_4",
+                            "text": "Please choose another name",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "22px",
+                            "color": "#000000ff"
+                        }
+                    ]
+                },
+                {
+                    "type": "Image",
+                    "id": "fd2ac44e-10dc-4aec-812e-49ad2e00bf0b",
+                    "label": "adoptImage",
+                    "scope": "CLASS",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "adopt",
+                    "Button.callback": "() => this.adoptPuffle()",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "adopt"
+                    },
+                    "x": 1102,
+                    "y": 784
+                },
+                {
+                    "type": "Text",
+                    "id": "18edfdb9-ef18-4394-b8a9-bb0061412d60",
+                    "label": "text_2",
+                    "x": 1053,
+                    "y": 763,
+                    "text": "Adopt",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "36px",
+                    "fontStyle": "bold",
+                    "color": "#543810"
+                },
+                {
+                    "type": "Image",
+                    "id": "5c75e6e7-ef1e-4561-9d2c-4684ca5f1cbe",
+                    "label": "close",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.closeAdopt()",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "close"
+                    },
+                    "x": 1355,
+                    "y": 204
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}
