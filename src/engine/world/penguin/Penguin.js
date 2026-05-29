@@ -18,6 +18,7 @@ export default class Penguin extends BaseContainer {
 
         this.items = new PenguinItems(this)
         this.clothingLoader = this.world.clothingLoader
+        this.puffleLoader = this.world.puffleLoader
 
         this.bodySprite
         this.penguinSprite
@@ -114,6 +115,7 @@ export default class Penguin extends BaseContainer {
         }
 
         this.clothingLoader.start()
+        this.puffleLoader.start()
     }
 
     loadItem(itemId, slot) {
@@ -126,7 +128,9 @@ export default class Penguin extends BaseContainer {
             this.removeItem(slot)
         }
 
-        this.clothingLoader.loadItem(itemId, () => this.addItem(slot, itemId))
+        const loader = (slot === 'puffle') ? this.puffleLoader : this.clothingLoader
+        const load = (slot === 'puffle') ? loader.loadPuffle.bind(loader) : loader.loadItem.bind(loader)
+        load(itemId, () => this.addItem(slot, itemId))
     }
 
     addItem(slot, itemId) {
@@ -140,10 +144,14 @@ export default class Penguin extends BaseContainer {
             return
         }
 
-        const key = this.clothingLoader.getKey(itemId)
+        const key = (slot === 'puffle') ? this.puffleLoader.getKey(itemId) : this.clothingLoader.getKey(itemId)
 
         if (equipped.sprite) {
             this.removeItem(slot)
+        }
+
+        if (slot === 'puffle') {
+            try { console.log(`[Penguin] addItem puffle user=${this.id} itemId=${itemId} key=${key}`) } catch (e) {}
         }
 
         // depth + 1 to ensure items are loaded on top of penguin body
@@ -170,6 +178,7 @@ export default class Penguin extends BaseContainer {
 
     update(itemId, slot) {
         this.items.setItem(itemId, slot)
+        const loader = (slot === 'puffle') ? this.puffleLoader : this.clothingLoader
 
         if (slot == 'color' && this.bodySprite) {
             this.bodySprite.tint = this.world.getColor(itemId)
@@ -178,7 +187,7 @@ export default class Penguin extends BaseContainer {
         // Load item sprite
         if (slot in this.equipped) {
             this.loadItem(itemId, slot)
-            this.clothingLoader.start()
+            loader.start()
         }
 
         // Load item paper, only if card is active
@@ -342,17 +351,81 @@ export default class Penguin extends BaseContainer {
             return sprite.visible = false
         }
 
-        sprite.visible = true
-        sprite.anims.play(key)
+        const loopPuffleDance = this.shouldLoopPuffleDance(sprite, key)
+        const currentAnimKey = sprite.anims?.currentAnim?.key
+        if (loopPuffleDance && currentAnimKey === `${key}_dance`) return sprite.visible = true
 
-        // Reset current chain queue
+        sprite.visible = true
         sprite.chain()
 
         const anim = this.anims.get(key)
+        sprite.play({ key, repeat: loopPuffleDance ? 0 : undefined })
+
+        if (loopPuffleDance) {
+            sprite.once(Phaser.Animations.Events.ANIMATION_COMPLETE, () => {
+                const suffix = parseInt(String(key).split('_').pop())
+                if (this.frame === suffix && this.shouldLoopPuffleDance(sprite, key)) {
+                    this.playPuffleDance(sprite, key)
+                }
+            })
+        }
 
         if (anim.chainKeys) {
             this.playChain(sprite, anim)
         }
+    }
+
+    shouldLoopPuffleDance(sprite, key) {
+        const puffle = this.equipped?.puffle
+        if (!puffle || puffle.sprite !== sprite) return false
+
+        const isBlack = sprite.texture.key.includes('black') && key.endsWith('_26')
+        const isYellow = sprite.texture.key.includes('yellow') && key.endsWith('_26')
+        
+        return isBlack || isYellow
+    }
+
+    playPuffleDance(sprite, key) {
+        const suffix = parseInt(String(key).split('_').pop())
+        if (this.frame !== suffix || !this.shouldLoopPuffleDance(sprite, key)) return
+
+        const anim = this.anims.get(key)
+        if (!anim || !anim.frames || anim.frames.length < 3) return
+
+        const danceKey = `${key}_dance`
+        if (!this.anims.exists(danceKey)) {
+            let selectedFrames
+
+            if (sprite.texture.key.includes('yellow')) {
+                // For yellow, loop from frame 8 through the end
+                selectedFrames = anim.frames.filter(f => {
+                    const parts = String(f.textureFrame ?? f.frame).split('_')
+                    const idx = parseInt(parts.length > 1 ? parts[1] : parts[0])
+                    return idx >= 8
+                })
+            }
+            
+            if (sprite.texture.key.includes('black')) {
+                // For black: last 3 frames
+                selectedFrames = anim.frames.slice(-3)
+            }
+
+            if (!selectedFrames || selectedFrames.length === 0) return
+
+            const frames = selectedFrames.map(frame => ({
+                key: frame.textureKey,
+                frame: frame.textureFrame
+            }))
+
+            this.anims.create({
+                key: danceKey,
+                frames,
+                frameRate: anim.frameRate || 24,
+                repeat: -1
+            })
+        }
+
+        sprite.play(danceKey)
     }
 
     playChain(sprite, anim) {

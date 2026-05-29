@@ -2,6 +2,7 @@ import BaseScene from '@scenes/base/BaseScene'
 
 import ClientController from './penguin/ClientController'
 import ClothingLoader from '@engine/loaders/ClothingLoader'
+import PuffleLoader from '@engine/loaders/PuffleLoader'
 import PenguinFactory from './penguin/PenguinFactory'
 import RoomManager from './room/RoomManager'
 
@@ -16,6 +17,7 @@ export default class WorldController extends BaseScene {
         this.rooms = null
         this.penguinFactory = null
         this.clothingLoader = null
+        this.puffleLoader = null
 
         this.lastRoom = null
 
@@ -32,6 +34,7 @@ export default class WorldController extends BaseScene {
         this.rooms = new RoomManager(this)
         this.penguinFactory = new PenguinFactory(this)
         this.clothingLoader = new ClothingLoader(this)
+        this.puffleLoader = new PuffleLoader(this)
     }
 
     setClient(args) {
