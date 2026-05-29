@@ -6,7 +6,7 @@
         "javaScriptInitFieldsInConstructor": true,
         "exportClass": true,
         "autoImport": true,
-        "superClassName": "BookContainer",
+        "superClassName": "BaseDynamicWidget",
         "preloadMethodName": "",
         "preloadPackFiles": [],
         "createMethodName": "",
@@ -21,13 +21,13 @@
             "list": [
                 {
                     "type": "Rectangle",
-                    "id": "faf8d7a6-2bf8-47a8-bbad-53cc9690b980",
+                    "id": "ed2ec117-0d29-4b34-a0c0-3ef249f40e6c",
                     "label": "block",
                     "components": [
                         "Interactive"
                     ],
-                    "originX": 0,
-                    "originY": 0,
+                    "x": 760,
+                    "y": 480,
                     "isFilled": true,
                     "fillColor": "#000000",
                     "fillAlpha": 0.2,
@@ -35,937 +35,2785 @@
                     "height": 960
                 },
                 {
-                    "type": "Container",
-                    "id": "7050d69c-2aad-4e50-8a79-91fba98d34f8",
-                    "label": "page11",
-                    "visible": false,
-                    "list": [
-                        {
-                            "type": "Image",
-                            "id": "74726123-8ba0-4954-9887-4a831278cf7c",
-                            "label": "page0011",
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page/page0011"
-                            },
-                            "originX": 0,
-                            "originY": 0
-                        },
-                        {
-                            "type": "Image",
-                            "id": "c67e572c-1186-4ffd-a998-ed3b23a1c58b",
-                            "label": "pageLeft1",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "page_left",
-                            "Button.callback": "() => this.prevPage()",
-                            "Button.activeFrame": false,
-                            "Button.pixelPerfect": true,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page_left"
-                            },
-                            "x": 492,
-                            "y": 590,
-                            "originX": 0,
-                            "originY": 0
-                        },
-                        {
-                            "type": "Image",
-                            "id": "72a3526a-6e19-486c-8636-fdad0a158b65",
-                            "label": "closeLeft",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "close_left",
-                            "Button.callback": "() => this.close()",
-                            "Button.pixelPerfect": true,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "close_left"
-                            },
-                            "x": 491,
-                            "y": 39,
-                            "originX": 0,
-                            "originY": 0
-                        }
-                    ]
+                    "type": "Image",
+                    "id": "e5abeda9-c4cc-43d1-bcfc-ced8e0ac5f9d",
+                    "label": "bg",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "bg"
+                    },
+                    "x": 618,
+                    "y": 467
                 },
                 {
-                    "type": "Container",
-                    "id": "46085572-d7b7-4434-8539-50980a4e3004",
-                    "label": "page10",
-                    "visible": false,
-                    "list": [
-                        {
-                            "type": "Image",
-                            "id": "0531505b-b06d-4578-b745-525f5b9cc329",
-                            "label": "page0010",
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page/page0010"
-                            },
-                            "originX": 0,
-                            "originY": 0
-                        }
-                    ]
+                    "type": "Image",
+                    "id": "6fb7696e-c952-4a6f-800f-db827f0b66d3",
+                    "label": "gold",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "gold"
+                    },
+                    "x": 700,
+                    "y": 31
                 },
                 {
-                    "type": "Container",
-                    "id": "29f0b132-489c-4a01-bc56-0c2d138a7cc9",
-                    "label": "page9",
-                    "visible": false,
-                    "list": [
-                        {
-                            "type": "Image",
-                            "id": "b01f80aa-14c2-46a8-9fca-458dd6a3c748",
-                            "label": "page0009",
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page/page0009"
-                            },
-                            "originX": 0,
-                            "originY": 0
-                        }
-                    ]
+                    "type": "Image",
+                    "id": "febfea74-1deb-4e29-b6a1-6423c53ffa44",
+                    "label": "rainbow",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "rainbow"
+                    },
+                    "x": 477,
+                    "y": 30
                 },
                 {
-                    "type": "Container",
-                    "id": "53d910c3-519a-4b67-ad41-b2795d7fb022",
-                    "label": "page8",
-                    "visible": false,
-                    "list": [
-                        {
-                            "type": "Image",
-                            "id": "5ae28422-003a-4a14-b4de-f7ed5dc387e5",
-                            "label": "page0008",
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page/page0008"
-                            },
-                            "originX": 0,
-                            "originY": 0
-                        },
-                        {
-                            "type": "Image",
-                            "id": "f3a36e27-1f24-432c-83af-1ad2cc57c029",
-                            "label": "bathButton",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "large-box",
-                            "Button.hoverCallback": "() => this.onHintOver(11)",
-                            "Button.hoverOutCallback": "() => this.onHintOut()",
-                            "Button.activeFrame": false,
-                            "texture": {
-                                "key": "main",
-                                "frame": "large-box"
-                            },
-                            "x": 1108,
-                            "y": 426,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91
-                        },
-                        {
-                            "type": "Image",
-                            "id": "28b01e9c-1354-4196-b189-f2f9caf670ee",
-                            "label": "foodButton",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "large-box",
-                            "Button.hoverCallback": "() => this.onHintOver(10)",
-                            "Button.hoverOutCallback": "() => this.onHintOut()",
-                            "Button.activeFrame": false,
-                            "texture": {
-                                "key": "main",
-                                "frame": "large-box"
-                            },
-                            "x": 992,
-                            "y": 426,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91
-                        },
-                        {
-                            "type": "Image",
-                            "id": "e92f926a-2a17-4039-ae74-90053ab8958c",
-                            "label": "cookieButton",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "large-box",
-                            "Button.hoverCallback": "() => this.onHintOver(9)",
-                            "Button.hoverOutCallback": "() => this.onHintOut()",
-                            "Button.activeFrame": false,
-                            "texture": {
-                                "key": "main",
-                                "frame": "large-box"
-                            },
-                            "x": 1108,
-                            "y": 310,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91
-                        },
-                        {
-                            "type": "Image",
-                            "id": "644d1e74-c258-462b-8e4a-2fbf0b22b0b7",
-                            "label": "gumButton",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "large-box",
-                            "Button.hoverCallback": "() => this.onHintOver(8)",
-                            "Button.hoverOutCallback": "() => this.onHintOut()",
-                            "Button.activeFrame": false,
-                            "texture": {
-                                "key": "main",
-                                "frame": "large-box"
-                            },
-                            "x": 992,
-                            "y": 310,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91
-                        },
-                        {
-                            "type": "Image",
-                            "id": "9a8ce184-5cb6-402f-abfa-496b5ce397f2",
-                            "label": "bath",
-                            "texture": {
-                                "key": "main",
-                                "frame": "pet/bath"
-                            },
-                            "x": 1108,
-                            "y": 426,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91,
-                            "originY": 0.5051546391752577
-                        },
-                        {
-                            "type": "Image",
-                            "id": "b9f71f7d-0b6f-4916-82f0-d19694355553",
-                            "label": "food",
-                            "texture": {
-                                "key": "main",
-                                "frame": "pet/food"
-                            },
-                            "x": 992,
-                            "y": 426,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91
-                        },
-                        {
-                            "type": "Image",
-                            "id": "21e57d2d-add0-4f11-902f-315d652eabe1",
-                            "label": "cookie",
-                            "texture": {
-                                "key": "main",
-                                "frame": "pet/cookie"
-                            },
-                            "x": 1108,
-                            "y": 312,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91,
-                            "originX": 0.5052631578947369
-                        },
-                        {
-                            "type": "Image",
-                            "id": "b8f0fc55-636e-47d9-84d5-ab934f092341",
-                            "label": "gum",
-                            "texture": {
-                                "key": "main",
-                                "frame": "pet/gum"
-                            },
-                            "x": 994,
-                            "y": 312,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91,
-                            "originX": 0.5051546391752577,
-                            "originY": 0.5054945054945055
-                        },
-                        {
-                            "type": "Image",
-                            "id": "48f41460-f96a-4689-9ed7-84a497fada52",
-                            "label": "walkButton",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "blue-button",
-                            "Button.hoverCallback": "() => this.onHintOver(7)",
-                            "Button.hoverOutCallback": "() => this.onHintOut()",
-                            "texture": {
-                                "key": "main",
-                                "frame": "blue-button"
-                            },
-                            "x": 556,
-                            "y": 728,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91
-                        },
-                        {
-                            "type": "Image",
-                            "id": "f37f113e-024c-42dc-a853-d8d236b87abd",
-                            "label": "feedButton",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "blue-button",
-                            "Button.hoverCallback": "() => this.onHintOver(6)",
-                            "Button.hoverOutCallback": "() => this.onHintOut()",
-                            "texture": {
-                                "key": "main",
-                                "frame": "blue-button"
-                            },
-                            "x": 500,
-                            "y": 728,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91
-                        },
-                        {
-                            "type": "Image",
-                            "id": "7e6196e7-c318-4d52-b523-9e94f8a27557",
-                            "label": "restButton",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "blue-button",
-                            "Button.hoverCallback": "() => this.onHintOver(5)",
-                            "Button.hoverOutCallback": "() => this.onHintOut()",
-                            "texture": {
-                                "key": "main",
-                                "frame": "blue-button"
-                            },
-                            "x": 444,
-                            "y": 728,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91
-                        },
-                        {
-                            "type": "Image",
-                            "id": "7ffca5a8-d017-42a1-b507-08385e42f459",
-                            "label": "playButton",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "blue-button",
-                            "Button.hoverCallback": "() => this.onHintOver(4)",
-                            "Button.hoverOutCallback": "() => this.onHintOut()",
-                            "texture": {
-                                "key": "main",
-                                "frame": "blue-button"
-                            },
-                            "x": 390,
-                            "y": 728,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91
-                        },
-                        {
-                            "type": "Image",
-                            "id": "40fc2ea5-d23f-4c02-8df0-eddcf1046e17",
-                            "label": "walk",
-                            "texture": {
-                                "key": "main",
-                                "frame": "pet/walk"
-                            },
-                            "x": 557,
-                            "y": 727,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91
-                        },
-                        {
-                            "type": "Image",
-                            "id": "003fc635-2888-4bb6-bdcd-e97cf83af158",
-                            "label": "feed",
-                            "texture": {
-                                "key": "main",
-                                "frame": "pet/feed"
-                            },
-                            "x": 501,
-                            "y": 726,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91,
-                            "originX": 0.5185185185185185
-                        },
-                        {
-                            "type": "Image",
-                            "id": "7a0f52de-036c-40fd-8463-8485c930dd7f",
-                            "label": "rest",
-                            "texture": {
-                                "key": "main",
-                                "frame": "pet/rest"
-                            },
-                            "x": 443,
-                            "y": 727,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91,
-                            "originY": 0.52
-                        },
-                        {
-                            "type": "Image",
-                            "id": "08bcc3bd-e484-4bb3-9405-633f08c3e9e6",
-                            "label": "play",
-                            "texture": {
-                                "key": "main",
-                                "frame": "pet/play"
-                            },
-                            "x": 389,
-                            "y": 725,
-                            "scaleX": 0.91,
-                            "scaleY": 0.91
-                        },
-                        {
-                            "type": "Rectangle",
-                            "id": "5b575263-df04-479b-830c-1e12d0f7d8ea",
-                            "label": "stats",
-                            "components": [
-                                "SimpleButton"
-                            ],
-                            "SimpleButton.hoverCallback": "() => this.onHintOver(3)",
-                            "SimpleButton.hoverOutCallback": "() => this.onHintOut()",
-                            "x": 476,
-                            "y": 604,
-                            "width": 345,
-                            "height": 127
-                        },
-                        {
-                            "type": "Rectangle",
-                            "id": "23e04759-38f4-4040-87bf-246d40d86c39",
-                            "label": "pet",
-                            "components": [
-                                "SimpleButton"
-                            ],
-                            "SimpleButton.hoverCallback": "() => this.onHintOver(2)",
-                            "SimpleButton.hoverOutCallback": "() => this.onHintOut()",
-                            "x": 473,
-                            "y": 433,
-                            "width": 216,
-                            "height": 189
-                        },
-                        {
-                            "type": "Rectangle",
-                            "id": "b83b79b3-ddfc-42dc-a425-a42669e81c9e",
-                            "label": "name",
-                            "components": [
-                                "SimpleButton"
-                            ],
-                            "SimpleButton.hoverCallback": "() => this.onHintOver(1)",
-                            "SimpleButton.hoverOutCallback": "() => this.onHintOut()",
-                            "x": 473,
-                            "y": 281,
-                            "width": 210,
-                            "height": 40
-                        },
-                        {
-                            "type": "Image",
-                            "id": "cde009fb-81c8-40f9-9227-302cb9c61d21",
-                            "label": "hint",
-                            "scope": "CLASS",
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "hint/hint0001"
-                            },
-                            "x": 220,
-                            "y": 229,
-                            "originX": 0,
-                            "originY": 0,
-                            "visible": false
-                        }
-                    ]
+                    "type": "Sprite",
+                    "id": "8ada3711-9322-4b50-ab60-8971b748b84a",
+                    "label": "sparkles",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "sparkles/sparkles",
+                    "Animation.end": 50,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "sparkles/sparkles0001"
+                    },
+                    "x": 471,
+                    "y": 34
                 },
                 {
-                    "type": "Container",
-                    "id": "6dd38adc-a9a2-4cc8-9f40-a0fcfea9a549",
-                    "label": "page7",
-                    "visible": false,
-                    "list": [
-                        {
-                            "type": "Image",
-                            "id": "d82bb129-872d-4646-87b2-aa51567e5306",
-                            "label": "page0007",
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page/page0007"
-                            },
-                            "originX": 0,
-                            "originY": 0
-                        },
-                        {
-                            "type": "Image",
-                            "id": "572be12a-3b48-4ee5-bbf6-348cb3f5910f",
-                            "label": "adopt8",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "adopt",
-                            "Button.callback": "() => this.onAdoptClick(8)",
-                            "Button.pixelPerfect": true,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "adopt"
-                            },
-                            "x": 363,
-                            "y": 513,
-                            "originX": 0.49074074074074076,
-                            "originY": 0.4777777777777778
-                        }
-                    ]
+                    "type": "Sprite",
+                    "id": "05cd67bf-02be-4ae8-a1a6-c04598396d9c",
+                    "label": "sparkles_1",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "sparkles/sparkles",
+                    "Animation.end": 50,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "sparkles/sparkles0001"
+                    },
+                    "x": 716,
+                    "y": -3,
+                    "angle": 6
                 },
                 {
-                    "type": "Container",
-                    "id": "6958a64c-e26b-48e1-b341-1f805a9acc20",
-                    "label": "page6",
-                    "visible": false,
-                    "list": [
-                        {
-                            "type": "Image",
-                            "id": "f4f3ba17-4a84-4a5b-9999-aa1f952b7202",
-                            "label": "page0006",
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page/page0006"
-                            },
-                            "originX": 0,
-                            "originY": 0
-                        },
-                        {
-                            "type": "Image",
-                            "id": "2603a512-9db2-4d5f-9724-340790af18b7",
-                            "label": "adopt7",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "adopt",
-                            "Button.callback": "() => this.onAdoptClick(7)",
-                            "Button.pixelPerfect": true,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "adopt"
-                            },
-                            "x": 1167,
-                            "y": 532,
-                            "originX": 0.49074074074074076,
-                            "originY": 0.4777777777777778
-                        },
-                        {
-                            "type": "Image",
-                            "id": "64ef4fcb-52d7-4ebd-9241-f87baf0ed602",
-                            "label": "adopt6",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "adopt",
-                            "Button.callback": "() => this.onAdoptClick(4)",
-                            "Button.pixelPerfect": true,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "adopt"
-                            },
-                            "x": 587,
-                            "y": 533,
-                            "originX": 0.49074074074074076,
-                            "originY": 0.4777777777777778
-                        }
-                    ]
+                    "type": "Image",
+                    "id": "135fd8dd-05cf-4234-9769-635bd2d4f608",
+                    "label": "food",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "food"
+                    },
+                    "x": 798,
+                    "y": 153
                 },
                 {
-                    "type": "Container",
-                    "id": "1ef6562b-0e92-4d59-b6dc-ed9619917805",
-                    "label": "page5",
-                    "visible": false,
-                    "list": [
-                        {
-                            "type": "Image",
-                            "id": "02e66c56-c10b-40cc-8069-4ce58da5a06b",
-                            "label": "page0005",
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page/page0005"
-                            },
-                            "originX": 0,
-                            "originY": 0
-                        },
-                        {
-                            "type": "Image",
-                            "id": "2275d765-a204-40c3-ac38-9246804226f8",
-                            "label": "adopt5",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "adopt",
-                            "Button.callback": "() => this.onAdoptClick(6)",
-                            "Button.pixelPerfect": true,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "adopt"
-                            },
-                            "x": 913,
-                            "y": 527,
-                            "originX": 0.49074074074074076,
-                            "originY": 0.4777777777777778
-                        },
-                        {
-                            "type": "Image",
-                            "id": "344a8805-0bdb-465a-acbc-d9ffc58ef5cf",
-                            "label": "adopt4",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "adopt",
-                            "Button.callback": "() => this.onAdoptClick(3)",
-                            "Button.pixelPerfect": true,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "adopt"
-                            },
-                            "x": 354,
-                            "y": 535,
-                            "originX": 0.49074074074074076,
-                            "originY": 0.4777777777777778
-                        }
-                    ]
+                    "type": "Image",
+                    "id": "ea614682-176b-4952-9f42-77c5a29cea59",
+                    "label": "light",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "light"
+                    },
+                    "x": 835,
+                    "y": 257
                 },
                 {
-                    "type": "Container",
-                    "id": "88fdc0cf-7a86-49c9-8f64-60e96174d2f3",
-                    "label": "page4",
-                    "visible": false,
-                    "list": [
-                        {
-                            "type": "Image",
-                            "id": "2e98b393-b10e-460c-be10-1a3db795c80d",
-                            "label": "page0004",
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page/page0004"
-                            },
-                            "originX": 0,
-                            "originY": 0
-                        },
-                        {
-                            "type": "Image",
-                            "id": "419ef7d8-0662-4ec8-9443-e9251c5c919a",
-                            "label": "adopt3",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "adopt",
-                            "Button.callback": "() => this.onAdoptClick(2)",
-                            "Button.pixelPerfect": true,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "adopt"
-                            },
-                            "x": 1157,
-                            "y": 539,
-                            "originX": 0.49074074074074076,
-                            "originY": 0.4777777777777778
-                        },
-                        {
-                            "type": "Image",
-                            "id": "7cb6a311-7da6-4237-8cf5-67cfa56e1c4e",
-                            "label": "adopt2",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "adopt",
-                            "Button.callback": "() => this.onAdoptClick(1)",
-                            "Button.pixelPerfect": true,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "adopt"
-                            },
-                            "x": 598,
-                            "y": 504,
-                            "originX": 0.49074074074074076,
-                            "originY": 0.4777777777777778
-                        }
-                    ]
+                    "type": "Image",
+                    "id": "2e01f074-8e31-45e0-a062-78a37d811774",
+                    "label": "thing",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "thing"
+                    },
+                    "x": 107,
+                    "y": 130
                 },
                 {
-                    "type": "Container",
-                    "id": "5cb750a5-0333-44aa-a280-376cab80599b",
-                    "label": "page3",
-                    "visible": false,
-                    "list": [
-                        {
-                            "type": "Image",
-                            "id": "37c05bdf-a234-4740-bcfb-6d0f3d7dc557",
-                            "label": "page0003",
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page/page0003"
-                            },
-                            "originX": 0,
-                            "originY": 0
-                        },
-                        {
-                            "type": "Image",
-                            "id": "705e137c-316e-4641-8d53-5b54db292a70",
-                            "label": "adopt1",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "adopt",
-                            "Button.callback": "() => this.onAdoptClick(5)",
-                            "Button.pixelPerfect": true,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "adopt"
-                            },
-                            "x": 941,
-                            "y": 534,
-                            "originX": 0.49074074074074076,
-                            "originY": 0.4777777777777778
-                        },
-                        {
-                            "type": "Image",
-                            "id": "d89298e9-511f-488d-9c2a-44f145ad7c5e",
-                            "label": "adopt",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "adopt",
-                            "Button.callback": "() => this.onAdoptClick(0)",
-                            "Button.pixelPerfect": true,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "adopt"
-                            },
-                            "x": 357,
-                            "y": 562,
-                            "originX": 0.49074074074074076,
-                            "originY": 0.4777777777777778
-                        }
-                    ]
+                    "type": "Image",
+                    "id": "6bf1f15c-083d-4385-8fa5-a1cd3da504a4",
+                    "label": "rug",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "rug"
+                    },
+                    "x": 581,
+                    "y": 736
                 },
                 {
-                    "type": "Container",
-                    "id": "bb0dc8c5-e671-47fa-8b53-dcba1002dd00",
-                    "label": "page2",
-                    "visible": false,
-                    "list": [
-                        {
-                            "type": "Image",
-                            "id": "b03edf36-eb2c-4234-8b62-35a4508a6404",
-                            "label": "page0002",
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page/page0002"
-                            },
-                            "originX": 0,
-                            "originY": 0
-                        },
-                        {
-                            "type": "Rectangle",
-                            "id": "d6adbc29-7db1-4cc7-97a7-272861600373",
-                            "label": "fun",
-                            "components": [
-                                "SimpleButton"
-                            ],
-                            "SimpleButton.callback": "() => this.showPage(8)",
-                            "x": 491,
-                            "y": 509,
-                            "alpha": 0.5,
-                            "width": 194,
-                            "height": 55
-                        },
-                        {
-                            "type": "Rectangle",
-                            "id": "9aec917a-2a00-4c2c-8172-4c36b079f07e",
-                            "label": "card",
-                            "components": [
-                                "SimpleButton"
-                            ],
-                            "SimpleButton.callback": "() => this.showPage(7)",
-                            "x": 437,
-                            "y": 420,
-                            "alpha": 0.5,
-                            "width": 219,
-                            "height": 55
-                        },
-                        {
-                            "type": "Rectangle",
-                            "id": "62ad36d7-3aa6-47d1-a4af-cee8e95a20f2",
-                            "label": "personalities",
-                            "components": [
-                                "SimpleButton"
-                            ],
-                            "SimpleButton.callback": "() => this.showPage(2)",
-                            "x": 457,
-                            "y": 323,
-                            "alpha": 0.5,
-                            "width": 360,
-                            "height": 55
-                        }
-                    ]
-                },
-                {
-                    "type": "Container",
-                    "id": "c06e6b99-75ae-44de-8fd6-97a00178f552",
-                    "label": "page1",
-                    "list": [
-                        {
-                            "type": "Image",
-                            "id": "0c462b69-419b-46c0-829b-f22133e9b2d9",
-                            "label": "page0001",
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page/page0001"
-                            },
-                            "originX": 0,
-                            "originY": 0
-                        },
-                        {
-                            "type": "Image",
-                            "id": "2b34a992-5863-4055-997b-95667d4c9534",
-                            "label": "pageFront",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "page_front",
-                            "Button.callback": "() => this.nextPage()",
-                            "Button.activeFrame": false,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page_front"
-                            },
-                            "x": 469,
-                            "y": 42,
-                            "originX": 0,
-                            "originY": 0
-                        },
-                        {
-                            "type": "Image",
-                            "id": "a460cc47-3b72-45ce-a1fe-8fa107c3abce",
-                            "label": "closeRight1",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "close_right",
-                            "Button.callback": "() => this.close()",
-                            "Button.pixelPerfect": true,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "close_right"
-                            },
-                            "x": 925,
-                            "y": 39,
-                            "originX": 0,
-                            "originY": 0
-                        }
-                    ]
-                },
-                {
-                    "type": "Container",
-                    "id": "33038d96-221d-41e9-8999-fbcd325c77fa",
-                    "label": "buttons",
+                    "type": "Sprite",
+                    "id": "330d9a67-808a-435f-a579-37484608bf9b",
+                    "label": "spotlight_bottom",
                     "scope": "CLASS",
-                    "x": 190,
-                    "y": 41,
-                    "visible": false,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "spotlight/spotlight_bottom0001"
+                    },
+                    "x": -299,
+                    "y": 948,
+                    "scaleX": 0.86,
+                    "scaleY": 0.86
+                },
+                {
+                    "type": "Sprite",
+                    "id": "01b6d25e-5d14-474e-966e-fe930021f187",
+                    "label": "black",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.onPuffleSelected(\"black\")",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "black/black0001"
+                    },
+                    "x": 396,
+                    "y": 191,
+                    "scaleX": 0.8,
+                    "scaleY": 0.8
+                },
+                {
+                    "type": "Sprite",
+                    "id": "c3ccbf50-9ede-4080-be62-df11041b6652",
+                    "label": "pink",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.onPuffleSelected(\"pink\")",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "pink/pink0001"
+                    },
+                    "x": 654,
+                    "y": 153,
+                    "scaleX": 0.81,
+                    "scaleY": 0.81
+                },
+                {
+                    "type": "Sprite",
+                    "id": "15193422-c075-44ef-92f1-be33d343db6d",
+                    "label": "purple",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.onPuffleSelected(\"purple\")",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "purple/purple0001"
+                    },
+                    "x": 922,
+                    "y": 97,
+                    "scaleX": 0.8,
+                    "scaleY": 0.8
+                },
+                {
+                    "type": "Sprite",
+                    "id": "6115b140-9016-46a9-bf8f-dcf17c97cd3b",
+                    "label": "white",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.onPuffleSelected(\"white\")",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "white/white0001"
+                    },
+                    "x": 122,
+                    "y": 165,
+                    "scaleX": 0.7,
+                    "scaleY": 0.7
+                },
+                {
+                    "type": "Sprite",
+                    "id": "f0b24788-05bd-495e-81b9-892be61575a6",
+                    "label": "green",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.onPuffleSelected(\"green\")",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "green/green0001"
+                    },
+                    "x": 135,
+                    "y": 319,
+                    "scaleX": 0.81,
+                    "scaleY": 0.81
+                },
+                {
+                    "type": "Sprite",
+                    "id": "db6761f2-c5dd-4b0f-ae02-b922a235a08e",
+                    "label": "orange",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.onPuffleSelected(\"orange\")",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "orange/orange0001"
+                    },
+                    "x": 331,
+                    "y": 437,
+                    "scaleX": 0.85,
+                    "scaleY": 0.85
+                },
+                {
+                    "type": "Sprite",
+                    "id": "7ab1e3f0-d9a9-4e5b-bcdf-7589b06674bc",
+                    "label": "brown",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.onPuffleSelected(\"brown\")",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "brown/brown0001"
+                    },
+                    "x": 702,
+                    "y": 468,
+                    "scaleX": 0.85,
+                    "scaleY": 0.85
+                },
+                {
+                    "type": "Sprite",
+                    "id": "10f81559-fde5-464e-a7e9-f63db29cfc78",
+                    "label": "yellow",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.onPuffleSelected(\"yellow\")",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "yellow/yellow0001"
+                    },
+                    "x": 955,
+                    "y": 293,
+                    "scaleX": 0.81,
+                    "scaleY": 0.81
+                },
+                {
+                    "type": "Sprite",
+                    "id": "08ffcb7a-a9c3-4517-9dc9-eb845a22cac1",
+                    "label": "blue",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.onPuffleSelected(\"blue\")",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "blue/blue0001"
+                    },
+                    "x": 160,
+                    "y": 662,
+                    "scaleX": 0.85,
+                    "scaleY": 0.85
+                },
+                {
+                    "type": "Sprite",
+                    "id": "1d48cf26-9ce6-4968-8368-67d0fb5fdd0f",
+                    "label": "dog",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.onPuffleSelected(\"dog\")",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "dog/dog0001"
+                    },
+                    "x": 488,
+                    "y": 613,
+                    "scaleX": 0.85,
+                    "scaleY": 0.85
+                },
+                {
+                    "type": "Sprite",
+                    "id": "98a394b6-11d7-4630-b567-69612dcb613f",
+                    "label": "cat",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.onPuffleSelected(\"cat\")",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "cat/cat0001"
+                    },
+                    "x": 651,
+                    "y": 657,
+                    "scaleX": 0.85,
+                    "scaleY": 0.85
+                },
+                {
+                    "type": "Sprite",
+                    "id": "7998c984-a766-46e2-922c-70c401a32bd1",
+                    "label": "red",
+                    "scope": "CLASS",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.onPuffleSelected(\"red\")",
+                    "SimpleButton.pixelPerfect": true,
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "red/red0001"
+                    },
+                    "x": 919,
+                    "y": 735,
+                    "scaleX": 0.85,
+                    "scaleY": 0.85
+                },
+                {
+                    "type": "Sprite",
+                    "id": "36a1aa27-1f36-4b67-90f9-29c29d909d5c",
+                    "label": "spotlight_top",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "spotlight/spotlight0001"
+                    },
+                    "x": -296,
+                    "y": 489,
+                    "scaleX": 0.85,
+                    "scaleY": 0.85
+                },
+                {
+                    "type": "Image",
+                    "id": "a3e2be84-426d-47ef-a2e5-e96fc1da7743",
+                    "label": "wood",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "wood"
+                    },
+                    "x": 762,
+                    "y": 475
+                },
+                {
+                    "type": "Image",
+                    "id": "9ae75fc2-0609-464d-9c8a-2778af2041a1",
+                    "label": "wood1",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "wood1"
+                    },
+                    "x": 760,
+                    "y": 916
+                },
+                {
+                    "type": "Container",
+                    "id": "6dc76a70-3963-474b-85da-1b5f7f1323c5",
+                    "label": "clipboard",
+                    "useGameObjectName": true,
+                    "scope": "CLASS",
+                    "x": 1293,
+                    "y": 264,
                     "list": [
                         {
                             "type": "Image",
-                            "id": "5433f276-aa10-43c6-be6d-3d839d7771dd",
-                            "label": "closeRight",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "close_right",
-                            "Button.callback": "() => this.close()",
-                            "Button.pixelPerfect": true,
+                            "id": "c1b92aba-7132-415b-80af-70464620454b",
+                            "label": "clipboard_asset",
                             "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "close_right"
+                                "key": "adopt",
+                                "frame": "clipboard"
                             },
-                            "x": 1012,
-                            "originX": 0,
-                            "originY": 0
-                        },
-                        {
-                            "type": "Image",
-                            "id": "f002fbfa-a409-4b6e-9d7c-fc90adc33812",
-                            "label": "pageRight",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "page_right",
-                            "Button.callback": "() => this.nextPage()",
-                            "Button.activeFrame": false,
-                            "Button.pixelPerfect": true,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page_right"
-                            },
-                            "x": 1012,
-                            "y": 549,
-                            "originX": 0,
-                            "originY": 0
-                        },
-                        {
-                            "type": "Image",
-                            "id": "e67c6bb2-4813-4b2a-a471-b1a16228c378",
-                            "label": "pageLeft",
-                            "components": [
-                                "Button"
-                            ],
-                            "Button.spriteName": "page_left",
-                            "Button.callback": "() => this.prevPage()",
-                            "Button.activeFrame": false,
-                            "Button.pixelPerfect": true,
-                            "texture": {
-                                "key": "adoptcatalog",
-                                "frame": "page_left"
-                            },
-                            "y": 549,
-                            "originX": 0,
-                            "originY": 0
+                            "x": 17,
+                            "y": 238
                         },
                         {
                             "type": "Text",
-                            "id": "18f3a279-1bcc-43e7-a47e-dc2a29765491",
-                            "label": "coins",
+                            "id": "cbb79ba0-4cd8-451c-8158-ee2fde279cbc",
+                            "label": "coins_txt",
                             "scope": "CLASS",
-                            "x": 1130,
-                            "y": 790,
-                            "originX": 1,
-                            "text": "YOUR COINS:",
-                            "fixedWidth": 600,
-                            "align": "right",
-                            "fontFamily": "CCComiccrazy",
-                            "fontSize": "32px",
-                            "stroke": "#000",
-                            "strokeThickness": 9
+                            "x": -155,
+                            "y": 579,
+                            "angle": 3,
+                            "text": "Your coins:\n000000000",
+                            "align": "center",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "25px",
+                            "fontStyle": "bold",
+                            "color": "#32451e"
+                        },
+                        {
+                            "type": "Container",
+                            "id": "ab029e9e-0580-43a3-80d0-c67bcf521dc0",
+                            "label": "clipboard_cat",
+                            "scope": "CLASS",
+                            "x": -148,
+                            "y": -70,
+                            "visible": false,
+                            "list": [
+                                {
+                                    "type": "Text",
+                                    "id": "54466259-0b93-4cb5-99a1-84ff73157424",
+                                    "label": "text_90",
+                                    "x": 5,
+                                    "y": 208,
+                                    "angle": 3,
+                                    "text": "Loves to hide in tiny spaces",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "24px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "4b585361-ee03-477c-96d6-16c830226a54",
+                                    "label": "text_91",
+                                    "x": 7,
+                                    "y": 163,
+                                    "angle": 3,
+                                    "text": "Cool Fact",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "35f05166-275b-46de-aa4d-678ecd667dd0",
+                                    "label": "text_99",
+                                    "x": 9,
+                                    "y": 120,
+                                    "angle": 3,
+                                    "text": "Curious, demanding",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "24px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "165fb2c4-8ee5-4933-954b-21208fe5d61c",
+                                    "label": "text_100",
+                                    "x": 12,
+                                    "y": 76,
+                                    "angle": 3,
+                                    "text": "Personality",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "88e42eb2-8168-4352-bf2c-6844b192542d",
+                                    "label": "line_12",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "line"
+                                    },
+                                    "x": 158,
+                                    "y": 70,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "8256a72c-237f-4d7b-a628-05409f246702",
+                                    "label": "color_puffle11",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "color/puffle0011"
+                                    },
+                                    "x": 44,
+                                    "y": 17,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "821471a9-70a6-4c2c-9586-bc1b9207bb8d",
+                                    "label": "text_101",
+                                    "x": 91,
+                                    "y": -11,
+                                    "angle": 3,
+                                    "text": "Orange Tabby\nCat",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "32px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "54a1b1d8-ad72-4ab4-8734-116ffcd78df8",
+                                    "label": "adopt_11",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "adopt",
+                                    "Button.callback": "() => this.adoptPuffle(\"cat\", 1007)",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "adopt"
+                                    },
+                                    "x": 148,
+                                    "y": 536,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "15e15a26-b381-43ff-9568-28543d859497",
+                                    "label": "text_102",
+                                    "x": 94,
+                                    "y": 516,
+                                    "angle": 3,
+                                    "text": "Adopt",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "40px",
+                                    "fontStyle": "bold",
+                                    "color": "#543810"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "27a28f42-1074-4fdf-a7f5-af4e1be8f978",
+                                    "label": "coin_11",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "coin"
+                                    },
+                                    "x": 241,
+                                    "y": 620
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "7fe47aba-cbe1-401f-aedb-8a7dbfabeb32",
+                                    "label": "text_103",
+                                    "x": 257,
+                                    "y": 608,
+                                    "angle": 3,
+                                    "text": "800",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "25px",
+                                    "fontStyle": "bold italic",
+                                    "color": "#000000ff"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Container",
+                            "id": "f1689561-cafd-4ec8-a058-94c95ce595d9",
+                            "label": "clipboard_dog",
+                            "scope": "CLASS",
+                            "x": -148,
+                            "y": -70,
+                            "visible": false,
+                            "list": [
+                                {
+                                    "type": "Text",
+                                    "id": "9ea87117-c98b-494c-9543-7395cc94faf2",
+                                    "label": "text_92",
+                                    "x": 5,
+                                    "y": 208,
+                                    "angle": 3,
+                                    "text": "Loves chasing cat puffles",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "e5400392-f2fb-44f7-b18d-99282d56ff52",
+                                    "label": "text_93",
+                                    "x": 7,
+                                    "y": 163,
+                                    "angle": 3,
+                                    "text": "Cool Fact",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "2c408434-98ed-4905-b975-4a72cd994aae",
+                                    "label": "text_94",
+                                    "x": 9,
+                                    "y": 120,
+                                    "angle": 3,
+                                    "text": "Loyal, mischievous",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "59e416a7-dea2-460f-9700-0a4f90428c6c",
+                                    "label": "text_95",
+                                    "x": 12,
+                                    "y": 76,
+                                    "angle": 3,
+                                    "text": "Personality",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "beccdcac-a7a5-465d-a3e7-d8589d8340b9",
+                                    "label": "line_11",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "line"
+                                    },
+                                    "x": 158,
+                                    "y": 70,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "77e0e88f-6b72-4f15-ae4e-25dec6dad70e",
+                                    "label": "color_puffle12",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "color/puffle0012"
+                                    },
+                                    "x": 44,
+                                    "y": 17,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "8b2abefa-6877-4ec2-8e59-e9529384f1ca",
+                                    "label": "text_96",
+                                    "x": 91,
+                                    "y": -11,
+                                    "angle": 3,
+                                    "text": "Blue Border\nCollie",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "32px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "a13dad70-d3f9-4845-b48e-eb8a1519c75e",
+                                    "label": "adopt_10",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "adopt",
+                                    "Button.callback": "() => this.adoptPuffle(\"dog\", 1006)",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "adopt"
+                                    },
+                                    "x": 148,
+                                    "y": 536,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "d443f9c8-6b80-4ba1-a07e-3eb871026007",
+                                    "label": "text_97",
+                                    "x": 94,
+                                    "y": 516,
+                                    "angle": 3,
+                                    "text": "Adopt",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "40px",
+                                    "fontStyle": "bold",
+                                    "color": "#543810"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "f5429a52-c96d-45fe-bec6-ab6940a05e29",
+                                    "label": "coin_10",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "coin"
+                                    },
+                                    "x": 241,
+                                    "y": 620
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "fccad5dc-75bc-44b1-8874-8df6e69d88e1",
+                                    "label": "text_98",
+                                    "x": 257,
+                                    "y": 608,
+                                    "angle": 3,
+                                    "text": "800",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "25px",
+                                    "fontStyle": "bold italic",
+                                    "color": "#000000ff"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Container",
+                            "id": "29ba8527-e5dd-48f6-9576-cc11c7a4e468",
+                            "label": "clipboard_white",
+                            "scope": "CLASS",
+                            "x": -148,
+                            "y": -70,
+                            "visible": false,
+                            "list": [
+                                {
+                                    "type": "Text",
+                                    "id": "37f4ee96-80c6-4b03-b823-746d3479c07b",
+                                    "label": "text_81",
+                                    "y": 298,
+                                    "angle": 3,
+                                    "text": "Slightly smaller than\nother species",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "48f6850d-86a4-4cd3-8325-8976b9580c90",
+                                    "label": "text_82",
+                                    "x": 2,
+                                    "y": 255,
+                                    "angle": 3,
+                                    "text": "Cool Fact",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "5792cca5-b735-4c60-acbd-8db44adc5bbe",
+                                    "label": "text_83",
+                                    "x": 5,
+                                    "y": 208,
+                                    "angle": 3,
+                                    "text": "Yogurt parfait",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "43f0654c-7e96-44a4-b254-f2d1e37f58d1",
+                                    "label": "text_84",
+                                    "x": 7,
+                                    "y": 163,
+                                    "angle": 3,
+                                    "text": "Favorite Snack",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "edd86f58-0f24-40e1-ba75-0a0dfbb5eef4",
+                                    "label": "text_85",
+                                    "x": 9,
+                                    "y": 120,
+                                    "angle": 3,
+                                    "text": "Shy, powerful, gentle",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "32bb1ca3-f7d5-4078-a4f0-4bd9b2ac58a3",
+                                    "label": "text_86",
+                                    "x": 12,
+                                    "y": 76,
+                                    "angle": 3,
+                                    "text": "Personality",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "98462646-51d0-43f7-a9c2-5d1a341a7b06",
+                                    "label": "line_10",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "line"
+                                    },
+                                    "x": 158,
+                                    "y": 70,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "637f2168-b90e-4c64-ba89-61ba2bd0d1e0",
+                                    "label": "color_puffle8",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "color/puffle0008"
+                                    },
+                                    "x": 44,
+                                    "y": 17,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "8cec219a-6a4c-490e-88c2-e0affdd6b636",
+                                    "label": "text_87",
+                                    "x": 90,
+                                    "angle": 3,
+                                    "text": "White",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "47px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "0695e288-d84d-4aa4-8b3d-f4818021ac2c",
+                                    "label": "adopt_9",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "adopt",
+                                    "Button.callback": "() => this.adoptPuffle(\"white\", 7)",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "adopt"
+                                    },
+                                    "x": 148,
+                                    "y": 536,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "b9d2b66f-73da-4cd0-9506-4c12847260bf",
+                                    "label": "text_88",
+                                    "x": 94,
+                                    "y": 516,
+                                    "angle": 3,
+                                    "text": "Adopt",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "40px",
+                                    "fontStyle": "bold",
+                                    "color": "#543810"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "958c03fb-717a-45d0-b1cc-6aa1714755e5",
+                                    "label": "coin_9",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "coin"
+                                    },
+                                    "x": 241,
+                                    "y": 620
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "40aaf054-0575-41b6-b297-99247ab5f615",
+                                    "label": "text_89",
+                                    "x": 257,
+                                    "y": 608,
+                                    "angle": 3,
+                                    "text": "400",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "25px",
+                                    "fontStyle": "bold italic",
+                                    "color": "#000000ff"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Container",
+                            "id": "a6001279-f767-4eb7-8b03-50a623e7320c",
+                            "label": "clipboard_black",
+                            "scope": "CLASS",
+                            "x": -148,
+                            "y": -70,
+                            "visible": false,
+                            "list": [
+                                {
+                                    "type": "Text",
+                                    "id": "e87d54d6-0540-4d49-83a4-7f9eb829a0b5",
+                                    "label": "text_72",
+                                    "y": 298,
+                                    "angle": 3,
+                                    "text": "Super good at\nskateboarding",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "6036e642-c3e6-4a1d-a225-dddba0eec5ec",
+                                    "label": "text_73",
+                                    "x": 2,
+                                    "y": 255,
+                                    "angle": 3,
+                                    "text": "Cool Fact",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "188a8497-de04-40b7-ad85-f334456bf672",
+                                    "label": "text_74",
+                                    "x": 5,
+                                    "y": 208,
+                                    "angle": 3,
+                                    "text": "Fish burger",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "ebef8c92-f6cf-404c-a0de-97b0d9e314a0",
+                                    "label": "text_75",
+                                    "x": 7,
+                                    "y": 163,
+                                    "angle": 3,
+                                    "text": "Favorite Snack",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "f8d55c14-9e32-4558-9b90-787d889a479c",
+                                    "label": "text_76",
+                                    "x": 9,
+                                    "y": 120,
+                                    "angle": 3,
+                                    "text": "Intense, strong",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "c5c95f67-cc5b-43a5-9c22-d18685a10717",
+                                    "label": "text_77",
+                                    "x": 12,
+                                    "y": 76,
+                                    "angle": 3,
+                                    "text": "Personality",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "9cb4790f-8dc9-4501-b8fc-c379b3c977d0",
+                                    "label": "line_9",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "line"
+                                    },
+                                    "x": 158,
+                                    "y": 70,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "50ae7ad3-9623-423c-b28e-b3b5df7b7cbf",
+                                    "label": "color_puffle3",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "color/puffle0003"
+                                    },
+                                    "x": 44,
+                                    "y": 17,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "71a90c43-e64b-4c7d-8945-e0b4a27318f3",
+                                    "label": "text_78",
+                                    "x": 90,
+                                    "angle": 3,
+                                    "text": "Black",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "47px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "d45449f9-c33c-4e7f-9532-a613be42c0c0",
+                                    "label": "adopt_8",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "adopt",
+                                    "Button.callback": "() => this.adoptPuffle(\"black\", 2)",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "adopt"
+                                    },
+                                    "x": 148,
+                                    "y": 536,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "cc34b593-5c9b-4974-ac28-ef2f742589d7",
+                                    "label": "text_79",
+                                    "x": 94,
+                                    "y": 516,
+                                    "angle": 3,
+                                    "text": "Adopt",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "40px",
+                                    "fontStyle": "bold",
+                                    "color": "#543810"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "82cba830-9317-4da0-8bef-b5a553579a11",
+                                    "label": "coin_8",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "coin"
+                                    },
+                                    "x": 241,
+                                    "y": 620
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "08118b48-d438-472a-ab84-957a81b4e49e",
+                                    "label": "text_80",
+                                    "x": 257,
+                                    "y": 608,
+                                    "angle": 3,
+                                    "text": "400",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "25px",
+                                    "fontStyle": "bold italic",
+                                    "color": "#000000ff"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Container",
+                            "id": "53eb64ee-a61b-4921-91a4-c7f8764264e2",
+                            "label": "clipboard_brown",
+                            "scope": "CLASS",
+                            "x": -148,
+                            "y": -70,
+                            "visible": false,
+                            "list": [
+                                {
+                                    "type": "Text",
+                                    "id": "5e9e2863-4c54-4745-b641-af71e700f887",
+                                    "label": "text_63",
+                                    "y": 298,
+                                    "angle": 3,
+                                    "text": "Afraid of balloons",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "95f87cc3-d2b9-4b52-ad06-b39e13342411",
+                                    "label": "text_64",
+                                    "x": 2,
+                                    "y": 255,
+                                    "angle": 3,
+                                    "text": "Cool Fact",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "6a93e8bf-39eb-4e7c-ac60-340ec65d0643",
+                                    "label": "text_65",
+                                    "x": 5,
+                                    "y": 208,
+                                    "angle": 3,
+                                    "text": "Astronaut ice cream",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "eec42838-f023-4982-8f74-a66c401e5677",
+                                    "label": "text_66",
+                                    "x": 7,
+                                    "y": 163,
+                                    "angle": 3,
+                                    "text": "Favorite Snack",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "ba45050e-7eeb-48e1-a5ba-e770bdfc4d6c",
+                                    "label": "text_67",
+                                    "x": 9,
+                                    "y": 120,
+                                    "angle": 3,
+                                    "text": "Smart, inventive",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "1398cdeb-3917-4d0e-988e-d4f591903226",
+                                    "label": "text_68",
+                                    "x": 12,
+                                    "y": 76,
+                                    "angle": 3,
+                                    "text": "Personality",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "690496f3-d24b-4823-aea3-492cbc9bdc72",
+                                    "label": "line_8",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "line"
+                                    },
+                                    "x": 158,
+                                    "y": 70,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "f4cec30f-7d8e-488f-aa12-76bbbc50f80e",
+                                    "label": "color_puffle10",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "color/puffle0010"
+                                    },
+                                    "x": 44,
+                                    "y": 17,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "bdf19c63-db8b-4027-9fb8-9ad3c4c194df",
+                                    "label": "text_69",
+                                    "x": 90,
+                                    "angle": 3,
+                                    "text": "Brown",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "47px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "e1757d87-d0e5-48d7-b1bf-e5034948be58",
+                                    "label": "adopt_7",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "adopt",
+                                    "Button.callback": "() => this.adoptPuffle(\"brown\", 9)",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "adopt"
+                                    },
+                                    "x": 148,
+                                    "y": 536,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "f6bcf714-04a8-43d1-b8fb-9b9932e4a223",
+                                    "label": "text_70",
+                                    "x": 94,
+                                    "y": 516,
+                                    "angle": 3,
+                                    "text": "Adopt",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "40px",
+                                    "fontStyle": "bold",
+                                    "color": "#543810"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "927d5466-4085-4a7f-9e2f-d0ef17bd9192",
+                                    "label": "coin_7",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "coin"
+                                    },
+                                    "x": 241,
+                                    "y": 620
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "8e7a79cf-aba8-4727-aca3-b07e1e9a05e3",
+                                    "label": "text_71",
+                                    "x": 257,
+                                    "y": 608,
+                                    "angle": 3,
+                                    "text": "400",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "25px",
+                                    "fontStyle": "bold italic",
+                                    "color": "#000000ff"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Container",
+                            "id": "201c154f-afa0-499d-9b28-e7fe3f0a9906",
+                            "label": "clipboard_pink",
+                            "scope": "CLASS",
+                            "x": -148,
+                            "y": -70,
+                            "visible": false,
+                            "list": [
+                                {
+                                    "type": "Text",
+                                    "id": "ccf4e44f-9538-4859-a629-a6679b1d8bcc",
+                                    "label": "text_54",
+                                    "y": 298,
+                                    "angle": 3,
+                                    "text": "Loves to exercise and\nswim",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "ac35792b-4483-4abd-b6ce-04719e87133e",
+                                    "label": "text_55",
+                                    "x": 2,
+                                    "y": 255,
+                                    "angle": 3,
+                                    "text": "Cool Fact",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "ca03a469-e692-431b-8351-a3928c3325fc",
+                                    "label": "text_56",
+                                    "x": 5,
+                                    "y": 208,
+                                    "angle": 3,
+                                    "text": "Watermelon",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "09ce9b62-4ae9-4294-9387-ebf29be56d24",
+                                    "label": "text_57",
+                                    "x": 7,
+                                    "y": 163,
+                                    "angle": 3,
+                                    "text": "Favorite Snack",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "b0bff766-6396-49ed-a5f4-c389209ef00b",
+                                    "label": "text_58",
+                                    "x": 9,
+                                    "y": 120,
+                                    "angle": 3,
+                                    "text": "Athletic, cheery",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "9ef6cf6f-a3f8-4529-840c-2ba036eedc94",
+                                    "label": "text_59",
+                                    "x": 12,
+                                    "y": 76,
+                                    "angle": 3,
+                                    "text": "Personality",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "799bf0d4-6a49-4867-bd56-61f1c49b774d",
+                                    "label": "line_7",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "line"
+                                    },
+                                    "x": 158,
+                                    "y": 70,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "5f79b2ca-8840-429a-b170-b9b438ed641d",
+                                    "label": "color_puffle2",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "color/puffle0002"
+                                    },
+                                    "x": 44,
+                                    "y": 17,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "f4cb65a1-7023-48e8-a798-36fd81ef7bb5",
+                                    "label": "text_60",
+                                    "x": 90,
+                                    "angle": 3,
+                                    "text": "Pink",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "47px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "2bc034e5-9145-4791-9af8-80ffc657dacd",
+                                    "label": "adopt_6",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "adopt",
+                                    "Button.callback": "() => this.adoptPuffle(\"pink\", 1)",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "adopt"
+                                    },
+                                    "x": 148,
+                                    "y": 536,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "fb83ecda-10a8-4cb6-9e6e-431cd7dc3db5",
+                                    "label": "text_61",
+                                    "x": 94,
+                                    "y": 516,
+                                    "angle": 3,
+                                    "text": "Adopt",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "40px",
+                                    "fontStyle": "bold",
+                                    "color": "#543810"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "7f016345-3ccd-488e-a0b1-ab44ab785f48",
+                                    "label": "coin_6",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "coin"
+                                    },
+                                    "x": 241,
+                                    "y": 620
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "94d3c6b2-9909-4bb7-9e60-e2ab1565c1ac",
+                                    "label": "text_62",
+                                    "x": 257,
+                                    "y": 608,
+                                    "angle": 3,
+                                    "text": "400",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "25px",
+                                    "fontStyle": "bold italic",
+                                    "color": "#000000ff"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Container",
+                            "id": "8ad844fc-89d6-4796-a017-6f8e7bf42895",
+                            "label": "clipboard_purple",
+                            "scope": "CLASS",
+                            "x": -148,
+                            "y": -70,
+                            "visible": false,
+                            "list": [
+                                {
+                                    "type": "Text",
+                                    "id": "5c833cc5-045b-4d74-8531-0cb98ea2407e",
+                                    "label": "text_45",
+                                    "y": 298,
+                                    "angle": 3,
+                                    "text": "Uses a sleep mask for\nbeauty rest",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "89c2cf98-a92d-4485-bff4-65ee503e416a",
+                                    "label": "text_46",
+                                    "x": 2,
+                                    "y": 255,
+                                    "angle": 3,
+                                    "text": "Cool Fact",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "db26a428-6f4a-4d84-8363-b768a47c6958",
+                                    "label": "text_47",
+                                    "x": 5,
+                                    "y": 208,
+                                    "angle": 3,
+                                    "text": "Hummus and pita",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "f70a4a9b-95e8-4730-aecd-c74c1c78eb2d",
+                                    "label": "text_48",
+                                    "x": 7,
+                                    "y": 163,
+                                    "angle": 3,
+                                    "text": "Favorite Snack",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "ec1bef93-44a7-4e67-904e-9c9e6613a41a",
+                                    "label": "text_49",
+                                    "x": 9,
+                                    "y": 120,
+                                    "angle": 3,
+                                    "text": "Fabulous, particular",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "f38e2d73-0d43-44f1-bbd7-29bb5d88fd3b",
+                                    "label": "text_50",
+                                    "x": 12,
+                                    "y": 76,
+                                    "angle": 3,
+                                    "text": "Personality",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "d0d1c96e-ebee-40ae-acef-b1f2997aa760",
+                                    "label": "line_6",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "line"
+                                    },
+                                    "x": 158,
+                                    "y": 70,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "fdb74290-0b3d-4e2c-b125-66673d6c2370",
+                                    "label": "color_puffle5",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "color/puffle0005"
+                                    },
+                                    "x": 44,
+                                    "y": 17,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "3e7fee7b-3987-4527-a788-bb288a6e0173",
+                                    "label": "text_51",
+                                    "x": 90,
+                                    "angle": 3,
+                                    "text": "Purple",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "47px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "e35d10c4-7673-49bb-a024-0df7fb7a59c2",
+                                    "label": "adopt_5",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "adopt",
+                                    "Button.callback": "() => this.adoptPuffle(\"purple\", 4)",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "adopt"
+                                    },
+                                    "x": 148,
+                                    "y": 536,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "aa4f8218-dfb2-45ec-aea9-868f4f67d1ed",
+                                    "label": "text_52",
+                                    "x": 94,
+                                    "y": 516,
+                                    "angle": 3,
+                                    "text": "Adopt",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "40px",
+                                    "fontStyle": "bold",
+                                    "color": "#543810"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "93dde83a-bd4c-4bc6-b20d-6d923fce7bc7",
+                                    "label": "coin_5",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "coin"
+                                    },
+                                    "x": 241,
+                                    "y": 620
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "714d945a-8c46-4059-9f9d-fa0047a96987",
+                                    "label": "text_53",
+                                    "x": 257,
+                                    "y": 608,
+                                    "angle": 3,
+                                    "text": "400",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "25px",
+                                    "fontStyle": "bold italic",
+                                    "color": "#000000ff"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Container",
+                            "id": "be87e75e-2618-4faf-876e-221658e0c712",
+                            "label": "clipboard_green",
+                            "scope": "CLASS",
+                            "x": -148,
+                            "y": -70,
+                            "visible": false,
+                            "list": [
+                                {
+                                    "type": "Text",
+                                    "id": "63ee2323-02d3-45f9-b2cf-f800b15cedda",
+                                    "label": "text_36",
+                                    "y": 298,
+                                    "angle": 3,
+                                    "text": "Laughs an average of 14.7\ntimes a day",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "02bde582-2696-4d0c-a498-a52a3eedc9c7",
+                                    "label": "text_37",
+                                    "x": 2,
+                                    "y": 255,
+                                    "angle": 3,
+                                    "text": "Cool Fact",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "2e6818ba-5450-4b41-8880-f136bb282d5d",
+                                    "label": "text_38",
+                                    "x": 5,
+                                    "y": 208,
+                                    "angle": 3,
+                                    "text": "Tacos",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "1d310374-81e0-49de-ad6b-1738fe939a68",
+                                    "label": "text_39",
+                                    "x": 7,
+                                    "y": 163,
+                                    "angle": 3,
+                                    "text": "Favorite Snack",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "2a55fbab-228c-4603-ab30-4a054d6faf6d",
+                                    "label": "text_40",
+                                    "x": 9,
+                                    "y": 120,
+                                    "angle": 3,
+                                    "text": "Playful, funny",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "fac5263f-ac96-480d-bc41-3b0d39127cd0",
+                                    "label": "text_41",
+                                    "x": 12,
+                                    "y": 76,
+                                    "angle": 3,
+                                    "text": "Personality",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "49f48a8e-074a-464d-8e8c-8d0b94d4a424",
+                                    "label": "line_5",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "line"
+                                    },
+                                    "x": 158,
+                                    "y": 70,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "d1158ed0-30a8-42f8-b551-8b68fd8683d1",
+                                    "label": "color_puffle4",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "color/puffle0004"
+                                    },
+                                    "x": 44,
+                                    "y": 17,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "950969f7-a345-49ef-a524-8a9b96194846",
+                                    "label": "text_42",
+                                    "x": 90,
+                                    "angle": 3,
+                                    "text": "Green",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "47px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "2b755043-141c-45b7-830a-d47e73731675",
+                                    "label": "adopt_4",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "adopt",
+                                    "Button.callback": "() => this.adoptPuffle(\"green\", 3)",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "adopt"
+                                    },
+                                    "x": 148,
+                                    "y": 536,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "f0f7e509-16d1-4874-a382-b749c25002b8",
+                                    "label": "text_43",
+                                    "x": 94,
+                                    "y": 516,
+                                    "angle": 3,
+                                    "text": "Adopt",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "40px",
+                                    "fontStyle": "bold",
+                                    "color": "#543810"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "3f2a7553-a8e8-41e2-b59c-752396a6ff17",
+                                    "label": "coin_4",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "coin"
+                                    },
+                                    "x": 241,
+                                    "y": 620
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "00138c43-3037-4d39-9fe6-4c1215d556c3",
+                                    "label": "text_44",
+                                    "x": 257,
+                                    "y": 608,
+                                    "angle": 3,
+                                    "text": "400",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "25px",
+                                    "fontStyle": "bold italic",
+                                    "color": "#000000ff"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Container",
+                            "id": "90608362-0055-49c5-8e68-1fba7334e97e",
+                            "label": "clipboard_yellow",
+                            "scope": "CLASS",
+                            "x": -148,
+                            "y": -70,
+                            "visible": false,
+                            "list": [
+                                {
+                                    "type": "Text",
+                                    "id": "ea8c4fbc-4c88-4612-b06e-d236697ca13d",
+                                    "label": "text_27",
+                                    "y": 298,
+                                    "angle": 3,
+                                    "text": "Wears a beret to paint",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "ff3b1f70-5056-456b-b3b6-5a526427ca62",
+                                    "label": "text_28",
+                                    "x": 2,
+                                    "y": 255,
+                                    "angle": 3,
+                                    "text": "Cool Fact",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "a5aa0444-7b85-4b37-ad07-205c9d481107",
+                                    "label": "text_29",
+                                    "x": 5,
+                                    "y": 208,
+                                    "angle": 3,
+                                    "text": "Popcorn",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "0ae48390-b9cd-499e-aa21-79d8b743ef06",
+                                    "label": "text_30",
+                                    "x": 7,
+                                    "y": 163,
+                                    "angle": 3,
+                                    "text": "Favorite Snack",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "38bb9169-1b48-4cd6-8fd8-b4c67b49b148",
+                                    "label": "text_31",
+                                    "x": 9,
+                                    "y": 120,
+                                    "angle": 3,
+                                    "text": "Creative, spontaneous",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "c7dd6956-ed8d-4b2d-a409-8ef75429f00d",
+                                    "label": "text_32",
+                                    "x": 12,
+                                    "y": 76,
+                                    "angle": 3,
+                                    "text": "Personality",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "335903e2-8d3b-469b-8d6d-953980135eb0",
+                                    "label": "line_4",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "line"
+                                    },
+                                    "x": 158,
+                                    "y": 70,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "f224fd53-2f5d-433d-8862-d08d4a22b435",
+                                    "label": "color_puffle7",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "color/puffle0007"
+                                    },
+                                    "x": 44,
+                                    "y": 17,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "cd202124-8fb0-4251-9026-a896fcbc9d67",
+                                    "label": "text_33",
+                                    "x": 90,
+                                    "angle": 3,
+                                    "text": "Yellow",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "47px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "f48754c1-2a34-40e5-a675-f68f9776fbc1",
+                                    "label": "adopt_3",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "adopt",
+                                    "Button.callback": "() => this.adoptPuffle(\"yellow\", 6)",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "adopt"
+                                    },
+                                    "x": 148,
+                                    "y": 536,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "4d8d1c14-f9fb-4fa0-b90c-cbb59fd345c2",
+                                    "label": "text_34",
+                                    "x": 94,
+                                    "y": 516,
+                                    "angle": 3,
+                                    "text": "Adopt",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "40px",
+                                    "fontStyle": "bold",
+                                    "color": "#543810"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "96694aac-9923-4214-bae5-2a47be48d80c",
+                                    "label": "coin_3",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "coin"
+                                    },
+                                    "x": 241,
+                                    "y": 620
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "25a6bc49-6348-4ee9-aaee-882d5d341432",
+                                    "label": "text_35",
+                                    "x": 257,
+                                    "y": 608,
+                                    "angle": 3,
+                                    "text": "400",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "25px",
+                                    "fontStyle": "bold italic",
+                                    "color": "#000000ff"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Container",
+                            "id": "d08cc543-ac72-4416-bd02-0717a3f80e1c",
+                            "label": "clipboard_orange",
+                            "scope": "CLASS",
+                            "x": -148,
+                            "y": -70,
+                            "visible": false,
+                            "list": [
+                                {
+                                    "type": "Text",
+                                    "id": "75b02e8c-b0ad-4f52-85a9-6138c6ce54e8",
+                                    "label": "text_18",
+                                    "y": 298,
+                                    "angle": 3,
+                                    "text": "Rumored to eat fridges\nwhole",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "84f1f87d-9d46-4392-9f23-23d8c6cab601",
+                                    "label": "text_19",
+                                    "x": 2,
+                                    "y": 255,
+                                    "angle": 3,
+                                    "text": "Cool Fact",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "07df77b6-71c0-453d-aa09-ed502d592ca8",
+                                    "label": "text_20",
+                                    "x": 5,
+                                    "y": 208,
+                                    "angle": 3,
+                                    "text": "Socks",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "c710a4dd-d9ff-4716-90e8-5ed0137ac4f8",
+                                    "label": "text_21",
+                                    "x": 7,
+                                    "y": 163,
+                                    "angle": 3,
+                                    "text": "Favorite Snack",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "95936e5a-edc5-4688-bcde-e45e646dc643",
+                                    "label": "text_22",
+                                    "x": 9,
+                                    "y": 120,
+                                    "angle": 3,
+                                    "text": "Curious, zany",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "a135fa6a-7ccb-4d58-8c38-96460144655c",
+                                    "label": "text_23",
+                                    "x": 12,
+                                    "y": 76,
+                                    "angle": 3,
+                                    "text": "Personality",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "09b05222-4e7a-42ad-83ef-9d43431af2ec",
+                                    "label": "line_3",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "line"
+                                    },
+                                    "x": 158,
+                                    "y": 70,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "ab007b23-7ee9-4526-84a9-8125fc401477",
+                                    "label": "color_puffle9",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "color/puffle0009"
+                                    },
+                                    "x": 44,
+                                    "y": 17,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "58d12f09-2cfd-47bf-8d78-cd044a67db92",
+                                    "label": "text_24",
+                                    "x": 90,
+                                    "angle": 3,
+                                    "text": "Orange",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "47px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "f66a161c-4441-4bdb-94fa-5faf1b615bc2",
+                                    "label": "adopt_2",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "adopt",
+                                    "Button.callback": "() => this.adoptPuffle(\"orange\", 8)",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "adopt"
+                                    },
+                                    "x": 148,
+                                    "y": 536,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "4fdfda45-ba7b-4dbf-bbba-8b5cbed58b5e",
+                                    "label": "text_25",
+                                    "x": 94,
+                                    "y": 516,
+                                    "angle": 3,
+                                    "text": "Adopt",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "40px",
+                                    "fontStyle": "bold",
+                                    "color": "#543810"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "8683ac16-ba8a-4513-a736-4661eb677a66",
+                                    "label": "coin_2",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "coin"
+                                    },
+                                    "x": 241,
+                                    "y": 620
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "c6ccedd3-1bfb-4d20-8b7d-2a4a45b3bfe3",
+                                    "label": "text_26",
+                                    "x": 257,
+                                    "y": 608,
+                                    "angle": 3,
+                                    "text": "400",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "25px",
+                                    "fontStyle": "bold italic",
+                                    "color": "#000000ff"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Container",
+                            "id": "e51a6a00-aca5-4b47-bf29-85cc4337cef9",
+                            "label": "clipboard_red",
+                            "scope": "CLASS",
+                            "x": -148,
+                            "y": -70,
+                            "visible": false,
+                            "list": [
+                                {
+                                    "type": "Text",
+                                    "id": "3d4c7d20-0d37-4429-bbe9-ae516539d0c0",
+                                    "label": "text_9",
+                                    "y": 298,
+                                    "angle": 3,
+                                    "text": "Originally from\nRockhopper Island",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "24px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "884d5d65-28da-4a6f-8349-0e86ed1fb284",
+                                    "label": "text_10",
+                                    "x": 2,
+                                    "y": 255,
+                                    "angle": 3,
+                                    "text": "Cool Fact",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "16df4c07-bdd3-4677-a4d2-f82005ebf95e",
+                                    "label": "text_11",
+                                    "x": 5,
+                                    "y": 208,
+                                    "angle": 3,
+                                    "text": "Stinky cheese",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "24px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "4faf48de-abac-4b02-99bf-eb9773f9f5d7",
+                                    "label": "text_12",
+                                    "x": 7,
+                                    "y": 163,
+                                    "angle": 3,
+                                    "text": "Favorite Snack",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "957de314-e593-42d9-929f-29c1e2b8355c",
+                                    "label": "text_13",
+                                    "x": 9,
+                                    "y": 120,
+                                    "angle": 3,
+                                    "text": "Adventurous, extreme",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "24px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "b3fb81ae-bf29-4996-8064-1006eb1b1491",
+                                    "label": "text_14",
+                                    "x": 12,
+                                    "y": 76,
+                                    "angle": 3,
+                                    "text": "Personality",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "1423fe85-48d7-4e96-b320-31f6f4e92f76",
+                                    "label": "line_2",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "line"
+                                    },
+                                    "x": 158,
+                                    "y": 70,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "fe748ceb-93e3-4352-b145-f59fe6448ec3",
+                                    "label": "color_puffle6",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "color/puffle0006"
+                                    },
+                                    "x": 44,
+                                    "y": 17,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "02629b9a-b58e-4004-b1a2-7e529f015374",
+                                    "label": "text_15",
+                                    "x": 90,
+                                    "angle": 3,
+                                    "text": "Red",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "47px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "23f336f1-f57f-4a82-bbe5-d95160c8300f",
+                                    "label": "adopt_1",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "adopt",
+                                    "Button.callback": "() => this.adoptPuffle(\"red\", 5)",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "adopt"
+                                    },
+                                    "x": 148,
+                                    "y": 536,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "3e8ea170-d85e-4de1-a5d8-c103a1efac74",
+                                    "label": "text_16",
+                                    "x": 94,
+                                    "y": 516,
+                                    "angle": 3,
+                                    "text": "Adopt",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "40px",
+                                    "fontStyle": "bold",
+                                    "color": "#543810"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "6a5f039d-f5ce-4d63-b389-06c85821b93b",
+                                    "label": "coin_1",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "coin"
+                                    },
+                                    "x": 241,
+                                    "y": 620
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "26032899-706f-46ad-9ee2-6dc3f2da19e9",
+                                    "label": "text_17",
+                                    "x": 257,
+                                    "y": 608,
+                                    "angle": 3,
+                                    "text": "400",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "25px",
+                                    "fontStyle": "bold italic",
+                                    "color": "#000000ff"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Container",
+                            "id": "efcc6671-a0ad-43e5-9696-1735d4e39f60",
+                            "label": "clipboard_blue",
+                            "scope": "CLASS",
+                            "x": -148,
+                            "y": -70,
+                            "visible": false,
+                            "list": [
+                                {
+                                    "type": "Text",
+                                    "id": "7bb92068-657a-496c-ad7a-0a5530e25b33",
+                                    "label": "text_5",
+                                    "y": 298,
+                                    "angle": 3,
+                                    "text": "Can bounce really high",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "65a01627-88ff-46fd-969e-bfc7eeaa5f22",
+                                    "label": "text_6",
+                                    "x": 2,
+                                    "y": 255,
+                                    "angle": 3,
+                                    "text": "Cool Fact",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "a4d50ed0-dd4c-4366-844d-968e8d5485d2",
+                                    "label": "text_3",
+                                    "x": 5,
+                                    "y": 208,
+                                    "angle": 3,
+                                    "text": "Pretzels",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "0dec0a3f-d654-49fc-bd09-315c503d69df",
+                                    "label": "text_4",
+                                    "x": 7,
+                                    "y": 163,
+                                    "angle": 3,
+                                    "text": "Favorite Snack",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "fe02a7ee-c1a5-4ff4-8dd6-f8cb7133e3d9",
+                                    "label": "text_2",
+                                    "x": 9,
+                                    "y": 120,
+                                    "angle": 3,
+                                    "text": "Loyal, team player",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "6281d005-b162-4001-ac9d-21680688ba31",
+                                    "label": "text",
+                                    "x": 12,
+                                    "y": 76,
+                                    "angle": 3,
+                                    "text": "Personality",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "26px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "cc7e6ddc-50f0-4c2e-b249-fb3df1bfb048",
+                                    "label": "line",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "line"
+                                    },
+                                    "x": 158,
+                                    "y": 70,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "475e8d87-3c8d-412b-b99b-47b014d3b0a3",
+                                    "label": "color_puffle1",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "color/puffle0001"
+                                    },
+                                    "x": 44,
+                                    "y": 17,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "4e84c96e-137e-4a5d-9370-674d280e2250",
+                                    "label": "text_1",
+                                    "x": 90,
+                                    "angle": 3,
+                                    "text": "Blue",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "47px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "6b6ac611-0388-4ec3-b746-f93327cb0185",
+                                    "label": "adopt",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "adopt",
+                                    "Button.callback": "() => this.adoptPuffle(\"blue\", 0)",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "adopt"
+                                    },
+                                    "x": 148,
+                                    "y": 536,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "89328b28-a807-41f0-a8fa-bf9fe7635fb4",
+                                    "label": "text_7",
+                                    "x": 94,
+                                    "y": 516,
+                                    "angle": 3,
+                                    "text": "Adopt",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "40px",
+                                    "fontStyle": "bold",
+                                    "color": "#543810"
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "0f2c49c3-676e-4947-912a-ef8aa471526f",
+                                    "label": "coin",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "coin"
+                                    },
+                                    "x": 241,
+                                    "y": 620
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "edea7786-edd3-40d3-8fb8-0410cbde76a8",
+                                    "label": "text_8",
+                                    "x": 257,
+                                    "y": 608,
+                                    "angle": 3,
+                                    "text": "400",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "25px",
+                                    "fontStyle": "bold italic",
+                                    "color": "#000000ff"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "Container",
+                            "id": "c590e45b-114b-4715-be33-f501ba506f0a",
+                            "label": "normal",
+                            "scope": "CLASS",
+                            "x": -9.156023487482571,
+                            "y": 205.84499839735486,
+                            "list": [
+                                {
+                                    "type": "Image",
+                                    "id": "1275fac4-f43d-4458-a0e3-bd214efabf97",
+                                    "label": "buttons_bluedog",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "buttons/bluedog",
+                                    "Button.callback": "() => this.onPuffleSelected(\"dog\")",
+                                    "Button.pixelPerfect": true,
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "buttons/bluedog"
+                                    },
+                                    "x": -45.84397651251743,
+                                    "y": 202.15500160264514,
+                                    "angle": 4
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "9575a89f-623c-4736-992e-5bab9a1dca86",
+                                    "label": "buttons_orangecat",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "buttons/orangecat",
+                                    "Button.callback": "() => this.onPuffleSelected(\"cat\")",
+                                    "Button.pixelPerfect": true,
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "buttons/orangecat"
+                                    },
+                                    "x": 64.15602348748257,
+                                    "y": 207.15500160264514,
+                                    "angle": 4
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "68397942-5be5-43e2-aa28-880729a1dd55",
+                                    "label": "buttons_white",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "buttons/white",
+                                    "Button.callback": "() => this.onPuffleSelected(\"white\")",
+                                    "Button.pixelPerfect": true,
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "buttons/white"
+                                    },
+                                    "x": 59.15602348748257,
+                                    "y": 123.15500160264514,
+                                    "angle": 4
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "4a3b0978-cdf7-4c91-9dd3-b7ba9b31a175",
+                                    "label": "buttons_black",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "buttons/black",
+                                    "Button.callback": "() => this.onPuffleSelected(\"black\")",
+                                    "Button.pixelPerfect": true,
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "buttons/black"
+                                    },
+                                    "x": -42.84397651251743,
+                                    "y": 119.15500160264514,
+                                    "angle": 4
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "f70c6899-ac0a-4dcd-adba-76bb4f060939",
+                                    "label": "buttons_brown",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "buttons/brown",
+                                    "Button.callback": "() => this.onPuffleSelected(\"brown\")",
+                                    "Button.pixelPerfect": true,
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "buttons/brown"
+                                    },
+                                    "x": 102.15602348748257,
+                                    "y": 32.15500160264514,
+                                    "angle": 4
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "0186e9d4-4e14-42ea-a70c-837bf3cc7ae2",
+                                    "label": "buttons_pink",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "buttons/pink",
+                                    "Button.callback": "() => this.onPuffleSelected(\"pink\")",
+                                    "Button.pixelPerfect": true,
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "buttons/pink"
+                                    },
+                                    "x": 5.156023487482571,
+                                    "y": 30.155001602645143,
+                                    "angle": 4
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "14acba60-b438-43a8-9624-b94256c21eff",
+                                    "label": "buttons_purple",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "buttons/purple",
+                                    "Button.callback": "() => this.onPuffleSelected(\"purple\")",
+                                    "Button.pixelPerfect": true,
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "buttons/purple"
+                                    },
+                                    "x": -94.84397651251743,
+                                    "y": 28.155001602645143,
+                                    "angle": 4
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "acb814df-d7a8-4bf3-a65e-447f9c8fbe9a",
+                                    "label": "buttons_green",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "buttons/green",
+                                    "Button.callback": "() => this.onPuffleSelected(\"green\")",
+                                    "Button.pixelPerfect": true,
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "buttons/green"
+                                    },
+                                    "x": 104.15602348748257,
+                                    "y": -51.84499839735486,
+                                    "angle": 4
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "d18cf5e9-2f83-47f9-a069-da36d8e8fa1f",
+                                    "label": "buttons_yellow",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "buttons/yellow",
+                                    "Button.callback": "() => this.onPuffleSelected(\"yellow\")",
+                                    "Button.pixelPerfect": true,
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "buttons/yellow"
+                                    },
+                                    "x": 10.156023487482571,
+                                    "y": -56.84499839735486,
+                                    "angle": 4
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "1fc57613-f1ab-42d5-b3cb-e616bcd1dc2e",
+                                    "label": "buttons_orange",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "buttons/orange",
+                                    "Button.callback": "() => this.onPuffleSelected(\"orange\")",
+                                    "Button.pixelPerfect": true,
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "buttons/orange"
+                                    },
+                                    "x": -89.84397651251743,
+                                    "y": -59.84499839735486,
+                                    "angle": 4
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "fd62aeba-670a-4afb-9019-c109bcf2f83c",
+                                    "label": "line_1",
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "line"
+                                    },
+                                    "x": 7.156023487482571,
+                                    "y": -119.84499839735486,
+                                    "angle": 3
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "52058006-f794-408e-a3aa-8e59d53459a0",
+                                    "label": "buttons_blue",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "buttons/blue",
+                                    "Button.callback": "() => this.onPuffleSelected(\"blue\")",
+                                    "Button.pixelPerfect": true,
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "buttons/blue"
+                                    },
+                                    "x": -36.84397651251743,
+                                    "y": -173.84499839735486,
+                                    "angle": 4
+                                },
+                                {
+                                    "type": "Image",
+                                    "id": "aefa2613-074c-407d-bf4b-7f789255db19",
+                                    "label": "buttons_red",
+                                    "components": [
+                                        "Button"
+                                    ],
+                                    "Button.spriteName": "buttons/red",
+                                    "Button.callback": "() => this.onPuffleSelected(\"red\")",
+                                    "Button.pixelPerfect": true,
+                                    "texture": {
+                                        "key": "adopt",
+                                        "frame": "buttons/red"
+                                    },
+                                    "x": 58.15602348748257,
+                                    "y": -169.84499839735486,
+                                    "angle": 4
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "3d536af5-d134-4c92-8ba5-f5a13df26917",
+                                    "label": "puffles_txt",
+                                    "scope": "CLASS",
+                                    "x": -152.84397651251743,
+                                    "y": 300.15500160264514,
+                                    "angle": 4,
+                                    "text": "Your puffles: 0",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "24px",
+                                    "color": "#000000ff"
+                                },
+                                {
+                                    "type": "Text",
+                                    "id": "d0bba89c-8cd0-480a-be34-84543eb15cdd",
+                                    "label": "title_normal",
+                                    "x": -112,
+                                    "y": -288,
+                                    "angle": 3,
+                                    "text": "Puffles for everyone",
+                                    "fontFamily": "Burbank Small",
+                                    "fontSize": "28px",
+                                    "fontStyle": "bold",
+                                    "color": "#000000ff"
+                                }
+                            ]
                         }
                     ]
+                },
+                {
+                    "type": "Image",
+                    "id": "238c1776-e74d-40a6-96fd-84ba3b776a35",
+                    "label": "close",
+                    "components": [
+                        "SimpleButton"
+                    ],
+                    "SimpleButton.callback": "() => this.close()",
+                    "texture": {
+                        "key": "adopt",
+                        "frame": "close"
+                    },
+                    "x": 1477,
+                    "y": 50
+                },
+                {
+                    "prefabId": "c2412ac8-6e3b-4a5b-9782-f606ef68d458",
+                    "id": "1d55176e-e5fb-4612-a376-b43f4a4e3062",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "visible"
+                    ],
+                    "label": "puffleName",
+                    "scope": "CLASS",
+                    "x": 0,
+                    "y": 0,
+                    "visible": false
                 }
             ]
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
         "version": 5
-    },
-    "lists": [
-        {
-            "id": "eee19a2c-6cb3-4ea1-8e06-703f0cc166b2",
-            "label": "pages",
-            "objectIds": [
-                "c06e6b99-75ae-44de-8fd6-97a00178f552",
-                "bb0dc8c5-e671-47fa-8b53-dcba1002dd00",
-                "5cb750a5-0333-44aa-a280-376cab80599b",
-                "88fdc0cf-7a86-49c9-8f64-60e96174d2f3",
-                "1ef6562b-0e92-4d59-b6dc-ed9619917805",
-                "6958a64c-e26b-48e1-b341-1f805a9acc20",
-                "6dd38adc-a9a2-4cc8-9f40-a0fcfea9a549",
-                "53d910c3-519a-4b67-ad41-b2795d7fb022",
-                "29f0b132-489c-4a01-bc56-0c2d138a7cc9",
-                "46085572-d7b7-4434-8539-50980a4e3004",
-                "7050d69c-2aad-4e50-8a79-91fba98d34f8"
-            ]
-        }
-    ]
+    }
 }
