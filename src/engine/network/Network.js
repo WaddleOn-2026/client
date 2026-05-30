@@ -19,6 +19,7 @@ export default class Network {
 
         // Used to switch back to correct login scene on an error
         this.lastLoginScene = null
+        this.moderationDisconnect = false
 
         this.worldName
     }
@@ -35,6 +36,7 @@ export default class Network {
     }
 
     connectGame(world, username, key) {
+        this.moderationDisconnect = false
         // Only create token if save password is checked and space is available
         let createToken = this.savePassword && Object.keys(this.savedPenguins).length <= 6
         let response = { username: username, key: key, createToken: createToken }
@@ -95,6 +97,10 @@ export default class Network {
 
     onConnectionLost() {
         this.disconnect()
+
+        if (this.moderationDisconnect) {
+            return
+        }
 
         let prompt = this.game.scene.getScene('InterfaceController').prompt
         prompt.showError('Connection was lost.\nPlease click to restart the game', 'Restart', () => window.location.reload())
