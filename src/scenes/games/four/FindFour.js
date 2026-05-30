@@ -126,6 +126,9 @@ export default class FindFour extends BaseDynamicWidget {
         this.myTurn = null
         this.currentTurn = 1
         this.started = false
+        this.gameOver = false
+        this.leaving = false
+        this.dropTimer = null
 
         this.addListeners()
 
@@ -163,6 +166,10 @@ export default class FindFour extends BaseDynamicWidget {
     }
 
     close() {
+        if (this.gameOver) {
+            return this.leaveTable()
+        }
+
         if (!this.started) {
             return this.sendLeaveTable()
         }
@@ -212,6 +219,18 @@ export default class FindFour extends BaseDynamicWidget {
         if (args.username) {
             let text = this.getFormatString('player_quit_prompt', args.username)
             this.interface.prompt.showWindow(text, 'single')
+            this.leaveTable()
+            return
+        }
+
+        if (args.gameOver) {
+            this.gameOver = true
+
+            if (!this.dropTimer) {
+                this.scheduleLeaveTable()
+            }
+
+            return
         }
 
         this.leaveTable()
@@ -313,11 +332,16 @@ export default class FindFour extends BaseDynamicWidget {
         let timer = this.scene.time.addEvent({
             delay: 38,
             callback: () => {
+                if (!this.scene) {
+                    return
+                }
+
                 counter.y = this.placers[i].y
 
                 if (i === y) {
                     this.soundManager.play('drop', { volume: 0.5 })
                     this.scene.time.removeEvent(timer)
+                    this.dropTimer = null
                     this.updateTurn(turn)
                 }
 
@@ -326,6 +350,7 @@ export default class FindFour extends BaseDynamicWidget {
             repeat: y
         })
 
+        this.dropTimer = timer
         this.timerEvents.push(timer)
     }
 
@@ -337,9 +362,25 @@ export default class FindFour extends BaseDynamicWidget {
 
         this.player1.setActive()
         this.player2.setActive()
+
+        if (this.gameOver) {
+            this.scheduleLeaveTable()
+        }
+    }
+
+    scheduleLeaveTable() {
+        if (this.leaving || !this.scene) {
+            return
+        }
+
+        this.scene.time.delayedCall(0, () => this.leaveTable())
     }
 
     updateButtons() {
+        if (!this.scene) {
+            return
+        }
+
         if (this.started && this.isMyTurn) {
             this.buttons.map(b => b.setInteractive())
         } else {
@@ -359,12 +400,35 @@ export default class FindFour extends BaseDynamicWidget {
     }
 
     leaveTable() {
+        if (this.leaving) {
+            return
+        }
+
+        this.leaving = true
+
         this.removeListeners()
 
-        this.scene.time.removeEvent(this.timerEvents)
+        const scene = this.scene
+
+        if (scene) {
+            if (this.dropTimer) {
+                scene.time.removeEvent(this.dropTimer)
+                this.dropTimer = null
+            }
+
+            scene.time.removeEvent(this.timerEvents)
+            this.timerEvents = []
+        }
+
         this.world.client.sendLeaveSeat()
 
-        super.close()
+        if (scene) {
+            scene.time.delayedCall(0, () => {
+                if (this.scene) {
+                    super.close()
+                }
+            })
+        }
     }
 
     /* END-USER-CODE */

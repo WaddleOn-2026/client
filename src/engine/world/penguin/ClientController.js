@@ -27,6 +27,7 @@ export default class ClientController {
         this.lastRoom
         this.activeSeat
         this.lastSledId
+        this.tablePromptSuppressed = false
 
         // Item inventory
         this.slots = ['color', 'head', 'face', 'neck', 'body', 'hand', 'feet', 'flag', 'photo', 'award']
@@ -400,12 +401,21 @@ export default class ClientController {
         let done = this.activeSeat.donePoint
 
         if (done) {
+            this.suppressTablePrompt(4000)
             let pos = this.getSeatWorldPos(done)
             this.sendMove(pos.x, pos.y)
         }
 
         this.activeSeat = null
         this.world.events.emit('leftseat')
+    }
+
+    suppressTablePrompt(duration = 4000) {
+        this.tablePromptSuppressed = true
+
+        this.world.time.delayedCall(duration, () => {
+            this.tablePromptSuppressed = false
+        })
     }
 
     getSeatWorldPos(seat) {

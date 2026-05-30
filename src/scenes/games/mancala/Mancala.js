@@ -237,6 +237,10 @@ export default class Mancala extends BaseDynamicWidget {
     }
 
     close() {
+        if (this.gameOver) {
+            return this.leaveTable()
+        }
+
         if (!this.started) {
             return this.sendLeaveTable()
         }
@@ -290,11 +294,17 @@ export default class Mancala extends BaseDynamicWidget {
         if (args.username) {
             let text = this.getFormatString('player_quit_prompt', args.username)
             this.interface.prompt.showWindow(text, 'single')
+            this.leaveTable()
+            return
         }
 
-        // Wait for turn to finish
         if (args.gameOver) {
             this.gameOver = true
+
+            if (!this.wait && !this.moveQueue.length) {
+                this.leaveTable()
+            }
+
             return
         }
 

@@ -14,6 +14,10 @@ export default class BaseDynamicWidget extends BaseWidget {
 
     // Recursively destroy tweens
     destroyTweens(container) {
+        if (!this.scene) {
+            return
+        }
+
         this.scene.tweens.killTweensOf(container)
 
         container.each(child => {

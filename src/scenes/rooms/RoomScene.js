@@ -262,8 +262,12 @@ export default class RoomScene extends BaseUnloadableScene {
     }
 
     triggerTable(name, id, prompt = true) {
+        if (this.world.client.tablePromptSuppressed) {
+            return
+        }
+
         if (!prompt) {
-            this.world.client.sendJoinTable(id)
+            return this.world.client.sendJoinTable(id)
         }
 
         let text = this.getString(`${name}_prompt`)
