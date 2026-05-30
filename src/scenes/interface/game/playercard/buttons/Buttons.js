@@ -2,6 +2,17 @@ import BaseContainer from '@scenes/base/BaseContainer'
 
 import { Button, ShowHint } from '@components/components'
 
+const reportCategoryOptions = [
+    ['bad_language', 'Bad language'],
+    ['rude_or_mean', 'Rude or mean'],
+    ['lying_or_scamming', 'Lying or scamming'],
+    ['cheating', 'Cheating'],
+    ['bad_penguin_name', 'Bad penguin name'],
+    ['personal_information', 'Personal information'],
+    ['spam', 'Spam'],
+    ['other', 'Other']
+]
+
 
 /* START OF COMPILED CODE */
 
@@ -352,30 +363,213 @@ export default class Buttons extends BaseContainer {
     }
 
     showBan() {
-        let text = `Ban Player: ${this.username}`
-
-        this.interface.prompt.showWindow(text, 'dual', () => {
-            this.network.send('ban_player', { id: this.parentContainer.id })
-
-            this.interface.prompt.window.visible = false
+        this.showModerationForm({
+            title: `Ban ${this.username}`,
+            fields: `
+                <label>
+                    Duration
+                    <select name="hours">
+                        <option value="1">1 hour</option>
+                        <option value="6">6 hours</option>
+                        <option value="24" selected>24 hours</option>
+                        <option value="72">3 days</option>
+                        <option value="168">7 days</option>
+                    </select>
+                </label>
+                <label>
+                    Moderator note
+                    <textarea name="message" maxlength="60" placeholder="Reason for this ban"></textarea>
+                </label>
+            `,
+            submitText: 'Apply Ban',
+            onSubmit: form => {
+                this.network.send('ban_player', {
+                    id: this.parentContainer.id,
+                    hours: Number(form.hours.value || 24),
+                    message: form.message.value.trim()
+                })
+            }
         })
     }
 
     showReport() {
-        let text = `Report ${this.username} to a moderator?`
-
-        this.interface.prompt.showWindow(text, 'dual', () => {
-            this.network.send('report_player', {
-                id: this.parentContainer.id,
-                category: 'other',
-                message: 'Player card report.'
-            })
-
-            this.interface.prompt.showWindow('Report Sent', 'single')
+        this.showModerationForm({
+            title: `Report ${this.username}`,
+            fields: `
+                <label>
+                    Category
+                    <select name="category">
+                        ${reportCategoryOptions.map(([value, label]) => `<option value="${value}">${label}</option>`).join('')}
+                    </select>
+                </label>
+                <label>
+                    Report
+                    <textarea name="message" maxlength="500" placeholder="What happened?"></textarea>
+                </label>
+            `,
+            submitText: 'Send Report',
+            onSubmit: form => {
+                const message = form.message.value.trim()
+                this.network.send('report_player', {
+                    id: this.parentContainer.id,
+                    category: form.category.value,
+                    message: message || 'Player card report.'
+                })
+            },
+            onSuccess: () => {
+                this.interface.prompt.showWindow('Report Sent', 'single')
+            }
         })
     }
 
+    showModerationForm({ title, fields, submitText, onSubmit, onSuccess }) {
+        this.closeModerationForm()
+
+        const overlay = document.createElement('div')
+        overlay.className = 'cpi-moderation-overlay'
+        overlay.innerHTML = `
+            <form class="cpi-moderation-form">
+                <button class="cpi-moderation-close" type="button" aria-label="Close">&times;</button>
+                <h2>${escapeHtml(title)}</h2>
+                ${fields}
+                <div class="cpi-moderation-actions">
+                    <button type="button" data-action="cancel">Cancel</button>
+                    <button type="submit">${escapeHtml(submitText)}</button>
+                </div>
+            </form>
+        `
+
+        document.body.appendChild(overlay)
+        this.injectModerationFormStyles()
+        this.activeModerationForm = overlay
+
+        const form = overlay.querySelector('form')
+        const close = () => this.closeModerationForm()
+
+        overlay.querySelector('.cpi-moderation-close')?.addEventListener('click', close)
+        overlay.querySelector('[data-action="cancel"]')?.addEventListener('click', close)
+        overlay.addEventListener('click', event => {
+            if (event.target === overlay) close()
+        })
+
+        form.addEventListener('submit', event => {
+            event.preventDefault()
+            onSubmit(form)
+            close()
+            if (onSuccess) onSuccess()
+        })
+    }
+
+    closeModerationForm() {
+        if (this.activeModerationForm) {
+            this.activeModerationForm.remove()
+            this.activeModerationForm = null
+        }
+    }
+
+    injectModerationFormStyles() {
+        if (document.getElementById('cpi-moderation-form-styles')) return
+
+        const style = document.createElement('style')
+        style.id = 'cpi-moderation-form-styles'
+        style.textContent = `
+            .cpi-moderation-overlay {
+                position: fixed;
+                inset: 0;
+                z-index: 9999;
+                display: grid;
+                place-items: center;
+                background: rgba(0, 37, 74, 0.38);
+                font-family: Arial, sans-serif;
+            }
+            .cpi-moderation-form {
+                position: relative;
+                width: min(420px, calc(100vw - 32px));
+                display: grid;
+                gap: 14px;
+                padding: 24px;
+                border-radius: 16px;
+                border: 4px solid #0a99d8;
+                background: #eaf8ff;
+                color: #08213d;
+                box-shadow: 0 18px 50px rgba(0, 37, 74, 0.32);
+            }
+            .cpi-moderation-form h2 {
+                margin: 0;
+                font-size: 26px;
+            }
+            .cpi-moderation-form label {
+                display: grid;
+                gap: 6px;
+                font-size: 13px;
+                font-weight: 800;
+                text-transform: uppercase;
+            }
+            .cpi-moderation-form select,
+            .cpi-moderation-form textarea {
+                width: 100%;
+                border: 2px solid #9bc9e5;
+                border-radius: 10px;
+                font: inherit;
+                font-size: 16px;
+                background: #fff;
+                color: #08213d;
+            }
+            .cpi-moderation-form select {
+                height: 42px;
+                line-height: 42px;
+                padding: 0 10px;
+            }
+            .cpi-moderation-form textarea {
+                min-height: 96px;
+                padding: 10px 12px;
+                resize: vertical;
+                text-transform: none;
+            }
+            .cpi-moderation-actions {
+                display: flex;
+                justify-content: flex-end;
+                gap: 10px;
+            }
+            .cpi-moderation-actions button,
+            .cpi-moderation-close {
+                border: 0;
+                border-radius: 999px;
+                padding: 10px 16px;
+                background: #ffcf43;
+                color: #08213d;
+                font-weight: 900;
+                cursor: pointer;
+            }
+            .cpi-moderation-actions button:first-child {
+                background: #d7ecfa;
+            }
+            .cpi-moderation-close {
+                position: absolute;
+                top: -14px;
+                right: -14px;
+                width: 36px;
+                height: 36px;
+                padding: 0;
+                background: #0a99d8;
+                color: #fff;
+                font-size: 24px;
+                line-height: 1;
+            }
+        `
+        document.head.appendChild(style)
+    }
+
     /* END-USER-CODE */
+}
+
+function escapeHtml(value) {
+    return String(value)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;')
 }
 
 /* END OF COMPILED CODE */
