@@ -24,6 +24,11 @@ export default class PaperDollLoader extends BaseLoader {
     }
 
     loadItem(itemId, slot, callback) {
+        if (slot === 'puffle') {
+            this.loadPuffleIcon(itemId, callback)
+            return
+        }
+
         if (this.crumbs.items[itemId].back) {
             this.loadBack(itemId, slot, callback)
         }
@@ -38,6 +43,31 @@ export default class PaperDollLoader extends BaseLoader {
         }
 
         this.image(key, `${url}${itemId}.png`)
+    }
+
+    loadPuffleIcon(itemId, callback) {
+        let id = parseInt(itemId)
+
+        if (!isNaN(id) && id >= 750 && id <= 759) {
+            id = id - 750
+        }
+
+        const puffle = this.crumbs.pets[id] || this.crumbs.pets[itemId]
+
+        if (!puffle?.key) {
+            return
+        }
+        
+        const key = `pet/paper/${puffle.key}`
+
+        if (this.checkComplete('image', key, () => {
+            this.onFileComplete(itemId, key, 'puffle', callback)
+        })) {
+            return
+        }
+
+        // url with origin to prevent prefixing baseURL
+        this.image(key, `${window.location.origin}/assets/media/pet/paper/${puffle.key}.png`)
     }
 
     loadBack(itemId, parentSlot, callback) {

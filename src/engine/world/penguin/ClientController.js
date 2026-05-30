@@ -58,6 +58,7 @@ export default class ClientController {
         }
 
         this.lockRotation = false
+        this.movementLocked = false
         this.lastDisneyPointerDown = false
 
         this.input.on('pointermove', (pointer) => this.onPointerMove(pointer))
@@ -159,7 +160,7 @@ export default class ClientController {
     }
 
     onPointerUp(pointer, target) {
-        if (pointer.button != 0 || !this.visible || this.activeSeat) {
+        if (pointer.button != 0 || !this.visible || this.activeSeat || this.movementLocked) {
             return
         }
 
@@ -216,11 +217,15 @@ export default class ClientController {
     }
 
     sendMove(x, y, frame = null) {
-        if (!this.visible) {
+        if (!this.visible || this.movementLocked) {
             return
         }
 
         this.penguin.move(x, y, frame)
+    }
+
+    setMovementLocked(locked) {
+        this.movementLocked = locked
     }
 
     sendFrame(frame, set = true) {

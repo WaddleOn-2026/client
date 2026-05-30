@@ -1,0 +1,25 @@
+{
+    "section1": {
+        "files": [
+            {
+                "type": "multiatlas",
+                "url": "assets/media/interface/catalogs/adopt/adopt.json",
+                "path": "assets/media/interface/catalogs/adopt",
+                "key": "adopt"
+            },
+            {
+                "url": "assets/media/interface/catalogs/adopt/adopt-anims.json",
+                "type": "animation",
+                "key": "adopt-anims"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

@@ -144,6 +144,10 @@ export default class TextInput extends Phaser.GameObjects.DOMElement {
         this.setText('')
     }
 
+    setPlaceholder(placeholder = '') {
+        this.node.placeholder = placeholder
+    }
+
     clearEmoteKey() {
         if (this.scene.world.client) {
             this.scene.world.client.emoteKeyPressed = false

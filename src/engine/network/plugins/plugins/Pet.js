@@ -8,6 +8,7 @@ export default class Pet extends Plugin {
 
         this.events = {
             'adopt_pet': this.adoptPet,
+            'adopt_pet_anim': this.adoptPetAnim,
             'get_pets': this.getPets,
             'pet_move': this.petMove,
             'pet_play': this.petPlay,
@@ -46,7 +47,82 @@ export default class Pet extends Plugin {
         // Update catalog coins
         this.interface.updateCatalogCoins(args.coins)
 
-        this.interface.prompt.showWindow(this.getString('adopt_pet_done'))
+        this.interface.prompt.showWindow(this.getString('adopt_pet_done'), 'single', () => {
+            this.interface.prompt.window.close()
+            this.playAdoptAnimation(args.typeId, args.id, this.world.client.id)
+        })
+    }
+
+    adoptPetAnim(args) {
+        if (!args.userId || !args.typeId) return
+        if (args.userId === this.world.client.id) return
+
+        this.playAdoptAnimation(args.typeId, args.id, args.userId)
+    }
+
+    playAdoptAnimation(typeId, petId = null, userId = null) {
+        const scene = this.interface.main
+        const loader = this.world.puffleLoader
+        const isLocalPlayer = !userId || userId === this.world.client.id
+        const penguin = isLocalPlayer ? this.world.client.penguin : this.world.room.penguins[userId]
+        const atlasName = this.world.crumbs.pets[typeId].key || null
+        if (!scene || !loader || !atlasName) return
+        if (isLocalPlayer) this.world.client.setMovementLocked(true)
+
+        let adoptAtlasKey = null
+        let adoptAtlasReady = false
+        let puffleSpriteReady = false
+        let adoptStarted = false
+
+        if (penguin?.equipped?.puffle?.sprite) penguin.removeItem('puffle')
+
+        const unlockMovement = () => {
+            if (isLocalPlayer) {
+                this.world.client.setMovementLocked(false)
+            }
+        }
+
+        const startAdoptAnimation = () => {
+            if (adoptStarted || !adoptAtlasReady || !puffleSpriteReady || !adoptAtlasKey) return
+            adoptStarted = true
+
+            const animationKey = `${adoptAtlasKey}_adopt`
+            const texture = scene.textures.get(adoptAtlasKey)
+            const frameNames = texture.getFrameNames().filter(frameName => frameName !== '__BASE').sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }))
+            if (!scene.anims.exists(animationKey)) {
+                scene.anims.create({
+                    key: animationKey,
+                    frames: frameNames.map(frame => ({ key: adoptAtlasKey, frame })),
+                    frameRate: 24,
+                    repeat: 0
+                })
+            }
+
+            const adoptSprite = scene.add.sprite(penguin.x, penguin.y, adoptAtlasKey)
+            adoptSprite.once(Phaser.Animations.Events.ANIMATION_COMPLETE, () => {
+                adoptSprite.destroy()
+                penguin?.update(typeId, 'puffle')
+
+                if (isLocalPlayer && petId && this.world.client?.startWalkingPet) {
+                    this.world.client.startWalkingPet(petId)
+                }
+
+                unlockMovement()
+            })
+
+            adoptSprite.play(animationKey)
+        }
+
+        loader.loadPuffle(typeId, () => {
+            puffleSpriteReady = true
+            startAdoptAnimation()
+        })
+
+        loader.loadAdoptPuffle(atlasName, (key) => {
+            adoptAtlasKey = key
+            adoptAtlasReady = true
+            startAdoptAnimation()
+        })
     }
 
     getPets(args) {

@@ -15,7 +15,7 @@ export default class NotEnoughCoins extends BaseContainer {
 		const block = scene.add.rectangle(0, 0, 1520, 960);
 		block.isFilled = true;
 		block.fillColor = 0;
-		block.fillAlpha = 0.2;
+		block.fillAlpha = 0.5;
 		this.add(block);
 
 		// bg

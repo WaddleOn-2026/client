@@ -2,8 +2,8 @@
     "AdoptCatalog": {
         "path": "interface/catalogs/adopt/AdoptCatalog",
         "preload": {
-            "key": "adoptcatalog-pack",
-            "url": "assets/media/interface/catalogs/adopt/adoptcatalog-pack.json"
+            "key": "adopt-pack",
+            "url": "assets/media/interface/catalogs/adopt/adopt-pack.json"
         }
     },
     "AgentQuiz": {
