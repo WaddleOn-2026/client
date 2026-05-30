@@ -204,7 +204,8 @@ h3 {
   position: relative;
   z-index: 2;
   display: grid;
-  grid-template-columns: 28px 1fr 42px;
+  grid-template-columns: 20px minmax(0, 1fr);
+  column-gap: 1px;
   min-height: 82px;
   padding: 17px 13px 9px 14px;
   background: #fff;
@@ -214,6 +215,12 @@ h3 {
   width: 18px;
   height: 31px;
   margin-top: 2px;
+  grid-column: 1;
+}
+
+.newsfeed-item-title {
+  grid-column: 2;
+  min-width: 0;
 }
 
 .newsfeed-type-icon::before,
@@ -368,6 +375,10 @@ h3 {
 
 .newsfeed-reset {
   background: #1bd5ad;
+}
+
+.newsfeed-filters .newsfeed-category {
+  background: #287fc0;
 }
 
 .newsfeed-cat-club-penguin-times {

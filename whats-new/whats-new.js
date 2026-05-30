@@ -2,6 +2,26 @@
   var API_URL = '/api/whats-new/posts';
   var FALLBACK_URL = '/whats-new/data/posts.json';
 
+  function apiBaseUrl() {
+    if (window.WADDLE_API_URL) {
+      return String(window.WADDLE_API_URL).replace(/\/$/, '');
+    }
+
+    if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+      return 'http://localhost:3001';
+    }
+
+    return '';
+  }
+
+  function mediaUrl(value) {
+    var url = String(value || '').trim();
+    if (!url) return '';
+    if (/^(https?:|data:|blob:)/i.test(url)) return url;
+    if (url.indexOf('/uploads/') === 0) return apiBaseUrl() + url;
+    return url;
+  }
+
   function escapeHtml(value) {
     return String(value || '')
       .replace(/&/g, '&amp;')
@@ -126,14 +146,19 @@
     }
 
     container.innerHTML = visiblePosts.map(function (post) {
+      var thumbnail = mediaUrl(post.thumbnail);
+
       return [
         '<a href="' + postUrl(post) + '" class="views-row newsfeed-item blog">',
         '  <div class="newsfeed-card-head">',
         '    <span class="newsfeed-type-icon"></span>',
-        '    <div class="newsfeed-item-title"><h2>' + escapeHtml(post.title) + '</h2><span class="newsfeed-category">' + escapeHtml(post.category) + '</span></div>',
+        '    <div class="newsfeed-item-title">',
+        '      <h2>' + escapeHtml(post.title) + '</h2>',
+        '      <span class="newsfeed-category">' + escapeHtml(post.category) + '</span>',
+        '    </div>',
         '  </div>',
         '  <div class="newsfeed-meta-wrap">',
-        '    <div class="newsfeed-img"><img src="' + escapeHtml(post.thumbnail) + '" alt=""></div>',
+        '    <div class="newsfeed-img">' + (thumbnail ? '<img src="' + escapeHtml(thumbnail) + '" alt="">' : '') + '</div>',
         '    <div class="newsfeed-meta blog">',
         '      <div class="newsfeed-date">' + escapeHtml(post.date).toUpperCase() + '</div>',
         '      <div class="newsfeed-author-name">' + escapeHtml(post.author).toUpperCase() + '</div>',
@@ -160,12 +185,13 @@
     }) || posts[0];
 
     document.title = post.title + ' | Club Penguin Infinite';
+    var image = mediaUrl(post.image || post.thumbnail);
 
     container.innerHTML = [
       '<div class="post-layout">',
       '  <a class="newsfeed-back-link" href="/whats-new/">Back to What\'s New</a>',
       '  <div class="post-media">',
-      '    <img src="' + escapeHtml(post.image || post.thumbnail) + '" alt="">',
+      image ? '    <img src="' + escapeHtml(image) + '" alt="">' : '',
       '  </div>',
       '  <div class="newsfeed-content-wrap blog">',
       '    <div class="newsfeed-item-title"><h1>' + escapeHtml(post.title) + '</h1><p class="newsfeed-item-cat">' + escapeHtml(post.category) + '</p></div>',
