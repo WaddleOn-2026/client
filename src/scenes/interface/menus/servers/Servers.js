@@ -90,6 +90,7 @@ export default class Servers extends BaseScene {
             let population = data.populations[world] || 1
 
             server.setPopulation(population)
+            server.setBuddyOnline(data.buddyServers[world] > 0)
 
             server.button.callback = () => this.onServerClick(world, data.username, data.key, population >= 6)
 

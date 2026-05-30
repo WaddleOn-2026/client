@@ -115,6 +115,10 @@ export default class Server extends BaseContainer {
         }
     }
 
+    setBuddyOnline(online) {
+        this.buddy.visible = online
+    }
+
     /* END-USER-CODE */
 }
 
