@@ -18,8 +18,7 @@
     },
     "904": {
         "key": "fish",
-        "path": "fish/bootstrap.swf",
-        "music": 103
+        "path": "fish/bootstrap.swf"
     },
     "905": {
         "key": "cart",
