@@ -326,15 +326,41 @@ export default class ClientController {
     }
 
     sendJoinLastRoom() {
-        if (!this.world.lastRoom || this.world.room && this.world.lastRoom === this.world.room.id) {
+        if (this.world.room && this.world.lastRoom === this.world.room.id) {
             return
         }
 
-        const room = this.crumbs.rooms[this.world.lastRoom]
+        if (this.world.lastRoom) {
+            const room = this.crumbs.rooms[this.world.lastRoom]
 
-        if (room) {
-            this.sendJoinRoom(this.world.lastRoom, room.key, room.x, room.y, 80)
+            if (room) {
+                return this.sendJoinRoom(this.world.lastRoom, room.key, room.x, room.y, 80)
+            }
         }
+
+        const spawn = this.getSpawnRoom()
+
+        if (spawn) {
+            this.sendJoinRoom(spawn.id, spawn.key, spawn.x, spawn.y, 80)
+        }
+    }
+
+    getSpawnRoom() {
+        const rooms = Object.entries(this.crumbs.rooms)
+
+        const spawnRoom = rooms.find(([, room]) => room.spawn && !room.game)
+
+        if (spawnRoom) {
+            return { id: Number(spawnRoom[0]), ...spawnRoom[1] }
+        }
+
+        const town = rooms.find(([, room]) => room.key === 'town' && !room.game)
+
+        if (town) {
+            return { id: Number(town[0]), ...town[1] }
+        }
+
+        return null
     }
 
     sendJoinIgloo(id) {
