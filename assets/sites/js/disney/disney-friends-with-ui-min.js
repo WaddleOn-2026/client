@@ -1803,11 +1803,11 @@ var Disney = Disney || {};
         t.addListener(t.PENDINGS_UPDATED, this.pendingsUpdated.bind(this)),
         t.addListener(t.PENDING_ACCEPTED, this.clearRequest.bind(this)),
         t.addListener(t.PENDING_REJECTED, this.clearRequest.bind(this)),
-        $("#D_F_HudNotifClose").mousedown(function (e) {
+        $("#D_F_HudNotifClose").click(function (e) {
           (Disney.Social.stopEvent(e),
             Disney.Friends.UI.HudNotification.close());
         }),
-        $("#D_F_HudNotifBubble").mousedown(function (e) {
+        $("#D_F_HudNotifBubble").click(function (e) {
           (Disney.Social.stopEvent(e),
             Disney.Friends.UI.HudNotification.notificationClick());
         }),
@@ -1864,7 +1864,7 @@ var Disney = Disney || {};
     bindClickAvatar: function () {
       $("#D_F_HudNotifCard")
         .unbind("mousedown")
-        .mousedown(function (e) {
+        .click(function (e) {
           (Disney.Social.stopEvent(e),
             "string" == typeof (e = Disney.Friends.UI.HudNotification.crtSwid)
               ? Disney.Friends.UI.showPlayerCard(e)
@@ -1872,7 +1872,7 @@ var Disney = Disney || {};
         });
     },
     bindClickAccept: function () {
-      $("#D_F_HudNotifBtnY").mousedown(function (e) {
+      $("#D_F_HudNotifBtnY").click(function (e) {
         (Disney.Social.stopEvent(e),
           (e = Disney.Friends.UI.HudNotification.crtSwid),
           Disney.Friends.UI.HudNotification.close(),
@@ -1880,7 +1880,7 @@ var Disney = Disney || {};
       });
     },
     bindClickReject: function () {
-      $("#D_F_HudNotifBtnN").mousedown(function (e) {
+      $("#D_F_HudNotifBtnN").click(function (e) {
         (Disney.Social.stopEvent(e),
           (e = Disney.Friends.UI.HudNotification.crtSwid),
           Disney.Friends.UI.HudNotification.close(),
@@ -2220,7 +2220,7 @@ var Disney = Disney || {};
       );
       var e = Disney.Friends.Event;
       (e.addListener(e.FRIENDS_JUMP_FAILED, this.showJumpError.bind(this)),
-        $("#D_F_ContextNotifClose").mousedown(function (e) {
+        $("#D_F_ContextNotifClose").click(function (e) {
           (Disney.Social.stopEvent(e),
             Disney.Friends.UI.ContextNotification.hide());
         }));
@@ -2402,7 +2402,7 @@ var Disney = Disney || {};
     worldId: null,
     roomId: null,
     init: function () {
-      $("#D_F_FriendsSectionClose").mousedown(function (e) {
+      $("#D_F_FriendsSectionClose").click(function (e) {
         (Disney.Social.stopEvent(e), Disney.Friends.UI.hideFriendsSection());
       });
       var e = Disney.Friends.Event;
@@ -3098,7 +3098,7 @@ var Disney = Disney || {};
       );
     },
     bindJump: function (e) {
-      $(e).mousedown(function (e) {
+      $(e).click(function (e) {
         (Disney.Social.stopEvent(e),
           Disney.Friends.UI.HudNotification.close(),
           0 ===
@@ -3317,18 +3317,18 @@ var Disney = Disney || {};
   (Disney.Friends.UI.FriendsTile = {
     friendGroups: { swid: null, groups: [] },
     init: function () {
-      ($(".D_F_PlayerCard").mousedown(function (e) {
+      $(".D_F_PlayerCard").click(function (e) {
         (Disney.Social.stopEvent(e),
           Disney.Friends.UI.FriendsTile.showPlayerCard(this));
       }),
-        $(".D_F_FriendFavorite").mousedown(function (e) {
+        $(".D_F_FriendFavorite").click(function (e) {
           (Disney.Social.stopEvent(e),
             Disney.Friends.UI.FriendsTile.toggleBest(this));
         }),
-        $(".D_F_AddFriendBtn").mousedown(function (e) {
+        $(".D_F_AddFriendBtn").click(function (e) {
           (Disney.Social.stopEvent(e),
             Disney.Friends.UI.AddFriend.showAddFriend(this));
-        }));
+        });
     },
     showPlayerCard: function (e) {
       ((e = $(e).siblings("input[type=hidden]").val()),
@@ -3339,7 +3339,7 @@ var Disney = Disney || {};
         .unbind("mousedown")
         .addClass("D_F_PlayerCard")
         .removeClass("D_F_CharacterCard")
-        .mousedown(function (e) {
+        .click(function (e) {
           (Disney.Social.stopEvent(e),
             Disney.Friends.UI.FriendsTile.showPlayerCard(this));
         });
@@ -3349,7 +3349,7 @@ var Disney = Disney || {};
         .unbind("mousedown")
         .addClass("D_F_CharacterCard")
         .removeClass("D_F_PlayerCard")
-        .mousedown(function (e) {
+        .click(function (e) {
           (Disney.Social.stopEvent(e),
             Disney.Friends.UI.FriendsTile.showCharacterCard(this));
         });
@@ -3873,21 +3873,21 @@ var Disney = Disney || {};
           e.FRIENDS_COUNT,
           this.friendsCountUpdate.bind(this),
         ),
-        $("#D_F_AddFriendClose").mousedown(function (e) {
+        $("#D_F_AddFriendClose").click(function (e) {
           (Disney.Social.stopEvent(e),
             Disney.Friends.UI.AddFriend.closePanel());
         }),
-        $("#D_F_AddFriendFinderFieldDef").mousedown(function (e) {
+        $("#D_F_AddFriendFinderFieldDef").click(function (e) {
           (Disney.Social.stopEvent(e), Disney.Friends.UI.AddFriend.setFocus());
         }),
-        $(".D_F_AddFriendItem").mousedown(function (e) {
+        $(".D_F_AddFriendItem").click(function (e) {
           (Disney.Social.stopEvent(e),
             Disney.Friends.UI.AddFriend.addClick(this));
         }),
-        $("#D_F_AddFriendFinderFind").mousedown(function (e) {
+        $("#D_F_AddFriendFinderFind").click(function (e) {
           (Disney.Social.stopEvent(e), Disney.Friends.UI.AddFriend.findClick());
         }),
-        $(".D_F_AddFriendFavorite").mousedown(function (e) {
+        $(".D_F_AddFriendFavorite").click(function (e) {
           (Disney.Social.stopEvent(e),
             Disney.Friends.UI.AddFriend.toggleBest(this));
         }),
