@@ -51,6 +51,8 @@ export default class RoomManager {
     addFlashGame(gameId, path, music, as3) {
         this.removeCurrent()
 
+        this.scene.activeFlashGameId = gameId
+
         const ruffle = this.scene.ruffle
 
         if (ruffle.scene.isActive()) {
@@ -71,6 +73,7 @@ export default class RoomManager {
     }
 
     removeGame() {
+        this.scene.activeFlashGameId = null
         this.scene.ruffle.stop()
     }
 

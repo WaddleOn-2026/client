@@ -1,8 +1,13 @@
 import BaseScene from '@scenes/base/BaseScene'
 
+import installDisneyMinigameApiStub from './installDisneyMinigameApiStub'
+
 
 const basePath = 'assets/media/flash/'
 const gamesPath = `${basePath}games/`
+const frameColorHex = '#22a4f3'
+const gameWidth = 1520
+const gameHeight = 960
 
 const keys = [
     'getGamesPath',
@@ -36,6 +41,10 @@ export default class RuffleController extends BaseScene {
         this.loadGameStartTime = 0
         this.gameName = ''
         this.myStampsByIds = []
+        this.lastReportedCoins = 0
+        this.gameOverSent = false
+
+        installDisneyMinigameApiStub()
 
         // Object accessed from Flash ExternalInterface
         window.ruffle = {
@@ -96,17 +105,42 @@ export default class RuffleController extends BaseScene {
                     return
                 }
 
-                this.sendGameOver(coins)
+                this.lastReportedCoins = coins
+
+                if (this.gameOverSent) {
+                    return
+                }
+
+                this.gameOverSent = true
+                this.reportFlashGameOver(coins)
             },
 
             sendJoinLastRoom: () => {
-                this.close()
+                if (this.gameRoomId != null) {
+                    // The server replies with a game_over packet, which is
+                    // handled in MiniGame to show the coin prompt and exit.
+                    // If a payout was already reported, do nothing here and
+                    // wait for that reply.
+                    if (this.gameOverSent) {
+                        return
+                    }
 
+                    // No payout was sent (e.g. quitting from the title screen):
+                    // report a 0-coin game over so the server tears the session
+                    // down and replies, then leave immediately.
+                    this.gameOverSent = true
+                    this.reportFlashGameOver(0)
+                    this.leaveFlashGame()
+
+                    return
+                }
+
+                this.exitGame()
                 this.world.client.sendJoinLastRoom()
             },
 
             joinRoom: (roomId) => {
-                this.close()
+                this.exitGame()
 
                 if (roomId in this.crumbs.rooms) {
                     const room = this.crumbs.rooms[roomId]
@@ -131,7 +165,8 @@ export default class RuffleController extends BaseScene {
             startGameMusic: () => {
                 const music = this.music
 
-                if (!music) {
+                // Flash game already plays its own music track.
+                if (!music || this.useFlashMusic) {
                     return
                 }
 
@@ -148,6 +183,8 @@ export default class RuffleController extends BaseScene {
             },
 
             getGameData: () => {
+                const client = this.client
+
                 return {
                     gameStartParams: this.gameStartParams,
                     gamePath: this.path,
@@ -156,6 +193,9 @@ export default class RuffleController extends BaseScene {
                     gameName: this.gameName,
                     assetsPath: window.location.origin + "/assets/media/flash",
                     myStampsByIds: this.myStampsByIds,
+                    userId: client?.id ?? 0,
+                    swid: client ? `character_${client.id}` : '',
+                    sessionId: this.gameSessionId ?? '',
                 }
             },
 
@@ -175,14 +215,28 @@ export default class RuffleController extends BaseScene {
 
     create(data) {
         window.RufflePlayer = window.RufflePlayer || {}
+        window.RufflePlayer.config = {
+            backgroundColor: frameColorHex,
+            letterbox: 'off',
+            warnOnUnsupportedContent: false,
+            ...window.RufflePlayer.config
+        }
 
         this.playerStyle = {
             width: '100%',
             height: '100%',
-            pointerEvents: 'auto'
+            pointerEvents: 'auto',
+            display: 'block'
         }
 
-        this.container = this.add.dom(760, 480)
+        this.container = this.add.dom(gameWidth / 2, gameHeight / 2, 'div', '', {
+            style: [
+                `width:${gameWidth}px`,
+                `height:${gameHeight}px`,
+                `background:${frameColorHex}`,
+                'overflow:hidden'
+            ].join(';')
+        })
         this.container.visible = false
 
         if (data?.path) {
@@ -200,13 +254,21 @@ export default class RuffleController extends BaseScene {
     }
 
     bootGame(path, music, as3 = false, gameRoomId = null) {
+        const gameConfig = gameRoomId != null ? this.crumbs.games[gameRoomId] : null
+
         this.path = `${gamesPath}${path}`
         this.music = music || 0
+        this.useFlashMusic = gameConfig?.flashMusic === true
         this.as3 = as3
         this.gameRoomId = gameRoomId
-        this.gameStartParams = {}
+        this.gameStartParams = {
+            userId: this.client?.id ?? 0,
+            swid: this.client ? `character_${this.client.id}` : '',
+            offlineMode: true
+        }
         this.loadGameStartTime = Date.now()
         this.gameName = path.split('/').pop()?.replace(/\.swf$/i, '') || ''
+        this.gameOverSent = false
 
         this.startGameSession()
 
@@ -237,7 +299,7 @@ export default class RuffleController extends BaseScene {
             if (this.pendingGameOver !== null) {
                 const coins = this.pendingGameOver
                 this.pendingGameOver = null
-                this.sendGameOver(coins)
+                this.reportFlashGameOver(coins)
             }
         }
 
@@ -268,7 +330,7 @@ export default class RuffleController extends BaseScene {
         return coins >= 0 ? coins : null
     }
 
-    sendGameOver(coins) {
+    reportFlashGameOver(coins) {
         if (!this.gameSessionId) {
             this.pendingGameOver = coins
             return
@@ -279,6 +341,22 @@ export default class RuffleController extends BaseScene {
             roomId: this.gameRoomId,
             coins: coins
         })
+    }
+
+    sendGameOver(coins) {
+        if (!this.gameSessionId) {
+            this.pendingGameOver = coins
+            return
+        }
+
+        this.reportFlashGameOver(coins)
+    }
+
+    leaveFlashGame() {
+        this.pendingGameOver = null
+        this.world.activeFlashGameId = null
+        this.exitGame(false)
+        this.world.client.sendJoinLastRoom()
     }
 
     boot() {
@@ -292,7 +370,9 @@ export default class RuffleController extends BaseScene {
             allowScriptAccess: true,
             menu: false,
             contextMenu: 'off',
-            scale: 'noborder',
+            scale: 'showAll',
+            letterbox: 'on',
+            backgroundColor: frameColorHex,
             autoplay: 'on',
             splashScreen: false,
 
@@ -307,6 +387,7 @@ export default class RuffleController extends BaseScene {
 
         this.path = null
         this.music = null
+        this.useFlashMusic = false
         this.as3 = null
         this.gameRoomId = null
         this.gameSessionId = null
@@ -315,6 +396,8 @@ export default class RuffleController extends BaseScene {
         this.loadGameStartTime = 0
         this.gameName = ''
         this.myStampsByIds = []
+        this.lastReportedCoins = 0
+        this.gameOverSent = false
 
         if (this.pendingGameStart) {
             this.network.events.off('game_start', this.pendingGameStart)
@@ -339,6 +422,15 @@ export default class RuffleController extends BaseScene {
 
     sendToBack() {
         this.game.domContainer.style.zIndex = -10
+    }
+
+    exitGame(showInterface = true) {
+        this.interface.hideLoading()
+        this.stop()
+
+        if (showInterface) {
+            this.interface.showInterface()
+        }
     }
 
 }

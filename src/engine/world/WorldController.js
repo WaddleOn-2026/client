@@ -20,6 +20,7 @@ export default class WorldController extends BaseScene {
         this.puffleLoader = null
 
         this.lastRoom = null
+        this.activeFlashGameId = null
 
         this.secretFramesCache = {}
 
