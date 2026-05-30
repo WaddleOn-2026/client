@@ -46,6 +46,11 @@ let config = {
                 target: 'http://localhost:6112',
                 pathRewrite: { '^/world/blizzard': '' },
                 ws: true
+            },
+            {
+                context: '/uploads',
+                target: process.env.API_BASE_URL || 'http://localhost:3001',
+                changeOrigin: true
             }
         ],
         setupMiddlewares: (middlewares, devServer) => {
