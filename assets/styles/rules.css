@@ -28,19 +28,20 @@
 #rules-modal {
     font-family: 'Burbank Small' !important;
     position: relative;
-    width: min(760px, 100%);
-    max-height: min(90vh, 860px);
+    width: 760px;
+    height: 860px;
+    max-width: 100%;
     overflow: visible;
     background: transparent;
     box-shadow: none;
     padding: 0;
     color: #14365e;
-    transform: translateY(8px);
+    transform: scale(1) translateY(8px);
     transition: transform 220ms ease;
 }
 
 #rules-overlay.is-open #rules-modal {
-    transform: translateY(0);
+    transform: scale(1) translateY(0);
 }
 
 #rules-overlay #rules-modal,
@@ -86,15 +87,6 @@
     gap: 75px;
 }
 
-#rules-modal .rules-footer {
-    margin: 18px 0 0;
-    font-size: 14px;
-    line-height: 1.35;
-    color: #0052af;
-    position: relative;
-    z-index: 1;
-}
-
 #rules-modal .rule-item {
     margin: 0;
 }
@@ -130,7 +122,6 @@
     cursor: pointer;
     color: #ffffff;
     font: 700 34px/1 'Burbank Small', sans-serif !important;
-    line-height: 1;
     text-shadow: 0 2px 0 rgba(0, 0, 0, 0.25);
 }
 
@@ -145,4 +136,40 @@
 #rules-modal-close:focus-visible {
     outline: 2px solid #ffcc00;
     outline-offset: 2px;
+}
+
+@media (max-height: 1080px) {
+    #rules-overlay.is-open #rules-modal {
+        transform: scale(0.95) translateY(0);
+    }
+}
+
+@media (max-height: 900px) {
+    #rules-overlay.is-open #rules-modal {
+        transform: scale(0.85) translateY(0);
+    }
+}
+
+@media (max-height: 800px) {
+    #rules-overlay.is-open #rules-modal {
+        transform: scale(0.75) translateY(0);
+    }
+}
+
+@media (max-height: 700px) {
+    #rules-overlay.is-open #rules-modal {
+        transform: scale(0.65) translateY(0);
+    }
+}
+
+@media (max-height: 600px) {
+    #rules-overlay.is-open #rules-modal {
+        transform: scale(0.55) translateY(0);
+    }
+}
+
+@media (max-height: 500px) { /* if this requires one less dimension, im going to cry */
+    #rules-overlay.is-open #rules-modal {
+        transform: scale(0.45) translateY(0);
+    }
 }
