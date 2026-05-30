@@ -18,6 +18,10 @@ export default class Register extends Plugin {
         this.interface.hideLoading()
 
         if (args.success) {
+            if (!args.populations) {
+                return this.onRegisterError('Could not load server list. Please try again.')
+            }
+
             return this.scene.start('Servers', args)
         }
 

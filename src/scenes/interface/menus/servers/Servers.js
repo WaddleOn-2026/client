@@ -78,6 +78,8 @@ export default class Servers extends BaseScene {
     createServers(data) {
         let y = 122
         let worlds = Object.entries(this.crumbs.worlds).slice(0, 5).filter(world => !world[1].login)
+        let populations = data?.populations || {}
+        let buddyServers = data?.buddyServers || {}
 
         for (let [world, config] of worlds) {
             y += 102
@@ -87,10 +89,10 @@ export default class Servers extends BaseScene {
             server.name.text = world
             server.safe.visible = config.safe
 
-            let population = data.populations[world] || 1
+            let population = populations[world] || 1
 
             server.setPopulation(population)
-            server.setBuddyOnline(data.buddyServers[world] > 0)
+            server.setBuddyOnline(buddyServers[world] > 0)
 
             server.button.callback = () => this.onServerClick(world, data.username, data.key, population >= 6)
 
