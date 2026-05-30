@@ -191,10 +191,11 @@ export default class Forts extends RoomScene {
         })
     }
 
-    onSnowballComplete(x, y) {
+    onSnowballComplete(ball, x, y) {
         if (this.bounds.contains(x, y)) {
             this.target.__Animation.play()
             this.tower.__Animation.play()
+            this.interface.main.snowballFactory.destroy(ball)
         }
     }
 

@@ -155,7 +155,7 @@ export default class RoomScene extends BaseUnloadableScene {
         this.interface.main.waddle.updateWaddle(waddle, seat, username)
     }
 
-    onSnowballComplete(x, y) {
+    onSnowballComplete(ball, x, y) {
         // To be overridden in derived class
     }
 
