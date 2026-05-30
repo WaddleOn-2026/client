@@ -150,10 +150,6 @@ export default class Penguin extends BaseContainer {
             this.removeItem(slot)
         }
 
-        if (slot === 'puffle') {
-            try { console.log(`[Penguin] addItem puffle user=${this.id} itemId=${itemId} key=${key}`) } catch (e) {}
-        }
-
         // depth + 1 to ensure items are loaded on top of penguin body
         equipped.sprite = PenguinSpriteFactory.create(this, key, equipped.depth + 1)
 
