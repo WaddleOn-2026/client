@@ -246,7 +246,7 @@ export default class Login extends BaseScene {
 
     onBackClick() {
         this.network.disconnect()
-        this.scene.start('Start')
+        window.location.href = "https://www.cpinfinite.com/"
     }
 
     /* END-USER-CODE */

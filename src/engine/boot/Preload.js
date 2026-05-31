@@ -22,7 +22,6 @@ export default class Preload extends BaseScene {
 
         this.load.pack('preload', 'assets/media/preload/preload-pack.json')
 
-        this.scene.add('Start', Start)
         this.scene.add('Login', Login)
         this.scene.add('PenguinSelect', PenguinSelect)
         this.scene.add('PenguinLogin', PenguinLogin)
