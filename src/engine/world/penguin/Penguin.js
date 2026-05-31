@@ -153,6 +153,10 @@ export default class Penguin extends BaseContainer {
         // depth + 1 to ensure items are loaded on top of penguin body
         equipped.sprite = PenguinSpriteFactory.create(this, key, equipped.depth + 1)
 
+        if (slot === 'puffle' && this.isClient) {
+            this.puffleLoader.loadRingAndShadow(this)
+        }
+
         this.sort('depth')
         this.playFrame(this.frame)
     }
@@ -165,6 +169,10 @@ export default class Penguin extends BaseContainer {
         }
 
         this.removeSoundEvents(item.sprite)
+
+        if (slot === 'puffle') {
+            this.puffleLoader.removeRingAndShadow(this)
+        }
 
         item.sprite.destroy()
         item.sprite = null

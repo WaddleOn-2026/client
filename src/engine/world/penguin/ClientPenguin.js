@@ -14,6 +14,10 @@ export default class ClientPenguin extends Penguin {
         this.save = this.savedPenguins[this.username.toLowerCase()]
 
         this.penguinLoader.addRing(this)
+
+        if (this.equipped?.puffle?.sprite) {
+            this.puffleLoader.loadRingAndShadow(this)
+        }
     }
 
     update(item, slot) {

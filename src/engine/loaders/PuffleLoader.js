@@ -69,6 +69,28 @@ export default class PuffleLoader extends BaseLoader {
         this.start()
     }
 
+    loadRingAndShadow(penguin) {
+        this.removeRingAndShadow(penguin)
+
+        let shadow = penguin.room.add.image(62, 2, 'penguin_base', 'shadow_small')
+        shadow.setScale(1.05)
+        penguin.puffleShadow = shadow
+        penguin.addAt(shadow, 0)
+
+        let ring = penguin.room.add.image(62, 2.5, 'penguin_base', 'ring')
+        ring.setScale(0.75)
+        penguin.puffleRing = ring
+        penguin.addAt(ring, 1)
+    }
+
+    removeRingAndShadow(penguin) {
+        penguin.puffleShadow?.destroy()
+        penguin.puffleRing?.destroy()
+
+        penguin.puffleShadow = null
+        penguin.puffleRing = null
+    }
+
     onFileComplete(key, callback) {
         const exists = this.textureExists(key)
         if (!exists) return
