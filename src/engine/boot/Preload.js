@@ -1,6 +1,5 @@
 import BaseScene from '@scenes/base/BaseScene'
 
-import Start from '@scenes/interface/menus/start/Start'
 import Login from '@scenes/interface/menus/login/Login'
 import PenguinSelect from '@scenes/interface/menus/login/penguin_select/PenguinSelect'
 import PenguinLogin from '@scenes/interface/menus/login/penguin_login/PenguinLogin'
