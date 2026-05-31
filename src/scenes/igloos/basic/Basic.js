@@ -1,5 +1,5 @@
 import IglooScene from '../IglooScene'
-
+import { Button, MoveTo } from '@components/components'
 
 /* START OF COMPILED CODE */
 
@@ -13,6 +13,10 @@ export default class Basic extends IglooScene {
 
 
         /* START-USER-CTR-CODE */
+
+        this.roomTriggers = {
+            triggers: () => this.interface.main.onMapClick()
+        }
 
         this.floorSpawn = [760, 760]
         this.wallSpawn = [750, 320]
@@ -51,7 +55,15 @@ export default class Basic extends IglooScene {
         window.setOrigin(0.5014164305949008, 0.5);
 
         // door
-        this.add.image(491, 467, "basic", "door");
+        const door = this.add.image(491, 467, "basic", "door");
+
+        // door (components)
+        const doorButton = new Button(door);
+        doorButton.spriteName = "door";
+        doorButton.activeFrame = false;
+        const doorMoveTo = new MoveTo(door);
+        doorMoveTo.x = 495;
+        doorMoveTo.y = 540;
 
         this.floor = floor;
 
