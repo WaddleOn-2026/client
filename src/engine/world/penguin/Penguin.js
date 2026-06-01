@@ -468,7 +468,11 @@ export default class Penguin extends BaseContainer {
     }
 
     checkSecretFrames(equipped, secret) {
-        for (const item in equipped) {
+        for (const item in secret) {
+            if (item === 'secret_frame') {
+                continue
+            }
+
             const check = adjustRedemptionItem(equipped[item])
             const secretCheck = adjustRedemptionItem(secret[item])
 
