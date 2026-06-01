@@ -141,7 +141,7 @@ export default class CardJitsu extends GameScene {
         this.container = this.add.dom(760, 480)
         this.container.visible = false
 
-        this.battlesPath = '/assets/media/games/card/battles/'
+        this.battlesPath = `${window.location.origin}/assets/media/games/card/battles/`
 
         this.events.once('emulator_ready', this.onEmulatorReady, this)
 
@@ -233,7 +233,7 @@ export default class CardJitsu extends GameScene {
         this.game.domContainer.style.zIndex = 0
 
         await player.load({
-            url: '/assets/media/games/card/battle.swf',
+            url: `${window.location.origin}/assets/media/games/card/battle.swf`,
             allowScriptAccess: true,
             menu: false,
             contextMenu: 'off',
