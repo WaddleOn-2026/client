@@ -102,7 +102,11 @@ export default class Waddle extends BaseWidget {
     }
 
     setText(game) {
-        this.text.text = this.getString(game)
+        const labels = {
+            card: 'Card-Jitsu'
+        }
+
+        this.text.text = labels[game] || this.getString(game)
     }
 
     show(waddle, seat, game) {
