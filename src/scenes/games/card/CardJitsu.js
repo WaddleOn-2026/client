@@ -315,7 +315,14 @@ export default class CardJitsu extends GameScene {
     }
 
     handleRevealCard(args) {
-        this.cardLoader.loadCard(args.card, this.onRevealCardLoad)
+        let cardPrefab = this.opponent?.pick
+
+        if (!cardPrefab) {
+            console.warn('Card-Jitsu reveal received without opponent pick', args)
+            return
+        }
+
+        this.cardLoader.loadCard(args.card, (key, card) => this.onRevealCardLoad(key, card, cardPrefab))
     }
 
     handleJudge(args) {
@@ -476,8 +483,10 @@ export default class CardJitsu extends GameScene {
         cardPrefab.icon.setTexture(key)
     }
 
-    onRevealCardLoad(key, card) {
-        let cardPrefab = this.opponent.pick
+    onRevealCardLoad(key, card, cardPrefab) {
+        if (!cardPrefab?.scene) {
+            return
+        }
 
         cardPrefab.updateCard(card)
         cardPrefab.icon.setTexture(key)
