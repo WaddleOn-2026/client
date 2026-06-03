@@ -199,8 +199,8 @@
                         "key": "map",
                         "frame": "pufflewild"
                     },
-                    "x": -240,
-                    "y": -103
+                    "x": -244,
+                    "y": -84
                 },
                 {
                     "type": "Image",
@@ -640,25 +640,6 @@
                         },
                         {
                             "type": "Image",
-                            "id": "6bccf473-2260-479c-a99e-16086a52e7dd",
-                            "label": "places_pufflewild",
-                            "components": [
-                                "Button",
-                                "ShowHint"
-                            ],
-                            "Button.spriteName": "places/pufflewild",
-                            "Button.callback": "() => this.onRoomClick(436)",
-                            "Button.activeFrame": false,
-                            "ShowHint.text": "pufflewild",
-                            "texture": {
-                                "key": "map",
-                                "frame": "places/pufflewild"
-                            },
-                            "x": -215.98412015481995,
-                            "y": -158.62711962744504
-                        },
-                        {
-                            "type": "Image",
                             "id": "8e5addfe-d89f-4df2-be29-b494dc04cd47",
                             "label": "places_mtn",
                             "components": [
@@ -675,6 +656,25 @@
                             },
                             "x": -411.78412015482013,
                             "y": -176.12711962744504
+                        },
+                        {
+                            "type": "Image",
+                            "id": "6bccf473-2260-479c-a99e-16086a52e7dd",
+                            "label": "places_pufflewild",
+                            "components": [
+                                "Button",
+                                "ShowHint"
+                            ],
+                            "Button.spriteName": "places/pufflewild",
+                            "Button.callback": "() => this.onRoomClick(436)",
+                            "Button.activeFrame": false,
+                            "ShowHint.text": "pufflewild",
+                            "texture": {
+                                "key": "map",
+                                "frame": "places/pufflewild"
+                            },
+                            "x": -221,
+                            "y": -145
                         },
                         {
                             "type": "Image",

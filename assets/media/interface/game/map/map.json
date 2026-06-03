@@ -5,7 +5,7 @@
 			"format": "RGBA8888",
 			"size": {
 				"w": 2043,
-				"h": 2041
+				"h": 2031
 			},
 			"scale": 1,
 			"frames": [
@@ -91,69 +91,6 @@
 						"y": 1005,
 						"w": 1560,
 						"h": 1000
-					}
-				},
-				{
-					"filename": "igloo/lock",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 24,
-						"h": 28
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 24,
-						"h": 28
-					},
-					"frame": {
-						"x": 1,
-						"y": 2007,
-						"w": 24,
-						"h": 28
-					}
-				},
-				{
-					"filename": "igloo/penguin",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 24,
-						"h": 28
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 24,
-						"h": 28
-					},
-					"frame": {
-						"x": 27,
-						"y": 2007,
-						"w": 24,
-						"h": 28
-					}
-				},
-				{
-					"filename": "igloo/best_friend",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 25,
-						"h": 25
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 25,
-						"h": 25
-					},
-					"frame": {
-						"x": 53,
-						"y": 2007,
-						"w": 25,
-						"h": 25
 					}
 				},
 				{
@@ -304,6 +241,69 @@
 					}
 				},
 				{
+					"filename": "igloo/best_friend",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 25,
+						"h": 25
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 25,
+						"h": 25
+					},
+					"frame": {
+						"x": 1993,
+						"y": 1242,
+						"w": 25,
+						"h": 25
+					}
+				},
+				{
+					"filename": "igloo/lock",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 24,
+						"h": 28
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 24,
+						"h": 28
+					},
+					"frame": {
+						"x": 1993,
+						"y": 1269,
+						"w": 24,
+						"h": 28
+					}
+				},
+				{
+					"filename": "igloo/penguin",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 24,
+						"h": 28
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 24,
+						"h": 28
+					},
+					"frame": {
+						"x": 1993,
+						"y": 1299,
+						"w": 24,
+						"h": 28
+					}
+				},
+				{
 					"filename": "snow2",
 					"rotated": false,
 					"trimmed": false,
@@ -451,24 +451,24 @@
 					}
 				},
 				{
-					"filename": "pufflewild-hover",
+					"filename": "places/forest-hover",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 135,
-						"h": 121
+						"w": 136,
+						"h": 98
 					},
 					"spriteSourceSize": {
-						"x": 4,
-						"y": 28,
-						"w": 127,
-						"h": 73
+						"x": 6,
+						"y": 34,
+						"w": 129,
+						"h": 63
 					},
 					"frame": {
 						"x": 1563,
 						"y": 1967,
-						"w": 127,
-						"h": 73
+						"w": 129,
+						"h": 63
 					}
 				}
 			]
@@ -477,8 +477,8 @@
 			"image": "map-1.webp",
 			"format": "RGBA8888",
 			"size": {
-				"w": 2035,
-				"h": 2041
+				"w": 2027,
+				"h": 2040
 			},
 			"scale": 1,
 			"frames": [
@@ -630,6 +630,27 @@
 					}
 				},
 				{
+					"filename": "places/plaza",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 258,
+						"h": 167
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 4,
+						"w": 248,
+						"h": 138
+					},
+					"frame": {
+						"x": 1778,
+						"y": 1,
+						"w": 248,
+						"h": 138
+					}
+				},
+				{
 					"filename": "mtn",
 					"rotated": false,
 					"trimmed": true,
@@ -707,31 +728,10 @@
 						"h": 136
 					},
 					"frame": {
-						"x": 1778,
-						"y": 1,
-						"w": 251,
-						"h": 136
-					}
-				},
-				{
-					"filename": "places/plaza",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 258,
-						"h": 167
-					},
-					"spriteSourceSize": {
-						"x": 5,
-						"y": 4,
-						"w": 248,
-						"h": 138
-					},
-					"frame": {
 						"x": 292,
 						"y": 1576,
-						"w": 248,
-						"h": 138
+						"w": 251,
+						"h": 136
 					}
 				},
 				{
@@ -855,9 +855,30 @@
 					},
 					"frame": {
 						"x": 1778,
-						"y": 139,
+						"y": 141,
 						"w": 227,
 						"h": 123
+					}
+				},
+				{
+					"filename": "games/ninja",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 212,
+						"h": 169
+					},
+					"spriteSourceSize": {
+						"x": 8,
+						"y": 7,
+						"w": 195,
+						"h": 155
+					},
+					"frame": {
+						"x": 1771,
+						"y": 266,
+						"w": 195,
+						"h": 155
 					}
 				},
 				{
@@ -876,7 +897,7 @@
 					},
 					"frame": {
 						"x": 292,
-						"y": 1716,
+						"y": 1714,
 						"w": 223,
 						"h": 122
 					}
@@ -897,7 +918,7 @@
 					},
 					"frame": {
 						"x": 278,
-						"y": 1840,
+						"y": 1838,
 						"w": 224,
 						"h": 111
 					}
@@ -924,45 +945,66 @@
 					}
 				},
 				{
-					"filename": "games/ninja",
+					"filename": "snow1",
 					"rotated": false,
-					"trimmed": true,
+					"trimmed": false,
 					"sourceSize": {
-						"w": 212,
-						"h": 169
+						"w": 177,
+						"h": 171
 					},
 					"spriteSourceSize": {
-						"x": 8,
-						"y": 7,
-						"w": 195,
-						"h": 155
+						"x": 0,
+						"y": 0,
+						"w": 177,
+						"h": 171
 					},
 					"frame": {
 						"x": 1424,
 						"y": 898,
-						"w": 195,
-						"h": 155
+						"w": 177,
+						"h": 171
 					}
 				},
 				{
-					"filename": "skatepark-hover",
+					"filename": "stadium-hover",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 143,
-						"h": 87
+						"w": 241,
+						"h": 196
 					},
 					"spriteSourceSize": {
-						"x": 1,
-						"y": 0,
-						"w": 137,
-						"h": 87
+						"x": 12,
+						"y": 87,
+						"w": 207,
+						"h": 95
 					},
 					"frame": {
-						"x": 278,
-						"y": 1953,
-						"w": 137,
-						"h": 87
+						"x": 1771,
+						"y": 423,
+						"w": 207,
+						"h": 95
+					}
+				},
+				{
+					"filename": "shack",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 224,
+						"h": 130
+					},
+					"spriteSourceSize": {
+						"x": 8,
+						"y": 3,
+						"w": 214,
+						"h": 105
+					},
+					"frame": {
+						"x": 1732,
+						"y": 520,
+						"w": 214,
+						"h": 105
 					}
 				},
 				{
@@ -987,48 +1029,6 @@
 					}
 				},
 				{
-					"filename": "shack",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 224,
-						"h": 130
-					},
-					"spriteSourceSize": {
-						"x": 8,
-						"y": 3,
-						"w": 214,
-						"h": 105
-					},
-					"frame": {
-						"x": 588,
-						"y": 1528,
-						"w": 214,
-						"h": 105
-					}
-				},
-				{
-					"filename": "stadium-hover",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 241,
-						"h": 196
-					},
-					"spriteSourceSize": {
-						"x": 12,
-						"y": 87,
-						"w": 207,
-						"h": 95
-					},
-					"frame": {
-						"x": 1424,
-						"y": 1055,
-						"w": 207,
-						"h": 95
-					}
-				},
-				{
 					"filename": "places/stadium",
 					"rotated": false,
 					"trimmed": true,
@@ -1043,8 +1043,8 @@
 						"h": 105
 					},
 					"frame": {
-						"x": 1410,
-						"y": 1152,
+						"x": 588,
+						"y": 1528,
 						"w": 206,
 						"h": 105
 					}
@@ -1064,31 +1064,115 @@
 						"h": 116
 					},
 					"frame": {
-						"x": 1383,
-						"y": 1259,
+						"x": 1652,
+						"y": 627,
 						"w": 205,
 						"h": 116
 					}
 				},
 				{
-					"filename": "places/beach-hover",
+					"filename": "dock",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 148,
-						"h": 172
+						"w": 253,
+						"h": 140
 					},
 					"spriteSourceSize": {
-						"x": 30,
-						"y": 0,
-						"w": 90,
-						"h": 168
+						"x": 36,
+						"y": 4,
+						"w": 167,
+						"h": 116
 					},
 					"frame": {
-						"x": 1652,
-						"y": 615,
-						"w": 90,
-						"h": 168
+						"x": 1859,
+						"y": 627,
+						"w": 167,
+						"h": 116
+					}
+				},
+				{
+					"filename": "places/dock-hover",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 253,
+						"h": 141
+					},
+					"spriteSourceSize": {
+						"x": 27,
+						"y": 0,
+						"w": 183,
+						"h": 129
+					},
+					"frame": {
+						"x": 1656,
+						"y": 745,
+						"w": 183,
+						"h": 129
+					}
+				},
+				{
+					"filename": "igloos",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 292,
+						"h": 143
+					},
+					"spriteSourceSize": {
+						"x": 34,
+						"y": 3,
+						"w": 185,
+						"h": 102
+					},
+					"frame": {
+						"x": 1841,
+						"y": 745,
+						"w": 185,
+						"h": 102
+					}
+				},
+				{
+					"filename": "places/myigloo",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 116,
+						"h": 92
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 4,
+						"w": 83,
+						"h": 81
+					},
+					"frame": {
+						"x": 196,
+						"y": 1958,
+						"w": 83,
+						"h": 81
+					}
+				},
+				{
+					"filename": "hidegames_btn-active",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 196,
+						"h": 45
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 196,
+						"h": 45
+					},
+					"frame": {
+						"x": 281,
+						"y": 1951,
+						"w": 196,
+						"h": 45
 					}
 				},
 				{
@@ -1106,7 +1190,7 @@
 						"h": 91
 					},
 					"frame": {
-						"x": 542,
+						"x": 545,
 						"y": 1635,
 						"w": 198,
 						"h": 91
@@ -1155,48 +1239,6 @@
 					}
 				},
 				{
-					"filename": "hidegames_btn-active",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 196,
-						"h": 45
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 196,
-						"h": 45
-					},
-					"frame": {
-						"x": 848,
-						"y": 1504,
-						"w": 196,
-						"h": 45
-					}
-				},
-				{
-					"filename": "igloos",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 292,
-						"h": 143
-					},
-					"spriteSourceSize": {
-						"x": 34,
-						"y": 3,
-						"w": 185,
-						"h": 102
-					},
-					"frame": {
-						"x": 804,
-						"y": 1551,
-						"w": 185,
-						"h": 102
-					}
-				},
-				{
 					"filename": "hidegames_btn-hover",
 					"rotated": false,
 					"trimmed": false,
@@ -1211,94 +1253,10 @@
 						"h": 45
 					},
 					"frame": {
-						"x": 1141,
-						"y": 1369,
+						"x": 479,
+						"y": 1951,
 						"w": 196,
 						"h": 45
-					}
-				},
-				{
-					"filename": "places/dock-hover",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 253,
-						"h": 141
-					},
-					"spriteSourceSize": {
-						"x": 27,
-						"y": 0,
-						"w": 183,
-						"h": 129
-					},
-					"frame": {
-						"x": 1113,
-						"y": 1416,
-						"w": 183,
-						"h": 129
-					}
-				},
-				{
-					"filename": "igloo/igloo",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 97,
-						"h": 89
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 97,
-						"h": 89
-					},
-					"frame": {
-						"x": 504,
-						"y": 1951,
-						"w": 97,
-						"h": 89
-					}
-				},
-				{
-					"filename": "places/myigloo-hover",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 116,
-						"h": 92
-					},
-					"spriteSourceSize": {
-						"x": 3,
-						"y": 0,
-						"w": 92,
-						"h": 89
-					},
-					"frame": {
-						"x": 603,
-						"y": 1951,
-						"w": 92,
-						"h": 89
-					}
-				},
-				{
-					"filename": "snow1",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 177,
-						"h": 171
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 177,
-						"h": 171
-					},
-					"frame": {
-						"x": 1656,
-						"y": 785,
-						"w": 177,
-						"h": 171
 					}
 				},
 				{
@@ -1316,31 +1274,10 @@
 						"h": 45
 					},
 					"frame": {
-						"x": 1621,
-						"y": 958,
+						"x": 1424,
+						"y": 1071,
 						"w": 196,
 						"h": 45
-					}
-				},
-				{
-					"filename": "pets/waves-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 165,
-						"h": 141
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 165,
-						"h": 141
-					},
-					"frame": {
-						"x": 1633,
-						"y": 1005,
-						"w": 165,
-						"h": 141
 					}
 				},
 				{
@@ -1358,8 +1295,8 @@
 						"h": 122
 					},
 					"frame": {
-						"x": 742,
-						"y": 1655,
+						"x": 1410,
+						"y": 1118,
 						"w": 176,
 						"h": 122
 					}
@@ -1379,119 +1316,14 @@
 						"h": 124
 					},
 					"frame": {
-						"x": 714,
-						"y": 1779,
+						"x": 1383,
+						"y": 1242,
 						"w": 174,
 						"h": 124
 					}
 				},
 				{
-					"filename": "shops/instruments",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 129,
-						"h": 146
-					},
-					"spriteSourceSize": {
-						"x": 4,
-						"y": 6,
-						"w": 120,
-						"h": 135
-					},
-					"frame": {
-						"x": 701,
-						"y": 1905,
-						"w": 120,
-						"h": 135
-					}
-				},
-				{
-					"filename": "games/smoothie-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 129,
-						"h": 133
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 129,
-						"h": 133
-					},
-					"frame": {
-						"x": 823,
-						"y": 1905,
-						"w": 129,
-						"h": 133
-					}
-				},
-				{
-					"filename": "games/smoothie",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 129,
-						"h": 133
-					},
-					"spriteSourceSize": {
-						"x": 5,
-						"y": 5,
-						"w": 120,
-						"h": 124
-					},
-					"frame": {
-						"x": 890,
-						"y": 1779,
-						"w": 120,
-						"h": 124
-					}
-				},
-				{
-					"filename": "shops/sleds",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 129,
-						"h": 131
-					},
-					"spriteSourceSize": {
-						"x": 4,
-						"y": 4,
-						"w": 120,
-						"h": 122
-					},
-					"frame": {
-						"x": 920,
-						"y": 1655,
-						"w": 120,
-						"h": 122
-					}
-				},
-				{
-					"filename": "pets/jetpack",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 155,
-						"h": 144
-					},
-					"spriteSourceSize": {
-						"x": 6,
-						"y": 6,
-						"w": 144,
-						"h": 133
-					},
-					"frame": {
-						"x": 954,
-						"y": 1905,
-						"w": 144,
-						"h": 133
-					}
-				},
-				{
-					"filename": "beach-hover",
+					"filename": "places/beach-hover",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
@@ -1499,16 +1331,16 @@
 						"h": 172
 					},
 					"spriteSourceSize": {
-						"x": 36,
-						"y": 3,
-						"w": 79,
-						"h": 159
+						"x": 30,
+						"y": 0,
+						"w": 90,
+						"h": 168
 					},
 					"frame": {
-						"x": 1298,
-						"y": 1416,
-						"w": 79,
-						"h": 159
+						"x": 1603,
+						"y": 898,
+						"w": 90,
+						"h": 168
 					}
 				},
 				{
@@ -1526,10 +1358,31 @@
 						"h": 144
 					},
 					"frame": {
-						"x": 1379,
-						"y": 1377,
+						"x": 1695,
+						"y": 876,
 						"w": 155,
 						"h": 144
+					}
+				},
+				{
+					"filename": "pets/waves-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 165,
+						"h": 141
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 165,
+						"h": 141
+					},
+					"frame": {
+						"x": 1852,
+						"y": 849,
+						"w": 165,
+						"h": 141
 					}
 				},
 				{
@@ -1547,8 +1400,50 @@
 						"h": 129
 					},
 					"frame": {
-						"x": 1379,
-						"y": 1523,
+						"x": 1695,
+						"y": 1022,
+						"w": 166,
+						"h": 129
+					}
+				},
+				{
+					"filename": "pets/waves",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 165,
+						"h": 141
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 5,
+						"w": 153,
+						"h": 131
+					},
+					"frame": {
+						"x": 1863,
+						"y": 992,
+						"w": 153,
+						"h": 131
+					}
+				},
+				{
+					"filename": "pets/rescue-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 166,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 166,
+						"h": 129
+					},
+					"frame": {
+						"x": 848,
+						"y": 1504,
 						"w": 166,
 						"h": 129
 					}
@@ -1568,115 +1463,10 @@
 						"h": 139
 					},
 					"frame": {
-						"x": 1536,
-						"y": 1377,
+						"x": 1016,
+						"y": 1504,
 						"w": 129,
 						"h": 139
-					}
-				},
-				{
-					"filename": "pets/cart-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 138,
-						"h": 137
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 138,
-						"h": 137
-					},
-					"frame": {
-						"x": 1547,
-						"y": 1518,
-						"w": 138,
-						"h": 137
-					}
-				},
-				{
-					"filename": "dock",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 253,
-						"h": 140
-					},
-					"spriteSourceSize": {
-						"x": 36,
-						"y": 4,
-						"w": 167,
-						"h": 116
-					},
-					"frame": {
-						"x": 1590,
-						"y": 1259,
-						"w": 167,
-						"h": 116
-					}
-				},
-				{
-					"filename": "games/waves-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 145,
-						"h": 132
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 145,
-						"h": 132
-					},
-					"frame": {
-						"x": 1667,
-						"y": 1377,
-						"w": 145,
-						"h": 132
-					}
-				},
-				{
-					"filename": "pets/dance-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 141,
-						"h": 132
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 141,
-						"h": 132
-					},
-					"frame": {
-						"x": 1687,
-						"y": 1511,
-						"w": 141,
-						"h": 132
-					}
-				},
-				{
-					"filename": "pets/rescue-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 166,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 166,
-						"h": 129
-					},
-					"frame": {
-						"x": 1778,
-						"y": 264,
-						"w": 166,
-						"h": 129
 					}
 				},
 				{
@@ -1694,14 +1484,14 @@
 						"h": 129
 					},
 					"frame": {
-						"x": 1771,
-						"y": 395,
+						"x": 745,
+						"y": 1635,
 						"w": 159,
 						"h": 129
 					}
 				},
 				{
-					"filename": "beach",
+					"filename": "beach-hover",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
@@ -1709,121 +1499,37 @@
 						"h": 172
 					},
 					"spriteSourceSize": {
-						"x": 37,
-						"y": 7,
-						"w": 75,
-						"h": 151
+						"x": 36,
+						"y": 3,
+						"w": 79,
+						"h": 159
 					},
 					"frame": {
-						"x": 1946,
-						"y": 264,
-						"w": 75,
-						"h": 151
+						"x": 906,
+						"y": 1635,
+						"w": 79,
+						"h": 159
 					}
 				},
 				{
-					"filename": "games_btn_pressed-hover",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 102,
-						"h": 102
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 1,
-						"w": 102,
-						"h": 101
-					},
-					"frame": {
-						"x": 1932,
-						"y": 417,
-						"w": 102,
-						"h": 101
-					}
-				},
-				{
-					"filename": "places/pufflewild-hover",
+					"filename": "pets/aqua-hover",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 133,
-						"h": 77
+						"w": 151,
+						"h": 131
 					},
 					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
-						"w": 133,
-						"h": 77
-					},
-					"frame": {
-						"x": 1732,
-						"y": 526,
-						"w": 133,
-						"h": 77
-					}
-				},
-				{
-					"filename": "pets/waves",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 165,
-						"h": 141
-					},
-					"spriteSourceSize": {
-						"x": 7,
-						"y": 5,
-						"w": 153,
+						"w": 151,
 						"h": 131
 					},
 					"frame": {
-						"x": 1744,
-						"y": 605,
-						"w": 153,
+						"x": 987,
+						"y": 1645,
+						"w": 151,
 						"h": 131
-					}
-				},
-				{
-					"filename": "places/myigloo",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 116,
-						"h": 92
-					},
-					"spriteSourceSize": {
-						"x": 6,
-						"y": 4,
-						"w": 83,
-						"h": 81
-					},
-					"frame": {
-						"x": 417,
-						"y": 1953,
-						"w": 83,
-						"h": 81
-					}
-				},
-				{
-					"filename": "games_btn_pressed",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 102,
-						"h": 102
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 1,
-						"w": 102,
-						"h": 101
-					},
-					"frame": {
-						"x": 991,
-						"y": 1551,
-						"w": 102,
-						"h": 101
 					}
 				},
 				{
@@ -1841,8 +1547,8 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 1095,
-						"y": 1547,
+						"x": 714,
+						"y": 1766,
 						"w": 154,
 						"h": 120
 					}
@@ -1862,52 +1568,220 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 1042,
-						"y": 1669,
+						"x": 701,
+						"y": 1888,
 						"w": 154,
 						"h": 120
 					}
 				},
 				{
-					"filename": "places/pufflepark-hover",
+					"filename": "beach",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 159,
-						"h": 122
+						"w": 148,
+						"h": 172
 					},
 					"spriteSourceSize": {
-						"x": 5,
-						"y": 11,
-						"w": 147,
-						"h": 111
+						"x": 37,
+						"y": 7,
+						"w": 75,
+						"h": 151
 					},
 					"frame": {
-						"x": 1012,
-						"y": 1791,
-						"w": 147,
-						"h": 111
+						"x": 857,
+						"y": 1888,
+						"w": 75,
+						"h": 151
 					}
 				},
 				{
-					"filename": "pets/aqua-hover",
+					"filename": "places/pufflewild",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 144,
+						"h": 92
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 2,
+						"w": 140,
+						"h": 90
+					},
+					"frame": {
+						"x": 870,
+						"y": 1796,
+						"w": 140,
+						"h": 90
+					}
+				},
+				{
+					"filename": "pets/cart-hover",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 151,
-						"h": 131
+						"w": 138,
+						"h": 137
 					},
 					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
+						"w": 138,
+						"h": 137
+					},
+					"frame": {
+						"x": 1012,
+						"y": 1778,
+						"w": 138,
+						"h": 137
+					}
+				},
+				{
+					"filename": "pets/aqua",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
 						"w": 151,
 						"h": 131
 					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 5,
+						"w": 140,
+						"h": 122
+					},
 					"frame": {
-						"x": 1100,
-						"y": 1904,
-						"w": 151,
-						"h": 131
+						"x": 934,
+						"y": 1917,
+						"w": 140,
+						"h": 122
+					}
+				},
+				{
+					"filename": "games/waves",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 145,
+						"h": 132
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 5,
+						"w": 135,
+						"h": 122
+					},
+					"frame": {
+						"x": 1076,
+						"y": 1917,
+						"w": 135,
+						"h": 122
+					}
+				},
+				{
+					"filename": "games/aqua",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 130,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 4,
+						"y": 5,
+						"w": 121,
+						"h": 120
+					},
+					"frame": {
+						"x": 1113,
+						"y": 1382,
+						"w": 121,
+						"h": 120
+					}
+				},
+				{
+					"filename": "pets/jetpack",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 155,
+						"h": 144
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 6,
+						"w": 144,
+						"h": 133
+					},
+					"frame": {
+						"x": 1236,
+						"y": 1369,
+						"w": 144,
+						"h": 133
+					}
+				},
+				{
+					"filename": "games/waves-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 145,
+						"h": 132
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 145,
+						"h": 132
+					},
+					"frame": {
+						"x": 1147,
+						"y": 1504,
+						"w": 145,
+						"h": 132
+					}
+				},
+				{
+					"filename": "games/smoothie-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 129,
+						"h": 133
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 129,
+						"h": 133
+					},
+					"frame": {
+						"x": 1294,
+						"y": 1504,
+						"w": 129,
+						"h": 133
+					}
+				},
+				{
+					"filename": "games/roundup-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 148,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 148,
+						"h": 129
+					},
+					"frame": {
+						"x": 1863,
+						"y": 1125,
+						"w": 148,
+						"h": 129
 					}
 				},
 				{
@@ -1925,37 +1799,163 @@
 						"h": 129
 					},
 					"frame": {
-						"x": 1198,
-						"y": 1669,
+						"x": 1559,
+						"y": 1242,
 						"w": 120,
 						"h": 129
 					}
 				},
 				{
-					"filename": "places/village-hover",
+					"filename": "pets/roundup-hover",
 					"rotated": false,
-					"trimmed": true,
+					"trimmed": false,
 					"sourceSize": {
-						"w": 185,
-						"h": 110
+						"w": 148,
+						"h": 129
 					},
 					"spriteSourceSize": {
-						"x": 32,
-						"y": 5,
-						"w": 123,
-						"h": 90
+						"x": 0,
+						"y": 0,
+						"w": 148,
+						"h": 129
 					},
 					"frame": {
-						"x": 1251,
-						"y": 1577,
-						"w": 123,
-						"h": 90
+						"x": 1681,
+						"y": 1153,
+						"w": 148,
+						"h": 129
 					}
 				},
 				{
-					"filename": "places/skatepark-hover",
+					"filename": "places/pufflepark-hover",
 					"rotated": false,
 					"trimmed": true,
+					"sourceSize": {
+						"w": 159,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 11,
+						"w": 147,
+						"h": 111
+					},
+					"frame": {
+						"x": 1681,
+						"y": 1284,
+						"w": 147,
+						"h": 111
+					}
+				},
+				{
+					"filename": "games/superdj-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 145,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 145,
+						"h": 129
+					},
+					"frame": {
+						"x": 1382,
+						"y": 1373,
+						"w": 145,
+						"h": 129
+					}
+				},
+				{
+					"filename": "pets/dance-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 141,
+						"h": 132
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 141,
+						"h": 132
+					},
+					"frame": {
+						"x": 1529,
+						"y": 1373,
+						"w": 141,
+						"h": 132
+					}
+				},
+				{
+					"filename": "games/hydro",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 159,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 6,
+						"y": 4,
+						"w": 147,
+						"h": 120
+					},
+					"frame": {
+						"x": 1672,
+						"y": 1397,
+						"w": 147,
+						"h": 120
+					}
+				},
+				{
+					"filename": "games_btn_pressed-hover",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 102
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 1,
+						"w": 102,
+						"h": 101
+					},
+					"frame": {
+						"x": 1425,
+						"y": 1504,
+						"w": 102,
+						"h": 101
+					}
+				},
+				{
+					"filename": "places/pufflepark",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 159,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 8,
+						"y": 14,
+						"w": 141,
+						"h": 106
+					},
+					"frame": {
+						"x": 1529,
+						"y": 1507,
+						"w": 141,
+						"h": 106
+					}
+				},
+				{
+					"filename": "places/pufflewild-hover",
+					"rotated": false,
+					"trimmed": false,
 					"sourceSize": {
 						"w": 144,
 						"h": 92
@@ -1963,13 +1963,13 @@
 					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
-						"w": 143,
+						"w": 144,
 						"h": 92
 					},
 					"frame": {
-						"x": 1161,
-						"y": 1800,
-						"w": 143,
+						"x": 1672,
+						"y": 1519,
+						"w": 144,
 						"h": 92
 					}
 				},
@@ -1988,94 +1988,52 @@
 						"h": 131
 					},
 					"frame": {
-						"x": 1320,
-						"y": 1669,
+						"x": 1140,
+						"y": 1645,
 						"w": 129,
 						"h": 131
 					}
 				},
 				{
-					"filename": "games/roundup-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 148,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 148,
-						"h": 129
-					},
-					"frame": {
-						"x": 1306,
-						"y": 1802,
-						"w": 148,
-						"h": 129
-					}
-				},
-				{
-					"filename": "places/pufflepark",
+					"filename": "shops/instruments",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 159,
-						"h": 122
+						"w": 129,
+						"h": 146
 					},
 					"spriteSourceSize": {
-						"x": 8,
-						"y": 14,
-						"w": 141,
-						"h": 106
+						"x": 4,
+						"y": 6,
+						"w": 120,
+						"h": 135
 					},
 					"frame": {
-						"x": 1253,
-						"y": 1933,
-						"w": 141,
-						"h": 106
+						"x": 1152,
+						"y": 1778,
+						"w": 120,
+						"h": 135
 					}
 				},
 				{
-					"filename": "pets/roundup-hover",
+					"filename": "games/smoothie",
 					"rotated": false,
-					"trimmed": false,
+					"trimmed": true,
 					"sourceSize": {
-						"w": 148,
-						"h": 129
+						"w": 129,
+						"h": 133
 					},
 					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 148,
-						"h": 129
+						"x": 5,
+						"y": 5,
+						"w": 120,
+						"h": 124
 					},
 					"frame": {
-						"x": 1451,
-						"y": 1657,
-						"w": 148,
-						"h": 129
-					}
-				},
-				{
-					"filename": "games/superdj-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 145,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 145,
-						"h": 129
-					},
-					"frame": {
-						"x": 1456,
-						"y": 1788,
-						"w": 145,
-						"h": 129
+						"x": 1213,
+						"y": 1915,
+						"w": 120,
+						"h": 124
 					}
 				},
 				{
@@ -2093,8 +2051,8 @@
 						"h": 129
 					},
 					"frame": {
-						"x": 1601,
-						"y": 1657,
+						"x": 1271,
+						"y": 1639,
 						"w": 135,
 						"h": 129
 					}
@@ -2114,8 +2072,8 @@
 						"h": 129
 					},
 					"frame": {
-						"x": 1603,
-						"y": 1788,
+						"x": 1274,
+						"y": 1770,
 						"w": 130,
 						"h": 129
 					}
@@ -2135,73 +2093,10 @@
 						"h": 129
 					},
 					"frame": {
-						"x": 1738,
-						"y": 1645,
+						"x": 1335,
+						"y": 1901,
 						"w": 130,
 						"h": 129
-					}
-				},
-				{
-					"filename": "pufflepark-hover",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 159,
-						"h": 119
-					},
-					"spriteSourceSize": {
-						"x": 8,
-						"y": 16,
-						"w": 139,
-						"h": 103
-					},
-					"frame": {
-						"x": 1396,
-						"y": 1933,
-						"w": 139,
-						"h": 103
-					}
-				},
-				{
-					"filename": "games/hydro",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 159,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 6,
-						"y": 4,
-						"w": 147,
-						"h": 120
-					},
-					"frame": {
-						"x": 1537,
-						"y": 1919,
-						"w": 147,
-						"h": 120
-					}
-				},
-				{
-					"filename": "games/aqua",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 130,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 4,
-						"y": 5,
-						"w": 121,
-						"h": 120
-					},
-					"frame": {
-						"x": 1686,
-						"y": 1919,
-						"w": 121,
-						"h": 120
 					}
 				},
 				{
@@ -2219,31 +2114,10 @@
 						"h": 129
 					},
 					"frame": {
-						"x": 1735,
-						"y": 1788,
+						"x": 1406,
+						"y": 1770,
 						"w": 129,
 						"h": 129
-					}
-				},
-				{
-					"filename": "games/arcade",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 129,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 4,
-						"y": 5,
-						"w": 120,
-						"h": 120
-					},
-					"frame": {
-						"x": 1809,
-						"y": 1919,
-						"w": 120,
-						"h": 120
 					}
 				},
 				{
@@ -2261,8 +2135,8 @@
 						"h": 129
 					},
 					"frame": {
-						"x": 1800,
-						"y": 1005,
+						"x": 1408,
+						"y": 1639,
 						"w": 129,
 						"h": 129
 					}
@@ -2282,136 +2156,10 @@
 						"h": 129
 					},
 					"frame": {
-						"x": 1835,
-						"y": 738,
+						"x": 1539,
+						"y": 1615,
 						"w": 129,
 						"h": 129
-					}
-				},
-				{
-					"filename": "pets/aqua",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 151,
-						"h": 131
-					},
-					"spriteSourceSize": {
-						"x": 5,
-						"y": 5,
-						"w": 140,
-						"h": 122
-					},
-					"frame": {
-						"x": 1835,
-						"y": 869,
-						"w": 140,
-						"h": 122
-					}
-				},
-				{
-					"filename": "myigloo",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 81,
-						"h": 79
-					},
-					"spriteSourceSize": {
-						"x": 2,
-						"y": 3,
-						"w": 75,
-						"h": 74
-					},
-					"frame": {
-						"x": 196,
-						"y": 1958,
-						"w": 75,
-						"h": 74
-					}
-				},
-				{
-					"filename": "places/forts-hover",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 180,
-						"h": 110
-					},
-					"spriteSourceSize": {
-						"x": 28,
-						"y": 2,
-						"w": 139,
-						"h": 90
-					},
-					"frame": {
-						"x": 1633,
-						"y": 1148,
-						"w": 139,
-						"h": 90
-					}
-				},
-				{
-					"filename": "igloo/selected_tab",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 131,
-						"h": 54
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 131,
-						"h": 54
-					},
-					"frame": {
-						"x": 1800,
-						"y": 1136,
-						"w": 131,
-						"h": 54
-					}
-				},
-				{
-					"filename": "places/skatepark",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 144,
-						"h": 92
-					},
-					"spriteSourceSize": {
-						"x": 2,
-						"y": 2,
-						"w": 138,
-						"h": 90
-					},
-					"frame": {
-						"x": 1774,
-						"y": 1192,
-						"w": 138,
-						"h": 90
-					}
-				},
-				{
-					"filename": "places/forest-hover",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 136,
-						"h": 98
-					},
-					"spriteSourceSize": {
-						"x": 6,
-						"y": 34,
-						"w": 129,
-						"h": 63
-					},
-					"frame": {
-						"x": 1759,
-						"y": 1284,
-						"w": 129,
-						"h": 63
 					}
 				},
 				{
@@ -2429,8 +2177,8 @@
 						"h": 129
 					},
 					"frame": {
-						"x": 1814,
-						"y": 1349,
+						"x": 1467,
+						"y": 1901,
 						"w": 129,
 						"h": 129
 					}
@@ -2450,31 +2198,220 @@
 						"h": 129
 					},
 					"frame": {
-						"x": 1830,
-						"y": 1480,
+						"x": 1537,
+						"y": 1770,
 						"w": 129,
 						"h": 129
 					}
 				},
 				{
-					"filename": "games/waves",
+					"filename": "shops/sleds",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 145,
-						"h": 132
+						"w": 129,
+						"h": 131
 					},
 					"spriteSourceSize": {
-						"x": 5,
-						"y": 5,
-						"w": 135,
+						"x": 4,
+						"y": 4,
+						"w": 120,
 						"h": 122
 					},
 					"frame": {
-						"x": 1870,
-						"y": 1611,
-						"w": 135,
+						"x": 1598,
+						"y": 1901,
+						"w": 120,
 						"h": 122
+					}
+				},
+				{
+					"filename": "places/skatepark-hover",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 144,
+						"h": 92
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 143,
+						"h": 92
+					},
+					"frame": {
+						"x": 1672,
+						"y": 1613,
+						"w": 143,
+						"h": 92
+					}
+				},
+				{
+					"filename": "pufflepark-hover",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 159,
+						"h": 119
+					},
+					"spriteSourceSize": {
+						"x": 8,
+						"y": 16,
+						"w": 139,
+						"h": 103
+					},
+					"frame": {
+						"x": 1670,
+						"y": 1707,
+						"w": 139,
+						"h": 103
+					}
+				},
+				{
+					"filename": "forts-hover",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 181,
+						"h": 111
+					},
+					"spriteSourceSize": {
+						"x": 31,
+						"y": 6,
+						"w": 132,
+						"h": 83
+					},
+					"frame": {
+						"x": 1668,
+						"y": 1812,
+						"w": 132,
+						"h": 83
+					}
+				},
+				{
+					"filename": "games/arcade",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 129,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 4,
+						"y": 5,
+						"w": 120,
+						"h": 120
+					},
+					"frame": {
+						"x": 1720,
+						"y": 1897,
+						"w": 120,
+						"h": 120
+					}
+				},
+				{
+					"filename": "places/forts-hover",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 180,
+						"h": 110
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 2,
+						"w": 139,
+						"h": 90
+					},
+					"frame": {
+						"x": 1831,
+						"y": 1256,
+						"w": 139,
+						"h": 90
+					}
+				},
+				{
+					"filename": "igloo/selected_tab",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 131,
+						"h": 54
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 131,
+						"h": 54
+					},
+					"frame": {
+						"x": 1830,
+						"y": 1348,
+						"w": 131,
+						"h": 54
+					}
+				},
+				{
+					"filename": "places/village-hover",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 185,
+						"h": 110
+					},
+					"spriteSourceSize": {
+						"x": 32,
+						"y": 5,
+						"w": 123,
+						"h": 90
+					},
+					"frame": {
+						"x": 1821,
+						"y": 1404,
+						"w": 123,
+						"h": 90
+					}
+				},
+				{
+					"filename": "places/forest",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 136,
+						"h": 98
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 36,
+						"w": 123,
+						"h": 59
+					},
+					"frame": {
+						"x": 1821,
+						"y": 1496,
+						"w": 123,
+						"h": 59
+					}
+				},
+				{
+					"filename": "games_btn_pressed",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 102,
+						"h": 102
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 1,
+						"w": 102,
+						"h": 101
+					},
+					"frame": {
+						"x": 1818,
+						"y": 1557,
+						"w": 102,
+						"h": 101
 					}
 				},
 				{
@@ -2492,31 +2429,10 @@
 						"h": 101
 					},
 					"frame": {
-						"x": 1870,
-						"y": 1735,
+						"x": 1817,
+						"y": 1660,
 						"w": 101,
 						"h": 101
-					}
-				},
-				{
-					"filename": "myigloo-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 81,
-						"h": 79
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 81,
-						"h": 79
-					},
-					"frame": {
-						"x": 1866,
-						"y": 1838,
-						"w": 81,
-						"h": 79
 					}
 				},
 				{
@@ -2534,8 +2450,8 @@
 						"h": 101
 					},
 					"frame": {
-						"x": 1931,
-						"y": 993,
+						"x": 1811,
+						"y": 1763,
 						"w": 101,
 						"h": 101
 					}
@@ -2555,29 +2471,8 @@
 						"h": 100
 					},
 					"frame": {
-						"x": 1933,
-						"y": 1096,
-						"w": 100,
-						"h": 100
-					}
-				},
-				{
-					"filename": "pets_btn",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 100,
-						"h": 100
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 100,
-						"h": 100
-					},
-					"frame": {
-						"x": 1914,
-						"y": 1198,
+						"x": 1842,
+						"y": 1866,
 						"w": 100,
 						"h": 100
 					}
@@ -2597,10 +2492,52 @@
 						"h": 61
 					},
 					"frame": {
-						"x": 1867,
-						"y": 526,
+						"x": 1842,
+						"y": 1968,
 						"w": 92,
 						"h": 61
+					}
+				},
+				{
+					"filename": "pets_btn",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 100,
+						"h": 100
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 100,
+						"h": 100
+					},
+					"frame": {
+						"x": 1922,
+						"y": 1557,
+						"w": 100,
+						"h": 100
+					}
+				},
+				{
+					"filename": "myigloo-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 81,
+						"h": 79
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 81,
+						"h": 79
+					},
+					"frame": {
+						"x": 1588,
+						"y": 1118,
+						"w": 81,
+						"h": 79
 					}
 				},
 				{
@@ -2618,10 +2555,52 @@
 						"h": 48
 					},
 					"frame": {
-						"x": 1961,
-						"y": 520,
+						"x": 1622,
+						"y": 1068,
 						"w": 56,
 						"h": 48
+					}
+				},
+				{
+					"filename": "myigloo",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 81,
+						"h": 79
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 3,
+						"w": 75,
+						"h": 74
+					},
+					"frame": {
+						"x": 1948,
+						"y": 520,
+						"w": 75,
+						"h": 74
+					}
+				},
+				{
+					"filename": "igloo/igloo",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 97,
+						"h": 89
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 97,
+						"h": 89
+					},
+					"frame": {
+						"x": 1922,
+						"y": 1659,
+						"w": 97,
+						"h": 89
 					}
 				}
 			]
@@ -2630,8 +2609,8 @@
 			"image": "map-2.webp",
 			"format": "RGBA8888",
 			"size": {
-				"w": 983,
-				"h": 1138
+				"w": 2022,
+				"h": 570
 			},
 			"scale": 1,
 			"frames": [
@@ -2804,174 +2783,6 @@
 					}
 				},
 				{
-					"filename": "pets/launch-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 129,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 129,
-						"h": 129
-					},
-					"frame": {
-						"x": 1,
-						"y": 525,
-						"w": 129,
-						"h": 129
-					}
-				},
-				{
-					"filename": "pets/pufflescape-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 129,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 129,
-						"h": 129
-					},
-					"frame": {
-						"x": 132,
-						"y": 516,
-						"w": 129,
-						"h": 129
-					}
-				},
-				{
-					"filename": "pets/rainbow-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 129,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 129,
-						"h": 129
-					},
-					"frame": {
-						"x": 1,
-						"y": 656,
-						"w": 129,
-						"h": 129
-					}
-				},
-				{
-					"filename": "pets/shop-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 129,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 129,
-						"h": 129
-					},
-					"frame": {
-						"x": 132,
-						"y": 647,
-						"w": 129,
-						"h": 129
-					}
-				},
-				{
-					"filename": "shops/clothes-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 129,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 129,
-						"h": 129
-					},
-					"frame": {
-						"x": 1,
-						"y": 787,
-						"w": 129,
-						"h": 129
-					}
-				},
-				{
-					"filename": "shops/costumes-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 129,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 129,
-						"h": 129
-					},
-					"frame": {
-						"x": 132,
-						"y": 778,
-						"w": 129,
-						"h": 129
-					}
-				},
-				{
-					"filename": "shops/furniture-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 129,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 129,
-						"h": 129
-					},
-					"frame": {
-						"x": 1,
-						"y": 918,
-						"w": 129,
-						"h": 129
-					}
-				},
-				{
-					"filename": "shops/martial-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 129,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 129,
-						"h": 129
-					},
-					"frame": {
-						"x": 132,
-						"y": 909,
-						"w": 129,
-						"h": 129
-					}
-				},
-				{
 					"filename": "pets/roundup",
 					"rotated": false,
 					"trimmed": true,
@@ -2993,7 +2804,7 @@
 					}
 				},
 				{
-					"filename": "shops/sports-hover",
+					"filename": "pets/launch-hover",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
@@ -3014,7 +2825,7 @@
 					}
 				},
 				{
-					"filename": "shops/surf-hover",
+					"filename": "pets/pufflescape-hover",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
@@ -3035,7 +2846,7 @@
 					}
 				},
 				{
-					"filename": "shops/tables-hover",
+					"filename": "pets/rainbow-hover",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
@@ -3053,27 +2864,6 @@
 						"y": 385,
 						"w": 129,
 						"h": 129
-					}
-				},
-				{
-					"filename": "pets/cart",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 138,
-						"h": 137
-					},
-					"spriteSourceSize": {
-						"x": 4,
-						"y": 5,
-						"w": 129,
-						"h": 127
-					},
-					"frame": {
-						"x": 263,
-						"y": 516,
-						"w": 129,
-						"h": 127
 					}
 				},
 				{
@@ -3112,10 +2902,199 @@
 						"h": 122
 					},
 					"frame": {
-						"x": 263,
-						"y": 645,
+						"x": 548,
+						"y": 1,
 						"w": 130,
 						"h": 122
+					}
+				},
+				{
+					"filename": "pets/shop-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 129,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 129,
+						"h": 129
+					},
+					"frame": {
+						"x": 680,
+						"y": 1,
+						"w": 129,
+						"h": 129
+					}
+				},
+				{
+					"filename": "shops/clothes-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 129,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 129,
+						"h": 129
+					},
+					"frame": {
+						"x": 811,
+						"y": 1,
+						"w": 129,
+						"h": 129
+					}
+				},
+				{
+					"filename": "shops/costumes-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 129,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 129,
+						"h": 129
+					},
+					"frame": {
+						"x": 942,
+						"y": 1,
+						"w": 129,
+						"h": 129
+					}
+				},
+				{
+					"filename": "shops/furniture-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 129,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 129,
+						"h": 129
+					},
+					"frame": {
+						"x": 1073,
+						"y": 1,
+						"w": 129,
+						"h": 129
+					}
+				},
+				{
+					"filename": "shops/martial-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 129,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 129,
+						"h": 129
+					},
+					"frame": {
+						"x": 1204,
+						"y": 1,
+						"w": 129,
+						"h": 129
+					}
+				},
+				{
+					"filename": "shops/sports-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 129,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 129,
+						"h": 129
+					},
+					"frame": {
+						"x": 1335,
+						"y": 1,
+						"w": 129,
+						"h": 129
+					}
+				},
+				{
+					"filename": "shops/surf-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 129,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 129,
+						"h": 129
+					},
+					"frame": {
+						"x": 1466,
+						"y": 1,
+						"w": 129,
+						"h": 129
+					}
+				},
+				{
+					"filename": "shops/tables-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 129,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 129,
+						"h": 129
+					},
+					"frame": {
+						"x": 1597,
+						"y": 1,
+						"w": 129,
+						"h": 129
+					}
+				},
+				{
+					"filename": "pets/cart",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 138,
+						"h": 137
+					},
+					"spriteSourceSize": {
+						"x": 4,
+						"y": 5,
+						"w": 129,
+						"h": 127
+					},
+					"frame": {
+						"x": 1728,
+						"y": 1,
+						"w": 129,
+						"h": 127
 					}
 				},
 				{
@@ -3133,10 +3112,31 @@
 						"h": 119
 					},
 					"frame": {
-						"x": 548,
+						"x": 1859,
 						"y": 1,
 						"w": 125,
 						"h": 119
+					}
+				},
+				{
+					"filename": "forest",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 138,
+						"h": 99
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 39,
+						"w": 117,
+						"h": 53
+					},
+					"frame": {
+						"x": 132,
+						"y": 516,
+						"w": 117,
+						"h": 53
 					}
 				},
 				{
@@ -3154,153 +3154,6 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 263,
-						"y": 769,
-						"w": 120,
-						"h": 120
-					}
-				},
-				{
-					"filename": "pets/wild",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 130,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 5,
-						"y": 5,
-						"w": 121,
-						"h": 119
-					},
-					"frame": {
-						"x": 675,
-						"y": 1,
-						"w": 121,
-						"h": 119
-					}
-				},
-				{
-					"filename": "games/dance",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 129,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 5,
-						"y": 4,
-						"w": 120,
-						"h": 120
-					},
-					"frame": {
-						"x": 263,
-						"y": 891,
-						"w": 120,
-						"h": 120
-					}
-				},
-				{
-					"filename": "games/fish",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 129,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 5,
-						"y": 5,
-						"w": 120,
-						"h": 120
-					},
-					"frame": {
-						"x": 798,
-						"y": 1,
-						"w": 120,
-						"h": 120
-					}
-				},
-				{
-					"filename": "places/forts",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 180,
-						"h": 110
-					},
-					"spriteSourceSize": {
-						"x": 31,
-						"y": 4,
-						"w": 132,
-						"h": 86
-					},
-					"frame": {
-						"x": 1,
-						"y": 1049,
-						"w": 132,
-						"h": 86
-					}
-				},
-				{
-					"filename": "places/cove-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 121,
-						"h": 94
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 121,
-						"h": 94
-					},
-					"frame": {
-						"x": 135,
-						"y": 1040,
-						"w": 121,
-						"h": 94
-					}
-				},
-				{
-					"filename": "pufflepark",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 159,
-						"h": 119
-					},
-					"spriteSourceSize": {
-						"x": 11,
-						"y": 18,
-						"w": 133,
-						"h": 99
-					},
-					"frame": {
-						"x": 263,
-						"y": 1013,
-						"w": 133,
-						"h": 99
-					}
-				},
-				{
-					"filename": "games/jetpack",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 129,
-						"h": 129
-					},
-					"spriteSourceSize": {
-						"x": 5,
-						"y": 4,
-						"w": 120,
-						"h": 120
-					},
-					"frame": {
 						"x": 394,
 						"y": 123,
 						"w": 120,
@@ -3308,7 +3161,7 @@
 					}
 				},
 				{
-					"filename": "games/pufflescape",
+					"filename": "games/dance",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
@@ -3329,6 +3182,69 @@
 					}
 				},
 				{
+					"filename": "games/fish",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 129,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 5,
+						"w": 120,
+						"h": 120
+					},
+					"frame": {
+						"x": 394,
+						"y": 367,
+						"w": 120,
+						"h": 120
+					}
+				},
+				{
+					"filename": "games/jetpack",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 129,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 4,
+						"w": 120,
+						"h": 120
+					},
+					"frame": {
+						"x": 516,
+						"y": 125,
+						"w": 120,
+						"h": 120
+					}
+				},
+				{
+					"filename": "games/pufflescape",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 129,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 4,
+						"w": 120,
+						"h": 120
+					},
+					"frame": {
+						"x": 516,
+						"y": 247,
+						"w": 120,
+						"h": 120
+					}
+				},
+				{
 					"filename": "games/sled",
 					"rotated": false,
 					"trimmed": true,
@@ -3343,10 +3259,31 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 394,
-						"y": 367,
+						"x": 516,
+						"y": 369,
 						"w": 120,
 						"h": 120
+					}
+				},
+				{
+					"filename": "pets/wild",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 130,
+						"h": 129
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 5,
+						"w": 121,
+						"h": 119
+					},
+					"frame": {
+						"x": 638,
+						"y": 132,
+						"w": 121,
+						"h": 119
 					}
 				},
 				{
@@ -3364,8 +3301,8 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 394,
-						"y": 489,
+						"x": 638,
+						"y": 253,
 						"w": 120,
 						"h": 120
 					}
@@ -3385,8 +3322,8 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 516,
-						"y": 122,
+						"x": 761,
+						"y": 132,
 						"w": 120,
 						"h": 120
 					}
@@ -3406,8 +3343,8 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 638,
-						"y": 122,
+						"x": 883,
+						"y": 132,
 						"w": 120,
 						"h": 120
 					}
@@ -3427,8 +3364,8 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 516,
-						"y": 244,
+						"x": 1005,
+						"y": 132,
 						"w": 120,
 						"h": 120
 					}
@@ -3448,8 +3385,8 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 516,
-						"y": 366,
+						"x": 1127,
+						"y": 132,
 						"w": 120,
 						"h": 120
 					}
@@ -3469,8 +3406,8 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 638,
-						"y": 244,
+						"x": 1249,
+						"y": 132,
 						"w": 120,
 						"h": 120
 					}
@@ -3490,8 +3427,8 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 516,
-						"y": 488,
+						"x": 1371,
+						"y": 132,
 						"w": 120,
 						"h": 120
 					}
@@ -3511,8 +3448,8 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 638,
-						"y": 366,
+						"x": 1493,
+						"y": 132,
 						"w": 120,
 						"h": 120
 					}
@@ -3532,8 +3469,8 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 638,
-						"y": 488,
+						"x": 760,
+						"y": 254,
 						"w": 120,
 						"h": 120
 					}
@@ -3553,8 +3490,8 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 395,
-						"y": 611,
+						"x": 882,
+						"y": 254,
 						"w": 120,
 						"h": 120
 					}
@@ -3574,8 +3511,8 @@
 						"h": 119
 					},
 					"frame": {
-						"x": 517,
-						"y": 610,
+						"x": 1004,
+						"y": 254,
 						"w": 120,
 						"h": 119
 					}
@@ -3595,8 +3532,8 @@
 						"h": 119
 					},
 					"frame": {
-						"x": 639,
-						"y": 610,
+						"x": 1126,
+						"y": 254,
 						"w": 120,
 						"h": 119
 					}
@@ -3616,8 +3553,8 @@
 						"h": 119
 					},
 					"frame": {
-						"x": 760,
-						"y": 123,
+						"x": 1248,
+						"y": 254,
 						"w": 120,
 						"h": 119
 					}
@@ -3637,8 +3574,8 @@
 						"h": 119
 					},
 					"frame": {
-						"x": 760,
-						"y": 244,
+						"x": 1370,
+						"y": 254,
 						"w": 120,
 						"h": 119
 					}
@@ -3658,8 +3595,8 @@
 						"h": 119
 					},
 					"frame": {
-						"x": 760,
-						"y": 365,
+						"x": 1492,
+						"y": 254,
 						"w": 120,
 						"h": 119
 					}
@@ -3679,10 +3616,94 @@
 						"h": 119
 					},
 					"frame": {
-						"x": 760,
-						"y": 486,
+						"x": 638,
+						"y": 375,
 						"w": 120,
 						"h": 119
+					}
+				},
+				{
+					"filename": "pufflepark",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 159,
+						"h": 119
+					},
+					"spriteSourceSize": {
+						"x": 11,
+						"y": 18,
+						"w": 133,
+						"h": 99
+					},
+					"frame": {
+						"x": 760,
+						"y": 376,
+						"w": 133,
+						"h": 99
+					}
+				},
+				{
+					"filename": "places/cove",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 121,
+						"h": 94
+					},
+					"spriteSourceSize": {
+						"x": 1,
+						"y": 1,
+						"w": 118,
+						"h": 92
+					},
+					"frame": {
+						"x": 760,
+						"y": 477,
+						"w": 118,
+						"h": 92
+					}
+				},
+				{
+					"filename": "places/cove-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 121,
+						"h": 94
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 121,
+						"h": 94
+					},
+					"frame": {
+						"x": 1615,
+						"y": 132,
+						"w": 121,
+						"h": 94
+					}
+				},
+				{
+					"filename": "places/skatepark",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 144,
+						"h": 92
+					},
+					"spriteSourceSize": {
+						"x": 2,
+						"y": 2,
+						"w": 138,
+						"h": 90
+					},
+					"frame": {
+						"x": 1738,
+						"y": 130,
+						"w": 138,
+						"h": 90
 					}
 				},
 				{
@@ -3700,8 +3721,8 @@
 						"h": 100
 					},
 					"frame": {
-						"x": 882,
-						"y": 123,
+						"x": 895,
+						"y": 376,
 						"w": 100,
 						"h": 100
 					}
@@ -3721,115 +3742,52 @@
 						"h": 100
 					},
 					"frame": {
-						"x": 882,
-						"y": 225,
+						"x": 1878,
+						"y": 122,
 						"w": 100,
 						"h": 100
 					}
 				},
 				{
-					"filename": "places_btn-hover",
+					"filename": "pufflewild-hover",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 100,
-						"h": 100
+						"w": 139,
+						"h": 88
 					},
 					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
-						"w": 100,
-						"h": 100
+						"w": 139,
+						"h": 88
 					},
 					"frame": {
-						"x": 882,
-						"y": 327,
-						"w": 100,
-						"h": 100
+						"x": 880,
+						"y": 478,
+						"w": 139,
+						"h": 88
 					}
 				},
 				{
-					"filename": "places_btn",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 100,
-						"h": 100
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 100,
-						"h": 100
-					},
-					"frame": {
-						"x": 882,
-						"y": 429,
-						"w": 100,
-						"h": 100
-					}
-				},
-				{
-					"filename": "places_btn_pressed-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 100,
-						"h": 100
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 100,
-						"h": 100
-					},
-					"frame": {
-						"x": 882,
-						"y": 531,
-						"w": 100,
-						"h": 100
-					}
-				},
-				{
-					"filename": "places/cove",
+					"filename": "skatepark-hover",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 121,
-						"h": 94
+						"w": 143,
+						"h": 87
 					},
 					"spriteSourceSize": {
 						"x": 1,
-						"y": 1,
-						"w": 118,
-						"h": 92
-					},
-					"frame": {
-						"x": 761,
-						"y": 607,
-						"w": 118,
-						"h": 92
-					}
-				},
-				{
-					"filename": "places_btn_pressed",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 100,
-						"h": 100
-					},
-					"spriteSourceSize": {
-						"x": 0,
 						"y": 0,
-						"w": 100,
-						"h": 100
+						"w": 137,
+						"h": 87
 					},
 					"frame": {
-						"x": 881,
-						"y": 633,
-						"w": 100,
-						"h": 100
+						"x": 1615,
+						"y": 228,
+						"w": 137,
+						"h": 87
 					}
 				},
 				{
@@ -3847,31 +3805,115 @@
 						"h": 86
 					},
 					"frame": {
-						"x": 761,
-						"y": 701,
+						"x": 1754,
+						"y": 222,
 						"w": 118,
 						"h": 86
 					}
 				},
 				{
-					"filename": "forts-hover",
+					"filename": "pufflewild",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 181,
-						"h": 111
+						"w": 139,
+						"h": 88
+					},
+					"spriteSourceSize": {
+						"x": 3,
+						"y": 3,
+						"w": 134,
+						"h": 84
+					},
+					"frame": {
+						"x": 1614,
+						"y": 317,
+						"w": 134,
+						"h": 84
+					}
+				},
+				{
+					"filename": "places/forts",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 180,
+						"h": 110
 					},
 					"spriteSourceSize": {
 						"x": 31,
-						"y": 6,
+						"y": 4,
 						"w": 132,
-						"h": 83
+						"h": 86
 					},
 					"frame": {
-						"x": 395,
-						"y": 733,
+						"x": 1874,
+						"y": 224,
 						"w": 132,
-						"h": 83
+						"h": 86
+					}
+				},
+				{
+					"filename": "places/dojo-hover",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 139,
+						"h": 114
+					},
+					"spriteSourceSize": {
+						"x": 12,
+						"y": 26,
+						"w": 114,
+						"h": 74
+					},
+					"frame": {
+						"x": 394,
+						"y": 489,
+						"w": 114,
+						"h": 74
+					}
+				},
+				{
+					"filename": "cove",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 129,
+						"h": 132
+					},
+					"spriteSourceSize": {
+						"x": 12,
+						"y": 35,
+						"w": 107,
+						"h": 78
+					},
+					"frame": {
+						"x": 510,
+						"y": 491,
+						"w": 107,
+						"h": 78
+					}
+				},
+				{
+					"filename": "places/dojo",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 139,
+						"h": 114
+					},
+					"spriteSourceSize": {
+						"x": 14,
+						"y": 28,
+						"w": 109,
+						"h": 70
+					},
+					"frame": {
+						"x": 619,
+						"y": 496,
+						"w": 109,
+						"h": 70
 					}
 				},
 				{
@@ -3889,8 +3931,8 @@
 						"h": 84
 					},
 					"frame": {
-						"x": 529,
-						"y": 731,
+						"x": 1004,
+						"y": 375,
 						"w": 131,
 						"h": 84
 					}
@@ -3910,8 +3952,8 @@
 						"h": 83
 					},
 					"frame": {
-						"x": 385,
-						"y": 818,
+						"x": 1137,
+						"y": 375,
 						"w": 131,
 						"h": 83
 					}
@@ -3931,199 +3973,10 @@
 						"h": 79
 					},
 					"frame": {
-						"x": 385,
-						"y": 903,
+						"x": 1270,
+						"y": 375,
 						"w": 126,
 						"h": 79
-					}
-				},
-				{
-					"filename": "shop_btn-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 100,
-						"h": 100
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 100,
-						"h": 100
-					},
-					"frame": {
-						"x": 398,
-						"y": 984,
-						"w": 100,
-						"h": 100
-					}
-				},
-				{
-					"filename": "shop_btn",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 100,
-						"h": 100
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 100,
-						"h": 100
-					},
-					"frame": {
-						"x": 881,
-						"y": 735,
-						"w": 100,
-						"h": 100
-					}
-				},
-				{
-					"filename": "places/pufflewild",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 133,
-						"h": 77
-					},
-					"spriteSourceSize": {
-						"x": 3,
-						"y": 1,
-						"w": 128,
-						"h": 76
-					},
-					"frame": {
-						"x": 529,
-						"y": 817,
-						"w": 128,
-						"h": 76
-					}
-				},
-				{
-					"filename": "places/forest",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 136,
-						"h": 98
-					},
-					"spriteSourceSize": {
-						"x": 9,
-						"y": 36,
-						"w": 123,
-						"h": 59
-					},
-					"frame": {
-						"x": 518,
-						"y": 895,
-						"w": 123,
-						"h": 59
-					}
-				},
-				{
-					"filename": "forest-hover",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 138,
-						"h": 99
-					},
-					"spriteSourceSize": {
-						"x": 9,
-						"y": 38,
-						"w": 123,
-						"h": 55
-					},
-					"frame": {
-						"x": 513,
-						"y": 956,
-						"w": 123,
-						"h": 55
-					}
-				},
-				{
-					"filename": "pufflewild",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 135,
-						"h": 121
-					},
-					"spriteSourceSize": {
-						"x": 7,
-						"y": 31,
-						"w": 122,
-						"h": 69
-					},
-					"frame": {
-						"x": 500,
-						"y": 1013,
-						"w": 122,
-						"h": 69
-					}
-				},
-				{
-					"filename": "forest",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 138,
-						"h": 99
-					},
-					"spriteSourceSize": {
-						"x": 11,
-						"y": 39,
-						"w": 117,
-						"h": 53
-					},
-					"frame": {
-						"x": 500,
-						"y": 1084,
-						"w": 117,
-						"h": 53
-					}
-				},
-				{
-					"filename": "shop_btn_pressed-hover",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 100,
-						"h": 100
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 100,
-						"h": 100
-					},
-					"frame": {
-						"x": 624,
-						"y": 1013,
-						"w": 100,
-						"h": 100
-					}
-				},
-				{
-					"filename": "shop_btn_pressed",
-					"rotated": false,
-					"trimmed": false,
-					"sourceSize": {
-						"w": 100,
-						"h": 100
-					},
-					"spriteSourceSize": {
-						"x": 0,
-						"y": 0,
-						"w": 100,
-						"h": 100
-					},
-					"frame": {
-						"x": 659,
-						"y": 817,
-						"w": 100,
-						"h": 100
 					}
 				},
 				{
@@ -4141,73 +3994,73 @@
 						"h": 82
 					},
 					"frame": {
-						"x": 761,
-						"y": 789,
+						"x": 1398,
+						"y": 375,
 						"w": 114,
 						"h": 82
 					}
 				},
 				{
-					"filename": "places/dojo-hover",
-					"rotated": false,
-					"trimmed": true,
-					"sourceSize": {
-						"w": 139,
-						"h": 114
-					},
-					"spriteSourceSize": {
-						"x": 12,
-						"y": 26,
-						"w": 114,
-						"h": 74
-					},
-					"frame": {
-						"x": 761,
-						"y": 873,
-						"w": 114,
-						"h": 74
-					}
-				},
-				{
-					"filename": "tree1",
+					"filename": "places_btn-hover",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 104,
-						"h": 65
+						"w": 100,
+						"h": 100
 					},
 					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
-						"w": 104,
-						"h": 65
+						"w": 100,
+						"h": 100
 					},
 					"frame": {
-						"x": 877,
-						"y": 837,
-						"w": 104,
-						"h": 65
+						"x": 1021,
+						"y": 461,
+						"w": 100,
+						"h": 100
 					}
 				},
 				{
-					"filename": "dojo",
+					"filename": "places/myigloo-hover",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 139,
-						"h": 114
+						"w": 116,
+						"h": 92
 					},
 					"spriteSourceSize": {
-						"x": 18,
-						"y": 32,
-						"w": 102,
-						"h": 63
+						"x": 3,
+						"y": 0,
+						"w": 92,
+						"h": 89
 					},
 					"frame": {
-						"x": 877,
-						"y": 904,
-						"w": 102,
-						"h": 63
+						"x": 1514,
+						"y": 375,
+						"w": 92,
+						"h": 89
+					}
+				},
+				{
+					"filename": "forest-hover",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 138,
+						"h": 99
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 38,
+						"w": 123,
+						"h": 55
+					},
+					"frame": {
+						"x": 1608,
+						"y": 403,
+						"w": 123,
+						"h": 55
 					}
 				},
 				{
@@ -4225,8 +4078,8 @@
 						"h": 82
 					},
 					"frame": {
-						"x": 643,
-						"y": 919,
+						"x": 1754,
+						"y": 310,
 						"w": 113,
 						"h": 82
 					}
@@ -4246,52 +4099,73 @@
 						"h": 77
 					},
 					"frame": {
-						"x": 758,
-						"y": 949,
+						"x": 1869,
+						"y": 312,
 						"w": 110,
 						"h": 77
 					}
 				},
 				{
-					"filename": "places/dojo",
+					"filename": "places_btn",
 					"rotated": false,
-					"trimmed": true,
+					"trimmed": false,
 					"sourceSize": {
-						"w": 139,
-						"h": 114
+						"w": 100,
+						"h": 100
 					},
 					"spriteSourceSize": {
-						"x": 14,
-						"y": 28,
-						"w": 109,
-						"h": 70
+						"x": 0,
+						"y": 0,
+						"w": 100,
+						"h": 100
 					},
 					"frame": {
-						"x": 870,
-						"y": 969,
-						"w": 109,
-						"h": 70
+						"x": 1123,
+						"y": 461,
+						"w": 100,
+						"h": 100
 					}
 				},
 				{
-					"filename": "cove",
+					"filename": "places_btn_pressed-hover",
 					"rotated": false,
-					"trimmed": true,
+					"trimmed": false,
 					"sourceSize": {
-						"w": 129,
-						"h": 132
+						"w": 100,
+						"h": 100
 					},
 					"spriteSourceSize": {
-						"x": 12,
-						"y": 35,
-						"w": 107,
-						"h": 78
+						"x": 0,
+						"y": 0,
+						"w": 100,
+						"h": 100
 					},
 					"frame": {
-						"x": 726,
-						"y": 1028,
-						"w": 107,
-						"h": 78
+						"x": 1225,
+						"y": 460,
+						"w": 100,
+						"h": 100
+					}
+				},
+				{
+					"filename": "places_btn_pressed",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 100,
+						"h": 100
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 100,
+						"h": 100
+					},
+					"frame": {
+						"x": 1327,
+						"y": 459,
+						"w": 100,
+						"h": 100
 					}
 				},
 				{
@@ -4309,10 +4183,136 @@
 						"h": 66
 					},
 					"frame": {
-						"x": 835,
-						"y": 1041,
+						"x": 1608,
+						"y": 460,
 						"w": 107,
 						"h": 66
+					}
+				},
+				{
+					"filename": "shop_btn-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 100,
+						"h": 100
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 100,
+						"h": 100
+					},
+					"frame": {
+						"x": 1429,
+						"y": 466,
+						"w": 100,
+						"h": 100
+					}
+				},
+				{
+					"filename": "tree1",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 104,
+						"h": 65
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 104,
+						"h": 65
+					},
+					"frame": {
+						"x": 1750,
+						"y": 394,
+						"w": 104,
+						"h": 65
+					}
+				},
+				{
+					"filename": "shop_btn",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 100,
+						"h": 100
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 100,
+						"h": 100
+					},
+					"frame": {
+						"x": 1717,
+						"y": 461,
+						"w": 100,
+						"h": 100
+					}
+				},
+				{
+					"filename": "shop_btn_pressed-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 100,
+						"h": 100
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 100,
+						"h": 100
+					},
+					"frame": {
+						"x": 1819,
+						"y": 461,
+						"w": 100,
+						"h": 100
+					}
+				},
+				{
+					"filename": "dojo",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 139,
+						"h": 114
+					},
+					"spriteSourceSize": {
+						"x": 18,
+						"y": 32,
+						"w": 102,
+						"h": 63
+					},
+					"frame": {
+						"x": 1869,
+						"y": 391,
+						"w": 102,
+						"h": 63
+					}
+				},
+				{
+					"filename": "shop_btn_pressed",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 100,
+						"h": 100
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 100,
+						"h": 100
+					},
+					"frame": {
+						"x": 1921,
+						"y": 456,
+						"w": 100,
+						"h": 100
 					}
 				}
 			]
@@ -4321,6 +4321,6 @@
 	"meta": {
 		"app": "https://www.codeandweb.com/texturepacker",
 		"version": "3.0",
-		"smartupdate": "$TexturePacker:SmartUpdate:1f60f8166bc7bbae1c5a67f66b3a3c30:9bd33e78954359b3ef8466cce69d640a:670d9b57c09b1c1e960d10d34a7be66a$"
+		"smartupdate": "$TexturePacker:SmartUpdate:13a58bbf0501e71ce708ec77a5447d93:17e345c8e08f017e127dfac382f11b24:670d9b57c09b1c1e960d10d34a7be66a$"
 	}
 }

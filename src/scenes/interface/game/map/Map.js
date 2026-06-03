@@ -80,7 +80,7 @@ export default class Map extends BaseDynamicWidget {
         this.add(mtn);
 
         // pufflewild
-        const pufflewild = scene.add.image(-240, -103, "map", "pufflewild");
+        const pufflewild = scene.add.image(-244, -84, "map", "pufflewild");
         this.add(pufflewild);
 
         // snow1
@@ -190,13 +190,13 @@ export default class Map extends BaseDynamicWidget {
         const places_cove = scene.add.image(681.51587984518, 108.37288037255496, "map", "places/cove");
         places.add(places_cove);
 
-        // places_pufflewild
-        const places_pufflewild = scene.add.image(-215.98412015481995, -158.62711962744504, "map", "places/pufflewild");
-        places.add(places_pufflewild);
-
         // places_mtn
         const places_mtn = scene.add.image(-411.78412015482013, -176.12711962744504, "map", "places/mtn");
         places.add(places_mtn);
+
+        // places_pufflewild
+        const places_pufflewild = scene.add.image(-221, -145, "map", "places/pufflewild");
+        places.add(places_pufflewild);
 
         // places_village
         const places_village = scene.add.image(-292.98412015481995, -68.62711962744504, "map", "places/village");
@@ -723,14 +723,6 @@ export default class Map extends BaseDynamicWidget {
         const places_coveShowHint = new ShowHint(places_cove);
         places_coveShowHint.text = "cove";
 
-        // places_pufflewild (components)
-        const places_pufflewildButton = new Button(places_pufflewild);
-        places_pufflewildButton.spriteName = "places/pufflewild";
-        places_pufflewildButton.callback = () => this.onRoomClick(436);
-        places_pufflewildButton.activeFrame = false;
-        const places_pufflewildShowHint = new ShowHint(places_pufflewild);
-        places_pufflewildShowHint.text = "pufflewild";
-
         // places_mtn (components)
         const places_mtnButton = new Button(places_mtn);
         places_mtnButton.spriteName = "places/mtn";
@@ -738,6 +730,14 @@ export default class Map extends BaseDynamicWidget {
         places_mtnButton.activeFrame = false;
         const places_mtnShowHint = new ShowHint(places_mtn);
         places_mtnShowHint.text = "mtn";
+
+        // places_pufflewild (components)
+        const places_pufflewildButton = new Button(places_pufflewild);
+        places_pufflewildButton.spriteName = "places/pufflewild";
+        places_pufflewildButton.callback = () => this.onRoomClick(436);
+        places_pufflewildButton.activeFrame = false;
+        const places_pufflewildShowHint = new ShowHint(places_pufflewild);
+        places_pufflewildShowHint.text = "pufflewild";
 
         // places_village (components)
         const places_villageButton = new Button(places_village);
