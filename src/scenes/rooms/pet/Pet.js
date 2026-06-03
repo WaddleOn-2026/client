@@ -947,6 +947,42 @@ export default class Pet extends RoomScene {
         [this.anim1, this.anim2, this.anim3, this.anim4].forEach((animSprite, index) => {
             this.playPuffleTubeAnimation(animSprite, index + 1);
         });
+
+        switch (this.client.penguin.equipped.puffle.id) {
+            case 751:
+                this.rug_puffles.setFrame("rug_puffles_pink")
+                break
+            case 752:
+                this.rug_puffles.setFrame("rug_puffles_black")
+                break
+            case 753:
+                this.rug_puffles.setFrame("rug_puffles_green")
+                break
+            case 754:
+                this.rug_puffles.setFrame("rug_puffles_purple")
+                break
+            case 755:
+                this.rug_puffles.setFrame("rug_puffles_red")
+                break
+            case 756:
+                this.rug_puffles.setFrame("rug_puffles_yellow")
+                break
+            case 757:
+                this.rug_puffles.setFrame("rug_puffles_white")
+                break
+            case 758:
+                this.rug_puffles.setFrame("rug_puffles_orange")
+                break
+            case 759:
+                this.rug_puffles.setFrame("rug_puffles_brown")
+                break
+            case 1007:
+                this.rug_puffles.setFrame("rug_puffles_orange");
+                break
+            default:
+                this.rug_puffles.setFrame("rug_puffles_blue")
+                break
+            }
     }
 
     onPetCatalogClick() {
