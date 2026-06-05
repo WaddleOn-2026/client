@@ -22,8 +22,22 @@ export default class Map extends BaseDynamicWidget {
         this.games;
         /** @type {Phaser.GameObjects.Container} */
         this.shops;
+        /** @type {Phaser.GameObjects.Image} */
+        this.pets_jetpack;
+        /** @type {Phaser.GameObjects.Image} */
+        this.pets_waves;
+        /** @type {Phaser.GameObjects.Image} */
+        this.pets_cart;
+        /** @type {Phaser.GameObjects.Image} */
+        this.pets_aqua;
+        /** @type {Phaser.GameObjects.Image} */
+        this.pets_dance;
         /** @type {Phaser.GameObjects.Container} */
         this.pets;
+        /** @type {Phaser.GameObjects.Text} */
+        this.pets_info_txt;
+        /** @type {Phaser.GameObjects.Text} */
+        this.pets_games_txt;
         /** @type {Phaser.GameObjects.Container} */
         this.nav_puffle;
         /** @type {Phaser.GameObjects.Image} */
@@ -356,6 +370,7 @@ export default class Map extends BaseDynamicWidget {
 
         // pets_jetpack
         const pets_jetpack = scene.add.image(-610, 7, "map", "pets/jetpack");
+        pets_jetpack.visible = false;
         pets.add(pets_jetpack);
 
         // pets_igloo
@@ -376,14 +391,17 @@ export default class Map extends BaseDynamicWidget {
 
         // pets_waves
         const pets_waves = scene.add.image(582.5, 95.5, "map", "pets/waves");
+        pets_waves.visible = false;
         pets.add(pets_waves);
 
         // pets_cart
         const pets_cart = scene.add.image(454, -146, "map", "pets/cart");
+        pets_cart.visible = false;
         pets.add(pets_cart);
 
         // pets_aqua
         const pets_aqua = scene.add.image(597, -138.5, "map", "pets/aqua");
+        pets_aqua.visible = false;
         pets.add(pets_aqua);
 
         // pets_arcade
@@ -392,6 +410,7 @@ export default class Map extends BaseDynamicWidget {
 
         // pets_dance
         const pets_dance = scene.add.image(-110, 81, "map", "pets/dance");
+        pets_dance.visible = false;
         pets.add(pets_dance);
 
         // pets_adopt
@@ -433,20 +452,20 @@ export default class Map extends BaseDynamicWidget {
 
         // pets_info_txt
         const pets_info_txt = scene.add.text(0, 0, "", {});
-        pets_info_txt.text = "Different colored puffles play different games.line3";
-        pets_info_txt.setStyle({ "align": "center", "color": "#333333", "fontFamily": "Burbank Small", "fontSize": "22px", "fontStyle": "bold" });
+        pets_info_txt.text = "Walk your puffle to its\nfavorite game to play it.";
+        pets_info_txt.setStyle({ "align": "center", "color": "#333333", "fontFamily": "Burbank Small", "fontSize": "20px", "fontStyle": "bold" });
         pets_info_txt.setLineSpacing(4);
         pets_info_txt.setWordWrapWidth(260);
         nav_puffle.add(pets_info_txt);
 
-        // hidegames_btn
-        const hidegames_btn = scene.add.image(109, 104, "map", "hidegames_btn");
-        nav_puffle.add(hidegames_btn);
+        // pufflegames_btn
+        const pufflegames_btn = scene.add.image(109, 104, "map", "hidegames_btn");
+        nav_puffle.add(pufflegames_btn);
 
         // pets_games_txt
-        const pets_games_txt = scene.add.text(48, 91, "", {});
-        pets_games_txt.text = "Hide games";
-        pets_games_txt.setStyle({ "color": "#00475B", "fontFamily": "Burbank Small", "fontSize": "22px", "fontStyle": "bold" });
+        const pets_games_txt = scene.add.text(14, 91, "", {});
+        pets_games_txt.text = "Show games";
+        pets_games_txt.setStyle({ "align": "center", "color": "#00475B", "fixedWidth": 190, "fontFamily": "Burbank Small", "fontSize": "20px", "fontStyle": "bold" });
         nav_puffle.add(pets_games_txt);
 
         // nav_back
@@ -1130,9 +1149,10 @@ export default class Map extends BaseDynamicWidget {
         const pets_wildShowHint = new ShowHint(pets_wild);
         pets_wildShowHint.text = "pufflewild";
 
-        // hidegames_btn (components)
-        const hidegames_btnButton = new Button(hidegames_btn);
-        hidegames_btnButton.spriteName = "hidegames_btn";
+        // pufflegames_btn (components)
+        const pufflegames_btnButton = new Button(pufflegames_btn);
+        pufflegames_btnButton.spriteName = "hidegames_btn";
+        pufflegames_btnButton.callback = () => this.onPufflesGamesClick();
 
         // shop_btn (components)
         const shop_btnButton = new Button(shop_btn);
@@ -1167,7 +1187,14 @@ export default class Map extends BaseDynamicWidget {
         this.places = places;
         this.games = games;
         this.shops = shops;
+        this.pets_jetpack = pets_jetpack;
+        this.pets_waves = pets_waves;
+        this.pets_cart = pets_cart;
+        this.pets_aqua = pets_aqua;
+        this.pets_dance = pets_dance;
         this.pets = pets;
+        this.pets_info_txt = pets_info_txt;
+        this.pets_games_txt = pets_games_txt;
         this.nav_puffle = nav_puffle;
         this.shop_btn = shop_btn;
         this.places_btn = places_btn;
@@ -1176,6 +1203,8 @@ export default class Map extends BaseDynamicWidget {
         this.iglooMap = iglooMap;
 
         /* START-USER-CTR-CODE */
+
+        this.puffleGamesAreHide = true;
 
         const savedSection = this.world.client.mapLastSection ?? this.scene.lastSection;
 
@@ -1265,6 +1294,28 @@ export default class Map extends BaseDynamicWidget {
         }
 
         this.world.client.sendJoinRoom(id, room.key, room.x, room.y, 80)
+    }
+
+    onPufflesGamesClick() {
+        if(this.puffleGamesAreHide) {
+            this.pets_jetpack.visible = true
+            this.pets_waves.visible = true
+            this.pets_cart.visible = true
+            this.pets_aqua.visible = true
+            this.pets_dance.visible = true
+            this.pets_info_txt.text = "Different colored puffles\nplay different games."
+            this.pets_games_txt.text = "Hide games"
+            this.puffleGamesAreHide = false
+        } else {
+            this.pets_jetpack.visible = false
+            this.pets_waves.visible = false
+            this.pets_cart.visible = false
+            this.pets_aqua.visible = false
+            this.pets_dance.visible = false
+            this.pets_info_txt.text = "Walk your puffle to its\nfavorite game to play it."
+            this.pets_games_txt.text = "Show games"
+            this.puffleGamesAreHide = true
+        }
     }
 
     /* END-USER-CODE */

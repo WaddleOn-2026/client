@@ -1372,6 +1372,7 @@
                             "type": "Image",
                             "id": "bb88295a-5a1d-4b64-b50f-c149dd27b50f",
                             "label": "pets_jetpack",
+                            "scope": "CLASS",
                             "components": [
                                 "Button",
                                 "ShowHint"
@@ -1385,7 +1386,8 @@
                                 "frame": "pets/jetpack"
                             },
                             "x": -610,
-                            "y": 7
+                            "y": 7,
+                            "visible": false
                         },
                         {
                             "type": "Image",
@@ -1466,6 +1468,7 @@
                             "type": "Image",
                             "id": "782bdb43-7a4f-4b23-bc47-c83785e1f5f0",
                             "label": "pets_waves",
+                            "scope": "CLASS",
                             "components": [
                                 "Button",
                                 "ShowHint"
@@ -1479,12 +1482,14 @@
                                 "frame": "pets/waves"
                             },
                             "x": 582.5,
-                            "y": 95.5
+                            "y": 95.5,
+                            "visible": false
                         },
                         {
                             "type": "Image",
                             "id": "ded9106e-faba-4c1f-93a5-12f270cf7ddb",
                             "label": "pets_cart",
+                            "scope": "CLASS",
                             "components": [
                                 "Button",
                                 "ShowHint"
@@ -1498,12 +1503,14 @@
                                 "frame": "pets/cart"
                             },
                             "x": 454,
-                            "y": -146
+                            "y": -146,
+                            "visible": false
                         },
                         {
                             "type": "Image",
                             "id": "f45d3048-b0de-4ff5-9cd9-721ff61da7bf",
                             "label": "pets_aqua",
+                            "scope": "CLASS",
                             "components": [
                                 "Button",
                                 "ShowHint"
@@ -1517,7 +1524,8 @@
                                 "frame": "pets/aqua"
                             },
                             "x": 597,
-                            "y": -138.5
+                            "y": -138.5,
+                            "visible": false
                         },
                         {
                             "type": "Image",
@@ -1542,6 +1550,7 @@
                             "type": "Image",
                             "id": "6d0f16f9-19cc-4210-bcca-ecfd74f9a6e0",
                             "label": "pets_dance",
+                            "scope": "CLASS",
                             "components": [
                                 "Button",
                                 "ShowHint"
@@ -1555,7 +1564,8 @@
                                 "frame": "pets/dance"
                             },
                             "x": -110,
-                            "y": 81
+                            "y": 81,
+                            "visible": false
                         },
                         {
                             "type": "Image",
@@ -1694,11 +1704,12 @@
                                     "type": "Text",
                                     "id": "a1ec6820-95c0-4bcd-bfbd-9fd14b6677c3",
                                     "label": "pets_info_txt",
-                                    "text": "Different colored puffles play different games.line3",
+                                    "scope": "CLASS",
+                                    "text": "Walk your puffle to its\nfavorite game to play it.",
                                     "lineSpacing": 4,
                                     "align": "center",
                                     "fontFamily": "Burbank Small",
-                                    "fontSize": "22px",
+                                    "fontSize": "20px",
                                     "fontStyle": "bold",
                                     "color": "#333333",
                                     "wordWrapWidth": 260
@@ -1706,11 +1717,12 @@
                                 {
                                     "type": "Image",
                                     "id": "a426287b-ab2f-4426-b4ef-839b2ff8e3bb",
-                                    "label": "hidegames_btn",
+                                    "label": "pufflegames_btn",
                                     "components": [
                                         "Button"
                                     ],
                                     "Button.spriteName": "hidegames_btn",
+                                    "Button.callback": "() => this.onPufflesGamesClick()",
                                     "texture": {
                                         "key": "map",
                                         "frame": "hidegames_btn"
@@ -1722,11 +1734,14 @@
                                     "type": "Text",
                                     "id": "387f03d1-682d-409a-b6d3-461fb4c42c85",
                                     "label": "pets_games_txt",
-                                    "x": 48,
+                                    "scope": "CLASS",
+                                    "x": 14,
                                     "y": 91,
-                                    "text": "Hide games",
+                                    "text": "Show games",
+                                    "fixedWidth": 190,
+                                    "align": "center",
                                     "fontFamily": "Burbank Small",
-                                    "fontSize": "22px",
+                                    "fontSize": "20px",
                                     "fontStyle": "bold",
                                     "color": "#00475B"
                                 }
