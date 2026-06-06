@@ -517,11 +517,6 @@ export default class School extends RoomScene {
         this.leftDoor.__Button.hoverOutCallback = () => this.soundManager.play('sfx_DoorClose')
     }
 
-    onSnowballStart(ball, x, y) {
-        //ball.ecoVariant = this.ballOptions[Math.floor((Math.random()*this.ballOptions.length))]
-        ball.play(`eco-snowball-${ball.ecoVariant}`)
-    }
-
     update(){
         super.update()
 
