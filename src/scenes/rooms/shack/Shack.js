@@ -33,7 +33,7 @@ export default class Shack extends RoomScene {
         this.roomTriggers = {
             'forest': () => this.triggerRoom(809, 1260, 410),
             'dojo': () => this.triggerRoom(321, 780, 760),
-            'school': null, // 1290, 740
+            'school': () => this.triggerRoom(122, 1290, 740),
             'mine': () => this.triggerRoom(808, 790, 350),
             'skatepark': null, // 240, 320
         }

@@ -1,0 +1,1001 @@
+{
+    "id": "ce4c1900-c137-45f4-a8ba-b3eccfa10621",
+    "sceneType": "SCENE",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "RoomScene",
+        "preloadMethodName": "_preload",
+        "preloadPackFiles": [
+            "client/assets/media/rooms/school/school-pack.json"
+        ],
+        "createMethodName": "_create",
+        "sceneKey": "School",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Image",
+            "id": "f81ef743-fa8a-4621-9347-ea3bb5acb0a2",
+            "label": "symbol_81",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_81"
+            },
+            "originX": 0.026023765009429024,
+            "originY": 0.06703245264783848
+        },
+        {
+            "type": "Image",
+            "id": "5adf85b2-7a8b-46ec-8cc5-f633768569e9",
+            "label": "symbol_161",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_161"
+            },
+            "x": 902.3,
+            "y": 319.6,
+            "originX": 0.45115449462728324,
+            "originY": 0.4389431182841037
+        },
+        {
+            "type": "Sprite",
+            "id": "2095e736-3e48-483e-824e-c9919476f805",
+            "label": "light",
+            "scope": "CLASS",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_1330002"
+            },
+            "x": 1319,
+            "y": 255,
+            "visible": false
+        },
+        {
+            "type": "Image",
+            "id": "de2bddaa-3a80-467d-9751-d6ff2585cc16",
+            "label": "symbol_84",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_84"
+            },
+            "x": 383,
+            "y": 377,
+            "originY": 0.47981757519914386
+        },
+        {
+            "type": "Image",
+            "id": "6857f27a-2f44-44a6-9787-6ccdeddcad61",
+            "label": "symbol_5",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_86"
+            },
+            "x": 430,
+            "y": 417,
+            "originX": 0.5814988481911209,
+            "originY": 0.0073412954923538646
+        },
+        {
+            "type": "Image",
+            "id": "54985663-6804-4b35-a40e-b2bc63be0cff",
+            "label": "symbol_6",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_88"
+            },
+            "x": 403,
+            "y": 455,
+            "originX": 0.5033723661320462,
+            "originY": 0.8454881473575179
+        },
+        {
+            "type": "Image",
+            "id": "d86dfb81-ed92-4112-8329-4e89744a6fcf",
+            "label": "symbol_86",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_86"
+            },
+            "x": 307,
+            "y": 415,
+            "originX": 0.5814988481911209,
+            "originY": 0.0073412954923538646
+        },
+        {
+            "type": "Image",
+            "id": "689d3745-743d-4bc0-8e44-6b11a87672eb",
+            "label": "symbol_88",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_88"
+            },
+            "x": 280.30351295188416,
+            "y": 452.4758858516067,
+            "originX": 0.5033723661320462,
+            "originY": 0.8454881473575179
+        },
+        {
+            "type": "Image",
+            "id": "871c50ed-c3ef-4bce-9a83-bb2603c0e999",
+            "label": "symbol_114",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_114"
+            },
+            "x": 322,
+            "y": 480,
+            "originX": 0.5427223651074267,
+            "originY": 0.24899963190824534
+        },
+        {
+            "type": "Image",
+            "id": "e6bc804e-0ba0-4bd0-a528-9452ae01e1f3",
+            "label": "symbol_7",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_86"
+            },
+            "x": 388,
+            "y": 535,
+            "originX": 0.5814988481911209,
+            "originY": 0.0073412954923538646
+        },
+        {
+            "type": "Image",
+            "id": "37815447-d262-41a9-86b2-956ae159b04b",
+            "label": "symbol_8",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_88"
+            },
+            "x": 361,
+            "y": 572,
+            "originX": 0.5033723661320462,
+            "originY": 0.8454881473575179
+        },
+        {
+            "type": "Image",
+            "id": "b1bb7dfd-0986-47f9-b1b0-b11641bb3499",
+            "label": "symbol_116",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_116"
+            },
+            "x": 243.18870910746344,
+            "y": 538.921951714598,
+            "originX": 0.5451192096301168,
+            "originY": 0.08170732738745794
+        },
+        {
+            "type": "Image",
+            "id": "31ef9fef-7633-4a58-8941-dec70c4aca39",
+            "label": "symbol_143",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_143"
+            },
+            "x": 1384.280246494138,
+            "y": 407.09036634372467,
+            "originX": 0.6295586128059206,
+            "originY": 2.325262119115095
+        },
+        {
+            "type": "Image",
+            "id": "e0a3e2b4-ecdf-41d7-a9bc-284499f0e037",
+            "label": "symbol_124",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_124"
+            },
+            "x": 1244,
+            "y": 276
+        },
+        {
+            "type": "Image",
+            "id": "04cb56e4-0fcf-4641-a56e-598be997d088",
+            "label": "symbol_129",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_129"
+            },
+            "x": 1334.5094267923428,
+            "y": 327.1671273809781,
+            "originX": 0.5251396143984234,
+            "originY": 0.5048356968572114
+        },
+        {
+            "type": "Image",
+            "id": "65e980fa-54b5-4369-84c2-e78b40513036",
+            "label": "symbol_151",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_151"
+            },
+            "x": 1376.1730777792427,
+            "y": 645.3139473036902,
+            "originX": 0.8535598345716545,
+            "originY": 0.7622607112286737
+        },
+        {
+            "type": "Sprite",
+            "id": "07f8ddbc-819e-4ccc-93df-ce28f9a38054",
+            "label": "leftDoor",
+            "scope": "CLASS",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "Symbol_1580001",
+            "Button.activeFrame": false,
+            "MoveTo.x": "111",
+            "MoveTo.y": "724",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_1580001"
+            },
+            "x": -25,
+            "y": 821,
+            "originX": 0.03045886985961161,
+            "originY": 0.9595185500468524,
+            "flipX": true
+        },
+        {
+            "type": "Sprite",
+            "id": "07eeb8ab-6c4b-427e-857f-ad2b9d933ee2",
+            "label": "rightDoor",
+            "scope": "CLASS",
+            "components": [
+                "Button",
+                "MoveTo"
+            ],
+            "Button.spriteName": "Symbol_1580001",
+            "Button.activeFrame": false,
+            "MoveTo.x": "1419",
+            "MoveTo.y": "720",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_1580001"
+            },
+            "x": 1408,
+            "y": 821,
+            "originX": 0.03045886985961161,
+            "originY": 0.9595185500468524
+        },
+        {
+            "type": "Image",
+            "id": "1894b07e-9f9f-4caf-82e8-a1343eeed0e7",
+            "label": "symbol_212",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_212"
+            },
+            "x": 1611.9153934057952,
+            "y": 1000.3284469062074,
+            "originX": 1.0054002354417249,
+            "originY": 1.0041555729169414
+        },
+        {
+            "type": "Image",
+            "id": "1e5ee17b-8926-4ed3-9bb0-c6ed68071626",
+            "label": "symbol_90",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_90"
+            },
+            "x": 696.8,
+            "y": 286.1,
+            "originX": 0.37764441728704,
+            "originY": 0.5035116284412403
+        },
+        {
+            "type": "Image",
+            "id": "ebbde4e9-88eb-43b4-80c6-2e98cf358003",
+            "label": "symbol_94",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_94"
+            },
+            "x": 638.3,
+            "y": 320.4,
+            "originX": 0.37893953442645234,
+            "originY": 0.5119565891924494
+        },
+        {
+            "type": "Image",
+            "id": "f43aa9f3-c00b-48ff-8ac9-164d06c9c092",
+            "label": "symbol_98",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_98"
+            },
+            "x": 679.5,
+            "y": 382.8,
+            "originX": 0.4705739453977435,
+            "originY": 0.4541964139979014
+        },
+        {
+            "type": "Image",
+            "id": "37c85fdf-380e-4790-9ba8-e3977d95e41e",
+            "label": "symbol_102",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_102"
+            },
+            "x": 612.9,
+            "y": 420.1,
+            "originX": 0.4924010445424879,
+            "originY": 0.06075323542919518
+        },
+        {
+            "type": "Image",
+            "id": "7f79b95f-bff7-49bb-bec4-fa0377d8204c",
+            "label": "symbol_100",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_100"
+            },
+            "x": 736,
+            "y": 406,
+            "originX": 0.5176587080373031,
+            "originY": 0.11478107949512617
+        },
+        {
+            "type": "Image",
+            "id": "092b6080-30df-4bbe-8df4-fbce5dc538ef",
+            "label": "symbol_106",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_106"
+            },
+            "x": 754.5952294313284,
+            "y": 453.52434208665994,
+            "originX": 0.6358362156715622,
+            "originY": 0.7963527978521039
+        },
+        {
+            "type": "Image",
+            "id": "74db0d45-c7f0-4a57-ad62-d528fc44c3cb",
+            "label": "symbol_104",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_104"
+            },
+            "x": 610.406494140625,
+            "y": 464.2359826556643,
+            "originX": 0.49284939839514436,
+            "originY": 0.8535744282911839
+        },
+        {
+            "type": "Image",
+            "id": "de14fc7f-8931-4f2c-a6b7-d553febc5c42",
+            "label": "symbol_111",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_111"
+            },
+            "x": 665.6,
+            "y": 488.1,
+            "originX": 0.5056672551614989,
+            "originY": 0.3797433783698266
+        },
+        {
+            "type": "Image",
+            "id": "08850244-4783-423c-b2db-bd45c8fa6b7b",
+            "label": "symbol_9",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_102"
+            },
+            "x": 725,
+            "y": 535,
+            "originX": 0.4924010445424879,
+            "originY": 0.06075323542919518
+        },
+        {
+            "type": "Image",
+            "id": "b26bf155-c3c7-481a-956f-e28a3b3291a7",
+            "label": "symbol_10",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_104"
+            },
+            "x": 722,
+            "y": 579,
+            "originX": 0.49284939839514436,
+            "originY": 0.8535744282911839
+        },
+        {
+            "type": "Image",
+            "id": "c914f6e8-2df9-4264-966d-c448e1c35160",
+            "label": "symbol_3",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_102"
+            },
+            "x": 602,
+            "y": 534,
+            "originX": 0.4924010445424879,
+            "originY": 0.06075323542919518
+        },
+        {
+            "type": "Image",
+            "id": "f5e44f1c-f807-4746-9048-158f2fbfd949",
+            "label": "symbol_4",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_104"
+            },
+            "x": 599,
+            "y": 578,
+            "originX": 0.49284939839514436,
+            "originY": 0.8535744282911839
+        },
+        {
+            "type": "Image",
+            "id": "a13a4f24-4f63-410b-8f62-63624aca0771",
+            "label": "symbol_187",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_187"
+            },
+            "x": 552.8,
+            "y": 633.9,
+            "originX": 0.031130543480394648,
+            "originY": 0.8976041399714249
+        },
+        {
+            "type": "Image",
+            "id": "8db22240-63df-4d2b-8a65-382a9ecd6dd6",
+            "label": "symbol_131",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_131"
+            },
+            "x": 1100,
+            "y": 293,
+            "originX": 0.7179268741495493,
+            "originY": 0.7582198974332371
+        },
+        {
+            "type": "Image",
+            "id": "e8191899-c587-4285-8e7f-3a96c6e98aed",
+            "label": "symbol_120",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_120"
+            },
+            "x": 999,
+            "y": 377,
+            "originX": 0.4959633882715605,
+            "flipX": true
+        },
+        {
+            "type": "Image",
+            "id": "e078a6d5-2fe1-4ead-8c7b-bcf4761021b4",
+            "label": "symbol",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_120"
+            },
+            "x": 1213,
+            "y": 373,
+            "originX": 0.4959633882715605
+        },
+        {
+            "type": "Image",
+            "id": "c2515d14-c860-49e5-8e31-8f55c328478a",
+            "label": "symbol_1",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_120"
+            },
+            "x": 1320,
+            "y": 504.2,
+            "originX": 0.4959633882715605
+        },
+        {
+            "type": "Image",
+            "id": "44a1a42d-0a5d-4361-983a-ded34741bafe",
+            "label": "symbol_172",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_172"
+            },
+            "x": 1105,
+            "y": 397,
+            "originY": 0.45550227438696606
+        },
+        {
+            "type": "Image",
+            "id": "658d06f2-a20e-4e1d-a57c-df5dcb969941",
+            "label": "symbol_174",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_174"
+            },
+            "x": 1300,
+            "y": 535,
+            "originX": 0.941660738984823,
+            "originY": 0.4419169133401327
+        },
+        {
+            "type": "Image",
+            "id": "28cece0a-bac0-41fa-971b-4b57aa81d514",
+            "label": "symbol_118",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_118"
+            },
+            "x": 1065.8,
+            "y": 554.4,
+            "originX": 0.5040770740327236,
+            "originY": 0.20754970699182274
+        },
+        {
+            "type": "Image",
+            "id": "87dbfd7c-2486-4ee3-a7b2-71c7306f050b",
+            "label": "symbol_122",
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_122"
+            },
+            "x": 1040.6860362061261,
+            "y": 593.8969095213417,
+            "originX": 0.494936059374001,
+            "originY": 0.859175180720922
+        },
+        {
+            "type": "Sprite",
+            "id": "cb62f7cf-0d83-4248-a92e-bb78ae3e02bc",
+            "label": "locker10",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "Symbol_205",
+            "Animation.end": 10,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "Animation.stopOnOut": false,
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_2050001"
+            },
+            "x": 1354,
+            "y": 991,
+            "originX": 0.798925150156792,
+            "originY": 0.7843213706636148,
+            "flipX": true
+        },
+        {
+            "type": "Polygon",
+            "id": "266f9536-fc42-4f3f-9f9d-b5e6de318ab9",
+            "label": "lightZone",
+            "scope": "CLASS",
+            "x": 1360,
+            "y": 285,
+            "scaleX": 2.09378603988365,
+            "scaleY": 1.189772399880004,
+            "angle": 25,
+            "alpha": 0,
+            "isFilled": true
+        },
+        {
+            "type": "Rectangle",
+            "id": "d697e467-0c43-4e5f-bbf9-dc0440270205",
+            "label": "locker10Zone",
+            "scope": "CLASS",
+            "x": 1359,
+            "y": 866,
+            "scaleX": 0.605999229713043,
+            "scaleY": 1.3461637586819097,
+            "angle": 169,
+            "alpha": 0,
+            "isFilled": true,
+            "width": 128,
+            "height": 128
+        },
+        {
+            "type": "Sprite",
+            "id": "74cda464-f850-4bfe-a0a4-65e72eb07511",
+            "label": "locker9",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "Symbol_205",
+            "Animation.end": 10,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "Animation.stopOnOut": false,
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_2050001"
+            },
+            "x": 1235,
+            "y": 991,
+            "originX": 0.798925150156792,
+            "originY": 0.7843213706636148,
+            "flipX": true
+        },
+        {
+            "type": "Rectangle",
+            "id": "351db2c6-88d2-4e76-926b-8e342a13541b",
+            "label": "locker9Zone",
+            "scope": "CLASS",
+            "x": 1255,
+            "y": 866,
+            "scaleX": 0.605999229713043,
+            "scaleY": 1.3461637586819097,
+            "angle": 169,
+            "alpha": 0,
+            "isFilled": true,
+            "width": 128,
+            "height": 128
+        },
+        {
+            "type": "Sprite",
+            "id": "082f20a9-f95b-45d4-be27-b0235705fef2",
+            "label": "locker8",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "Symbol_205",
+            "Animation.end": 10,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "Animation.stopOnOut": false,
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_2050001"
+            },
+            "x": 1116,
+            "y": 991,
+            "originX": 0.798925150156792,
+            "originY": 0.7843213706636148,
+            "flipX": true
+        },
+        {
+            "type": "Rectangle",
+            "id": "8fc16fb1-8b5e-4b22-8a5d-17fdc09aa0cb",
+            "label": "locker8Zone",
+            "scope": "CLASS",
+            "x": 1139,
+            "y": 866,
+            "scaleX": 0.605999229713043,
+            "scaleY": 1.3461637586819097,
+            "angle": 169,
+            "alpha": 0,
+            "isFilled": true,
+            "width": 128,
+            "height": 128
+        },
+        {
+            "type": "Sprite",
+            "id": "bceafd1f-781d-4476-9b8f-0b344ac326d2",
+            "label": "locker7",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "Symbol_205",
+            "Animation.end": 10,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "Animation.stopOnOut": false,
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_2050001"
+            },
+            "x": 997,
+            "y": 991,
+            "originX": 0.798925150156792,
+            "originY": 0.7843213706636148,
+            "flipX": true
+        },
+        {
+            "type": "Sprite",
+            "id": "d97f2eb7-10bf-404e-ab11-a5ab2ad2ae99",
+            "label": "locker6",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "Symbol_205",
+            "Animation.end": 10,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "Animation.stopOnOut": false,
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_2050001"
+            },
+            "x": 878,
+            "y": 991,
+            "originX": 0.798925150156792,
+            "originY": 0.7843213706636148,
+            "flipX": true
+        },
+        {
+            "type": "Rectangle",
+            "id": "69adb991-d71e-4465-a4c5-34c8ab07a0ec",
+            "label": "locker7Zone",
+            "scope": "CLASS",
+            "x": 1015,
+            "y": 866,
+            "scaleX": 0.605999229713043,
+            "scaleY": 1.3461637586819097,
+            "angle": 169,
+            "alpha": 0,
+            "isFilled": true,
+            "width": 128,
+            "height": 128
+        },
+        {
+            "type": "Rectangle",
+            "id": "ec9c7925-428c-45ef-8607-9d3801626576",
+            "label": "locker6Zone",
+            "scope": "CLASS",
+            "x": 888,
+            "y": 866,
+            "scaleX": 0.605999229713043,
+            "scaleY": 1.3461637586819097,
+            "angle": 169,
+            "alpha": 0,
+            "isFilled": true,
+            "width": 128,
+            "height": 128
+        },
+        {
+            "type": "Sprite",
+            "id": "7bbee3ae-9a25-4279-8736-9d6766cea634",
+            "label": "locker5",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "Symbol_205",
+            "Animation.end": 10,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "Animation.stopOnOut": false,
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_2050001"
+            },
+            "x": 714,
+            "y": 991,
+            "originX": 0.798925150156792,
+            "originY": 0.7843213706636148
+        },
+        {
+            "type": "Sprite",
+            "id": "e6772ba2-c904-4ed7-b977-9586694fed39",
+            "label": "locker4",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "Symbol_205",
+            "Animation.end": 10,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "Animation.stopOnOut": false,
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_2050001"
+            },
+            "x": 595,
+            "y": 991,
+            "originX": 0.798925150156792,
+            "originY": 0.7843213706636148
+        },
+        {
+            "type": "Sprite",
+            "id": "4e5cfd40-7999-4a10-9079-841aea23d7e4",
+            "label": "locker3",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "Symbol_205",
+            "Animation.end": 10,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "Animation.stopOnOut": false,
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_2050001"
+            },
+            "x": 476,
+            "y": 991,
+            "originX": 0.798925150156792,
+            "originY": 0.7843213706636148
+        },
+        {
+            "type": "Sprite",
+            "id": "6dfa5cbc-4543-461a-b8ce-1a195227e069",
+            "label": "locker2",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "Symbol_205",
+            "Animation.end": 10,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "Animation.stopOnOut": false,
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_2050001"
+            },
+            "x": 357,
+            "y": 991,
+            "originX": 0.798925150156792,
+            "originY": 0.7843213706636148
+        },
+        {
+            "type": "Sprite",
+            "id": "87dc1137-9208-4160-b67e-6a65f7cac0bc",
+            "label": "locker1",
+            "scope": "CLASS",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "Symbol_205",
+            "Animation.end": 10,
+            "Animation.repeat": 0,
+            "Animation.autoPlay": false,
+            "Animation.stopOnOut": false,
+            "texture": {
+                "key": "school",
+                "frame": "Symbol_2050001"
+            },
+            "x": 238,
+            "y": 991,
+            "originX": 0.798925150156792,
+            "originY": 0.7843213706636148
+        },
+        {
+            "type": "Rectangle",
+            "id": "5ffa7174-4948-4acf-a49f-1f7a6c8235aa",
+            "label": "locker5Zone",
+            "scope": "CLASS",
+            "x": 608,
+            "y": 864,
+            "scaleX": 0.605999229713043,
+            "scaleY": 1.3461637586819097,
+            "angle": 11,
+            "alpha": 0,
+            "isFilled": true,
+            "width": 128,
+            "height": 128
+        },
+        {
+            "type": "Rectangle",
+            "id": "83b390f1-27c1-4fc8-b318-1e4a015bcc72",
+            "label": "locker4Zone",
+            "scope": "CLASS",
+            "x": 504,
+            "y": 864,
+            "scaleX": 0.605999229713043,
+            "scaleY": 1.3461637586819097,
+            "angle": 11,
+            "alpha": 0,
+            "isFilled": true,
+            "width": 128,
+            "height": 128
+        },
+        {
+            "type": "Rectangle",
+            "id": "14b09fcf-7e89-42aa-95bd-eeb70d3c9e85",
+            "label": "locker3Zone",
+            "scope": "CLASS",
+            "x": 388,
+            "y": 864,
+            "scaleX": 0.605999229713043,
+            "scaleY": 1.3461637586819097,
+            "angle": 11,
+            "alpha": 0,
+            "isFilled": true,
+            "width": 128,
+            "height": 128
+        },
+        {
+            "type": "Rectangle",
+            "id": "c2a76a62-d8e7-4c98-9ef7-4017cb41e510",
+            "label": "locker2Zone",
+            "scope": "CLASS",
+            "x": 264,
+            "y": 864,
+            "scaleX": 0.605999229713043,
+            "scaleY": 1.3461637586819097,
+            "angle": 11,
+            "alpha": 0,
+            "isFilled": true,
+            "width": 128,
+            "height": 128
+        },
+        {
+            "type": "Rectangle",
+            "id": "9e6550c0-79fd-4cdb-9726-d1820153baa5",
+            "label": "locker1Zone",
+            "scope": "CLASS",
+            "x": 137,
+            "y": 864,
+            "scaleX": 0.605999229713043,
+            "scaleY": 1.3461637586819097,
+            "angle": 11,
+            "alpha": 0,
+            "isFilled": true,
+            "width": 128,
+            "height": 128
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "lists": [
+        {
+            "id": "d569e223-2fcb-4859-9a65-eac5cd325524",
+            "label": "sort",
+            "objectIds": [
+                "f81ef743-fa8a-4621-9347-ea3bb5acb0a2",
+                "1894b07e-9f9f-4caf-82e8-a1343eeed0e7",
+                "a13a4f24-4f63-410b-8f62-63624aca0771",
+                "04cb56e4-0fcf-4641-a56e-598be997d088",
+                "e0a3e2b4-ecdf-41d7-a9bc-284499f0e037",
+                "8db22240-63df-4d2b-8a65-382a9ecd6dd6",
+                "65e980fa-54b5-4369-84c2-e78b40513036",
+                "5adf85b2-7a8b-46ec-8cc5-f633768569e9",
+                "07eeb8ab-6c4b-427e-857f-ad2b9d933ee2",
+                "44a1a42d-0a5d-4361-983a-ded34741bafe",
+                "658d06f2-a20e-4e1d-a57c-df5dcb969941",
+                "e8191899-c587-4285-8e7f-3a96c6e98aed",
+                "e078a6d5-2fe1-4ead-8c7b-bcf4761021b4",
+                "28cece0a-bac0-41fa-971b-4b57aa81d514",
+                "87dbfd7c-2486-4ee3-a7b2-71c7306f050b",
+                "c2515d14-c860-49e5-8e31-8f55c328478a",
+                "07f8ddbc-819e-4ccc-93df-ce28f9a38054",
+                "ebbde4e9-88eb-43b4-80c6-2e98cf358003",
+                "1e5ee17b-8926-4ed3-9bb0-c6ed68071626",
+                "f43aa9f3-c00b-48ff-8ac9-164d06c9c092",
+                "37c85fdf-380e-4790-9ba8-e3977d95e41e",
+                "74db0d45-c7f0-4a57-ad62-d528fc44c3cb",
+                "de14fc7f-8931-4f2c-a6b7-d553febc5c42",
+                "c914f6e8-2df9-4264-966d-c448e1c35160",
+                "f5e44f1c-f807-4746-9048-158f2fbfd949",
+                "de2bddaa-3a80-467d-9751-d6ff2585cc16",
+                "d86dfb81-ed92-4112-8329-4e89744a6fcf",
+                "689d3745-743d-4bc0-8e44-6b11a87672eb",
+                "871c50ed-c3ef-4bce-9a83-bb2603c0e999",
+                "b1bb7dfd-0986-47f9-b1b0-b11641bb3499",
+                "6857f27a-2f44-44a6-9787-6ccdeddcad61",
+                "54985663-6804-4b35-a40e-b2bc63be0cff",
+                "e6bc804e-0ba0-4bd0-a528-9452ae01e1f3",
+                "37815447-d262-41a9-86b2-956ae159b04b",
+                "7f79b95f-bff7-49bb-bec4-fa0377d8204c",
+                "092b6080-30df-4bbe-8df4-fbce5dc538ef",
+                "08850244-4783-423c-b2db-bd45c8fa6b7b",
+                "b26bf155-c3c7-481a-956f-e28a3b3291a7",
+                "cb62f7cf-0d83-4248-a92e-bb78ae3e02bc",
+                "74cda464-f850-4bfe-a0a4-65e72eb07511",
+                "082f20a9-f95b-45d4-be27-b0235705fef2",
+                "7bbee3ae-9a25-4279-8736-9d6766cea634",
+                "e6772ba2-c904-4ed7-b977-9586694fed39",
+                "4e5cfd40-7999-4a10-9079-841aea23d7e4",
+                "6dfa5cbc-4543-461a-b8ce-1a195227e069",
+                "87dc1137-9208-4160-b67e-6a65f7cac0bc"
+            ]
+        }
+    ]
+}

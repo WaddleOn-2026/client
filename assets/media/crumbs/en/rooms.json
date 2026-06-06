@@ -31,6 +31,12 @@
         "x": 1120,
         "y": 640
     },
+        "122": {
+        "key": "School",
+        "path": "school/School",
+        "x": 380,
+        "y": 720
+    },
     "130": {
         "key": "Shop",
         "path": "shop/Shop",

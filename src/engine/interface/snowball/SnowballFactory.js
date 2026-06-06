@@ -31,6 +31,8 @@ export default class SnowballFactory {
             delay: 833,
             callback: () => this.addTween(ball, x, y)
         })
+
+        this.world.room.onSnowballStart(ball, x, y, ball.penguin)
     }
 
     removeOldestBall() {
@@ -42,8 +44,9 @@ export default class SnowballFactory {
     }
 
     createBall(penguin) {
-        let ball = this.world.room.add.image(penguin.x, penguin.y + this.startHeight, 'main', 'snowball/ball')
-        ball.shadow = this.world.room.add.image(penguin.x, penguin.y, 'main', 'snowball/shadow')
+        let ball = this.world.room.add.sprite(penguin.x, penguin.y + this.startHeight, 'main', 'snowball/ball')
+        ball.shadow = this.world.room.add.sprite(penguin.x, penguin.y, 'main', 'snowball/shadow')
+        ball.penguin = penguin
 
         ball.visible = false
         ball.shadow.visible = false

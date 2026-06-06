@@ -1,0 +1,58 @@
+{
+    "section1": {
+        "files": [
+            {
+                "type": "multiatlas",
+                "url": "assets/media/rooms/school/school.json",
+                "path": "assets/media/rooms/school",
+                "key": "school"
+            },
+            {
+                "url": "assets/media/rooms/school/school-anims.json",
+                "type": "animation",
+                "key": "school-anims"
+            },
+            {
+                "url": "assets/media/rooms/school/school-physics.json",
+                "type": "json",
+                "key": "school-physics"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/school/sfx_DoorClose.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_DoorClose"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/school/sfx_DoorOpen.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_DoorOpen"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/school/sfx_LockerClose.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_LockerClose"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/school/sfx_LockerOpen.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_LockerOpen"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

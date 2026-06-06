@@ -1,0 +1,142 @@
+{
+    "anims": [
+        {
+            "key": "paper",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "school",
+                    "frame": "Symbol_70001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_70002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_70003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_70004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_70005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_70006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_70007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_70008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_70009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_70010",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "pizza",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "school",
+                    "frame": "Symbol_100001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_100002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_100003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_100004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_100005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_100006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_100007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "school",
+                    "frame": "Symbol_100008",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        }
+    ],
+    "globalTimeScale": 1,
+    "meta": {
+        "app": "Phaser Editor 2D v3",
+        "contentType": "Phaser v3 Animations"
+    },
+    "settings": {
+        "sourceLang": "JAVA_SCRIPT",
+        "esModule": false,
+        "generateCode": false
+    }
+}
