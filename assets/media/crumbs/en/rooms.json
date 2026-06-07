@@ -151,7 +151,9 @@
         "key": "Forts",
         "path": "forts-new/Forts",
         "x": 960,
-        "y": 610
+        "y": 610,
+        "maxX": 2502,
+        "maxY": 960
     },
     "802": {
         "key": "Rink",
