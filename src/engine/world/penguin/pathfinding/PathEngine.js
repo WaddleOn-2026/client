@@ -4,9 +4,9 @@ export default class PathEngine {
 
     // Valid screen region
     static minX = 30
-    static maxX = 2502
+    static maxX = 1490
     static minY = 30
-    static maxY = 960
+    static maxY = 870
 
     /**
      * Sets a random position for spawning into a room, around the room's default spawn point.
