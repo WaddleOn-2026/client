@@ -188,7 +188,6 @@ export default class Forts extends RoomScene {
 
     create(){
         super.create()
-        this.cameras.main.setBounds(0,0,2502,960)
 
         this.time.addEvent({
             delay: 1000,
@@ -199,8 +198,7 @@ export default class Forts extends RoomScene {
     }
 
     update(){
-        super.update()
-        this.cameras.main.setBounds(0,0,2502,960)
+        this.cameras.main.setBounds(0, 0, 2502, 960)
         this.cameras.main.startFollow(this.world.client.penguin, true)
     }
 

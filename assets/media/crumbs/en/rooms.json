@@ -152,8 +152,8 @@
         "path": "forts-new/Forts",
         "x": 960,
         "y": 610,
-        "maxX": 2502,
-        "maxY": 960
+        "maxX": 2472,
+        "maxY": 870
     },
     "802": {
         "key": "Rink",
@@ -183,7 +183,9 @@
         "key": "Cave",
         "path": "cave/Cave",
         "x": 780,
-        "y": 700
+        "y": 700,
+        "maxX": 1690,
+        "maxY": 950
     },
     "807": {
         "key": "Shack",
