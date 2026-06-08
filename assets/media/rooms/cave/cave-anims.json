@@ -1,0 +1,1046 @@
+{
+    "anims": [
+        {
+            "key": "locker_open",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0021",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "locker_close",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker0041",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "locker1_open",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10021",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "locker1_close",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker10041",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "locker2_open",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20021",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "locker2_close",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker20041",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "locker3_open",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30021",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "locker3_close",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "cave",
+                    "frame": "locker/locker30041",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        }
+    ],
+    "globalTimeScale": 1,
+    "meta": {
+        "app": "Phaser Editor 2D v3",
+        "contentType": "Phaser v3 Animations"
+    },
+    "settings": {
+        "sourceLang": "JAVA_SCRIPT",
+        "esModule": false,
+        "generateCode": false
+    }
+}
