@@ -16,6 +16,83 @@
                 "url": "assets/media/rooms/plaza/plaza-physics.json",
                 "type": "json",
                 "key": "plaza-physics"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/plaza/sounds/sfx_CaveClose.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_CaveClose"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/plaza/sounds/sfx_CaveOpen.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_CaveOpen"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/plaza/sounds/sfx_HotelDoorClose.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_HotelDoorClose"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/plaza/sounds/sfx_HotelDoorOpen.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_HotelDoorOpen"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/plaza/sounds/sfx_PetDoorClose.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_PetDoorClose"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/plaza/sounds/sfx_PetDoorOpen.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_PetDoorOpen"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/plaza/sounds/sfx_PizzaDoorClose.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_PizzaDoorClose"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/plaza/sounds/sfx_PizzaDoorOpen.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_PizzaDoorOpen"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/plaza/sounds/sfx_puffleCannon.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_puffleCannon"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/plaza/sounds/sfx_StageDoorClose.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_StageDoorClose"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/plaza/sounds/sfx_StageDoorOpen.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_StageDoorOpen"
             }
         ]
     },
