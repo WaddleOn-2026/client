@@ -25,11 +25,15 @@ export default class Forts extends RoomScene {
 
 
         /* START-USER-CTR-CODE */
+
         this.roomTriggers = {
             'town': () => this.triggerRoom(100, 1240, 660),
             'rink': () => this.triggerRoom(802, 780, 340),
             'plaza': () => this.triggerRoom(300, 340, 660)
         }
+
+        this.music = 'Party_In_My_Iggy_Instrumental'
+        
         /* END-USER-CTR-CODE */
     }
 
