@@ -283,6 +283,8 @@
                 "MoveTo"
             ],
             "Button.spriteName": "hotel",
+            "Button.hoverCallback": "() => this.soundManager.play('sfx_HotelDoorOpen')",
+            "Button.hoverOutCallback": "() => this.soundManager.play('sfx_HotelDoorClose')",
             "Button.activeFrame": false,
             "MoveTo.x": "780",
             "MoveTo.y": "480",
@@ -302,6 +304,8 @@
                 "MoveTo"
             ],
             "Button.spriteName": "mall",
+            "Button.hoverCallback": "() => this.soundManager.play('sfx_StageDoorOpen')",
+            "Button.hoverOutCallback": "() => this.soundManager.play('sfx_StageDoorClose')",
             "Button.activeFrame": false,
             "MoveTo.x": "1055",
             "MoveTo.y": "470",
@@ -321,6 +325,8 @@
                 "MoveTo"
             ],
             "Button.spriteName": "pet",
+            "Button.hoverCallback": "() => this.soundManager.play('sfx_PetDoorOpen')",
+            "Button.hoverOutCallback": "() => this.soundManager.play('sfx_PetDoorOpen')",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
             "MoveTo.x": "530",
@@ -341,6 +347,8 @@
                 "MoveTo"
             ],
             "Button.spriteName": "pizza",
+            "Button.hoverCallback": "() => this.soundManager.play('sfx_PizzaDoorOpen')",
+            "Button.hoverOutCallback": "() => this.soundManager.play('sfx_PizzaDoorClose')",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
             "MoveTo.x": "1355",

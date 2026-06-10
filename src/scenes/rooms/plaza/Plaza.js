@@ -43,6 +43,8 @@ export default class Plaza extends RoomScene {
             'park': null, // 670, 290
         }
 
+        this.music = 'Tundrafluff'
+
         /* END-USER-CTR-CODE */
     }
 
@@ -252,6 +254,8 @@ export default class Plaza extends RoomScene {
         // hotel (components)
         const hotelButton = new Button(hotel);
         hotelButton.spriteName = "hotel";
+        hotelButton.hoverCallback = () => this.soundManager.play('sfx_HotelDoorOpen');
+        hotelButton.hoverOutCallback = () => this.soundManager.play('sfx_HotelDoorClose');
         hotelButton.activeFrame = false;
         const hotelMoveTo = new MoveTo(hotel);
         hotelMoveTo.x = 780;
@@ -260,6 +264,8 @@ export default class Plaza extends RoomScene {
         // mall (components)
         const mallButton = new Button(mall);
         mallButton.spriteName = "mall";
+        mallButton.hoverCallback = () => this.soundManager.play('sfx_StageDoorOpen');
+        mallButton.hoverOutCallback = () => this.soundManager.play('sfx_StageDoorClose');
         mallButton.activeFrame = false;
         const mallMoveTo = new MoveTo(mall);
         mallMoveTo.x = 1055;
@@ -268,6 +274,8 @@ export default class Plaza extends RoomScene {
         // pet (components)
         const petButton = new Button(pet);
         petButton.spriteName = "pet";
+        petButton.hoverCallback = () => this.soundManager.play('sfx_PetDoorOpen');
+        petButton.hoverOutCallback = () => this.soundManager.play('sfx_PetDoorOpen');
         petButton.activeFrame = false;
         petButton.pixelPerfect = true;
         const petMoveTo = new MoveTo(pet);
@@ -277,6 +285,8 @@ export default class Plaza extends RoomScene {
         // pizza (components)
         const pizzaButton = new Button(pizza);
         pizzaButton.spriteName = "pizza";
+        pizzaButton.hoverCallback = () => this.soundManager.play('sfx_PizzaDoorOpen');
+        pizzaButton.hoverOutCallback = () => this.soundManager.play('sfx_PizzaDoorClose');
         pizzaButton.activeFrame = false;
         pizzaButton.pixelPerfect = true;
         const pizzaMoveTo = new MoveTo(pizza);
@@ -362,13 +372,16 @@ export default class Plaza extends RoomScene {
         this.cannon.__Animation.play();
         this.cannon_smoke.__Animation.play();
         this.cannon_puffle.__Animation.play();
+        this.soundManager.play('sfx_puffleCannon');
     }
 
     onManholeOver() {
+        this.soundManager.play('sfx_CaveOpen');
         this.manhole.play('manhole_open');
     }
 
     onManholeOut() {
+        this.soundManager.play('sfx_CaveClose');
         this.manhole.play('manhole_close');
     }
 
