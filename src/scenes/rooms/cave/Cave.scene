@@ -330,6 +330,8 @@
                 "MoveTo"
             ],
             "Button.spriteName": "boiler",
+            "Button.hoverCallback": "() => this.soundManager.play('sfx_DoorBoilerOpen')",
+            "Button.hoverOutCallback": "() => this.soundManager.play('sfx_DoorBoilerClose')",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
             "MoveTo.x": "115",

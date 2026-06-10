@@ -16,6 +16,34 @@
                 "url": "assets/media/rooms/cave/cave-physics.json",
                 "type": "json",
                 "key": "cave-physics"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/cave/sounds/sfx_DoorBoilerClose.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_DoorBoilerClose"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/cave/sounds/sfx_DoorBoilerOpen.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_DoorBoilerOpen"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/cave/sounds/sfx_LockerClose.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_LockerClose"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/cave/sounds/sfx_LockerOpen.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_LockerOpen"
             }
         ]
     },

@@ -36,6 +36,8 @@ export default class Cave extends RoomScene {
             'mine': () => this.triggerRoom(808, 308, 554)
         }
 
+        this.music = 'Sneak_Peek_Theme'
+
         /* END-USER-CTR-CODE */
     }
 
@@ -320,6 +322,8 @@ export default class Cave extends RoomScene {
         // boiler (components)
         const boilerButton = new Button(boiler);
         boilerButton.spriteName = "boiler";
+        boilerButton.hoverCallback = () => this.soundManager.play('sfx_DoorBoilerOpen');
+        boilerButton.hoverOutCallback = () => this.soundManager.play('sfx_DoorBoilerClose');
         boilerButton.activeFrame = false;
         boilerButton.pixelPerfect = true;
         const boilerMoveTo = new MoveTo(boiler);
@@ -458,10 +462,12 @@ export default class Cave extends RoomScene {
 
     onLockerOver(locker = "") {
         this[`locker${locker}`].play(`locker${locker}_open`);
+        this.soundManager.play('sfx_LockerOpen');
     }
 
     onLockerOut(locker = "") {
         this[`locker${locker}`].play(`locker${locker}_close`);
+        this.soundManager.play('sfx_LockerClose');
     }
 
     onZoneClick() {
