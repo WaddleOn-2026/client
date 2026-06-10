@@ -1,10 +1,10 @@
 {
     "100": {
         "key": "Town",
-        "path": "_towntest/Town",
+        "path": "town/Town",
         "x": 760,
         "y": 660,
-        "maxX": 1790,
+        "maxX": 1776,
         "maxY": 1210
     },
     "110": {

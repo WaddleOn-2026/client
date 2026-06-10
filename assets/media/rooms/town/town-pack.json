@@ -2,6 +2,48 @@
     "section1": {
         "files": [
             {
+                "url": [
+                    "assets/media/rooms/town/sounds/sfx_DoorCoffeeClose.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_DoorCoffeeClose"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/town/sounds/sfx_DoorCoffeeOpen.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_DoorCoffeeOpen"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/town/sounds/sfx_DoorDanceClose.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_DoorDanceClose"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/town/sounds/sfx_DoorDanceOpen.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_DoorDanceOpen"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/town/sounds/sfx_DoorShopClose.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_DoorShopClose"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/town/sounds/sfx_DoorShopOpen.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_DoorShopOpen"
+            },
+            {
                 "type": "multiatlas",
                 "url": "assets/media/rooms/town/town.json",
                 "path": "assets/media/rooms/town",

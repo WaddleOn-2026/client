@@ -6,43 +6,43 @@
             "frames": [
                 {
                     "key": "town",
-                    "frame": "dance_door0001",
+                    "frame": "dance/dance0001",
                     "duration": 0,
                     "keyframe": false
                 },
                 {
                     "key": "town",
-                    "frame": "dance_door0002",
+                    "frame": "dance/dance0002",
                     "duration": 0,
                     "keyframe": false
                 },
                 {
                     "key": "town",
-                    "frame": "dance_door0003",
+                    "frame": "dance/dance0003",
                     "duration": 0,
                     "keyframe": false
                 },
                 {
                     "key": "town",
-                    "frame": "dance_door0004",
+                    "frame": "dance/dance0004",
                     "duration": 0,
                     "keyframe": false
                 },
                 {
                     "key": "town",
-                    "frame": "dance_door0005",
+                    "frame": "dance/dance0005",
                     "duration": 0,
                     "keyframe": false
                 },
                 {
                     "key": "town",
-                    "frame": "dance_door0006",
+                    "frame": "dance/dance0006",
                     "duration": 0,
                     "keyframe": false
                 },
                 {
                     "key": "town",
-                    "frame": "dance_door0007",
+                    "frame": "dance/dance0007",
                     "duration": 0,
                     "keyframe": false
                 }
@@ -57,55 +57,55 @@
             "frames": [
                 {
                     "key": "town",
-                    "frame": "dance_door0008",
+                    "frame": "dance/dance0008",
                     "duration": 0,
                     "keyframe": false
                 },
                 {
                     "key": "town",
-                    "frame": "dance_door0009",
+                    "frame": "dance/dance0009",
                     "duration": 0,
                     "keyframe": false
                 },
                 {
                     "key": "town",
-                    "frame": "dance_door0010",
+                    "frame": "dance/dance0010",
                     "duration": 0,
                     "keyframe": false
                 },
                 {
                     "key": "town",
-                    "frame": "dance_door0011",
+                    "frame": "dance/dance0011",
                     "duration": 0,
                     "keyframe": false
                 },
                 {
                     "key": "town",
-                    "frame": "dance_door0012",
+                    "frame": "dance/dance0012",
                     "duration": 0,
                     "keyframe": false
                 },
                 {
                     "key": "town",
-                    "frame": "dance_door0013",
+                    "frame": "dance/dance0013",
                     "duration": 0,
                     "keyframe": false
                 },
                 {
                     "key": "town",
-                    "frame": "dance_door0014",
+                    "frame": "dance/dance0014",
                     "duration": 0,
                     "keyframe": false
                 },
                 {
                     "key": "town",
-                    "frame": "dance_door0015",
+                    "frame": "dance/dance0015",
                     "duration": 0,
                     "keyframe": false
                 },
                 {
                     "key": "town",
-                    "frame": "dance_door0016",
+                    "frame": "dance/dance0016",
                     "duration": 0,
                     "keyframe": false
                 }
