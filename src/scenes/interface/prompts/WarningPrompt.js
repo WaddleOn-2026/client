@@ -21,14 +21,14 @@ export default class WarningPrompt extends BaseContainer {
         const warn_bg = scene.add.image(0, 0, "prompt", "warn-bg");
         this.add(warn_bg);
 
-        // error_button
-        const error_button = scene.add.image(0, 231, "prompt", "error-button");
-        this.add(error_button);
+        // warn_button
+        const warn_button = scene.add.image(0, 221, "prompt", "warn-button");
+        this.add(warn_button);
 
         // text_2
-        const text_2 = scene.add.text(-328, 212, "", {});
+        const text_2 = scene.add.text(-328, 198, "", {});
         text_2.text = "Rules";
-        text_2.setStyle({ "align": "center", "fixedWidth": 655, "fontFamily": "Burbank Small", "fontSize": "34px", "fontStyle": "bold" });
+        text_2.setStyle({ "align": "center", "fixedWidth": 655, "fontFamily": "Burbank Small", "fontSize": "40px", "fontStyle": "bold" });
         this.add(text_2);
 
         // warn_icon
@@ -50,10 +50,10 @@ export default class WarningPrompt extends BaseContainer {
         // block (components)
         new Interactive(block);
 
-        // error_button (components)
-        const error_buttonButton = new Button(error_button);
-        error_buttonButton.spriteName = "error-button";
-        error_buttonButton.callback = () => this.onRulesClick();
+        // warn_button (components)
+        const warn_buttonButton = new Button(warn_button);
+        warn_buttonButton.spriteName = "warn-button";
+        warn_buttonButton.callback = () => this.onRulesClick();
 
         /* START-USER-CTR-CODE */
         /* END-USER-CTR-CODE */

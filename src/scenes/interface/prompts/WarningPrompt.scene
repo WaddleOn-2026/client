@@ -45,30 +45,30 @@
                 },
                 {
                     "type": "Image",
-                    "id": "bac440ae-ba57-4f45-bcd9-eea767376bdd",
-                    "label": "error_button",
+                    "id": "0329ce48-1530-4f24-b87a-6965e19e6291",
+                    "label": "warn_button",
                     "components": [
                         "Button"
                     ],
-                    "Button.spriteName": "error-button",
+                    "Button.spriteName": "warn-button",
                     "Button.callback": "() => this.onRulesClick()",
                     "texture": {
                         "key": "prompt",
-                        "frame": "error-button"
+                        "frame": "warn-button"
                     },
-                    "y": 231
+                    "y": 221
                 },
                 {
                     "type": "Text",
                     "id": "fdd10c16-9b4d-4189-a4ff-fc61505607d4",
                     "label": "text_2",
                     "x": -328,
-                    "y": 212,
+                    "y": 198,
                     "text": "Rules",
                     "fixedWidth": 655,
                     "align": "center",
                     "fontFamily": "Burbank Small",
-                    "fontSize": "34px",
+                    "fontSize": "40px",
                     "fontStyle": "bold"
                 },
                 {
