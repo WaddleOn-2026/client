@@ -38,11 +38,11 @@ export default class FourTable3 extends Phaser.GameObjects.Container {
         this.add(done1);
 
         // seat2
-        const seat2 = new SeatPoint(scene, 29.986197652200644, -54.031385849754656);
+        const seat2 = new SeatPoint(scene, 35, -35);
         this.add(seat2);
 
         // seat1
-        const seat1 = new SeatPoint(scene, -99.01380234779936, -1.0313858497546562);
+        const seat1 = new SeatPoint(scene, -119, 28);
         this.add(seat1);
 
         // game (components)
@@ -56,11 +56,11 @@ export default class FourTable3 extends Phaser.GameObjects.Container {
         gameShowHint.text = "four_hint";
 
         // seat2 (prefab fields)
-        seat2.sitFrame = 20;
+        seat2.sitFrame = 18;
         seat2.donePoint = done2;
 
         // seat1 (prefab fields)
-        seat1.sitFrame = 24;
+        seat1.sitFrame = 22;
         seat1.donePoint = done1;
 
         this.game = game;

@@ -90,10 +90,10 @@
                     ],
                     "label": "seat2",
                     "scope": "CLASS",
-                    "sitFrame": 20,
+                    "sitFrame": 18,
                     "donePoint": "done2",
-                    "x": 29.986197652200644,
-                    "y": -54.031385849754656
+                    "x": 35,
+                    "y": -35
                 },
                 {
                     "prefabId": "3d402c83-0ef8-4993-bf56-3e076074ec9e",
@@ -106,10 +106,10 @@
                     ],
                     "label": "seat1",
                     "scope": "CLASS",
-                    "sitFrame": 24,
+                    "sitFrame": 22,
                     "donePoint": "done1",
-                    "x": -99.01380234779936,
-                    "y": -1.0313858497546562
+                    "x": -119,
+                    "y": 28
                 }
             ]
         }

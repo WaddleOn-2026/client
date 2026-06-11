@@ -42,7 +42,7 @@ export default class FourTable1 extends Phaser.GameObjects.Container {
         this.add(seat2);
 
         // seat1
-        const seat1 = new SeatPoint(scene, 46.44934785541943, -40.952558288148055);
+        const seat1 = new SeatPoint(scene, 60, -24);
         this.add(seat1);
 
         // game (components)

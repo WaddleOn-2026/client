@@ -89,7 +89,7 @@
                     ],
                     "label": "seat2",
                     "scope": "CLASS",
-                    "sitFrame": 18,
+                    "sitFrame": 20,
                     "donePoint": "done2",
                     "x": 93.719689033559,
                     "y": 34.27822978674345
@@ -105,7 +105,7 @@
                     ],
                     "label": "seat1",
                     "scope": "CLASS",
-                    "sitFrame": 22,
+                    "sitFrame": 24,
                     "donePoint": "done1",
                     "x": -47.28031096644099,
                     "y": -41.72177021325655

@@ -55,11 +55,11 @@ export default class FourTable2 extends Phaser.GameObjects.Container {
         gameShowHint.text = "four_hint";
 
         // seat2 (prefab fields)
-        seat2.sitFrame = 18;
+        seat2.sitFrame = 20;
         seat2.donePoint = done2;
 
         // seat1 (prefab fields)
-        seat1.sitFrame = 22;
+        seat1.sitFrame = 24;
         seat1.donePoint = done1;
 
         this.game = game;
