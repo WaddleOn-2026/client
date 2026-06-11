@@ -1,0 +1,119 @@
+{
+    "id": "89bbe2bd-a4d4-49c8-b1af-f05ac625e56e",
+    "sceneType": "PREFAB",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "superClassName": "BaseContainer",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "dba60326-45d5-46df-b862-8fd72fb7aad1",
+            "label": "container_1",
+            "x": 760,
+            "y": 480,
+            "visible": false,
+            "list": [
+                {
+                    "type": "Rectangle",
+                    "id": "eeb234fb-e5f3-4496-8995-6bd278c54b3e",
+                    "label": "block",
+                    "components": [
+                        "Interactive"
+                    ],
+                    "isFilled": true,
+                    "fillColor": "#000000",
+                    "fillAlpha": 0.4,
+                    "width": 1520,
+                    "height": 960
+                },
+                {
+                    "type": "Image",
+                    "id": "2a8167bc-4060-4458-9cf8-572bd4b19df5",
+                    "label": "warn_bg",
+                    "texture": {
+                        "key": "prompt",
+                        "frame": "warn-bg"
+                    }
+                },
+                {
+                    "type": "Image",
+                    "id": "bac440ae-ba57-4f45-bcd9-eea767376bdd",
+                    "label": "error_button",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "error-button",
+                    "Button.callback": "() => this.onRulesClick()",
+                    "texture": {
+                        "key": "prompt",
+                        "frame": "error-button"
+                    },
+                    "y": 231
+                },
+                {
+                    "type": "Text",
+                    "id": "fdd10c16-9b4d-4189-a4ff-fc61505607d4",
+                    "label": "text_2",
+                    "x": -328,
+                    "y": 212,
+                    "text": "Rules",
+                    "fixedWidth": 655,
+                    "align": "center",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "34px",
+                    "fontStyle": "bold"
+                },
+                {
+                    "type": "Image",
+                    "id": "1f858265-a976-455d-817e-63ae98827cf1",
+                    "label": "warn_icon",
+                    "texture": {
+                        "key": "prompt",
+                        "frame": "warn-icon"
+                    },
+                    "y": -196
+                },
+                {
+                    "type": "Text",
+                    "id": "17f1684f-4b1d-4a6a-b45b-da045cb402a1",
+                    "label": "text_1",
+                    "x": -328,
+                    "y": -80,
+                    "text": "Oops! You used a rude or\ninappropiate word.",
+                    "fixedWidth": 655,
+                    "align": "center",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "34px",
+                    "fontStyle": "bold"
+                },
+                {
+                    "type": "Text",
+                    "id": "4c3b0fb5-ec5d-4696-ada2-c890319db1d6",
+                    "label": "text",
+                    "x": -328,
+                    "y": 25,
+                    "text": "If you break a Club Penguin Infinite\nrule again, you may be banned.",
+                    "fixedWidth": 655,
+                    "align": "center",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "34px"
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

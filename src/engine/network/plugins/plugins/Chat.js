@@ -10,7 +10,8 @@ export default class Chat extends Plugin {
             'send_safe': this.sendSafe,
             'send_emote': this.sendEmote,
             'send_joke': this.sendJoke,
-            'send_tour': this.sendTour
+            'send_tour': this.sendTour,
+            'send_warning': this.sendWarning,
         }
     }
 
@@ -47,6 +48,10 @@ export default class Chat extends Plugin {
         if (this.world.room.isReady) {
             this.interface.showTourMessage(args.id, args.roomId)
         }
+    }
+
+    sendWarning() {
+        this.interface.prompt.showWarning()
     }
 
 }
