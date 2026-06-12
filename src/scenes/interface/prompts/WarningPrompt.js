@@ -37,7 +37,7 @@ export default class WarningPrompt extends BaseContainer {
 
         // text_1
         const text_1 = scene.add.text(-328, -80, "", {});
-        text_1.text = "Oops! You used a rude or\ninappropiate word.";
+        text_1.text = "Oops! You used a rude or\ninappropriate word.";
         text_1.setStyle({ "align": "center", "fixedWidth": 655, "fontFamily": "Burbank Small", "fontSize": "34px", "fontStyle": "bold" });
         this.add(text_1);
 
