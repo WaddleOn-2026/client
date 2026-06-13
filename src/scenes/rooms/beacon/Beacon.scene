@@ -162,6 +162,7 @@
             "components": [
                 "SimpleButton"
             ],
+            "SimpleButton.callback": "() => this.openTelescope()",
             "SimpleButton.pixelPerfect": true,
             "texture": {
                 "key": "beacon",

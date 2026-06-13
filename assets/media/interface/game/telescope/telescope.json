@@ -1,0 +1,1700 @@
+{
+	"textures": [
+		{
+			"image": "telescope.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1522,
+				"h": 1779
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "front",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1520,
+						"h": 960
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1520,
+						"h": 960
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 1520,
+						"h": 960
+					}
+				},
+				{
+					"filename": "bg",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 816,
+						"h": 815
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 816,
+						"h": 815
+					},
+					"frame": {
+						"x": 1,
+						"y": 963,
+						"w": 816,
+						"h": 815
+					}
+				},
+				{
+					"filename": "close-active",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 56,
+						"h": 56
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 56,
+						"h": 56
+					},
+					"frame": {
+						"x": 819,
+						"y": 963,
+						"w": 56,
+						"h": 56
+					}
+				},
+				{
+					"filename": "close-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 56,
+						"h": 56
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 56,
+						"h": 56
+					},
+					"frame": {
+						"x": 877,
+						"y": 963,
+						"w": 56,
+						"h": 56
+					}
+				},
+				{
+					"filename": "close",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 56,
+						"h": 56
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 56,
+						"h": 56
+					},
+					"frame": {
+						"x": 935,
+						"y": 963,
+						"w": 56,
+						"h": 56
+					}
+				},
+				{
+					"filename": "water/water0002",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 993,
+						"y": 963,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0048",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 993,
+						"y": 963,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0003",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 993,
+						"y": 969,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0046",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 993,
+						"y": 969,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0004",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 993,
+						"y": 975,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0005",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 993,
+						"y": 981,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0006",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 993,
+						"y": 987,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0007",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 993,
+						"y": 993,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0039",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 993,
+						"y": 993,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0008",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 993,
+						"y": 999,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0009",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 993,
+						"y": 1005,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0010",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 993,
+						"y": 1011,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0011",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 993,
+						"y": 1017,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0012",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 819,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0013",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 829,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0014",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 839,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0015",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 849,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0016",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 859,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0017",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 869,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0018",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 879,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0019",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 889,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0020",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 899,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0026",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 899,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0021",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 909,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0022",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 919,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0023",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 929,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0024",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 939,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0025",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 939,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0027",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 949,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0028",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 959,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0029",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 969,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0030",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 979,
+						"y": 1021,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0031",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 989,
+						"y": 1023,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0032",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 819,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0033",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 829,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0034",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 839,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0035",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 849,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0036",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 859,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0037",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 869,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0038",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 879,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0040",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 889,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0041",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 899,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0042",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 909,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0043",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 919,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0044",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 929,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0045",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 939,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0047",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 949,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0049",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 4
+					},
+					"frame": {
+						"x": 959,
+						"y": 1027,
+						"w": 8,
+						"h": 4
+					}
+				},
+				{
+					"filename": "water/water0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0050",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0051",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0052",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0053",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0054",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0055",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0056",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0057",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0058",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0059",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0060",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0061",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0062",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0063",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0064",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0065",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0066",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0067",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0068",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0069",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0070",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0071",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0072",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0073",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0074",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "water/water0075",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 8,
+						"h": 4
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 969,
+						"y": 1027,
+						"w": 3,
+						"h": 3
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:1a9a92ed7fdaaf2452b7bc2dfa858ad3:4309a4266f2da3ac16e6022f0c2fdd4f:fa4547d68847b517d6e38b520d2ba34e$"
+	}
+}

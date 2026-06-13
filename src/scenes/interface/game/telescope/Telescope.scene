@@ -1,0 +1,111 @@
+{
+    "id": "242acee3-68e4-4da4-a84a-70e1a30d24d4",
+    "sceneType": "PREFAB",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "BaseDynamicWidget",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "eee9eae3-0b69-4f0f-b3f9-779118ae7d3b",
+            "label": "container_1",
+            "list": [
+                {
+                    "type": "Rectangle",
+                    "id": "b8f2b9d3-8684-483b-81a1-b0ca645980ef",
+                    "label": "block",
+                    "components": [
+                        "Interactive"
+                    ],
+                    "originX": 0,
+                    "originY": 0,
+                    "isFilled": true,
+                    "fillColor": "#000000",
+                    "fillAlpha": 0,
+                    "width": 1520,
+                    "height": 960
+                },
+                {
+                    "type": "Image",
+                    "id": "fc290965-fd7d-4d52-a987-4486406a5b35",
+                    "label": "bg",
+                    "texture": {
+                        "key": "telescope",
+                        "frame": "bg"
+                    },
+                    "x": 760,
+                    "y": 454
+                },
+                {
+                    "type": "Sprite",
+                    "id": "f2f903c1-a6b5-4622-8e93-4eaa667b13a8",
+                    "label": "water",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "water/water",
+                    "Animation.end": 75,
+                    "texture": {
+                        "key": "telescope",
+                        "frame": "water/water0001"
+                    },
+                    "x": 753,
+                    "y": 375,
+                    "visible": false
+                },
+                {
+                    "type": "Image",
+                    "id": "c9ab6c34-8163-4539-a9be-91f074547d0e",
+                    "label": "front",
+                    "texture": {
+                        "key": "telescope",
+                        "frame": "front"
+                    },
+                    "x": 760,
+                    "y": 480
+                },
+                {
+                    "type": "Image",
+                    "id": "7627be2d-2f56-4ddb-9615-ef8bfaf7485f",
+                    "label": "close",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "close",
+                    "Button.callback": "() => this.close()",
+                    "texture": {
+                        "key": "telescope",
+                        "frame": "close"
+                    },
+                    "x": 1162,
+                    "y": 107
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    },
+    "lists": [
+        {
+            "id": "6273162b-6ca6-4455-88ff-af03ac0cf8ac",
+            "label": "water_effects",
+            "objectIds": [
+                "f2f903c1-a6b5-4622-8e93-4eaa667b13a8"
+            ]
+        }
+    ]
+}

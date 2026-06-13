@@ -28,7 +28,7 @@ export default class Beacon extends RoomScene {
 
 		this.roomTriggers = {
             'light': () => this.triggerRoom(410, 1360, 730),
-            'telescope': null,
+            'telescope': () => this.openTelescope(),
             'jetpack': () => this.triggerGame(906)
         }
 
@@ -119,6 +119,7 @@ export default class Beacon extends RoomScene {
 
 		// telescope (components)
 		const telescopeSimpleButton = new SimpleButton(telescope);
+		telescopeSimpleButton.callback = () => this.openTelescope();
 		telescopeSimpleButton.pixelPerfect = true;
 
 		this.bg = bg;
@@ -135,13 +136,20 @@ export default class Beacon extends RoomScene {
 
 	/* START-USER-CODE */
 
+	openTelescope() {
+		this.interface.loadWidget("Telescope")
+	}
+
 	changeSwitch() {
 		const on = this.switchMode !== 'on'
+
 		this.switchMode = on ? 'on' : 'off'
 		this.switch_light.play(on ? 'switch_on' : 'switch_off')
+
 		this.light_on.setFrame(on ? 'light_on' : 'light_bottom_off')
 		this.light_front_on.setFrame(on ? 'light_front_on' : 'light_front_off')
 		this.bg.setFrame(on ? 'bg' : 'bg_off')
+
 		this.light_off.visible = !on
 		this.light_front.visible = !on
 		on ? this.light_off.__Animation.stop() : this.light_off.__Animation.play()
