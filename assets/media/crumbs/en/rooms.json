@@ -117,6 +117,12 @@
         "x": 760,
         "y": 680
     },
+    "340": {
+        "key": "Mall",
+        "path": "mall/Mall",
+        "x": 310,
+        "y": 734
+    },
     "400": {
         "key": "Beach",
         "path": "beach/Beach",

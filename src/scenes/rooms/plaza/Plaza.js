@@ -36,7 +36,7 @@ export default class Plaza extends RoomScene {
             'forts': () => this.triggerRoom(801, 1310, 470),
             'pet': () => this.triggerRoom(310, 760, 420),
             'cave': () => this.triggerRoom(806, 1180, 614),
-            'mall': null, // 210, 660
+            'mall': () => this.triggerRoom(340, 300, 740), // 210, 660
             'pizza': () => this.triggerRoom(330, 730, 390),
             'forest': () => this.triggerRoom(809, 270, 430),
             'hotel': null, // 760, 420
