@@ -213,6 +213,7 @@ export default class Cove extends RoomScene {
         // binoculars (components)
         const binocularsButton = new Button(binoculars);
         binocularsButton.spriteName = "binoculars";
+        binocularsButton.callback = () => this.onBinocularsClick();
         binocularsButton.activeFrame = false;
 
         // fire (components)
@@ -246,6 +247,10 @@ export default class Cove extends RoomScene {
 
 
     /* START-USER-CODE */
+
+    onBinocularsClick() {
+        this.interface.loadWidget("Binoculars");
+    }
 
     openCoveCatalog() {
         this.interface.loadWidget("CoveCatalog");

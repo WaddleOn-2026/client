@@ -1,0 +1,249 @@
+{
+    "id": "f6d66ee4-40e4-4df6-b999-03e149178599",
+    "sceneType": "PREFAB",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "BaseDynamicWidget",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "94b4edde-832d-45e5-8fa6-1cc95802dfbf",
+            "label": "container_1",
+            "list": [
+                {
+                    "type": "Rectangle",
+                    "id": "1bc275b5-61d1-44b4-89eb-625781e56d1e",
+                    "label": "block",
+                    "components": [
+                        "Interactive"
+                    ],
+                    "originX": 0,
+                    "originY": 0,
+                    "isFilled": true,
+                    "fillColor": "#000000",
+                    "fillAlpha": 0,
+                    "width": 1520,
+                    "height": 960
+                },
+                {
+                    "type": "Image",
+                    "id": "1a383403-b218-4589-b246-2ee63d233dac",
+                    "label": "bg",
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "bg"
+                    },
+                    "x": 720,
+                    "y": 483
+                },
+                {
+                    "type": "Sprite",
+                    "id": "78c10379-68e0-408b-9693-045a62341f45",
+                    "label": "water",
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "water/water0001"
+                    },
+                    "x": 389,
+                    "y": 433
+                },
+                {
+                    "type": "Sprite",
+                    "id": "49b44d46-12d4-4188-a5a4-b6fd0f325f9a",
+                    "label": "water1",
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "water/water10001"
+                    },
+                    "x": 359,
+                    "y": 423
+                },
+                {
+                    "type": "Sprite",
+                    "id": "22dc9eff-0816-4e92-b26e-e29ffed8393c",
+                    "label": "water_1",
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "water/water0001"
+                    },
+                    "x": 496,
+                    "y": 432
+                },
+                {
+                    "type": "Sprite",
+                    "id": "4049801a-7a78-467c-a0d6-d203f83ce064",
+                    "label": "water_2",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "water/water",
+                    "Animation.end": 42,
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "water/water0001"
+                    },
+                    "x": 512,
+                    "y": 419
+                },
+                {
+                    "type": "Sprite",
+                    "id": "a0b90fd1-cd2b-44c6-92a4-ddfc861fd2cc",
+                    "label": "water_3",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "water/water1",
+                    "Animation.end": 18,
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "water/water10001"
+                    },
+                    "x": 497,
+                    "y": 415
+                },
+                {
+                    "type": "Sprite",
+                    "id": "a3d38ecb-78de-4afd-8e86-324af5dd456a",
+                    "label": "water_4",
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "water/water0001"
+                    },
+                    "x": 687,
+                    "y": 419,
+                    "angle": 2
+                },
+                {
+                    "type": "Sprite",
+                    "id": "1ad38441-46d2-48fe-8a59-c21123b383ee",
+                    "label": "water_5",
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "water/water0001"
+                    },
+                    "x": 749,
+                    "y": 408,
+                    "angle": 2
+                },
+                {
+                    "type": "Sprite",
+                    "id": "f0850a1a-3d71-43ef-81c1-5702cdf18abe",
+                    "label": "water_6",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "water/water1",
+                    "Animation.end": 18,
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "water/water10001"
+                    },
+                    "x": 794,
+                    "y": 415
+                },
+                {
+                    "type": "Sprite",
+                    "id": "2dd40f50-5244-4338-8a7e-1c75063c30ab",
+                    "label": "water_7",
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "water/water0001"
+                    },
+                    "x": 953,
+                    "y": 411,
+                    "angle": 3
+                },
+                {
+                    "type": "Sprite",
+                    "id": "5fb672eb-c5d4-4f4b-9a87-f73705ece771",
+                    "label": "water_8",
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "water/water0001"
+                    },
+                    "x": 1010,
+                    "y": 426,
+                    "angle": 3
+                },
+                {
+                    "type": "Sprite",
+                    "id": "e04cd0b8-fb07-45aa-965d-bd44e0b59fc8",
+                    "label": "water_9",
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "water/water10001"
+                    },
+                    "x": 1044,
+                    "y": 426
+                },
+                {
+                    "type": "Sprite",
+                    "id": "b01deff8-a956-457b-bdd3-a2842f5200f9",
+                    "label": "water_10",
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "water/water0001"
+                    },
+                    "x": 1167,
+                    "y": 431,
+                    "angle": 7
+                },
+                {
+                    "type": "Sprite",
+                    "id": "deb862e4-11f4-4672-aaac-0bda287cdffe",
+                    "label": "water_11",
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "water/water0001"
+                    },
+                    "x": 1275,
+                    "y": 442,
+                    "angle": 7
+                },
+                {
+                    "type": "Image",
+                    "id": "13245b68-bd63-441e-a5ef-062c6851ceab",
+                    "label": "front",
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "front"
+                    },
+                    "x": 754,
+                    "y": 483
+                },
+                {
+                    "type": "Image",
+                    "id": "7cade04d-0bb8-40ea-88af-7c680d882392",
+                    "label": "close",
+                    "components": [
+                        "Button"
+                    ],
+                    "Button.spriteName": "close",
+                    "Button.callback": "() => this.close()",
+                    "texture": {
+                        "key": "binoculars",
+                        "frame": "close"
+                    },
+                    "x": 1453,
+                    "y": 64
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

@@ -1,0 +1,394 @@
+{
+    "anims": [
+        {
+            "key": "water",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0021",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0031",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0032",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0033",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0034",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0035",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0036",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0037",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0038",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0039",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0040",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0041",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water0042",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "water1",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "binoculars",
+                    "frame": "water/water10018",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        }
+    ],
+    "globalTimeScale": 1,
+    "meta": {
+        "app": "Phaser Editor 2D v3",
+        "contentType": "Phaser v3 Animations"
+    },
+    "settings": {
+        "sourceLang": "JAVA_SCRIPT",
+        "esModule": false,
+        "generateCode": false
+    }
+}

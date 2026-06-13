@@ -155,5 +155,19 @@
             "key": "mtncatalog-pack",
             "url": "assets/media/interface/catalogs/mtn/mtncatalog-pack.json"
         }
+    },
+    "Binoculars": {
+        "path": "interface/game/binoculars/Binoculars",
+        "preload": {
+            "key": "binoculars-pack",
+            "url": "assets/media/interface/game/binoculars/binoculars-pack.json"
+        }
+    },
+    "Telescope": {
+        "path": "interface/game/telescope/Telescope",
+        "preload": {
+            "key": "telescope-pack",
+            "url": "assets/media/interface/game/telescope/telescope-pack.json"
+        }
     }
 }

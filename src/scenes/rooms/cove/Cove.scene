@@ -475,6 +475,7 @@
                 "Button"
             ],
             "Button.spriteName": "binoculars",
+            "Button.callback": "() => this.onBinocularsClick()",
             "Button.activeFrame": false,
             "texture": {
                 "key": "cove",
