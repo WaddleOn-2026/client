@@ -25,4 +25,9 @@ export default class BaseWidget extends BaseContainer {
         return this._floatingLayer
     }
 
+    close() {
+        super.close()
+        this.interface.main.chatInput.pointerEvents = 'auto'
+    }
+
 }

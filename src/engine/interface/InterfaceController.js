@@ -170,6 +170,7 @@ export default class InterfaceController extends BaseScene {
 
     loadWidget(key, floatingLayer = null) {
         this.widgets.loadWidget(key, floatingLayer)
+        this.main.chatInput.pointerEvents = null
     }
 
     removeWidget(widget) {
