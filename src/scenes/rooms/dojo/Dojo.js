@@ -217,7 +217,7 @@ export default class Dojo extends RoomScene {
         exit_hit.fillAlpha = 0.5;
 
         // lists
-        const sort = [fg, light, thing, plant, sensei, instructions, belts];
+        const sort = [fg, light, thing, plant, sensei, instructions, belts, interface_catalogs];
 
         // ninjas (components)
         const ninjasAnimation = new Animation(ninjas);
