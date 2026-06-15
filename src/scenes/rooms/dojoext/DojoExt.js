@@ -76,6 +76,7 @@ export default class DojoExt extends RoomScene {
         // card
         const card = this.add.image(1632.643602434221, 980.7751017182776, "dojoext", "card");
         card.setOrigin(1.8678158593235863, 1.444420478718057);
+        card.visible = false;
 
         // lists
         const sort = [puffle1, puffle, tree, tree1, fg, card];
@@ -102,6 +103,7 @@ export default class DojoExt extends RoomScene {
         // card (components)
         const cardButton = new Button(card);
         cardButton.spriteName = "card";
+        cardButton.callback = () => this.interface.loadWidget('NinjaProgress');
         cardButton.activeFrame = false;
         cardButton.pixelPerfect = true;
 
@@ -121,7 +123,19 @@ export default class DojoExt extends RoomScene {
     create() {
         super.create()
 
-        this.card.visible = this.userHasDeck;
+        if (this.userHasDeck) {
+            this.card.visible = true
+        } else {
+            this.interface.main.showCourtyardSensei()
+        }
+    }
+
+    update() {
+        super.update()
+
+        if (this.userHasDeck) {
+            this.card.visible = true
+        }
     }
 
     /* END-USER-CODE */

@@ -591,6 +591,20 @@
             "label": "mailbook",
             "scope": "CLASS",
             "visible": false
+        },
+        {
+            "prefabId": "5f0b2bd9-8312-4078-9838-fda71a3cc343",
+            "id": "99460263-5add-4d34-b6d8-077b3b0856f1",
+            "unlock": [
+                "x",
+                "y",
+                "visible"
+            ],
+            "label": "courtyardSensei",
+            "scope": "CLASS",
+            "x": 0,
+            "y": 0,
+            "visible": false
         }
     ],
     "plainObjects": [],

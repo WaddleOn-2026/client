@@ -1,0 +1,236 @@
+{
+    "id": "5f0b2bd9-8312-4078-9838-fda71a3cc343",
+    "sceneType": "PREFAB",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "BaseContainer",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "90dd3b06-9ba6-48c9-82cd-04f618486708",
+            "label": "container_1",
+            "list": [
+                {
+                    "type": "Rectangle",
+                    "id": "5f69497b-211c-4556-8f80-2c7bbcb0fb48",
+                    "label": "block",
+                    "components": [
+                        "Interactive"
+                    ],
+                    "originX": 0,
+                    "originY": 0,
+                    "isFilled": true,
+                    "fillColor": "#000000",
+                    "fillAlpha": 0.6,
+                    "width": 1520,
+                    "height": 960
+                },
+                {
+                    "type": "Image",
+                    "id": "7bb319d6-fa53-4e6e-95ce-8dc65e64cc94",
+                    "label": "cards",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "courtyardsensei",
+                        "frame": "cards"
+                    },
+                    "x": 1420,
+                    "y": 878,
+                    "visible": false
+                },
+                {
+                    "type": "Sprite",
+                    "id": "3d9c3d4a-faf9-4e5d-90aa-690fd1e7776f",
+                    "label": "card_effect",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "card_effect/card_effect",
+                    "Animation.end": 14,
+                    "Animation.repeat": 0,
+                    "Animation.autoPlay": false,
+                    "Animation.showOnStart": true,
+                    "Animation.hideOnComplete": true,
+                    "texture": {
+                        "key": "courtyardsensei",
+                        "frame": "card_effect/card_effect0001"
+                    },
+                    "x": 1415,
+                    "y": 833
+                },
+                {
+                    "type": "Container",
+                    "id": "65a5a616-2b23-4a28-bb0c-f29993bae5ff",
+                    "label": "bubble",
+                    "scope": "CLASS",
+                    "x": 968,
+                    "y": 223,
+                    "visible": false,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "3bdb641e-cace-4965-8d1f-3d633053a111",
+                            "label": "bubble_bg",
+                            "texture": {
+                                "key": "courtyardsensei",
+                                "frame": "bubble"
+                            }
+                        },
+                        {
+                            "type": "Text",
+                            "id": "3b5db81d-6f58-4b7a-92ae-fbddb0d5f045",
+                            "label": "bubble_txt",
+                            "scope": "CLASS",
+                            "x": -490,
+                            "y": -139,
+                            "visible": false,
+                            "text": "Greetings Ninja. Train here in the ancient art\nof Card-Jitsu.",
+                            "fixedWidth": 980,
+                            "lineSpacing": 17.5,
+                            "align": "center",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "42px",
+                            "fontStyle": "bold",
+                            "color": "#333333"
+                        },
+                        {
+                            "type": "Image",
+                            "id": "629ec259-8989-468d-afcf-abcfbae7351b",
+                            "label": "doneButton",
+                            "scope": "CLASS",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "done",
+                            "Button.callback": "() => this.doneDialogue()",
+                            "texture": {
+                                "key": "courtyardsensei",
+                                "frame": "done"
+                            },
+                            "x": 389,
+                            "y": 75,
+                            "visible": false
+                        },
+                        {
+                            "type": "Text",
+                            "id": "0cc60daa-76e3-45d8-8f3e-37d770550f8e",
+                            "label": "done_txt",
+                            "scope": "CLASS",
+                            "x": 314,
+                            "y": 62,
+                            "visible": false,
+                            "text": "Done",
+                            "fixedWidth": 150,
+                            "align": "center",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "24px",
+                            "fontStyle": "bold",
+                            "color": "#333333"
+                        },
+                        {
+                            "type": "Image",
+                            "id": "c1f68c38-a018-479a-87c3-e57893ef5bcd",
+                            "label": "backButton",
+                            "scope": "CLASS",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "back",
+                            "Button.callback": "() => this.backDialogue()",
+                            "texture": {
+                                "key": "courtyardsensei",
+                                "frame": "back"
+                            },
+                            "x": 286,
+                            "y": 75,
+                            "visible": false
+                        },
+                        {
+                            "type": "Image",
+                            "id": "747de0a8-3679-4af5-9836-023672568a18",
+                            "label": "nextButton",
+                            "scope": "CLASS",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "next",
+                            "Button.callback": "() => this.nextDialogue()",
+                            "texture": {
+                                "key": "courtyardsensei",
+                                "frame": "next"
+                            },
+                            "x": 413,
+                            "y": 75
+                        }
+                    ]
+                },
+                {
+                    "type": "Sprite",
+                    "id": "e091ee16-1f26-4355-a00d-1376a968621e",
+                    "label": "sensei",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "courtyardsensei",
+                        "frame": "sensei/sensei0190"
+                    },
+                    "x": 400,
+                    "y": 678
+                },
+                {
+                    "type": "Sprite",
+                    "id": "10c9ca4e-f8ee-47f9-b05a-039f883cedcd",
+                    "label": "beard",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "beard/beard",
+                    "Animation.end": 28,
+                    "texture": {
+                        "key": "courtyardsensei",
+                        "frame": "beard/beard0001"
+                    },
+                    "x": 354,
+                    "y": 767,
+                    "visible": false
+                },
+                {
+                    "type": "Sprite",
+                    "id": "a8207feb-4345-40c0-8539-7c7ea0dc8a4c",
+                    "label": "mouth",
+                    "scope": "CLASS",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "mouth/mouth",
+                    "Animation.end": 28,
+                    "Animation.repeat": 0,
+                    "texture": {
+                        "key": "courtyardsensei",
+                        "frame": "mouth/mouth0001"
+                    },
+                    "x": 411,
+                    "y": 508,
+                    "visible": false
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

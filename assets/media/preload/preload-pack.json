@@ -2,6 +2,17 @@
     "section1": {
         "files": [
             {
+                "type": "multiatlas",
+                "url": "assets/media/interface/close_ups/courtyardsensei/courtyardsensei.json",
+                "path": "assets/media/interface/close_ups/courtyardsensei",
+                "key": "courtyardsensei"
+            },
+            {
+                "url": "assets/media/interface/close_ups/courtyardsensei/courtyardsensei-anim.json",
+                "type": "animation",
+                "key": "courtyardsensei-anim"
+            },
+            {
                 "url": "assets/media/crumbs/en/crumbs.json",
                 "type": "json",
                 "key": "crumbs"

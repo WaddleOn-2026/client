@@ -17,6 +17,7 @@ import Safe from "../floating/safe/Safe";
 import Settings from "../settings/Settings";
 import Mail from "../mail/Mail";
 import Mailbook from "../mailbook/Mailbook";
+import CourtyardSensei from "../../close_ups/courtyardsensei/CourtyardSensei";
 /* START-USER-IMPORTS */
 
 import TextInput from '@engine/interface/text/TextInput'
@@ -61,6 +62,8 @@ export default class Main extends BaseScene {
         this.mail;
         /** @type {Mailbook} */
         this.mailbook;
+        /** @type {CourtyardSensei} */
+        this.courtyardSensei;
         /** @type {Array<Settings|PlayerCard|PetCard|Waddle|Phone>} */
         this.hideOnSleep;
 
@@ -219,6 +222,11 @@ export default class Main extends BaseScene {
         this.add.existing(mailbook);
         mailbook.visible = false;
 
+        // courtyardSensei
+        const courtyardSensei = new CourtyardSensei(this, 0, 0);
+        this.add.existing(courtyardSensei);
+        courtyardSensei.visible = false;
+
         // lists
         const hideOnSleep = [settings, playerCard, petCard, waddle, phone];
 
@@ -338,6 +346,7 @@ export default class Main extends BaseScene {
         this.settings = settings;
         this.mail = mail;
         this.mailbook = mailbook;
+        this.courtyardSensei = courtyardSensei;
         this.hideOnSleep = hideOnSleep;
 
         this.events.emit("scene-awake");
@@ -546,6 +555,14 @@ export default class Main extends BaseScene {
 
     loadFriendsToDisney(listArg = null) {
         this.interface.buddies?.loadFriendsToDisney(listArg)
+    }
+
+    showCourtyardSensei() {
+        this.courtyardSensei.show()
+    }
+
+    closeCourtyardSensei() {
+        this.courtyardSensei.close()
     }
 
     /* END-USER-CODE */

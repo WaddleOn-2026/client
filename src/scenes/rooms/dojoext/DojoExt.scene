@@ -172,6 +172,7 @@
                 "Button"
             ],
             "Button.spriteName": "card",
+            "Button.callback": "() => this.interface.loadWidget('NinjaProgress')",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
             "texture": {
@@ -181,7 +182,8 @@
             "x": 1632.643602434221,
             "y": 980.7751017182776,
             "originX": 1.8678158593235863,
-            "originY": 1.444420478718057
+            "originY": 1.444420478718057,
+            "visible": false
         }
     ],
     "plainObjects": [],

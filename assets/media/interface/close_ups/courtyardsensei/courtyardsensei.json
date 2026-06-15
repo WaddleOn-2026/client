@@ -1,0 +1,9447 @@
+{
+	"textures": [
+		{
+			"image": "courtyardsensei-0.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2047,
+				"h": 2037
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 79,
+						"w": 942,
+						"h": 1114
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 942,
+						"h": 1114
+					}
+				},
+				{
+					"filename": "sensei/sensei0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 79,
+						"w": 942,
+						"h": 1114
+					},
+					"frame": {
+						"x": 945,
+						"y": 1,
+						"w": 942,
+						"h": 1114
+					}
+				},
+				{
+					"filename": "cards",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 159,
+						"h": 115
+					},
+					"spriteSourceSize": {
+						"x": 7,
+						"y": 1,
+						"w": 145,
+						"h": 111
+					},
+					"frame": {
+						"x": 1889,
+						"y": 1,
+						"w": 145,
+						"h": 111
+					}
+				},
+				{
+					"filename": "card_effect/card_effect0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 206,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 2036,
+						"y": 1,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "sensei/sensei0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 2036,
+						"y": 1,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "sensei/sensei0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 2036,
+						"y": 1,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "sensei/sensei0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 2036,
+						"y": 1,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "sensei/sensei0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 2036,
+						"y": 1,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "sensei/sensei0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3,
+						"h": 3
+					},
+					"frame": {
+						"x": 2036,
+						"y": 1,
+						"w": 3,
+						"h": 3
+					}
+				},
+				{
+					"filename": "card_effect/card_effect0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 206,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 32,
+						"y": 2,
+						"w": 147,
+						"h": 83
+					},
+					"frame": {
+						"x": 1889,
+						"y": 114,
+						"w": 147,
+						"h": 83
+					}
+				},
+				{
+					"filename": "card_effect/card_effect0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 206,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 25,
+						"y": 136,
+						"w": 148,
+						"h": 65
+					},
+					"frame": {
+						"x": 1889,
+						"y": 199,
+						"w": 148,
+						"h": 65
+					}
+				},
+				{
+					"filename": "done-active",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 156,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 156,
+						"h": 60
+					},
+					"frame": {
+						"x": 1889,
+						"y": 266,
+						"w": 156,
+						"h": 60
+					}
+				},
+				{
+					"filename": "done-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 156,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 156,
+						"h": 60
+					},
+					"frame": {
+						"x": 1889,
+						"y": 328,
+						"w": 156,
+						"h": 60
+					}
+				},
+				{
+					"filename": "done",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 156,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 156,
+						"h": 60
+					},
+					"frame": {
+						"x": 1889,
+						"y": 390,
+						"w": 156,
+						"h": 60
+					}
+				},
+				{
+					"filename": "back-active",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 118,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 118,
+						"h": 60
+					},
+					"frame": {
+						"x": 1889,
+						"y": 452,
+						"w": 118,
+						"h": 60
+					}
+				},
+				{
+					"filename": "back-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 118,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 118,
+						"h": 60
+					},
+					"frame": {
+						"x": 1889,
+						"y": 514,
+						"w": 118,
+						"h": 60
+					}
+				},
+				{
+					"filename": "back",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 118,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 118,
+						"h": 60
+					},
+					"frame": {
+						"x": 1889,
+						"y": 576,
+						"w": 118,
+						"h": 60
+					}
+				},
+				{
+					"filename": "next-active",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 118,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 118,
+						"h": 60
+					},
+					"frame": {
+						"x": 1889,
+						"y": 638,
+						"w": 118,
+						"h": 60
+					}
+				},
+				{
+					"filename": "next-hover",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 118,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 118,
+						"h": 60
+					},
+					"frame": {
+						"x": 1889,
+						"y": 700,
+						"w": 118,
+						"h": 60
+					}
+				},
+				{
+					"filename": "next",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 118,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 118,
+						"h": 60
+					},
+					"frame": {
+						"x": 1889,
+						"y": 762,
+						"w": 118,
+						"h": 60
+					}
+				},
+				{
+					"filename": "card_effect/card_effect0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 206,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 158,
+						"w": 145,
+						"h": 44
+					},
+					"frame": {
+						"x": 1889,
+						"y": 824,
+						"w": 145,
+						"h": 44
+					}
+				},
+				{
+					"filename": "card_effect/card_effect0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 206,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 169,
+						"w": 119,
+						"h": 35
+					},
+					"frame": {
+						"x": 1889,
+						"y": 870,
+						"w": 119,
+						"h": 35
+					}
+				},
+				{
+					"filename": "card_effect/card_effect0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 206,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 55,
+						"y": 5,
+						"w": 92,
+						"h": 36
+					},
+					"frame": {
+						"x": 1889,
+						"y": 907,
+						"w": 92,
+						"h": 36
+					}
+				},
+				{
+					"filename": "card_effect/card_effect0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 206,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 55,
+						"y": 5,
+						"w": 92,
+						"h": 36
+					},
+					"frame": {
+						"x": 1889,
+						"y": 907,
+						"w": 92,
+						"h": 36
+					}
+				},
+				{
+					"filename": "card_effect/card_effect0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 206,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 0,
+						"w": 84,
+						"h": 37
+					},
+					"frame": {
+						"x": 1889,
+						"y": 945,
+						"w": 84,
+						"h": 37
+					}
+				},
+				{
+					"filename": "sensei/sensei0260",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 101,
+						"w": 944,
+						"h": 618
+					},
+					"frame": {
+						"x": 1,
+						"y": 1117,
+						"w": 944,
+						"h": 618
+					}
+				},
+				{
+					"filename": "sensei/sensei0261",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 101,
+						"w": 944,
+						"h": 618
+					},
+					"frame": {
+						"x": 1,
+						"y": 1117,
+						"w": 944,
+						"h": 618
+					}
+				},
+				{
+					"filename": "sensei/sensei0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 121,
+						"y": 623,
+						"w": 666,
+						"h": 287
+					},
+					"frame": {
+						"x": 1,
+						"y": 1737,
+						"w": 666,
+						"h": 287
+					}
+				},
+				{
+					"filename": "sensei/sensei0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 135,
+						"y": 722,
+						"w": 654,
+						"h": 194
+					},
+					"frame": {
+						"x": 669,
+						"y": 1737,
+						"w": 654,
+						"h": 194
+					}
+				},
+				{
+					"filename": "sensei/sensei0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 280,
+						"y": 864,
+						"w": 324,
+						"h": 64
+					},
+					"frame": {
+						"x": 669,
+						"y": 1933,
+						"w": 324,
+						"h": 64
+					}
+				},
+				{
+					"filename": "card_effect/card_effect0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 206,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 13,
+						"y": 97,
+						"w": 183,
+						"h": 100
+					},
+					"frame": {
+						"x": 995,
+						"y": 1933,
+						"w": 183,
+						"h": 100
+					}
+				},
+				{
+					"filename": "sensei/sensei0262",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 21,
+						"y": 92,
+						"w": 913,
+						"h": 548
+					},
+					"frame": {
+						"x": 947,
+						"y": 1117,
+						"w": 913,
+						"h": 548
+					}
+				},
+				{
+					"filename": "sensei/sensei0264",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 151,
+						"y": 33,
+						"w": 661,
+						"h": 369
+					},
+					"frame": {
+						"x": 1325,
+						"y": 1667,
+						"w": 661,
+						"h": 369
+					}
+				},
+				{
+					"filename": "mouth/mouth0047",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 1,
+						"w": 184,
+						"h": 201
+					},
+					"frame": {
+						"x": 1862,
+						"y": 1117,
+						"w": 184,
+						"h": 201
+					}
+				},
+				{
+					"filename": "mouth/mouth0048",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 1,
+						"w": 184,
+						"h": 201
+					},
+					"frame": {
+						"x": 1862,
+						"y": 1117,
+						"w": 184,
+						"h": 201
+					}
+				},
+				{
+					"filename": "mouth/mouth0115",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 2,
+						"w": 182,
+						"h": 193
+					},
+					"frame": {
+						"x": 1862,
+						"y": 1320,
+						"w": 182,
+						"h": 193
+					}
+				},
+				{
+					"filename": "mouth/mouth0116",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 2,
+						"w": 182,
+						"h": 193
+					},
+					"frame": {
+						"x": 1862,
+						"y": 1320,
+						"w": 182,
+						"h": 193
+					}
+				},
+				{
+					"filename": "mouth/mouth0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 2,
+						"w": 176,
+						"h": 148
+					},
+					"frame": {
+						"x": 1862,
+						"y": 1515,
+						"w": 176,
+						"h": 148
+					}
+				},
+				{
+					"filename": "mouth/mouth0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 2,
+						"w": 176,
+						"h": 148
+					},
+					"frame": {
+						"x": 1862,
+						"y": 1515,
+						"w": 176,
+						"h": 148
+					}
+				},
+				{
+					"filename": "mouth/mouth0023",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 2,
+						"w": 176,
+						"h": 148
+					},
+					"frame": {
+						"x": 1862,
+						"y": 1515,
+						"w": 176,
+						"h": 148
+					}
+				},
+				{
+					"filename": "mouth/mouth0024",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 2,
+						"w": 176,
+						"h": 148
+					},
+					"frame": {
+						"x": 1862,
+						"y": 1515,
+						"w": 176,
+						"h": 148
+					}
+				},
+				{
+					"filename": "mouth/mouth0069",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 2,
+						"w": 176,
+						"h": 148
+					},
+					"frame": {
+						"x": 1862,
+						"y": 1515,
+						"w": 176,
+						"h": 148
+					}
+				},
+				{
+					"filename": "mouth/mouth0070",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 2,
+						"w": 176,
+						"h": 148
+					},
+					"frame": {
+						"x": 1862,
+						"y": 1515,
+						"w": 176,
+						"h": 148
+					}
+				},
+				{
+					"filename": "mouth/mouth0101",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 2,
+						"w": 176,
+						"h": 148
+					},
+					"frame": {
+						"x": 1862,
+						"y": 1515,
+						"w": 176,
+						"h": 148
+					}
+				},
+				{
+					"filename": "mouth/mouth0102",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 2,
+						"w": 176,
+						"h": 148
+					},
+					"frame": {
+						"x": 1862,
+						"y": 1515,
+						"w": 176,
+						"h": 148
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-1.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2022,
+				"h": 2029
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 43,
+						"y": 9,
+						"w": 867,
+						"h": 1184
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 867,
+						"h": 1184
+					}
+				},
+				{
+					"filename": "sensei/sensei0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 271,
+						"w": 881,
+						"h": 619
+					},
+					"frame": {
+						"x": 1,
+						"y": 1187,
+						"w": 881,
+						"h": 619
+					}
+				},
+				{
+					"filename": "sensei/sensei0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 70,
+						"w": 913,
+						"h": 1123
+					},
+					"frame": {
+						"x": 870,
+						"y": 1,
+						"w": 913,
+						"h": 1123
+					}
+				},
+				{
+					"filename": "sensei/sensei0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 196,
+						"y": 775,
+						"w": 533,
+						"h": 155
+					},
+					"frame": {
+						"x": 1,
+						"y": 1808,
+						"w": 533,
+						"h": 155
+					}
+				},
+				{
+					"filename": "sensei/sensei0265",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 259,
+						"y": 50,
+						"w": 409,
+						"h": 152
+					},
+					"frame": {
+						"x": 536,
+						"y": 1808,
+						"w": 409,
+						"h": 152
+					}
+				},
+				{
+					"filename": "sensei/sensei0266",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 259,
+						"y": 50,
+						"w": 409,
+						"h": 152
+					},
+					"frame": {
+						"x": 536,
+						"y": 1808,
+						"w": 409,
+						"h": 152
+					}
+				},
+				{
+					"filename": "sensei/sensei0263",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 45,
+						"y": 31,
+						"w": 867,
+						"h": 565
+					},
+					"frame": {
+						"x": 884,
+						"y": 1126,
+						"w": 867,
+						"h": 565
+					}
+				},
+				{
+					"filename": "beard/beard0027",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 12,
+						"y": 0,
+						"w": 231,
+						"h": 538
+					},
+					"frame": {
+						"x": 1753,
+						"y": 1126,
+						"w": 231,
+						"h": 538
+					}
+				},
+				{
+					"filename": "beard/beard0028",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 12,
+						"y": 0,
+						"w": 231,
+						"h": 538
+					},
+					"frame": {
+						"x": 1753,
+						"y": 1126,
+						"w": 231,
+						"h": 538
+					}
+				},
+				{
+					"filename": "mouth/mouth0045",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 21,
+						"y": 2,
+						"w": 181,
+						"h": 191
+					},
+					"frame": {
+						"x": 1753,
+						"y": 1666,
+						"w": 181,
+						"h": 191
+					}
+				},
+				{
+					"filename": "mouth/mouth0046",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 21,
+						"y": 2,
+						"w": 181,
+						"h": 191
+					},
+					"frame": {
+						"x": 1753,
+						"y": 1666,
+						"w": 181,
+						"h": 191
+					}
+				},
+				{
+					"filename": "sensei/sensei0267",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 277,
+						"y": 21,
+						"w": 374,
+						"h": 163
+					},
+					"frame": {
+						"x": 947,
+						"y": 1859,
+						"w": 374,
+						"h": 163
+					}
+				},
+				{
+					"filename": "mouth/mouth0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 3,
+						"w": 182,
+						"h": 158
+					},
+					"frame": {
+						"x": 947,
+						"y": 1693,
+						"w": 182,
+						"h": 158
+					}
+				},
+				{
+					"filename": "mouth/mouth0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 3,
+						"w": 182,
+						"h": 158
+					},
+					"frame": {
+						"x": 947,
+						"y": 1693,
+						"w": 182,
+						"h": 158
+					}
+				},
+				{
+					"filename": "mouth/mouth0033",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 3,
+						"w": 182,
+						"h": 158
+					},
+					"frame": {
+						"x": 947,
+						"y": 1693,
+						"w": 182,
+						"h": 158
+					}
+				},
+				{
+					"filename": "mouth/mouth0034",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 3,
+						"w": 182,
+						"h": 158
+					},
+					"frame": {
+						"x": 947,
+						"y": 1693,
+						"w": 182,
+						"h": 158
+					}
+				},
+				{
+					"filename": "mouth/mouth0059",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 3,
+						"w": 182,
+						"h": 158
+					},
+					"frame": {
+						"x": 947,
+						"y": 1693,
+						"w": 182,
+						"h": 158
+					}
+				},
+				{
+					"filename": "mouth/mouth0060",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 3,
+						"w": 182,
+						"h": 158
+					},
+					"frame": {
+						"x": 947,
+						"y": 1693,
+						"w": 182,
+						"h": 158
+					}
+				},
+				{
+					"filename": "mouth/mouth0091",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 3,
+						"w": 182,
+						"h": 158
+					},
+					"frame": {
+						"x": 947,
+						"y": 1693,
+						"w": 182,
+						"h": 158
+					}
+				},
+				{
+					"filename": "mouth/mouth0092",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 3,
+						"w": 182,
+						"h": 158
+					},
+					"frame": {
+						"x": 947,
+						"y": 1693,
+						"w": 182,
+						"h": 158
+					}
+				},
+				{
+					"filename": "mouth/mouth0113",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 3,
+						"w": 182,
+						"h": 158
+					},
+					"frame": {
+						"x": 947,
+						"y": 1693,
+						"w": 182,
+						"h": 158
+					}
+				},
+				{
+					"filename": "mouth/mouth0114",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 3,
+						"w": 182,
+						"h": 158
+					},
+					"frame": {
+						"x": 947,
+						"y": 1693,
+						"w": 182,
+						"h": 158
+					}
+				},
+				{
+					"filename": "mouth/mouth0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0017",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0018",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0025",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0026",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0039",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0040",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0051",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0052",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0063",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0064",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0071",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0072",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0085",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0086",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0099",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0100",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0107",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0108",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0117",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "mouth/mouth0118",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 160
+					},
+					"frame": {
+						"x": 1131,
+						"y": 1693,
+						"w": 178,
+						"h": 160
+					}
+				},
+				{
+					"filename": "card_effect/card_effect0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 206,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 16,
+						"w": 206,
+						"h": 138
+					},
+					"frame": {
+						"x": 1311,
+						"y": 1693,
+						"w": 206,
+						"h": 138
+					}
+				},
+				{
+					"filename": "card_effect/card_effect0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 206,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 16,
+						"w": 206,
+						"h": 138
+					},
+					"frame": {
+						"x": 1311,
+						"y": 1693,
+						"w": 206,
+						"h": 138
+					}
+				},
+				{
+					"filename": "mouth/mouth0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 2,
+						"w": 183,
+						"h": 172
+					},
+					"frame": {
+						"x": 1519,
+						"y": 1693,
+						"w": 183,
+						"h": 172
+					}
+				},
+				{
+					"filename": "mouth/mouth0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 2,
+						"w": 183,
+						"h": 172
+					},
+					"frame": {
+						"x": 1519,
+						"y": 1693,
+						"w": 183,
+						"h": 172
+					}
+				},
+				{
+					"filename": "mouth/mouth0031",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 2,
+						"w": 183,
+						"h": 172
+					},
+					"frame": {
+						"x": 1519,
+						"y": 1693,
+						"w": 183,
+						"h": 172
+					}
+				},
+				{
+					"filename": "mouth/mouth0032",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 2,
+						"w": 183,
+						"h": 172
+					},
+					"frame": {
+						"x": 1519,
+						"y": 1693,
+						"w": 183,
+						"h": 172
+					}
+				},
+				{
+					"filename": "mouth/mouth0049",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 2,
+						"w": 183,
+						"h": 172
+					},
+					"frame": {
+						"x": 1519,
+						"y": 1693,
+						"w": 183,
+						"h": 172
+					}
+				},
+				{
+					"filename": "mouth/mouth0050",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 2,
+						"w": 183,
+						"h": 172
+					},
+					"frame": {
+						"x": 1519,
+						"y": 1693,
+						"w": 183,
+						"h": 172
+					}
+				},
+				{
+					"filename": "mouth/mouth0057",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 2,
+						"w": 183,
+						"h": 172
+					},
+					"frame": {
+						"x": 1519,
+						"y": 1693,
+						"w": 183,
+						"h": 172
+					}
+				},
+				{
+					"filename": "mouth/mouth0058",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 2,
+						"w": 183,
+						"h": 172
+					},
+					"frame": {
+						"x": 1519,
+						"y": 1693,
+						"w": 183,
+						"h": 172
+					}
+				},
+				{
+					"filename": "mouth/mouth0093",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 2,
+						"w": 183,
+						"h": 172
+					},
+					"frame": {
+						"x": 1519,
+						"y": 1693,
+						"w": 183,
+						"h": 172
+					}
+				},
+				{
+					"filename": "mouth/mouth0094",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 20,
+						"y": 2,
+						"w": 183,
+						"h": 172
+					},
+					"frame": {
+						"x": 1519,
+						"y": 1693,
+						"w": 183,
+						"h": 172
+					}
+				},
+				{
+					"filename": "mouth/mouth0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0029",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0030",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0041",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0042",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0055",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0056",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0061",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0062",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0075",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0076",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0083",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0084",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0095",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0096",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0109",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0110",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 170
+					},
+					"frame": {
+						"x": 1323,
+						"y": 1833,
+						"w": 179,
+						"h": 170
+					}
+				},
+				{
+					"filename": "mouth/mouth0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0019",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0020",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0027",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0028",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0037",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0038",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0043",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0044",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0053",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0054",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0065",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0066",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0073",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0074",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0087",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0088",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0097",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0098",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0105",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0106",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0111",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0112",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0119",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0120",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 2,
+						"w": 178,
+						"h": 169
+					},
+					"frame": {
+						"x": 1704,
+						"y": 1859,
+						"w": 178,
+						"h": 169
+					}
+				},
+				{
+					"filename": "mouth/mouth0021",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 156
+					},
+					"frame": {
+						"x": 1504,
+						"y": 1867,
+						"w": 179,
+						"h": 156
+					}
+				},
+				{
+					"filename": "mouth/mouth0022",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 156
+					},
+					"frame": {
+						"x": 1504,
+						"y": 1867,
+						"w": 179,
+						"h": 156
+					}
+				},
+				{
+					"filename": "mouth/mouth0035",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 156
+					},
+					"frame": {
+						"x": 1504,
+						"y": 1867,
+						"w": 179,
+						"h": 156
+					}
+				},
+				{
+					"filename": "mouth/mouth0036",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 156
+					},
+					"frame": {
+						"x": 1504,
+						"y": 1867,
+						"w": 179,
+						"h": 156
+					}
+				},
+				{
+					"filename": "mouth/mouth0067",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 156
+					},
+					"frame": {
+						"x": 1504,
+						"y": 1867,
+						"w": 179,
+						"h": 156
+					}
+				},
+				{
+					"filename": "mouth/mouth0068",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 156
+					},
+					"frame": {
+						"x": 1504,
+						"y": 1867,
+						"w": 179,
+						"h": 156
+					}
+				},
+				{
+					"filename": "mouth/mouth0077",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 156
+					},
+					"frame": {
+						"x": 1504,
+						"y": 1867,
+						"w": 179,
+						"h": 156
+					}
+				},
+				{
+					"filename": "mouth/mouth0078",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 156
+					},
+					"frame": {
+						"x": 1504,
+						"y": 1867,
+						"w": 179,
+						"h": 156
+					}
+				},
+				{
+					"filename": "mouth/mouth0089",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 156
+					},
+					"frame": {
+						"x": 1504,
+						"y": 1867,
+						"w": 179,
+						"h": 156
+					}
+				},
+				{
+					"filename": "mouth/mouth0090",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 156
+					},
+					"frame": {
+						"x": 1504,
+						"y": 1867,
+						"w": 179,
+						"h": 156
+					}
+				},
+				{
+					"filename": "mouth/mouth0103",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 156
+					},
+					"frame": {
+						"x": 1504,
+						"y": 1867,
+						"w": 179,
+						"h": 156
+					}
+				},
+				{
+					"filename": "mouth/mouth0104",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 2,
+						"w": 179,
+						"h": 156
+					},
+					"frame": {
+						"x": 1504,
+						"y": 1867,
+						"w": 179,
+						"h": 156
+					}
+				},
+				{
+					"filename": "beard/beard0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 1,
+						"w": 232,
+						"h": 527
+					},
+					"frame": {
+						"x": 1785,
+						"y": 1,
+						"w": 232,
+						"h": 527
+					}
+				},
+				{
+					"filename": "beard/beard0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 1,
+						"w": 232,
+						"h": 527
+					},
+					"frame": {
+						"x": 1785,
+						"y": 1,
+						"w": 232,
+						"h": 527
+					}
+				},
+				{
+					"filename": "beard/beard0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 30,
+						"y": 1,
+						"w": 236,
+						"h": 514
+					},
+					"frame": {
+						"x": 1785,
+						"y": 530,
+						"w": 236,
+						"h": 514
+					}
+				},
+				{
+					"filename": "beard/beard0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 30,
+						"y": 1,
+						"w": 236,
+						"h": 514
+					},
+					"frame": {
+						"x": 1785,
+						"y": 530,
+						"w": 236,
+						"h": 514
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-2.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1650,
+				"h": 2010
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0019",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 0,
+						"w": 819,
+						"h": 1193
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 819,
+						"h": 1193
+					}
+				},
+				{
+					"filename": "sensei/sensei0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 11,
+						"w": 819,
+						"h": 1182
+					},
+					"frame": {
+						"x": 822,
+						"y": 1,
+						"w": 819,
+						"h": 1182
+					}
+				},
+				{
+					"filename": "sensei/sensei0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 63,
+						"y": 445,
+						"w": 827,
+						"h": 449
+					},
+					"frame": {
+						"x": 822,
+						"y": 1185,
+						"w": 827,
+						"h": 449
+					}
+				},
+				{
+					"filename": "beard/beard0007",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 32,
+						"y": 3,
+						"w": 233,
+						"h": 519
+					},
+					"frame": {
+						"x": 1,
+						"y": 1196,
+						"w": 233,
+						"h": 519
+					}
+				},
+				{
+					"filename": "beard/beard0008",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 32,
+						"y": 3,
+						"w": 233,
+						"h": 519
+					},
+					"frame": {
+						"x": 1,
+						"y": 1196,
+						"w": 233,
+						"h": 519
+					}
+				},
+				{
+					"filename": "beard/beard0019",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 2,
+						"w": 203,
+						"h": 516
+					},
+					"frame": {
+						"x": 236,
+						"y": 1196,
+						"w": 203,
+						"h": 516
+					}
+				},
+				{
+					"filename": "beard/beard0020",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 24,
+						"y": 2,
+						"w": 203,
+						"h": 516
+					},
+					"frame": {
+						"x": 236,
+						"y": 1196,
+						"w": 203,
+						"h": 516
+					}
+				},
+				{
+					"filename": "beard/beard0017",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 30,
+						"y": 2,
+						"w": 196,
+						"h": 506
+					},
+					"frame": {
+						"x": 441,
+						"y": 1196,
+						"w": 196,
+						"h": 506
+					}
+				},
+				{
+					"filename": "beard/beard0018",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 30,
+						"y": 2,
+						"w": 196,
+						"h": 506
+					},
+					"frame": {
+						"x": 441,
+						"y": 1196,
+						"w": 196,
+						"h": 506
+					}
+				},
+				{
+					"filename": "bubble",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 998,
+						"h": 373
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 998,
+						"h": 373
+					},
+					"frame": {
+						"x": 639,
+						"y": 1636,
+						"w": 998,
+						"h": 373
+					}
+				},
+				{
+					"filename": "mouth/mouth0079",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 25,
+						"y": 0,
+						"w": 177,
+						"h": 142
+					},
+					"frame": {
+						"x": 441,
+						"y": 1704,
+						"w": 177,
+						"h": 142
+					}
+				},
+				{
+					"filename": "mouth/mouth0080",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 25,
+						"y": 0,
+						"w": 177,
+						"h": 142
+					},
+					"frame": {
+						"x": 441,
+						"y": 1704,
+						"w": 177,
+						"h": 142
+					}
+				},
+				{
+					"filename": "mouth/mouth0081",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 26,
+						"y": 0,
+						"w": 177,
+						"h": 139
+					},
+					"frame": {
+						"x": 236,
+						"y": 1714,
+						"w": 177,
+						"h": 139
+					}
+				},
+				{
+					"filename": "mouth/mouth0082",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 26,
+						"y": 0,
+						"w": 177,
+						"h": 139
+					},
+					"frame": {
+						"x": 236,
+						"y": 1714,
+						"w": 177,
+						"h": 139
+					}
+				},
+				{
+					"filename": "card_effect/card_effect0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 206,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 3,
+						"y": 59,
+						"w": 196,
+						"h": 138
+					},
+					"frame": {
+						"x": 415,
+						"y": 1848,
+						"w": 196,
+						"h": 138
+					}
+				},
+				{
+					"filename": "mouth/mouth0001",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 2,
+						"w": 202,
+						"h": 132
+					},
+					"frame": {
+						"x": 1,
+						"y": 1717,
+						"w": 202,
+						"h": 132
+					}
+				},
+				{
+					"filename": "mouth/mouth0002",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 203,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 2,
+						"w": 202,
+						"h": 132
+					},
+					"frame": {
+						"x": 1,
+						"y": 1717,
+						"w": 202,
+						"h": 132
+					}
+				},
+				{
+					"filename": "card_effect/card_effect0010",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 206,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 8,
+						"y": 1,
+						"w": 192,
+						"h": 126
+					},
+					"frame": {
+						"x": 1,
+						"y": 1851,
+						"w": 192,
+						"h": 126
+					}
+				},
+				{
+					"filename": "card_effect/card_effect0009",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 206,
+						"h": 204
+					},
+					"spriteSourceSize": {
+						"x": 3,
+						"y": 14,
+						"w": 202,
+						"h": 123
+					},
+					"frame": {
+						"x": 195,
+						"y": 1855,
+						"w": 202,
+						"h": 123
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-3.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1990,
+				"h": 2028
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0017",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 28,
+						"w": 819,
+						"h": 1165
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 819,
+						"h": 1165
+					}
+				},
+				{
+					"filename": "sensei/sensei0018",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 28,
+						"w": 819,
+						"h": 1165
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 819,
+						"h": 1165
+					}
+				},
+				{
+					"filename": "sensei/sensei0236",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 222,
+						"w": 926,
+						"h": 971
+					},
+					"frame": {
+						"x": 822,
+						"y": 1,
+						"w": 926,
+						"h": 971
+					}
+				},
+				{
+					"filename": "sensei/sensei0160",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 930,
+						"h": 965
+					},
+					"frame": {
+						"x": 822,
+						"y": 974,
+						"w": 930,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0161",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 930,
+						"h": 965
+					},
+					"frame": {
+						"x": 822,
+						"y": 974,
+						"w": 930,
+						"h": 965
+					}
+				},
+				{
+					"filename": "beard/beard0005",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 32,
+						"y": 3,
+						"w": 224,
+						"h": 532
+					},
+					"frame": {
+						"x": 1,
+						"y": 1168,
+						"w": 224,
+						"h": 532
+					}
+				},
+				{
+					"filename": "beard/beard0006",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 32,
+						"y": 3,
+						"w": 224,
+						"h": 532
+					},
+					"frame": {
+						"x": 1,
+						"y": 1168,
+						"w": 224,
+						"h": 532
+					}
+				},
+				{
+					"filename": "beard/beard0003",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 3,
+						"w": 227,
+						"h": 524
+					},
+					"frame": {
+						"x": 1750,
+						"y": 1,
+						"w": 227,
+						"h": 524
+					}
+				},
+				{
+					"filename": "beard/beard0004",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 3,
+						"w": 227,
+						"h": 524
+					},
+					"frame": {
+						"x": 1750,
+						"y": 1,
+						"w": 227,
+						"h": 524
+					}
+				},
+				{
+					"filename": "beard/beard0025",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 2,
+						"w": 226,
+						"h": 525
+					},
+					"frame": {
+						"x": 227,
+						"y": 1168,
+						"w": 226,
+						"h": 525
+					}
+				},
+				{
+					"filename": "beard/beard0026",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 2,
+						"w": 226,
+						"h": 525
+					},
+					"frame": {
+						"x": 227,
+						"y": 1168,
+						"w": 226,
+						"h": 525
+					}
+				},
+				{
+					"filename": "beard/beard0011",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 2,
+						"w": 237,
+						"h": 505
+					},
+					"frame": {
+						"x": 455,
+						"y": 1168,
+						"w": 237,
+						"h": 505
+					}
+				},
+				{
+					"filename": "beard/beard0012",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 28,
+						"y": 2,
+						"w": 237,
+						"h": 505
+					},
+					"frame": {
+						"x": 455,
+						"y": 1168,
+						"w": 237,
+						"h": 505
+					}
+				},
+				{
+					"filename": "beard/beard0023",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 2,
+						"w": 235,
+						"h": 507
+					},
+					"frame": {
+						"x": 1754,
+						"y": 527,
+						"w": 235,
+						"h": 507
+					}
+				},
+				{
+					"filename": "beard/beard0024",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 2,
+						"w": 235,
+						"h": 507
+					},
+					"frame": {
+						"x": 1754,
+						"y": 527,
+						"w": 235,
+						"h": 507
+					}
+				},
+				{
+					"filename": "beard/beard0021",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 4,
+						"w": 222,
+						"h": 496
+					},
+					"frame": {
+						"x": 1754,
+						"y": 1036,
+						"w": 222,
+						"h": 496
+					}
+				},
+				{
+					"filename": "beard/beard0022",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 4,
+						"w": 222,
+						"h": 496
+					},
+					"frame": {
+						"x": 1754,
+						"y": 1036,
+						"w": 222,
+						"h": 496
+					}
+				},
+				{
+					"filename": "beard/beard0013",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 44,
+						"y": 0,
+						"w": 200,
+						"h": 493
+					},
+					"frame": {
+						"x": 1754,
+						"y": 1534,
+						"w": 200,
+						"h": 493
+					}
+				},
+				{
+					"filename": "beard/beard0014",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 44,
+						"y": 0,
+						"w": 200,
+						"h": 493
+					},
+					"frame": {
+						"x": 1754,
+						"y": 1534,
+						"w": 200,
+						"h": 493
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-4.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2043,
+				"h": 1934
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0233",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 930,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 930,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0234",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 930,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 930,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0235",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 40,
+						"y": 228,
+						"w": 930,
+						"h": 965
+					},
+					"frame": {
+						"x": 933,
+						"y": 1,
+						"w": 930,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0162",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 928,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 968,
+						"w": 928,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0163",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 921,
+						"h": 965
+					},
+					"frame": {
+						"x": 931,
+						"y": 968,
+						"w": 921,
+						"h": 965
+					}
+				},
+				{
+					"filename": "beard/beard0015",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 48,
+						"y": 2,
+						"w": 188,
+						"h": 500
+					},
+					"frame": {
+						"x": 1854,
+						"y": 968,
+						"w": 188,
+						"h": 500
+					}
+				},
+				{
+					"filename": "beard/beard0016",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 266,
+						"h": 538
+					},
+					"spriteSourceSize": {
+						"x": 48,
+						"y": 2,
+						"w": 188,
+						"h": 500
+					},
+					"frame": {
+						"x": 1854,
+						"y": 968,
+						"w": 188,
+						"h": 500
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-5.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1838,
+				"h": 1934
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0159",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 919,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 919,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0232",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 919,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 968,
+						"w": 919,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0158",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 915,
+						"h": 965
+					},
+					"frame": {
+						"x": 922,
+						"y": 1,
+						"w": 915,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0231",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 915,
+						"h": 965
+					},
+					"frame": {
+						"x": 922,
+						"y": 968,
+						"w": 915,
+						"h": 965
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-6.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1796,
+				"h": 1940
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0237",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 222,
+						"w": 895,
+						"h": 971
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 895,
+						"h": 971
+					}
+				},
+				{
+					"filename": "sensei/sensei0082",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 974,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0083",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 974,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0084",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 898,
+						"y": 1,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0085",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-7.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1796,
+				"h": 1934
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0086",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0087",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0088",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0089",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 1,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0090",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0091",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0092",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0093",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0094",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0095",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0096",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0097",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0098",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0099",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0100",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0101",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0102",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0103",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0104",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0105",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0106",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0107",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0108",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0109",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0110",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0111",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0112",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0113",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0114",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0115",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0116",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0117",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0118",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0119",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0120",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0121",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0122",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0123",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0124",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0125",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0126",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0127",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0128",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0129",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0130",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0131",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0132",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0133",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0134",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0135",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0136",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0137",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0138",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0139",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0140",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0141",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0142",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0143",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0144",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0145",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0146",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0147",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0148",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0149",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0150",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0151",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0152",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0153",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 896,
+						"h": 965
+					},
+					"frame": {
+						"x": 899,
+						"y": 968,
+						"w": 896,
+						"h": 965
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-8.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1778,
+				"h": 1934
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0164",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 890,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 890,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0156",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 968,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0165",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 887,
+						"y": 968,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0166",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 887,
+						"y": 968,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0167",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0168",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0169",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0170",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0171",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0172",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0173",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0174",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0175",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0176",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0177",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0178",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0179",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0180",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0181",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0182",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0183",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0184",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0185",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0186",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0187",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0188",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0189",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0190",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0191",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0192",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0193",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0194",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0195",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0196",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0197",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0198",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0199",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0200",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0201",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0202",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0203",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0204",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0205",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0206",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0207",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0208",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0209",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0210",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0211",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0212",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0213",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0214",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0215",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0216",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0217",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0218",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0219",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0220",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0221",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0222",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0223",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0224",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0225",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0226",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 893,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-9.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1772,
+				"h": 1934
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0227",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0228",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 968,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0229",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 887,
+						"y": 1,
+						"w": 884,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0230",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 884,
+						"h": 965
+					},
+					"frame": {
+						"x": 887,
+						"y": 968,
+						"w": 884,
+						"h": 965
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-10.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1757,
+				"h": 1934
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0157",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 883,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 883,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0155",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 222,
+						"w": 870,
+						"h": 971
+					},
+					"frame": {
+						"x": 886,
+						"y": 1,
+						"w": 870,
+						"h": 971
+					}
+				},
+				{
+					"filename": "sensei/sensei0081",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 858,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 968,
+						"w": 858,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0259",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 22,
+						"y": 239,
+						"w": 881,
+						"h": 954
+					},
+					"frame": {
+						"x": 861,
+						"y": 974,
+						"w": 881,
+						"h": 954
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-11.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1702,
+				"h": 1940
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0080",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 855,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 855,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0066",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 222,
+						"w": 843,
+						"h": 971
+					},
+					"frame": {
+						"x": 858,
+						"y": 1,
+						"w": 843,
+						"h": 971
+					}
+				},
+				{
+					"filename": "sensei/sensei0067",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 222,
+						"w": 843,
+						"h": 971
+					},
+					"frame": {
+						"x": 858,
+						"y": 1,
+						"w": 843,
+						"h": 971
+					}
+				},
+				{
+					"filename": "sensei/sensei0029",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 33,
+						"y": 224,
+						"w": 847,
+						"h": 969
+					},
+					"frame": {
+						"x": 1,
+						"y": 968,
+						"w": 847,
+						"h": 969
+					}
+				},
+				{
+					"filename": "sensei/sensei0030",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 33,
+						"y": 224,
+						"w": 847,
+						"h": 969
+					},
+					"frame": {
+						"x": 1,
+						"y": 968,
+						"w": 847,
+						"h": 969
+					}
+				},
+				{
+					"filename": "sensei/sensei0242",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 33,
+						"y": 224,
+						"w": 847,
+						"h": 969
+					},
+					"frame": {
+						"x": 1,
+						"y": 968,
+						"w": 847,
+						"h": 969
+					}
+				},
+				{
+					"filename": "sensei/sensei0243",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 33,
+						"y": 224,
+						"w": 847,
+						"h": 969
+					},
+					"frame": {
+						"x": 1,
+						"y": 968,
+						"w": 847,
+						"h": 969
+					}
+				},
+				{
+					"filename": "sensei/sensei0238",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 846,
+						"h": 965
+					},
+					"frame": {
+						"x": 850,
+						"y": 974,
+						"w": 846,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0239",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 846,
+						"h": 965
+					},
+					"frame": {
+						"x": 850,
+						"y": 974,
+						"w": 846,
+						"h": 965
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-12.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1690,
+				"h": 1946
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0077",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 222,
+						"w": 843,
+						"h": 971
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 843,
+						"h": 971
+					}
+				},
+				{
+					"filename": "sensei/sensei0078",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 222,
+						"w": 843,
+						"h": 971
+					},
+					"frame": {
+						"x": 1,
+						"y": 974,
+						"w": 843,
+						"h": 971
+					}
+				},
+				{
+					"filename": "sensei/sensei0154",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 37,
+						"y": 222,
+						"w": 843,
+						"h": 971
+					},
+					"frame": {
+						"x": 846,
+						"y": 1,
+						"w": 843,
+						"h": 971
+					}
+				},
+				{
+					"filename": "sensei/sensei0065",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 40,
+						"y": 228,
+						"w": 840,
+						"h": 965
+					},
+					"frame": {
+						"x": 846,
+						"y": 974,
+						"w": 840,
+						"h": 965
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-13.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1680,
+				"h": 1933
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0031",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0032",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0033",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0034",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0035",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0036",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0037",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0038",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0039",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0040",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0041",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0042",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0043",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0044",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0045",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0046",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0047",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0048",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0049",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0050",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0051",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0052",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0053",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0054",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0055",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0056",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0057",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0058",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0059",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0060",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0061",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0062",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0063",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0064",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0068",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0069",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0070",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0071",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0072",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0073",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0074",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0075",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0076",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0240",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0241",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0079",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 228,
+						"w": 838,
+						"h": 965
+					},
+					"frame": {
+						"x": 841,
+						"y": 1,
+						"w": 838,
+						"h": 965
+					}
+				},
+				{
+					"filename": "sensei/sensei0028",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 229,
+						"w": 838,
+						"h": 964
+					},
+					"frame": {
+						"x": 1,
+						"y": 968,
+						"w": 838,
+						"h": 964
+					}
+				},
+				{
+					"filename": "sensei/sensei0244",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 42,
+						"y": 229,
+						"w": 838,
+						"h": 964
+					},
+					"frame": {
+						"x": 841,
+						"y": 968,
+						"w": 838,
+						"h": 964
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-14.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1654,
+				"h": 1920
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0027",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 231,
+						"w": 819,
+						"h": 962
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 819,
+						"h": 962
+					}
+				},
+				{
+					"filename": "sensei/sensei0245",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 231,
+						"w": 819,
+						"h": 962
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 819,
+						"h": 962
+					}
+				},
+				{
+					"filename": "sensei/sensei0258",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 239,
+						"w": 831,
+						"h": 954
+					},
+					"frame": {
+						"x": 1,
+						"y": 965,
+						"w": 831,
+						"h": 954
+					}
+				},
+				{
+					"filename": "sensei/sensei0020",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 239,
+						"w": 819,
+						"h": 954
+					},
+					"frame": {
+						"x": 822,
+						"y": 1,
+						"w": 819,
+						"h": 954
+					}
+				},
+				{
+					"filename": "sensei/sensei0021",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 239,
+						"w": 819,
+						"h": 954
+					},
+					"frame": {
+						"x": 834,
+						"y": 957,
+						"w": 819,
+						"h": 954
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-15.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1642,
+				"h": 1912
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0251",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 239,
+						"w": 819,
+						"h": 954
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 819,
+						"h": 954
+					}
+				},
+				{
+					"filename": "sensei/sensei0252",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 239,
+						"w": 819,
+						"h": 954
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 819,
+						"h": 954
+					}
+				},
+				{
+					"filename": "sensei/sensei0253",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 239,
+						"w": 819,
+						"h": 954
+					},
+					"frame": {
+						"x": 1,
+						"y": 957,
+						"w": 819,
+						"h": 954
+					}
+				},
+				{
+					"filename": "sensei/sensei0254",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 239,
+						"w": 819,
+						"h": 954
+					},
+					"frame": {
+						"x": 822,
+						"y": 1,
+						"w": 819,
+						"h": 954
+					}
+				},
+				{
+					"filename": "sensei/sensei0255",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 239,
+						"w": 819,
+						"h": 954
+					},
+					"frame": {
+						"x": 822,
+						"y": 957,
+						"w": 819,
+						"h": 954
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-16.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1624,
+				"h": 1912
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0256",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 239,
+						"w": 819,
+						"h": 954
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 819,
+						"h": 954
+					}
+				},
+				{
+					"filename": "sensei/sensei0257",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 61,
+						"y": 239,
+						"w": 819,
+						"h": 954
+					},
+					"frame": {
+						"x": 1,
+						"y": 957,
+						"w": 819,
+						"h": 954
+					}
+				},
+				{
+					"filename": "sensei/sensei0022",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 251,
+						"w": 801,
+						"h": 942
+					},
+					"frame": {
+						"x": 822,
+						"y": 1,
+						"w": 801,
+						"h": 942
+					}
+				},
+				{
+					"filename": "sensei/sensei0023",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 251,
+						"w": 801,
+						"h": 942
+					},
+					"frame": {
+						"x": 822,
+						"y": 1,
+						"w": 801,
+						"h": 942
+					}
+				},
+				{
+					"filename": "sensei/sensei0249",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 251,
+						"w": 801,
+						"h": 942
+					},
+					"frame": {
+						"x": 822,
+						"y": 945,
+						"w": 801,
+						"h": 942
+					}
+				},
+				{
+					"filename": "sensei/sensei0250",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 251,
+						"w": 801,
+						"h": 942
+					},
+					"frame": {
+						"x": 822,
+						"y": 945,
+						"w": 801,
+						"h": 942
+					}
+				}
+			]
+		},
+		{
+			"image": "courtyardsensei-17.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 798,
+				"h": 941
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "sensei/sensei0024",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 84,
+						"y": 254,
+						"w": 796,
+						"h": 939
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 796,
+						"h": 939
+					}
+				},
+				{
+					"filename": "sensei/sensei0025",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 84,
+						"y": 254,
+						"w": 796,
+						"h": 939
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 796,
+						"h": 939
+					}
+				},
+				{
+					"filename": "sensei/sensei0026",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 84,
+						"y": 254,
+						"w": 796,
+						"h": 939
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 796,
+						"h": 939
+					}
+				},
+				{
+					"filename": "sensei/sensei0246",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 84,
+						"y": 254,
+						"w": 796,
+						"h": 939
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 796,
+						"h": 939
+					}
+				},
+				{
+					"filename": "sensei/sensei0247",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 84,
+						"y": 254,
+						"w": 796,
+						"h": 939
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 796,
+						"h": 939
+					}
+				},
+				{
+					"filename": "sensei/sensei0248",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 972,
+						"h": 1193
+					},
+					"spriteSourceSize": {
+						"x": 84,
+						"y": 254,
+						"w": 796,
+						"h": 939
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 796,
+						"h": 939
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:257ad27d899cf968c749b0f7f2111494:e373a82fe7690556523a0b98eb98f5e4:db508b06ddc38868096fabce99dcaae9$"
+	}
+}

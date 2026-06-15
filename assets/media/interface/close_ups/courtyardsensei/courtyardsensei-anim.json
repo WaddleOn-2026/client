@@ -1,0 +1,1364 @@
+{
+    "anims": [
+        {
+            "key": "sensei_start",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0001",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0002",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0003",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0004",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0005",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0006",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0007",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0008",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0009",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0010",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0011",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0012",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0013",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0014",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0015",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0016",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0017",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0018",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0019",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0020",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0021",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0022",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0023",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0024",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0025",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0026",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0027",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0028",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0029",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0030",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0031",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "sensei_1",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0078",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0079",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0080",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0081",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0082",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0083",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0084",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0085",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0086",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0087",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0088",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0089",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0090",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0091",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0092",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0093",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0094",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0095",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0096",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0097",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0098",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0099",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0100",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0101",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0102",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0103",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0104",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0105",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0106",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0107",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0108",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0109",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0110",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0111",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0112",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0113",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0114",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0115",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0116",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0117",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0118",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0119",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0120",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0121",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0122",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0123",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0124",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0125",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0126",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0127",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0128",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0129",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0130",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0131",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0132",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0133",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0134",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0135",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0136",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0137",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0138",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0139",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0140",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0141",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0142",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0143",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0144",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0145",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0146",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0147",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0148",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0149",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0150",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0151",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0152",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0153",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "sensei_2",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0155",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0156",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0157",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0158",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0159",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0160",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0161",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0162",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0163",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0164",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0165",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0166",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0167",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0168",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0169",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0170",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0171",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0172",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0173",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0174",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0175",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0176",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0177",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0178",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0179",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0180",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0181",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0182",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0183",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0184",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0185",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0186",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0187",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0188",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0189",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0190",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0191",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0192",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0193",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0194",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0195",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0196",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0197",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0198",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0199",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0200",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0201",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0202",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0203",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0204",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0205",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0206",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0207",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0208",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0209",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0210",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0211",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0212",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0213",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0214",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0215",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0216",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0217",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0218",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0219",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0220",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0221",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0222",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0223",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0224",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0225",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0226",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        },
+        {
+            "key": "sensei_end",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0228",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0229",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0230",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0231",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0232",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0233",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0234",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0235",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0236",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0237",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0238",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0239",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0240",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0241",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0242",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0243",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0244",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0245",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0246",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0247",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0248",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0249",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0250",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0251",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0252",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0253",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0254",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0255",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0256",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0257",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0258",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0259",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0260",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0261",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0262",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0263",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0264",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0265",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0266",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "courtyardsensei",
+                    "frame": "sensei/sensei0267",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "randomFrame": false
+        }
+    ],
+    "globalTimeScale": 1,
+    "meta": {
+        "app": "Phaser Editor 2D v3",
+        "contentType": "Phaser v3 Animations"
+    },
+    "settings": {
+        "sourceLang": "JAVA_SCRIPT",
+        "esModule": false,
+        "generateCode": false
+    }
+}
