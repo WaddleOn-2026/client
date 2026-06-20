@@ -195,6 +195,8 @@ export default class PlayerCard extends BaseWidget {
         // Active player id
         this.id = null
 
+        this.character = null
+
         this.spinnerTween = scene.tweens.add({
             targets: spinner,
             angle: { from: 0, to: 180 },
@@ -211,6 +213,7 @@ export default class PlayerCard extends BaseWidget {
     /* START-USER-CODE */
 
     show(playerId, username) {
+        this.character = null
         if (this.visible && playerId === this.id) {
             return
         }
@@ -222,13 +225,24 @@ export default class PlayerCard extends BaseWidget {
         this.setUsername(username)
         this.updateButtons()
 
+        let penguin = null
+
         if (playerId in this.world.room.penguins) {
-            this.updatePlayer(this.world.room.penguins[playerId])
+            penguin = this.world.room.penguins[playerId]
+            this.updatePlayer(penguin)
 
         } else {
             this.startSpinner()
             this.network.send('get_player', { id: playerId })
         }
+
+        Object.entries(this.world.crumbs.characters).forEach(([id, character]) => {
+            if(id == penguin.character){
+                this.character = penguin.character
+                this.username.text = character.name
+                this.updateButtons()
+            }
+        })
 
         super.show()
     }
@@ -295,7 +309,7 @@ export default class PlayerCard extends BaseWidget {
 
     updateButtons() {
         if (this.buttons.visible) {
-            const relationship = this.world.getRelationship(this.id)
+            const relationship = this.world.getRelationship(this.id, this.character)
 
             this.buttons.updateButtons(relationship)
         }

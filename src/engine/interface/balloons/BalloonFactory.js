@@ -53,6 +53,12 @@ export default class BalloonFactory {
             return
         }
 
+        Object.entries(this.scene.world.crumbs.characters).forEach(([idC, character]) => {
+            if(idC == penguin.character){
+                penguin.displayName = character.name
+            }
+        })
+
         if (addToLog) {
             this.scene.chatLog.addMessage(penguin.id, penguin.displayName || penguin.username, text)
         }

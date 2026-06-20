@@ -49,6 +49,12 @@ export default class PenguinLoader {
     }
 
     addName(penguin) {
+        Object.entries(this.world.crumbs.characters).forEach(([id, character]) => {
+            if(id == penguin.character){
+                penguin.displayName = character.name
+            }
+        })
+
         let x = penguin.x
         let y = penguin.y + 40
         let nameTag = penguin.room.add.text(x, y, getDisplayName(penguin), penguin.id === this.world.client.id ? this.clientNameStyle : this.nameStyle)

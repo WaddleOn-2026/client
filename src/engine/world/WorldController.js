@@ -36,6 +36,7 @@ export default class WorldController extends BaseScene {
         this.penguinFactory = new PenguinFactory(this)
         this.clothingLoader = new ClothingLoader(this)
         this.puffleLoader = new PuffleLoader(this)
+        this.network.send('get_characters')
     }
 
     setClient(args) {
@@ -88,8 +89,12 @@ export default class WorldController extends BaseScene {
         this.room.removePenguin(id)
     }
 
-    getRelationship(id) {
+    getRelationship(id, character_id=null) {
         if (id == this.client.id) return 'player'
+
+        if(character_id != null){
+            return 'character'
+        }
 
         if (this.isBuddy(id)) {
             return this.isOnline(id) ? 'online' : 'offline'

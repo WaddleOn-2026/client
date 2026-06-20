@@ -219,6 +219,10 @@ export default class Buttons extends BaseContainer {
                 this.enableButton('report')
                 break
 
+            case 'character':
+                this.enableButton('buddy', 'gift-icon', 'free_item_hint')
+                break
+
             default:
                 this.enableButtons(['buddy', 'mail', 'ignore', 'report'])
                 break
@@ -265,7 +269,14 @@ export default class Buttons extends BaseContainer {
     }
 
     onBuddyClick() {
-        if (this.buddy_icon.frame.name == 'buddies-remove-icon') {
+        if(this.buddy_icon.frame.name === 'gift-icon'){
+            Object.entries(this.world.crumbs.characters).forEach(([id, character]) => {
+                if(id == this.parentContainer.character){
+                    this.interface.prompt.showItem(character.gift_id)
+                }
+            })
+        }
+        else if (this.buddy_icon.frame.name == 'buddies-remove-icon') {
             this.showRemoveBuddy()
         } else {
             this.showRequestBuddy()
