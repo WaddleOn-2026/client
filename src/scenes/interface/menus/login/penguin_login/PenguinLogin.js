@@ -122,7 +122,8 @@ export default class PenguinLogin extends BaseScene {
         forgetButtonAnimation.onHover = true;
 
         // forgotButton (components)
-        new SimpleButton(forgotButton);
+        const forgotButtonSimpleButton = new SimpleButton(forgotButton);
+        forgotButtonSimpleButton.callback = () => this.onForgotPasswordClick();
         const forgotButtonAnimation = new Animation(forgotButton);
         forgotButtonAnimation.key = "back-button";
         forgotButtonAnimation.end = 3;
@@ -227,6 +228,11 @@ export default class PenguinLogin extends BaseScene {
         localStorage.setItem('saved_penguins', JSON.stringify(savedPenguins))
 
         this.scene.start('PenguinSelect')
+    }
+
+    onForgotPasswordClick() {
+        this.network.disconnect()
+        window.location.href = '/forgot-password'
     }
 
     onBackClick() {

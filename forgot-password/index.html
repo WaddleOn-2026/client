@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <title>Forgot Password | Club Penguin Infinite</title>
+  <meta charset="utf-8"/>
+  <link rel="shortcut icon" href="/register/assets/images/paperdoll-base.png" type="image/vnd.microsoft.icon"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="canonical" href="/forgot-password/"/>
+  <meta property="og:site_name" content="Club Penguin Infinite"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="/forgot-password/"/>
+  <meta property="og:title" content="Forgot Password"/>
+  <meta property="og:image" content="/register/assets/images/paperdoll-base.png"/>
+  <link type="text/css" rel="stylesheet" href="/register/assets/css/club-penguin-base.css" media="all"/>
+  <link type="text/css" rel="stylesheet" href="/register/assets/css/club-penguin-components.css" media="all"/>
+  <link type="text/css" rel="stylesheet" href="/register/assets/css/drupal-system.css" media="all"/>
+  <link type="text/css" rel="stylesheet" href="/register/assets/css/drupal-content.css" media="all"/>
+  <link type="text/css" rel="stylesheet" href="/register/assets/css/club-penguin-layout.css" media="all"/>
+  <link type="text/css" rel="stylesheet" href="/register/assets/css/club-penguin-fonts.css" media="all"/>
+  <link type="text/css" rel="stylesheet" href="/register/register.css" media="all"/>
+  <link type="text/css" rel="stylesheet" href="/forgot-password/forgot-password.css" media="all"/>
+</head>
+<body class="html not-front not-logged-in page-penguin page-penguin-create full-page-flow i18n-en context-penguin theme-club_penguin">
+  <div id="skip-link">
+    <a href="#main-content" class="element-invisible element-focusable">Skip to main content</a>
+  </div>
+  <div class="page clearfix" id="page">
+    <section id="section-content" class="section section-content">
+      <div id="zone-content-wrapper" class="zone-wrapper zone-content-wrapper clearfix">
+        <div id="zone-content" class="zone zone-content clearfix container-12">
+          <div class="grid-12 region region-content" id="region-content">
+            <div class="region-inner region-content-inner">
+              <a id="main-content"></a>
+              <h1 class="title" id="page-title">Forgot Password</h1>
+              <div class="block block-system block-main block-system-main odd block-without-title" id="block-system-main">
+                <div class="block-inner clearfix">
+                  <div class="content clearfix">
+                    <div id="overlay-wrapper" class="flow-game">
+                      <div id="overlay" class="overlay-create overlay-forgot">
+                        <div id="overlay-header" class="penguin">
+                          <div class="overlay-inner">
+                            <span class="back modal-back"></span><span class="close modal-close"></span>
+                            <h2 class="flow-title">Forgot Password</h2>
+                          </div>
+                        </div>
+                        <div id="overlay-content">
+                          <div class="overlay-inner">
+                            <div id="create-form">
+                              <form action="/auth/forgot-password" method="post" id="forgot-password-form" novalidate accept-charset="UTF-8">
+                                <div>
+                                  <div id="forgot-message" role="status" aria-live="polite"></div>
+                                  <div class="column-left form-wrapper" id="edit-column-left">
+                                    <div class="row-wrapper forgot-penguin-row">
+                                      <div class="row">
+                                        <div id="paperdoll-wrap" class="paperdoll-wrap paperdoll-processed">
+                                          <div class="loader-wrap"><div class="loader"></div></div>
+                                          <div id="penguin-paper-doll" class="paperdoll color-aqua color-15 is-ready"></div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="column-right form-wrapper" id="edit-column-right">
+                                    <div class="row-wrapper">
+                                      <div class="row-label">Your Email</div>
+                                      <div class="row">
+                                        <div class="form-item form-type-textfield form-item-email">
+                                          <label for="forgot-email">Your Email </label>
+                                          <span class="field-prefix"><div id="email-error"></div></span>
+                                          <input autocomplete="email" type="email" id="forgot-email" name="email" value="" size="60" maxlength="254" class="form-text" placeholder="Your Email"/>
+                                        </div>
+                                      </div>
+                                    </div>
+                                    <div id="captcha-wrapper" class="row-wrapper captcha-wrapper hcaptcha-wrapper">
+                                      <div class="row-label">Captcha</div>
+                                      <div class="row">
+                                        <div class="form-item form-type-hcaptcha form-item-captcha">
+                                          <span class="field-prefix"><div id="captcha-error"></div></span>
+                                          <div id="hcaptcha-container" class="hcaptcha-container"></div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                    <div id="submit-wrapper" class="row-wrapper">
+                                      <div class="row">
+                                        <input class="form-submit" type="submit" id="forgot-submit" name="op" value="Send Email"/>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </form>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="/forgot-password/forgot-password.js"></script>
+</body>
+</html>

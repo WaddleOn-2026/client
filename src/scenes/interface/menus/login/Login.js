@@ -165,7 +165,8 @@ export default class Login extends BaseScene {
         createButtonAnimation.onHover = true;
 
         // forgotButton (components)
-        new SimpleButton(forgotButton);
+        const forgotButtonSimpleButton = new SimpleButton(forgotButton);
+        forgotButtonSimpleButton.callback = () => this.onForgotPasswordClick();
         const forgotButtonAnimation = new Animation(forgotButton);
         forgotButtonAnimation.key = "forgot-button";
         forgotButtonAnimation.end = 3;
@@ -238,6 +239,11 @@ export default class Login extends BaseScene {
     onCreateClick() {
         this.network.disconnect()
         window.location.href = '/register'
+    }
+
+    onForgotPasswordClick() {
+        this.network.disconnect()
+        window.location.href = '/forgot-password'
     }
 
     onRulesClick() {
