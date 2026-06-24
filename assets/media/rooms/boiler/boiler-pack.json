@@ -8,14 +8,23 @@
                 "key": "boiler"
             },
             {
-                "url": "assets/media/rooms/boiler/boiler-anims.json",
-                "type": "animation",
-                "key": "boiler-anims"
-            },
-            {
                 "url": "assets/media/rooms/boiler/boiler-physics.json",
                 "type": "json",
                 "key": "boiler-physics"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/boiler/sfx_DoorBoilerClose.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_DoorBoilerClose"
+            },
+            {
+                "url": [
+                    "assets/media/rooms/boiler/sfx_DoorBoilerOpen.mp3"
+                ],
+                "type": "audio",
+                "key": "sfx_DoorBoilerOpen"
             }
         ]
     },
