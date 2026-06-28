@@ -1,5 +1,5 @@
 import BaseScene from '@scenes/base/BaseScene'
-
+import StampPrompt from '@scenes/interface/game/main/stamp/StampPrompt'
 import installDisneyMinigameApiStub from './installDisneyMinigameApiStub'
 
 
@@ -20,7 +20,8 @@ const keys = [
     'isMyPlayerMember',
     'sendGameOver',
     'sendJoinLastRoom',
-    'buyInventory'
+    'buyInventory',
+    'stampEarned',
 ]
 
 export default class RuffleController extends BaseScene {
@@ -43,6 +44,10 @@ export default class RuffleController extends BaseScene {
         this.myStampsByIds = []
         this.lastReportedCoins = 0
         this.gameOverSent = false
+        this.isStampPromptVisible = false
+        this.overlayLayerActive = false
+        this.overlayPassThrough = false
+        this.savedLayerStyles = null
 
         installDisneyMinigameApiStub()
 
@@ -201,6 +206,19 @@ export default class RuffleController extends BaseScene {
 
             getString: (string) => {
                 return this.getString(string)
+            },
+
+            stampEarned: (id) => {
+                if (this.interface.hasStamp(id)) {
+                    return
+                }
+
+                this.interface.stampEarned(id, false)
+                this.stampPrompt.stampEarned(id)
+            },
+
+            isStampEarned: (id) => {
+                return this.interface.hasStamp(id)
             }
         }
     }
@@ -239,18 +257,77 @@ export default class RuffleController extends BaseScene {
         })
         this.container.visible = false
 
+        this.stampPrompt = new StampPrompt(this, 1095, -150)
+        this.add.existing(this.stampPrompt)
+        this.stampPrompt.setDepth(9999)
+
         if (data?.path) {
             this.bootGame(data.path, data.music, data.as3, data.gameId)
         }
     }
 
     update() {
-        if (this.interface.prompt.isPromptVisible) {
-            // Lower DOM container depth so that prompt is above Ruffle content
-            this.sendToBack()
-        } else {
-            this.resetDepth()
+        const needsOverlay = this.interface.prompt.isPromptVisible || this.isStampPromptVisible
+        const passThroughInput = this.isStampPromptVisible && !this.interface.prompt.isPromptVisible
+
+        this.setOverlayLayer(needsOverlay, passThroughInput)
+    }
+
+    setStampPromptVisible(visible) {
+        this.isStampPromptVisible = visible
+
+        const needsOverlay = this.interface.prompt.isPromptVisible || visible
+        const passThroughInput = visible && !this.interface.prompt.isPromptVisible
+
+        this.setOverlayLayer(needsOverlay, passThroughInput)
+    }
+
+    setOverlayLayer(active, passThroughInput = false) {
+        if (this.overlayLayerActive === active && this.overlayPassThrough === passThroughInput) {
+            return
         }
+
+        this.overlayLayerActive = active
+        this.overlayPassThrough = passThroughInput
+
+        const canvas = this.game.canvas
+        const domContainer = this.game.domContainer
+
+        if (active) {
+            if (!this.savedLayerStyles) {
+                this.savedLayerStyles = {
+                    canvasPosition: canvas.style.position,
+                    canvasZIndex: canvas.style.zIndex,
+                    canvasPointerEvents: canvas.style.pointerEvents,
+                    domZIndex: domContainer.style.zIndex
+                }
+            }
+
+            canvas.style.position = 'relative'
+            canvas.style.zIndex = '1'
+            canvas.style.pointerEvents = passThroughInput ? 'none' : ''
+            domContainer.style.zIndex = '0'
+        } else {
+            this.restoreOverlayLayer()
+        }
+    }
+
+    restoreOverlayLayer() {
+        const canvas = this.game.canvas
+        const domContainer = this.game.domContainer
+
+        if (this.savedLayerStyles) {
+            canvas.style.position = this.savedLayerStyles.canvasPosition
+            canvas.style.zIndex = this.savedLayerStyles.canvasZIndex
+            canvas.style.pointerEvents = this.savedLayerStyles.canvasPointerEvents
+            domContainer.style.zIndex = this.savedLayerStyles.domZIndex
+            this.savedLayerStyles = null
+        } else {
+            domContainer.style.zIndex = 'auto'
+        }
+
+        this.overlayLayerActive = false
+        this.overlayPassThrough = false
     }
 
     bootGame(path, music, as3 = false, gameRoomId = null) {
@@ -404,8 +481,9 @@ export default class RuffleController extends BaseScene {
             this.pendingGameStart = null
         }
 
+        this.isStampPromptVisible = false
         this.removePlayer()
-        this.resetDepth()
+        this.restoreOverlayLayer()
         this.stopMusic()
 
         this.scene.stop()
@@ -414,14 +492,6 @@ export default class RuffleController extends BaseScene {
     removePlayer() {
         this.player?.remove()
         this.player = null
-    }
-
-    resetDepth() {
-        this.game.domContainer.style.zIndex = 'auto'
-    }
-
-    sendToBack() {
-        this.game.domContainer.style.zIndex = -10
     }
 
     exitGame(showInterface = true) {

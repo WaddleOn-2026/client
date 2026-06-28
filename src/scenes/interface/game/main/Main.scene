@@ -593,6 +593,18 @@
             "visible": false
         },
         {
+            "prefabId": "aeb24143-a889-4293-b543-4e0ec27e238f",
+            "id": "bb031e78-308d-4701-86f7-f7f850184a34",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "stampPrompt",
+            "scope": "CLASS",
+            "x": 1095,
+            "y": -150
+        },
+        {
             "prefabId": "5f0b2bd9-8312-4078-9838-fda71a3cc343",
             "id": "99460263-5add-4d34-b6d8-077b3b0856f1",
             "unlock": [

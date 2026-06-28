@@ -103,6 +103,10 @@ export default class Penguin extends BaseContainer {
         this.loadItems()
 
         this.room.add.existing(this)
+        
+        if (this.room.penguins) {
+            this.world.stampEvents.emit('any penguin enterRoom', { room: this.room.id })
+        }
     }
 
     loadItems() {

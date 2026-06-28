@@ -290,8 +290,7 @@ export default class Light extends RoomScene {
 		}
 
 		if (all) {
-			// TODO: stamp 24
-			console.log("Stamp earned: PLAY IT LOUD")
+			this.interface.stampEarned(24)
 		}
 	}
 

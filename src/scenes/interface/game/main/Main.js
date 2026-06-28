@@ -17,6 +17,7 @@ import Safe from "../floating/safe/Safe";
 import Settings from "../settings/Settings";
 import Mail from "../mail/Mail";
 import Mailbook from "../mailbook/Mailbook";
+import StampPrompt from "./stamp/StampPrompt";
 import CourtyardSensei from "../../close_ups/courtyardsensei/CourtyardSensei";
 /* START-USER-IMPORTS */
 
@@ -62,6 +63,8 @@ export default class Main extends BaseScene {
         this.mail;
         /** @type {Mailbook} */
         this.mailbook;
+        /** @type {StampPrompt} */
+        this.stampPrompt;
         /** @type {CourtyardSensei} */
         this.courtyardSensei;
         /** @type {Array<Settings|PlayerCard|PetCard|Waddle|Phone>} */
@@ -222,6 +225,10 @@ export default class Main extends BaseScene {
         this.add.existing(mailbook);
         mailbook.visible = false;
 
+        // stampPrompt
+        const stampPrompt = new StampPrompt(this, 1095, -150);
+        this.add.existing(stampPrompt);
+
         // courtyardSensei
         const courtyardSensei = new CourtyardSensei(this, 0, 0);
         this.add.existing(courtyardSensei);
@@ -346,6 +353,7 @@ export default class Main extends BaseScene {
         this.settings = settings;
         this.mail = mail;
         this.mailbook = mailbook;
+        this.stampPrompt = stampPrompt;
         this.courtyardSensei = courtyardSensei;
         this.hideOnSleep = hideOnSleep;
 
@@ -545,6 +553,10 @@ export default class Main extends BaseScene {
         this.interface.loadWidget('Map')
     }
 
+    stampEarned(id) {
+        this.stampPrompt.stampEarned(id)
+    }
+
     handleFindPlayer(username) {
         this.interface.buddies?.handleFindPlayer(username)
     }
@@ -559,10 +571,6 @@ export default class Main extends BaseScene {
 
     showCourtyardSensei() {
         this.courtyardSensei.show()
-    }
-
-    closeCourtyardSensei() {
-        this.courtyardSensei.close()
     }
 
     /* END-USER-CODE */

@@ -29,7 +29,11 @@ const crumbFiles = [
     'tour_messages',
     'tour_quiz',
     'widgets',
-    'worlds'
+    'worlds',
+    'cover',
+    'stamps',
+    'polaroids',
+    'widgets',
 ]
 
 const crumbs = {}

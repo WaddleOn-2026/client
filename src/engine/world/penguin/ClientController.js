@@ -1,5 +1,5 @@
 import PathEngine from './pathfinding/PathEngine'
-
+import WorldStampListener from './WorldStampListener'
 
 export default class ClientController {
 
@@ -70,6 +70,8 @@ export default class ClientController {
         document.addEventListener('disneyUIPointerDown', (e) => {
             this.lastDisneyPointerDown = e.detail?.isDisneyClick || false
         }, true)
+
+        this.worldStampListener = new WorldStampListener(this.world, this)
     }
 
     connectDisneyFriendsEarly() {
@@ -237,6 +239,10 @@ export default class ClientController {
         this.lockRotation = true
 
         this.penguin.playFrame(frame, set)
+
+        this.world.stampEvents.emit('user changesFrame', { x: this.penguin.x, y: this.penguin.y, frame: frame, set: set })
+        this.world.stampEvents.emit('user playerAction', { x: this.penguin.x, y: this.penguin.y, frame: frame, set: set })
+
         this.network.send('send_frame', { set: set, frame: frame })
     }
 
@@ -268,6 +274,8 @@ export default class ClientController {
 
         this.interface.showEmoteBalloon(this.id, emote)
         this.network.send('send_emote', { emote: emote })
+        
+        this.world.stampEvents.emit('user sendEmote', { emoteID: emote })
     }
 
     sendSafe(safe) {

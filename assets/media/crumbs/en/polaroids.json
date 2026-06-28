@@ -1,0 +1,195 @@
+{
+  "6": {
+    "name": "Characters",
+    "polaroids": [
+      { "polaroid_id": "10", "stamp_count": "1" },
+      { "polaroid_id": "11", "stamp_count": "4" },
+      { "polaroid_id": "12", "stamp_count": "7" }
+    ]
+  },
+  "7": {
+    "name": "Activities",
+    "polaroids": [
+      { "polaroid_id": "1", "stamp_count": "1" },
+      { "polaroid_id": "2", "stamp_count": "9" },
+      { "polaroid_id": "3", "stamp_count": "17" }
+    ]
+  },
+  "11": {
+    "name": "Jet Pack Adventure",
+    "polaroids": [
+      { "polaroid_id": "13", "stamp_count": "1" },
+      { "polaroid_id": "14", "stamp_count": "7" },
+      { "polaroid_id": "15", "stamp_count": "14" },
+      { "polaroid_id": "41", "stamp_count": "18" }
+    ]
+  },
+  "13": {
+    "name": "Aqua Grabber",
+    "polaroids": [
+      { "polaroid_id": "4", "stamp_count": "1" },
+      { "polaroid_id": "5", "stamp_count": "10" },
+      { "polaroid_id": "6", "stamp_count": "20" }
+    ]
+  },
+  "14": {
+    "name": "Astro Barrier",
+    "polaroids": [
+      { "polaroid_id": "7", "stamp_count": "1" },
+      { "polaroid_id": "8", "stamp_count": "6" },
+      { "polaroid_id": "9", "stamp_count": "12" }
+    ]
+  },
+  "15": {
+    "name": "Catchin' Waves",
+    "polaroids": [
+      { "polaroid_id": "25", "stamp_count": "1" },
+      { "polaroid_id": "26", "stamp_count": "10" },
+      { "polaroid_id": "27", "stamp_count": "22" }
+    ]
+  },
+  "16": {
+    "name": "Thin Ice",
+    "polaroids": [
+      { "polaroid_id": "22", "stamp_count": "1" },
+      { "polaroid_id": "23", "stamp_count": "5" },
+      { "polaroid_id": "24", "stamp_count": "9" }
+    ]
+  },
+  "19": {
+    "name": "Puffle Rescue",
+    "polaroids": [
+      { "polaroid_id": "33", "stamp_count": "1" },
+      { "polaroid_id": "32", "stamp_count": "15" },
+      { "polaroid_id": "34", "stamp_count": "27" }
+    ]
+  },
+  "22": {
+    "name": "Missions",
+    "polaroids": [
+      { "polaroid_id": "35", "stamp_count": "1" },
+      { "polaroid_id": "36", "stamp_count": "11" },
+      { "polaroid_id": "37", "stamp_count": "22" }
+    ]
+  },
+  "23": {
+    "name": "Party",
+    "polaroids": [
+      { "polaroid_id": "30", "stamp_count": "1" },
+      { "polaroid_id": "31", "stamp_count": "2" },
+      { "polaroid_id": "52", "stamp_count": "12" }
+    ]
+  },
+  "26": {
+    "name": "Game Day",
+    "polaroids": [
+      { "polaroid_id": "28", "stamp_count": "1" },
+      { "polaroid_id": "29", "stamp_count": "7" },
+      { "polaroid_id": "51", "stamp_count": "14" }
+    ]
+  },
+  "28": {
+    "name": "Cart Surfer",
+    "polaroids": [
+      { "polaroid_id": "38", "stamp_count": "1" },
+      { "polaroid_id": "39", "stamp_count": "6" },
+      { "polaroid_id": "40", "stamp_count": "12" }
+    ]
+  },
+  "32": {
+    "name": "Card-Jitsu : Fire",
+    "polaroids": [
+      { "polaroid_id": "45", "stamp_count": "1" },
+      { "polaroid_id": "46", "stamp_count": "4" },
+      { "polaroid_id": "47", "stamp_count": "8" }
+    ]
+  },
+  "34": {
+    "name": "Card-Jitsu : Water",
+    "polaroids": [
+      { "polaroid_id": "48", "stamp_count": "1" },
+      { "polaroid_id": "49", "stamp_count": "4" },
+      { "polaroid_id": "50", "stamp_count": "8" }
+    ]
+  },
+  "38": {
+    "name": "Card-Jitsu",
+    "polaroids": [
+      { "polaroid_id": "42", "stamp_count": "1" },
+      { "polaroid_id": "43", "stamp_count": "5" },
+      { "polaroid_id": "44", "stamp_count": "10" }
+    ]
+  },
+  "46": {
+    "name": "System Defender",
+    "polaroids": [
+      { "polaroid_id": "53", "stamp_count": "1" },
+      { "polaroid_id": "54", "stamp_count": "5" },
+      { "polaroid_id": "55", "stamp_count": "14" }
+    ]
+  },
+  "48": {
+    "name": "Puffle Launch",
+    "polaroids": [
+      { "polaroid_id": "56", "stamp_count": "1" },
+      { "polaroid_id": "57", "stamp_count": "6" },
+      { "polaroid_id": "58", "stamp_count": "12" }
+    ]
+  },
+  "50": {
+    "name": "Bits and Bolts",
+    "polaroids": [
+      { "polaroid_id": "59", "stamp_count": "1" },
+      { "polaroid_id": "60", "stamp_count": "2" },
+      { "polaroid_id": "61", "stamp_count": "3" }
+    ]
+  },
+  "52": {
+    "name": "Ice Fishing",
+    "polaroids": [
+      { "polaroid_id": "62", "stamp_count": "1" },
+      { "polaroid_id": "63", "stamp_count": "5" },
+      { "polaroid_id": "64", "stamp_count": "10" }
+    ]
+  },
+  "54": {
+    "name": "Pizzatron 3000",
+    "polaroids": [
+      { "polaroid_id": "65", "stamp_count": "1" },
+      { "polaroid_id": "66", "stamp_count": "5" },
+      { "polaroid_id": "67", "stamp_count": "10" }
+    ]
+  },
+  "56": {
+    "name": "Treasure Hunt",
+    "polaroids": [
+      { "polaroid_id": "68", "stamp_count": "1" },
+      { "polaroid_id": "69", "stamp_count": "3" },
+      { "polaroid_id": "70", "stamp_count": "5" }
+    ]
+  },
+  "57": {
+    "name": "Pufflescape",
+    "polaroids": [
+      { "polaroid_id": "71", "stamp_count": "1" },
+      { "polaroid_id": "72", "stamp_count": "5" },
+      { "polaroid_id": "73", "stamp_count": "11" }
+    ]
+  },
+  "58": {
+    "name": "Smoothie Smash",
+    "polaroids": [
+      { "polaroid_id": "74", "stamp_count": "1" },
+      { "polaroid_id": "75", "stamp_count": "6" },
+      { "polaroid_id": "76", "stamp_count": "12" }
+    ]
+  },
+  "60": {
+    "name": "Card-Jitsu : Snow",
+    "polaroids": [
+      { "polaroid_id": "77", "stamp_count": "5" },
+      { "polaroid_id": "78", "stamp_count": "12" },
+      { "polaroid_id": "79", "stamp_count": "21" }
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+    "id": "98c49b76-de75-42a0-a34a-9dbe4082d54c",
+    "sceneType": "PREFAB",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "BaseContainer",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "f5e3fcac-422d-4fb7-b244-d86752ceaa27",
+            "label": "container_1",
+            "x": -0.018919819965958595,
+            "y": -0.00424807146191597,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "5f86629b-0bfe-40be-a367-a566d849d73e",
+                    "label": "blue_stampcat_bg",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "stampbook",
+                        "frame": "blue-stampcat-bg"
+                    },
+                    "originX": 0,
+                    "originY": 0
+                },
+                {
+                    "type": "Container",
+                    "id": "b59de285-329f-46a0-994d-c4bdb355d471",
+                    "label": "categorySelectorPositionOffset",
+                    "x": 130,
+                    "y": 127,
+                    "list": [
+                        {
+                            "prefabId": "4c9c204f-e25d-4632-8413-df4e0c0f105d",
+                            "id": "b17ae917-bec4-4c77-a747-653655bde431",
+                            "unlock": [
+                                "x",
+                                "y",
+                                "visible",
+                                "selectorType"
+                            ],
+                            "label": "categorySelector",
+                            "scope": "CLASS",
+                            "x": 155.01347613044518,
+                            "y": 164.99258550744867,
+                            "visible": false
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "dfec5c60-3791-406d-91b2-fc60ab022dc7",
+                    "label": "subCategorySelectorPositionOffset",
+                    "scope": "CLASS",
+                    "x": 360,
+                    "y": 127,
+                    "list": [
+                        {
+                            "prefabId": "4c9c204f-e25d-4632-8413-df4e0c0f105d",
+                            "id": "ec32f14b-b3af-4f44-b319-71959cdfdf6c",
+                            "unlock": [
+                                "x",
+                                "y",
+                                "visible",
+                                "selectorType"
+                            ],
+                            "label": "subCategorySelector",
+                            "scope": "CLASS",
+                            "x": 155.01347613044518,
+                            "y": 164.99258550744867,
+                            "visible": false
+                        }
+                    ]
+                },
+                {
+                    "type": "Rectangle",
+                    "id": "d8c4bcab-d6db-4117-acbb-7cb5a6201209",
+                    "label": "zone",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.hoverCallback": "() => this.parentContainer.onZoneOver(0, \"category\")",
+                    "Zone.hoverOutCallback": "() => this.parentContainer.onZoneOut(0, \"category\")",
+                    "x": 139,
+                    "y": 113,
+                    "isFilled": true,
+                    "fillColor": "#12d7ee",
+                    "fillAlpha": 0.3,
+                    "width": 120,
+                    "height": 120
+                },
+                {
+                    "type": "Image",
+                    "id": "12710077-3735-4aeb-9958-a893bddd0f8e",
+                    "label": "categoryIcon",
+                    "scope": "CLASS",
+                    "texture": {},
+                    "x": 141,
+                    "y": 134,
+                    "visible": false
+                },
+                {
+                    "type": "Text",
+                    "id": "cf41a471-8711-4580-aa5c-929f1f7384ae",
+                    "label": "title",
+                    "scope": "CLASS",
+                    "x": 147,
+                    "y": 70,
+                    "originX": 0.5,
+                    "originY": 0.5,
+                    "text": "Characters",
+                    "align": "center",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "18px",
+                    "fontStyle": "bold",
+                    "color": "#ffffffff",
+                    "shadow.offsetX": 1,
+                    "shadow.offsetY": 1,
+                    "shadow.fill": true,
+                    "shadow.color": "#191c28ff"
+                },
+                {
+                    "type": "Text",
+                    "id": "a0d693b2-357b-4638-80bb-14fbece438a0",
+                    "label": "allstamps_title",
+                    "scope": "CLASS",
+                    "x": 141,
+                    "y": 69,
+                    "originX": 0.5,
+                    "originY": 0.5,
+                    "visible": false,
+                    "text": "All Stamps",
+                    "align": "center",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "19px",
+                    "fontStyle": "bold",
+                    "color": "#4d4d4dff",
+                    "shadow.color": "#191c28ff"
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

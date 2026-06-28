@@ -1,0 +1,223 @@
+{
+    "id": "6dfcb689-6267-434a-86f8-64bb235ce824",
+    "sceneType": "PREFAB",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "BaseContainer",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "c009f87e-04dc-4811-8b96-726f9bfcfb22",
+            "label": "container_1",
+            "list": [
+                {
+                    "type": "Rectangle",
+                    "id": "62254dab-e9f1-4466-9e6b-cd97e81ba419",
+                    "label": "block",
+                    "components": [
+                        "Interactive"
+                    ],
+                    "isFilled": true,
+                    "fillColor": "#000000",
+                    "fillAlpha": 0.6,
+                    "width": 1520,
+                    "height": 960
+                },
+                {
+                    "type": "NineSlice",
+                    "id": "1336596e-c71f-495d-869a-c4440be621f5",
+                    "label": "bg",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "prompt",
+                        "frame": "window"
+                    },
+                    "leftWidth": 40,
+                    "rightWidth": 40,
+                    "topHeight": 40,
+                    "bottomHeight": 40,
+                    "width": 735,
+                    "height": 625
+                },
+                {
+                    "type": "NineSlice",
+                    "id": "400f0290-7803-484c-a883-4b7b17674f6c",
+                    "label": "stamps_earned_bg",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "stampbook",
+                        "frame": "stamps-earned-bg"
+                    },
+                    "leftWidth": 40,
+                    "rightWidth": 40,
+                    "topHeight": 40,
+                    "bottomHeight": 40,
+                    "width": 500,
+                    "height": 300
+                },
+                {
+                    "type": "Container",
+                    "id": "b57b3d4c-f752-448f-839a-b3be74feaeac",
+                    "label": "next_btn",
+                    "scope": "CLASS",
+                    "x": 300,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "8c33dc36-2dbf-4c61-8ec6-3213e1640fe4",
+                            "label": "next_bg",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "blue-button",
+                            "Button.callback": "() => this.nextPage()",
+                            "texture": {
+                                "key": "main",
+                                "frame": "blue-button"
+                            }
+                        },
+                        {
+                            "type": "Image",
+                            "id": "6de7f32b-44ba-4adc-b457-99d813aeb29d",
+                            "label": "next_arrow",
+                            "texture": {
+                                "key": "main",
+                                "frame": "blue-arrow"
+                            },
+                            "y": -2,
+                            "angle": 90
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "7fbb9f0f-63fb-4039-bee9-5f4674c8a8a1",
+                    "label": "prev_btn",
+                    "scope": "CLASS",
+                    "x": -300,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "81001812-7f4a-4e10-b7a6-d199d76afd87",
+                            "label": "prev_bg",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "blue-button",
+                            "Button.callback": "() => this.prevPage()",
+                            "texture": {
+                                "key": "main",
+                                "frame": "blue-button"
+                            }
+                        },
+                        {
+                            "type": "Image",
+                            "id": "ef684c99-b691-4297-ba7c-b563190a7159",
+                            "label": "prev_arrow",
+                            "texture": {
+                                "key": "main",
+                                "frame": "blue-arrow"
+                            },
+                            "y": -2,
+                            "angle": -90
+                        }
+                    ]
+                },
+                {
+                    "type": "Container",
+                    "id": "a545a8da-d758-440d-929d-6992f2afa370",
+                    "label": "information",
+                    "scope": "CLASS",
+                    "x": -350,
+                    "y": -275,
+                    "list": [
+                        {
+                            "type": "Text",
+                            "id": "9233dfa6-a86c-4bd2-b728-9abd960689ed",
+                            "label": "title",
+                            "text": "Your New Stamps",
+                            "fixedWidth": 700,
+                            "align": "center",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "50px",
+                            "fontStyle": "bold"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "7c858e4b-786d-4b13-a90d-86202b286345",
+                            "label": "description",
+                            "y": 60,
+                            "text": "These are your recently earned stamps:",
+                            "fixedWidth": 700,
+                            "align": "center",
+                            "fontFamily": "Burbank Small",
+                            "fontSize": "32px"
+                        },
+                        {
+                            "type": "Image",
+                            "id": "1207ea63-909e-4e9b-8509-52646b78a5a1",
+                            "label": "close_btn",
+                            "components": [
+                                "Button"
+                            ],
+                            "Button.spriteName": "blue-button",
+                            "Button.callback": "() => this.close()",
+                            "texture": {
+                                "key": "main",
+                                "frame": "blue-button"
+                            },
+                            "x": 661,
+                            "y": 17
+                        },
+                        {
+                            "type": "Image",
+                            "id": "c3458f27-3771-4f25-be8a-4438e2ef8dab",
+                            "label": "blue_x",
+                            "texture": {
+                                "key": "main",
+                                "frame": "blue-x"
+                            },
+                            "x": 661,
+                            "y": 15
+                        }
+                    ]
+                },
+                {
+                    "type": "Text",
+                    "id": "b766a76a-07a4-45fa-b41f-f9c0d4d90e26",
+                    "label": "earned",
+                    "scope": "CLASS",
+                    "x": -350,
+                    "y": 185,
+                    "text": "Congratulations on earning\n99 stamps!",
+                    "fixedWidth": 700,
+                    "align": "center",
+                    "fontFamily": "Burbank Small",
+                    "fontSize": "32px"
+                },
+                {
+                    "type": "Container",
+                    "id": "246f4cba-a596-40e6-8727-87c2d1da2e6a",
+                    "label": "stamps_container",
+                    "scope": "CLASS"
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

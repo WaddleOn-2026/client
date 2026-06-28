@@ -1,0 +1,103 @@
+{
+    "id": "aeb24143-a889-4293-b543-4e0ec27e238f",
+    "sceneType": "PREFAB",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "BaseContainer",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "8cac032a-d3af-4736-8bb1-43f118fc54e9",
+            "label": "stamp_prompt",
+            "scope": "CLASS",
+            "list": [
+                {
+                    "type": "Container",
+                    "id": "5f078cc6-6d30-4d7c-b697-968e635c1094",
+                    "label": "stamp_earned",
+                    "scope": "CLASS",
+                    "x": -186,
+                    "list": [
+                        {
+                            "type": "Image",
+                            "id": "5a468f57-bd71-4a95-b4ee-ef94ca3eaf01",
+                            "label": "stampprompt_bg",
+                            "texture": {
+                                "key": "main",
+                                "frame": "stamps/bg"
+                            },
+                            "x": 186
+                        },
+                        {
+                            "type": "Image",
+                            "id": "de1f6723-95fe-495b-8671-8e06dce506e0",
+                            "label": "stamp_prompt_icon",
+                            "scope": "CLASS",
+                            "texture": {
+                                "key": "main",
+                                "frame": "stamps/8_3"
+                            },
+                            "y": 63
+                        },
+                        {
+                            "type": "Text",
+                            "id": "165ccf7b-cdfe-47bf-823b-2e0fc9ce3b7e",
+                            "label": "stamp_prompt_header",
+                            "scope": "CLASS",
+                            "x": 73,
+                            "y": 50,
+                            "originY": 0.5,
+                            "text": "STAMP EARNED!",
+                            "fixedWidth": 600,
+                            "fixedHeight": 40,
+                            "paddingLeft": 10,
+                            "fontFamily": "CCComiccrazy",
+                            "fontSize": "25px",
+                            "fontStyle": "italic",
+                            "shadow.offsetX": 2,
+                            "shadow.offsetY": 2,
+                            "shadow.fill": true,
+                            "shadow.color": "#000000cf"
+                        },
+                        {
+                            "type": "Text",
+                            "id": "1ece9408-2ab0-43e7-8677-c831ad433a47",
+                            "label": "stamp_prompt_name",
+                            "scope": "CLASS",
+                            "x": 73,
+                            "y": 88,
+                            "originY": 0.5,
+                            "text": "Stamp Name",
+                            "fixedWidth": 600,
+                            "fixedHeight": 40,
+                            "paddingLeft": 10,
+                            "fontFamily": "CCComiccrazy",
+                            "fontSize": "25px",
+                            "fontStyle": "italic",
+                            "shadow.offsetX": 2,
+                            "shadow.offsetY": 2,
+                            "shadow.fill": true,
+                            "shadow.color": "#000000cf"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

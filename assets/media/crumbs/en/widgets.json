@@ -62,6 +62,13 @@
             "url": "assets/media/interface/game/map/map-pack.json"
         }
     },
+    "Stampbook": {
+        "path": "interface/game/stampbook/Stampbook",
+        "preload": {
+            "key": "stampbook-pack",
+            "url": "assets/media/interface/game/stampbook/stampbook-pack.json"
+        }
+    },
     "Missions": {
         "path": "interface/game/missions/Missions",
         "preload": {

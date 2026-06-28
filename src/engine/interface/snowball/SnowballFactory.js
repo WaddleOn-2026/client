@@ -109,6 +109,10 @@ export default class SnowballFactory {
         if (ball.active) {
             ball.setTexture('main', 'snowball/ground')
             this.world.events.emit('snowballcomplete', ball, ball.x, ball.y)
+
+            if (ball.penguin && ball.penguin.isClient) {
+                this.world.stampEvents.emit('user snowballHit', { x: ball.x, y: ball.y })
+            }
         }
     }
 

@@ -114,6 +114,7 @@
                                 "ShowHint"
                             ],
                             "Button.spriteName": "blue-button",
+                            "Button.callback": "() => this.loadStampbook(this.world.client.id)",
                             "ShowHint.text": "stamp_book_hint",
                             "texture": {
                                 "key": "main",

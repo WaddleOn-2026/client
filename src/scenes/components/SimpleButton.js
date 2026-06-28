@@ -80,6 +80,25 @@ export default class SimpleButton extends EventComponent {
         this.callback()
     }
 
+    disableButton() {
+        if (!this.gameObject.input) {
+            return
+        }
+
+        this.gameObject.input.enabled = false;
+        this.gameObject.input.cursor = 'default';
+    }
+
+    enableButton() {
+        if (!this.gameObject.input) {
+            this.setInteractive();
+            return;
+        }
+
+        this.gameObject.input.enabled = true;
+        this.gameObject.input.cursor = this.useHandCursor ? 'pointer' : 'default';
+    }
+
     /* END-USER-CODE */
 }
 

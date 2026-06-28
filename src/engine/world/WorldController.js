@@ -31,6 +31,10 @@ export default class WorldController extends BaseScene {
         return this.rooms.room
     }
 
+    get totalStampsAvailable() {
+        return this.crumbs.stamps.reduce((acc, category) => acc + category.stamps.length, 0);
+    }
+
     create() {
         this.rooms = new RoomManager(this)
         this.penguinFactory = new PenguinFactory(this)

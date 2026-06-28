@@ -164,6 +164,7 @@ export default class PlayerCard extends BaseWidget {
         // stamps_button (components)
         const stamps_buttonButton = new Button(stamps_button);
         stamps_buttonButton.spriteName = "blue-button";
+        stamps_buttonButton.callback = () => this.loadStampbook(this.world.client.id);
         const stamps_buttonShowHint = new ShowHint(stamps_button);
         stamps_buttonShowHint.text = "stamp_book_hint";
 
@@ -262,6 +263,7 @@ export default class PlayerCard extends BaseWidget {
         this.updateElements({
             username: getDisplayName(player),
             coins: isClient ? this.world.client.coins : 0,
+            stamps: isClient ? this.world.client.stamps : [],
             isClient
         })
 
@@ -272,9 +274,10 @@ export default class PlayerCard extends BaseWidget {
         this.inventorySort.closeMenu()
     }
 
-    updateElements({ username, coins, isClient }) {
+    updateElements({ username, coins, stamps, isClient }) {
         this.setUsername(username)
         this.setCoins(coins)
+        this.setStamps(stamps)
 
         this.inventory.visible = isClient
         this.stats.visible = isClient
@@ -291,6 +294,10 @@ export default class PlayerCard extends BaseWidget {
 
     setCoins(coins) {
         this.coins.text = `Your Coins: ${coins}`
+    }
+
+    setStamps(stamps) {
+        this.stamps.text = `Your Stamps: ${stamps ? stamps.length : this.world.client.stamps.length}/${this.world.totalStampsAvailable}`
     }
 
     updateInventory() {
@@ -346,6 +353,11 @@ export default class PlayerCard extends BaseWidget {
         }
 
         this.stripes.setFrame(`badge/stripes/${frame}`)
+    }
+
+    loadStampbook(id) {
+        this.interface.stampbookId = id
+        this.interface.loadWidget("Stampbook")
     }
 
     startSpinner() {

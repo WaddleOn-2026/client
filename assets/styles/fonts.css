@@ -32,6 +32,11 @@
 }
 
 @font-face {
+    font-family: 'Burbank Big Regular Black';
+    src: url('../fonts/Burbank Big Regular Black.woff2');
+}
+
+@font-face {
     font-family: 'Burbank Small';
     src: url('../fonts/Burbank Small Medium.woff2');
 }
@@ -54,6 +59,19 @@
 }
 
 @font-face {
+    font-family: 'CCComiccrazy';
+    font-weight: bold;
+    font-style: italic;
+    src: url('../fonts/CCComicrazy Bold Italic.woff2');
+}
+
+@font-face {
+    font-family: 'CCComiccrazy';
+    font-style: italic;
+    src: url('../fonts/CCComicrazy Italic.woff2');
+}
+
+@font-face {
     font-family: 'CCFaceFront';
     src: url('../fonts/CCFaceFront.woff2');
 }
@@ -68,4 +86,15 @@
 @font-face {
     font-family: 'CPLCD';
     src: url('../fonts/CPLCD.woff2');
+}
+
+@font-face {
+    font-family: 'Burbank Big Wide';
+    src: url('../fonts/Burbank Big Wide.woff2');
+}
+
+@font-face {
+    font-family: 'Burbank Big Wide';
+    src: url('../fonts/Burbank Big Wide Bold.woff2');
+    font-weight: bold;
 }

@@ -1,0 +1,106 @@
+{
+    "id": "4c9c204f-e25d-4632-8413-df4e0c0f105d",
+    "sceneType": "PREFAB",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "exportClass": true,
+        "autoImport": true,
+        "superClassName": "BaseContainer",
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Container",
+            "id": "014e29f6-7940-44a8-892b-8eff7e4e7b57",
+            "label": "container_1",
+            "x": -0.000019750649542533928,
+            "y": -0.00003439855461640287,
+            "list": [
+                {
+                    "type": "NineSlice",
+                    "id": "ecc9e973-574f-4b5e-a728-346a377c2066",
+                    "label": "selector_nineslice",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "stampbook",
+                        "frame": "selector-nineslice"
+                    },
+                    "originY": 0.5021097046413502,
+                    "leftWidth": 25,
+                    "rightWidth": 25,
+                    "topHeight": 25,
+                    "bottomHeight": 25,
+                    "width": 280,
+                    "height": 300
+                },
+                {
+                    "type": "NineSlice",
+                    "id": "6a14c50c-030d-412b-892c-b62e765f69f8",
+                    "label": "selected_nineslice",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "stampbook",
+                        "frame": "selected-nineslice"
+                    },
+                    "visible": false,
+                    "leftWidth": 25,
+                    "rightWidth": 25,
+                    "topHeight": 25,
+                    "bottomHeight": 25,
+                    "width": 280,
+                    "height": 300
+                },
+                {
+                    "type": "Container",
+                    "id": "bea650c9-b116-4759-bee9-743a90cae4fc",
+                    "label": "seperators_container",
+                    "scope": "CLASS"
+                },
+                {
+                    "type": "Rectangle",
+                    "id": "ffd2dc6c-f440-4678-a509-3d6978e00474",
+                    "label": "zone",
+                    "scope": "CLASS",
+                    "components": [
+                        "Zone"
+                    ],
+                    "Zone.hoverCallback": "() => this.preventClose(this)",
+                    "Zone.hoverOutCallback": "() => this.unpreventClose(this)",
+                    "isFilled": true,
+                    "fillColor": "#12d7ee",
+                    "fillAlpha": 0,
+                    "width": 280,
+                    "height": 300
+                },
+                {
+                    "type": "NineSlice",
+                    "id": "e680b359-3be8-41c9-a6d2-4f43c4803f4a",
+                    "label": "selector_outline_nineslice",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "stampbook",
+                        "frame": "selector-outline-nineslice"
+                    },
+                    "originY": 0.5021097046413502,
+                    "leftWidth": 25,
+                    "rightWidth": 25,
+                    "topHeight": 25,
+                    "bottomHeight": 25,
+                    "width": 280,
+                    "height": 300
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

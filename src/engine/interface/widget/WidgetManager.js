@@ -168,4 +168,19 @@ export default class WidgetManager extends BaseLayer {
         this.loadedPacks = []
     }
 
+    destroyWidget(key) {
+        const widget = this.getWidget(key)
+        if (!widget) {
+            return
+        }
+
+        widget.destroy()
+
+        if (this.list.includes(widget)) {
+            this.remove(widget)
+        }
+
+        delete this.activeWidgets[key]
+    }
+
 }

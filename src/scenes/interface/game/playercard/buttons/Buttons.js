@@ -124,6 +124,7 @@ export default class Buttons extends BaseContainer {
         // stamps_button (components)
         const stamps_buttonButton = new Button(stamps_button);
         stamps_buttonButton.spriteName = "blue-button";
+        stamps_buttonButton.callback = () => this.onStampbookClick();
         const stamps_buttonShowHint = new ShowHint(stamps_button);
         stamps_buttonShowHint.text = "stamps_hint";
 
@@ -206,12 +207,12 @@ export default class Buttons extends BaseContainer {
         switch (relationship) {
             case 'online':
                 this.enableButton('buddy', 'buddies-remove-icon', 'remove_buddy_hint')
-                this.enableButtons(['profile', 'igloo', 'mail', 'report'])
+                this.enableButtons(['profile', 'igloo', 'mail', 'report', 'stamps'])
                 break
 
             case 'offline':
                 this.enableButton('buddy', 'buddies-remove-icon', 'remove_buddy_hint')
-                this.enableButtons(['igloo', 'mail', 'report'])
+                this.enableButtons(['igloo', 'mail', 'report', 'stamps'])
                 break
 
             case 'ignore':
@@ -224,7 +225,7 @@ export default class Buttons extends BaseContainer {
                 break
 
             default:
-                this.enableButtons(['buddy', 'mail', 'ignore', 'report'])
+                this.enableButtons(['buddy', 'mail', 'ignore', 'report', 'stamps'])
                 break
         }
 
@@ -293,6 +294,11 @@ export default class Buttons extends BaseContainer {
 
     onMailClick() {
         this.interface.main.mailbook.showPostcards(this.parentContainer.id, this.username)
+    }
+
+    onStampbookClick() {
+        this.interface.stampbookId = this.parentContainer.id
+        this.interface.loadWidget("Stampbook")
     }
 
     onIgnoreClick() {
@@ -572,15 +578,6 @@ export default class Buttons extends BaseContainer {
     }
 
     /* END-USER-CODE */
-}
-
-function escapeHtml(value) {
-    return String(value)
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#039;')
 }
 
 /* END OF COMPILED CODE */

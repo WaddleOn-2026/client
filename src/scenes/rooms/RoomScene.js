@@ -50,6 +50,8 @@ export default class RoomScene extends BaseUnloadableScene {
         if (this.waddles) this.sendGetWaddles()
 
         this.interface.showInterface()
+
+        this.world.stampEvents.emit('user enterRoom', { room: this.id })
     }
 
     preload() {

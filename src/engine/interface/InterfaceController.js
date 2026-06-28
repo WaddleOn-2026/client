@@ -185,6 +185,10 @@ export default class InterfaceController extends BaseScene {
         this.widgets.unloadWidgets()
     }
 
+    destroyWidget(key) {
+        this.widgets.destroyWidget(key)
+    }
+
     updateCatalogCoins(coins) {
         const books = this.widgets.findWidget(widget => widget.isBook)
 
@@ -225,6 +229,14 @@ export default class InterfaceController extends BaseScene {
         this.lastScene.input._over[0] = []
 
         this.lastScene = scene
+    }
+
+    stampEarned(id, showPrompt = true) {
+        this.network.send('stamp_earned', { id, showPrompt })
+    }
+
+    hasStamp(id) {
+        return this.world.client.stamps.some(stamp => stamp == id)
     }
 
 }

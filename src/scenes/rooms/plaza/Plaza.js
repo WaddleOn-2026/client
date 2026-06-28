@@ -35,7 +35,7 @@ export default class Plaza extends RoomScene {
         this.roomTriggers = {
             'forts': () => this.triggerRoom(801, 1310, 470),
             'pet': () => this.triggerRoom(310, 760, 420),
-            'cave': () => this.triggerRoom(806, 1180, 614),
+            'cave': () => this.onEnterCave(),
             'mall': () => this.triggerRoom(340, 300, 740), // 210, 660
             'pizza': () => this.triggerRoom(330, 730, 390),
             'forest': () => this.triggerRoom(809, 270, 430),
@@ -349,6 +349,11 @@ export default class Plaza extends RoomScene {
 
 
     /* START-USER-CODE */
+
+    onEnterCave() {
+        this.triggerRoom(806, 1180, 614)
+        this.world.stampEvents.emit('user hasAchievementEvent', { eventID: 'underground' });
+    }
 
     update() {
         let someonePainted = false
