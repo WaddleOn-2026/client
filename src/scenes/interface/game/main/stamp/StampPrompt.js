@@ -66,6 +66,8 @@ export default class StampPrompt extends BaseContainer {
 
     stampEarned(id) {
         if (this.interface.hasStamp(id)) return
+        if (this.stampQueue.includes(id)) return;
+        if (this.currentStampId === id) return;
 
         this.stampQueue.push(id);
 
@@ -83,6 +85,7 @@ export default class StampPrompt extends BaseContainer {
         this.isShowingStamp = true;
 
         const id = this.stampQueue.shift();
+        this.currentStampId = id;
 
         let stampGroup = this.crumbs.stamps.find(group =>
             group.stamps.some(stamp => stamp.stamp_id == id)
@@ -127,6 +130,7 @@ export default class StampPrompt extends BaseContainer {
                                 this.scene.setStampPromptVisible(false);
                             }
 
+                            this.currentStampId = null;
                             this.showNextStamp();
                         }
                     });
