@@ -95,9 +95,11 @@
                 "key": "servers"
             },
             {
-                "url": "assets/media/interface/game/stampbook/world_stamps.xml",
-                "type": "xml",
-                "key": "world_stamps"
+                "url": [
+                    "assets/media/sounds/stamp.mp3"
+                ],
+                "type": "audio",
+                "key": "stamp"
             },
             {
                 "url": [
@@ -105,6 +107,11 @@
                 ],
                 "type": "audio",
                 "key": "toot"
+            },
+            {
+                "url": "assets/media/interface/game/stampbook/world_stamps.xml",
+                "type": "xml",
+                "key": "world_stamps"
             }
         ]
     },

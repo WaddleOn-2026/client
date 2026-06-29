@@ -112,6 +112,7 @@ export default class StampPrompt extends BaseContainer {
         }
 
         this.stamp_earned.y = 0;
+        this.soundManager.play("stamp")
 
         this.scene.tweens.add({
             targets: this.stamp_earned,
