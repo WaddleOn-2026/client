@@ -114,34 +114,28 @@
     return Boolean(terms && terms.checked);
   }
 
-  function syncTermsState() {
-    var terms = document.getElementById('edit-terms');
-    var label = terms ? form.querySelector('label[for="' + terms.id + '"]') : null;
+  function syncTermsState(target) {
+    var label = form.querySelector('label[for="' + target.id + '"]');
+    label.classList.toggle('checked', target.checked);
 
-    if (label) label.classList.toggle('checked', termsChecked());
-    if (submit) {
-      submit.classList.toggle('disabled', !termsChecked());
-      submit.disabled = !termsChecked();
+    if (target.id == "edit-terms" && submit) {
+      submit.classList.toggle('disabled', !target.checked);
+      submit.disabled = !target.checked;
     }
   }
 
-  var termsInput = document.getElementById('edit-terms');
-  var termsText = document.querySelector('.tou-text');
-
-  if (termsInput) {
-    termsInput.addEventListener('change', syncTermsState);
-  }
-
-  if (termsText && termsInput) {
-    termsText.addEventListener('click', function (event) {
+  var inputs = [document.getElementById('edit-terms'), document.getElementById('edit-link')];
+  inputs.forEach(input => {
+    var text = form.querySelector('label[for="' + input.id + '"]');
+    input.addEventListener('change', event => syncTermsState(event.target));
+    text.addEventListener('click', event => {
       if (event.target && event.target.closest && event.target.closest('a')) return;
       event.preventDefault();
-      termsInput.checked = !termsInput.checked;
-      termsInput.dispatchEvent(new Event('change', { bubbles: true }));
+      input.checked = !input.checked;
+      input.dispatchEvent(new Event('change', { bubbles: true }));
     });
-  }
-
-  syncTermsState();
+    syncTermsState(input);
+  });
 
   function hcaptchaSiteKey() {
     return window.HCAPTCHA_SITE_KEY || '10000000-ffff-ffff-ffff-000000000001';
@@ -228,6 +222,37 @@
     closeButton.addEventListener('click', goHome);
   }
 
+  var codeInputs = document.querySelectorAll(".code-input");
+  codeInputs.forEach((input, index) => {
+    input.addEventListener('input', () => {
+      input.value = input.value
+        .replace(/[^a-z0-9]/gi, '')
+        .toUpperCase();
+
+      if (input.value && index < codeInputs.length - 1) {
+        codeInputs[index + 1].focus();
+      }
+    });
+    input.addEventListener('keydown', event => {
+      if (event.key !== 'Backspace') return;
+      input.value = '';
+      if (index > 0) {
+        codeInputs[index - 1].focus();
+      }
+      event.preventDefault();
+    });
+    input.addEventListener('paste', event => {
+      event.preventDefault();
+      const data = event.clipboardData
+        .getData('text/plain')
+        .replace(/[^a-z0-9]/gi, '')
+        .slice(0, codeInputs.length)
+        .toUpperCase();
+      [...data].forEach((c, i) => codeInputs[i].value = c);
+      codeInputs[Math.min(data.length, codeInputs.length) - 1].focus();
+    });
+  });
+
   form.addEventListener('submit', function (event) {
     event.preventDefault();
 
@@ -253,6 +278,8 @@
       password: passwordValue,
       'password-repeat': passwordRepeatValue,
       color: Number(data.get('color') || 15),
+      code: [...codeInputs].map(i => i.value).join(''),
+      link: data.get('link') === '1' ? 'on' : '',
       terms: data.get('terms') === '1' ? 'on' : '',
       'h-captcha-response': captchaToken
     };
