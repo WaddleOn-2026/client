@@ -206,7 +206,7 @@ export default class EPFRecruitment extends BaseDynamicWidget {
 
         // text
         const text = scene.add.text(203.5, 69.5, "", {});
-        text.text = "Skibidi, the island needs you.\nBecome an agent and help protect Waddle On.\nWill you take up the challenge?";
+        text.text = "Skibidi, the island needs you.\nBecome an agent and help protect Club Penguin Infinite.\nWill you take up the challenge?";
         text.setStyle({ "color": "#333333", "fontFamily": "Burbank Small", "fontSize": "30px" });
         text.setLineSpacing(5);
         page1.add(text);
@@ -259,7 +259,7 @@ export default class EPFRecruitment extends BaseDynamicWidget {
         /* START-USER-CTR-CODE */
 
         const displayName = this.world.client.penguin.displayName || this.world.client.penguin.username
-        text.text = `${displayName}, the island needs you.\nBecome an agent and help protect Waddle On.\nWill you take up the challenge?`
+        text.text = `${displayName}, the island needs you.\nBecome an agent and help protect Club Penguin Infinite.\nWill you take up the challenge?`
         text_1.text = `Welcome to the Elite Penguin Force Agent (${displayName}).\nHere's your spy phone - your most important tool.\nKeep it on you to receive your orders.`
 
         /* END-USER-CTR-CODE */
