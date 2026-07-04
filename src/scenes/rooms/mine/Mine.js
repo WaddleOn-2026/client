@@ -23,7 +23,7 @@ export default class Mine extends RoomScene {
 		this.roomTriggers = {
             'cave': () => this.triggerRoom(806, 1290, 680),
 			'shack': () => this.triggerRoom(807, 940, 470),
-			'cavemine': () => this.triggerRoom(813, 220, 660),
+			'cavemine': () => this.interface.prompt.showWindow('Feature under development.', 'single'), //this.triggerRoom(813, 220, 660),
             'cart': () => this.triggerGame(905),
             'rescue': () => this.triggerGame(928)
         }

@@ -53,9 +53,9 @@ export default class Dojo extends RoomScene {
 
         this.roomTriggers = {
             'door': () => this.triggerRoom(321, 778, 700),
-            'fire': null, // 1224, 636
-            'water': null, // 760, 660
-            'snow': null, // 540, 660
+            'fire': () => this.interface.prompt.showWindow('Feature under development.', 'single'), // 1224, 636
+            'water': () => this.interface.prompt.showWindow('Feature under development.', 'single'), // 760, 660
+            'snow': () => this.interface.prompt.showWindow('Feature under development.', 'single'), // 540, 660
             'sensei': () => this.triggerGame(951),
             'table200': () => this.triggerMat(200),
             'table201': () => this.triggerMat(201),
@@ -354,6 +354,7 @@ export default class Dojo extends RoomScene {
         // ninja (components)
         const ninjaButton = new Button(ninja);
         ninjaButton.spriteName = "ninja";
+        ninjaButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         ninjaButton.activeFrame = false;
         ninjaButton.pixelPerfect = true;
 

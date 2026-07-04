@@ -656,6 +656,7 @@ export default class Map extends BaseDynamicWidget {
         // pufflepark (components)
         const puffleparkButton = new Button(pufflepark);
         puffleparkButton.spriteName = "pufflepark";
+        puffleparkButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         puffleparkButton.activeFrame = false;
         const puffleparkShowHint = new ShowHint(pufflepark);
         puffleparkShowHint.text = "pufflepark";
@@ -663,6 +664,7 @@ export default class Map extends BaseDynamicWidget {
         // skatepark (components)
         const skateparkButton = new Button(skatepark);
         skateparkButton.spriteName = "skatepark";
+        skateparkButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         skateparkButton.activeFrame = false;
         const skateparkShowHint = new ShowHint(skatepark);
         skateparkShowHint.text = "skatepark";
@@ -798,6 +800,7 @@ export default class Map extends BaseDynamicWidget {
         // places_pufflepark (components)
         const places_puffleparkButton = new Button(places_pufflepark);
         places_puffleparkButton.spriteName = "places/pufflepark";
+        places_puffleparkButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         places_puffleparkButton.activeFrame = false;
         const places_puffleparkShowHint = new ShowHint(places_pufflepark);
         places_puffleparkShowHint.text = "pufflepark";
@@ -805,6 +808,7 @@ export default class Map extends BaseDynamicWidget {
         // places_skatepark (components)
         const places_skateparkButton = new Button(places_skatepark);
         places_skateparkButton.spriteName = "places/skatepark";
+        places_skateparkButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         places_skateparkButton.activeFrame = false;
         const places_skateparkShowHint = new ShowHint(places_skatepark);
         places_skateparkShowHint.text = "skatepark";
@@ -884,6 +888,7 @@ export default class Map extends BaseDynamicWidget {
         // games_roundup (components)
         const games_roundupButton = new Button(games_roundup);
         games_roundupButton.spriteName = "games/roundup";
+        games_roundupButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         games_roundupButton.activeFrame = false;
         const games_roundupShowHint = new ShowHint(games_roundup);
         games_roundupShowHint.text = "roundup";
@@ -1050,6 +1055,7 @@ export default class Map extends BaseDynamicWidget {
         // pets_roundup (components)
         const pets_roundupButton = new Button(pets_roundup);
         pets_roundupButton.spriteName = "pets/roundup";
+        pets_roundupButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         pets_roundupButton.activeFrame = false;
         const pets_roundupShowHint = new ShowHint(pets_roundup);
         pets_roundupShowHint.text = "roundup";
@@ -1121,6 +1127,7 @@ export default class Map extends BaseDynamicWidget {
         // pets_rainbow (components)
         const pets_rainbowButton = new Button(pets_rainbow);
         pets_rainbowButton.spriteName = "pets/rainbow";
+        pets_rainbowButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         pets_rainbowButton.activeFrame = false;
         const pets_rainbowShowHint = new ShowHint(pets_rainbow);
         pets_rainbowShowHint.text = "rainbow";

@@ -29,7 +29,7 @@ export default class Pizza extends RoomScene {
         this.roomTriggers = {
             'plaza': () => this.triggerRoom(300, 1270, 600),
             'pizzatron': () => this.triggerGame(910),
-            'care': null
+            'care': () => this.interface.prompt.showWindow('Feature under development.', 'single')
         }
 
         /* END-USER-CTR-CODE */

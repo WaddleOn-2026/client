@@ -162,12 +162,12 @@ export default class Pet extends RoomScene {
 
         this.roomTriggers = {
             'plaza': () => this.triggerRoom(300, 380, 560),
-            'berry': null,
-            'cannon': null,
-            'pufflescape': null,
+            'berry': () => this.interface.prompt.showWindow('Feature under development.', 'single'),
+            'cannon': () => this.interface.prompt.showWindow('Feature under development.', 'single'),
+            'pufflescape': () => this.interface.prompt.showWindow('Feature under development.', 'single'),
             'adopt': () => this.onAdoptCatalogClick(),
-            'park': null, // 240, 390
-            'hotel': null // 1260, 500
+            'park': () => this.interface.prompt.showWindow('Feature under development.', 'single'), // 240, 390
+            'hotel': () => this.interface.prompt.showWindow('Feature under development.', 'single') // 1260, 500
         }
 
         /* END-USER-CTR-CODE */

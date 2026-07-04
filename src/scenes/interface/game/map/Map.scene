@@ -414,6 +414,7 @@
                         "ShowHint"
                     ],
                     "Button.spriteName": "pufflepark",
+                    "Button.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
                     "Button.activeFrame": false,
                     "ShowHint.text": "pufflepark",
                     "texture": {
@@ -432,6 +433,7 @@
                         "ShowHint"
                     ],
                     "Button.spriteName": "skatepark",
+                    "Button.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
                     "Button.activeFrame": false,
                     "ShowHint.text": "skatepark",
                     "texture": {
@@ -777,6 +779,7 @@
                                 "ShowHint"
                             ],
                             "Button.spriteName": "places/pufflepark",
+                            "Button.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
                             "Button.activeFrame": false,
                             "ShowHint.text": "pufflepark",
                             "texture": {
@@ -795,6 +798,7 @@
                                 "ShowHint"
                             ],
                             "Button.spriteName": "places/skatepark",
+                            "Button.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
                             "Button.activeFrame": false,
                             "ShowHint.text": "skatepark",
                             "texture": {
@@ -995,6 +999,7 @@
                                 "ShowHint"
                             ],
                             "Button.spriteName": "games/roundup",
+                            "Button.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
                             "Button.activeFrame": false,
                             "ShowHint.text": "roundup",
                             "texture": {
@@ -1417,6 +1422,7 @@
                                 "ShowHint"
                             ],
                             "Button.spriteName": "pets/roundup",
+                            "Button.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
                             "Button.activeFrame": false,
                             "ShowHint.text": "roundup",
                             "texture": {
@@ -1595,6 +1601,7 @@
                                 "ShowHint"
                             ],
                             "Button.spriteName": "pets/rainbow",
+                            "Button.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
                             "Button.activeFrame": false,
                             "ShowHint.text": "rainbow",
                             "texture": {

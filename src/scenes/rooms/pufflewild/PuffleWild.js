@@ -237,6 +237,7 @@ export default class PuffleWild extends RoomScene {
         deerAnimation.end = 27;
         deerAnimation.repeat = 0;
         const deerSimpleButton = new SimpleButton(deer);
+        deerSimpleButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         deerSimpleButton.pixelPerfect = true;
 
         // raccoon (components)
@@ -245,6 +246,7 @@ export default class PuffleWild extends RoomScene {
         raccoonAnimation.end = 27;
         raccoonAnimation.repeat = 0;
         const raccoonSimpleButton = new SimpleButton(raccoon);
+        raccoonSimpleButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         raccoonSimpleButton.pixelPerfect = true;
 
         // bunny (components)
@@ -253,6 +255,7 @@ export default class PuffleWild extends RoomScene {
         bunnyAnimation.end = 27;
         bunnyAnimation.repeat = 0;
         const bunnySimpleButton = new SimpleButton(bunny);
+        bunnySimpleButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         bunnySimpleButton.pixelPerfect = true;
 
         // unicorn (components)
@@ -261,6 +264,7 @@ export default class PuffleWild extends RoomScene {
         unicornAnimation.end = 27;
         unicornAnimation.repeat = 0;
         const unicornSimpleButton = new SimpleButton(unicorn);
+        unicornSimpleButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         unicornSimpleButton.pixelPerfect = true;
 
         // sasquatch (components)
@@ -268,8 +272,6 @@ export default class PuffleWild extends RoomScene {
         sasquatchAnimation.key = "sasquatch/sasquatch_start";
         sasquatchAnimation.end = 27;
         sasquatchAnimation.repeat = 0;
-        const sasquatchSimpleButton = new SimpleButton(sasquatch);
-        sasquatchSimpleButton.pixelPerfect = true;
 
         this.fgBushC = fgBushC;
         this.fgBushI = fgBushI;

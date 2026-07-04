@@ -561,6 +561,7 @@
                         "Button"
                     ],
                     "Button.spriteName": "ninja",
+                    "Button.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
                     "Button.activeFrame": false,
                     "Button.pixelPerfect": true,
                     "texture": {

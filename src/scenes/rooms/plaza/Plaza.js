@@ -39,8 +39,8 @@ export default class Plaza extends RoomScene {
             'mall': () => this.triggerRoom(340, 300, 740), // 210, 660
             'pizza': () => this.triggerRoom(330, 730, 390),
             'forest': () => this.triggerRoom(809, 310, 1055),
-            'hotel': null, // 760, 420
-            'park': null, // 670, 290
+            'hotel': () => this.interface.prompt.showWindow('Feature under development.', 'single'), // 760, 420
+            'park': () => this.interface.prompt.showWindow('Feature under development.', 'single'), // 670, 290
         }
 
         this.music = 'Tundrafluff'

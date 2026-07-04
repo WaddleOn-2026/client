@@ -431,6 +431,7 @@
             "Animation.key": "deer/deer_start",
             "Animation.end": 27,
             "Animation.repeat": 0,
+            "SimpleButton.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
             "SimpleButton.pixelPerfect": true,
             "texture": {
                 "key": "pufflewild",
@@ -451,6 +452,7 @@
             "Animation.key": "raccoon/raccoon_start",
             "Animation.end": 27,
             "Animation.repeat": 0,
+            "SimpleButton.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
             "SimpleButton.pixelPerfect": true,
             "texture": {
                 "key": "pufflewild",
@@ -471,6 +473,7 @@
             "Animation.key": "bunny/bunny_start",
             "Animation.end": 27,
             "Animation.repeat": 0,
+            "SimpleButton.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
             "SimpleButton.pixelPerfect": true,
             "texture": {
                 "key": "pufflewild",
@@ -491,6 +494,7 @@
             "Animation.key": "unicorn/unicorn_start",
             "Animation.end": 27,
             "Animation.repeat": 0,
+            "SimpleButton.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
             "SimpleButton.pixelPerfect": true,
             "texture": {
                 "key": "pufflewild",
@@ -505,13 +509,11 @@
             "label": "sasquatch",
             "scope": "CLASS",
             "components": [
-                "Animation",
-                "SimpleButton"
+                "Animation"
             ],
             "Animation.key": "sasquatch/sasquatch_start",
             "Animation.end": 27,
             "Animation.repeat": 0,
-            "SimpleButton.pixelPerfect": true,
             "texture": {
                 "key": "pufflewild",
                 "frame": "sasquatch/sasquatch_start0001"
