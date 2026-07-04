@@ -38,7 +38,7 @@ export default class Plaza extends RoomScene {
             'cave': () => this.onEnterCave(),
             'mall': () => this.triggerRoom(340, 300, 740), // 210, 660
             'pizza': () => this.triggerRoom(330, 730, 390),
-            'forest': () => this.triggerRoom(809, 270, 430),
+            'forest': () => this.triggerRoom(809, 310, 1055),
             'hotel': null, // 760, 420
             'park': null, // 670, 290
         }
@@ -356,6 +356,8 @@ export default class Plaza extends RoomScene {
     }
 
     update() {
+        super.update()
+        
         let someonePainted = false
 
         for (let p of Object.values(this.penguins)) {

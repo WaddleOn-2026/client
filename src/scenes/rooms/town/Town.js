@@ -340,6 +340,7 @@ export default class Town extends RoomScene {
     /* START-USER-CODE */
 
     update() {
+        super.update()
         this.cameras.main.setBounds(0, 0, 1806, 1300);
         this.cameras.main.startFollow(this.world.client.penguin, true);
 

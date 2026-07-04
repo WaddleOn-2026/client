@@ -8,11 +8,6 @@
                 "key": "forest"
             },
             {
-                "url": "assets/media/rooms/forest/forest-anims.json",
-                "type": "animation",
-                "key": "forest-anims"
-            },
-            {
                 "url": "assets/media/rooms/forest/forest-physics.json",
                 "type": "json",
                 "key": "forest-physics"

@@ -190,7 +190,7 @@ export default class Forts extends RoomScene {
 
     /* START-USER-CODE */
 
-    create(){
+    create() {
         super.create()
 
         this.time.addEvent({
@@ -201,7 +201,8 @@ export default class Forts extends RoomScene {
         })
     }
 
-    update(){
+    update() {
+        super.update()
         this.cameras.main.setBounds(0, 0, 2502, 960)
         this.cameras.main.startFollow(this.world.client.penguin, true)
     }

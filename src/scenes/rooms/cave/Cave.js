@@ -456,6 +456,7 @@ export default class Cave extends RoomScene {
     }
 
     update() {
+        super.update()
         this.cameras.main.setBounds(0, 0, 1720, 1040);
         this.cameras.main.startFollow(this.world.client.penguin, true);
     }
