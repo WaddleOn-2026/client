@@ -63,7 +63,11 @@ export default class BookContainer extends BaseDynamicWidget {
 
     setCoins(coins) {
         if (this.coins) {
-            this.coins.text = `${coins}`
+            if(this.coins.text.startsWith('YOUR COINS:')) {
+                this.coins.text = `YOUR COINS: ${coins}`
+            } else {
+                this.coins.text = `${coins}`
+            }
         }
     }
 
