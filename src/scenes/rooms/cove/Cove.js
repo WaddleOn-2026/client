@@ -23,6 +23,8 @@ export default class Cove extends RoomScene {
             'waves': () => this.triggerGame(912)
         }
 
+        this.music = 'Campfire_Song'
+
         /* END-USER-CTR-CODE */
     }
 

@@ -45,6 +45,8 @@ export default class Book extends RoomScene {
             'table104': () => this.triggerTable('mancala', 104)
         }
 
+        this.music = 'Noir_Noises'
+
         /* END-USER-CTR-CODE */
     }
 
@@ -241,6 +243,7 @@ export default class Book extends RoomScene {
         // mancala_btn (components)
         const mancala_btnButton = new Button(mancala_btn);
         mancala_btnButton.spriteName = "mancala_btn";
+        mancala_btnButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         mancala_btnButton.activeFrame = false;
         mancala_btnButton.pixelPerfect = true;
 
@@ -252,6 +255,7 @@ export default class Book extends RoomScene {
         // books (components)
         const booksButton = new Button(books);
         booksButton.spriteName = "books";
+        booksButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         booksButton.activeFrame = false;
         booksButton.pixelPerfect = true;
 
@@ -270,6 +274,7 @@ export default class Book extends RoomScene {
         // book (components)
         const bookButton = new Button(book);
         bookButton.spriteName = "book";
+        bookButton.callback = () => this.interface.prompt.showWindow('Feature under development.', 'single');
         bookButton.activeFrame = false;
         bookButton.pixelPerfect = true;
 

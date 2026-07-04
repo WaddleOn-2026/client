@@ -45,12 +45,16 @@ export default class Mall extends RoomScene {
 
 
         /* START-USER-CTR-CODE */
+        
         this.roomTriggers = {
             'plaza': () => this.triggerRoom(300, 936, 510),
             'escalator1': () => this.conveyor(),
             'escalator2': null,
             'costume': null
         }
+
+        this.music = 'Designer_Look'
+
         /* END-USER-CTR-CODE */
     }
 

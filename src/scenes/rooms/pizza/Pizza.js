@@ -32,6 +32,8 @@ export default class Pizza extends RoomScene {
             'care': () => this.interface.prompt.showWindow('Feature under development.', 'single')
         }
 
+		this.music = 'Charlie_s_Here'
+
         /* END-USER-CTR-CODE */
 	}
 

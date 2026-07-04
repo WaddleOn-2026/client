@@ -23,6 +23,8 @@ export default class DojoExt extends RoomScene {
             'dojo': () => this.triggerRoom(320, 760, 710)
         }
 
+        this.music = 'Master_the_Elements'
+
         /* END-USER-CTR-CODE */
     }
 

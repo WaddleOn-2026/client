@@ -170,6 +170,8 @@ export default class Pet extends RoomScene {
             'hotel': () => this.interface.prompt.showWindow('Feature under development.', 'single') // 1260, 500
         }
 
+        this.music = 'Me_And_My_Puffle'
+
         /* END-USER-CTR-CODE */
     }
 

@@ -43,6 +43,7 @@ export default class Lodge extends RoomScene {
         }
 
         this.tables = {}
+        this.music = 'Cabin_Trails'
 
         /* END-USER-CTR-CODE */
     }

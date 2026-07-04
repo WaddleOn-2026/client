@@ -25,6 +25,8 @@ export default class Beach extends RoomScene {
             'ship': null
         }
 
+        this.music = 'The_Beach'
+
         /* END-USER-CTR-CODE */
     }
 

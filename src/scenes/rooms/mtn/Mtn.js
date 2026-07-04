@@ -39,6 +39,7 @@ export default class Mtn extends RoomScene {
         }
 
         this.waddles = {}
+        this.music = 'Downhill_Hoedown'
 
         // Don't show waddle seat for sled hand items
         this.sleds = [5021, 5046, 5047]

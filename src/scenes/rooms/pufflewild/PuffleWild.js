@@ -44,6 +44,8 @@ export default class PuffleWild extends RoomScene {
             'village': () => this.triggerRoom(200, 700, 440),
         }
 
+        this.music = 'Puffle_Wild'
+
         /* END-USER-CTR-CODE */
     }
 

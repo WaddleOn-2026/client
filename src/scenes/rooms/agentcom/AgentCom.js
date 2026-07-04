@@ -143,6 +143,8 @@ export default class AgentCom extends RoomScene {
             'system': () => this.interface.prompt.showWindow('Feature under development.', 'single'),
         }
 
+        this.music = 'Command_Room_Revisited'
+
         /* END-USER-CTR-CODE */
     }
 

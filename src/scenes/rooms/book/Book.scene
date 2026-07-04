@@ -153,6 +153,7 @@
                 "Button"
             ],
             "Button.spriteName": "mancala_btn",
+            "Button.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
             "texture": {
@@ -245,6 +246,7 @@
                 "Button"
             ],
             "Button.spriteName": "books",
+            "Button.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
             "texture": {
@@ -589,6 +591,7 @@
                 "Button"
             ],
             "Button.spriteName": "book",
+            "Button.callback": "() => this.interface.prompt.showWindow('Feature under development.', 'single')",
             "Button.activeFrame": false,
             "Button.pixelPerfect": true,
             "texture": {

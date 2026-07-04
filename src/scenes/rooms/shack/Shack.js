@@ -35,8 +35,10 @@ export default class Shack extends RoomScene {
             'dojo': () => this.triggerRoom(321, 780, 760),
             'school': () => this.triggerRoom(122, 1290, 740),
             'mine': () => this.triggerRoom(808, 790, 350),
-            'skatepark': null, // 240, 320
+            'skatepark': () => this.interface.prompt.showWindow('Feature under development.', 'single'), // 240, 320
         }
+
+        this.music = 'Flipper_Stomper'
 
         /* END-USER-CTR-CODE */
     }

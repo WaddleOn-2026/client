@@ -46,6 +46,8 @@ export default class Attic extends RoomScene {
             'boxdimension': null // 1080, 320
         }
 
+        this.music = 'Adventure_Seekers'
+
         /* END-USER-CTR-CODE */
     }
 

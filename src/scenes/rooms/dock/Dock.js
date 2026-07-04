@@ -27,6 +27,8 @@ export default class Dock extends RoomScene {
             'hydro': () => this.triggerGame(903)
         }
 
+        this.music = 'Celebration'
+
         /* END-USER-CTR-CODE */
     }
 

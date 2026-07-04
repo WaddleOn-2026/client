@@ -22,6 +22,8 @@ export default class Rink extends RoomScene {
             'forts': () => this.triggerRoom(801, 560, 400)
         }
 
+        this.music = 'Let_the_Game_Begin'
+
         /* END-USER-CTR-CODE */
     }
 

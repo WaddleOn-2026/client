@@ -31,7 +31,7 @@ export default class Coffee extends RoomScene {
             'smoothie': () => this.triggerGame(959)
         }
 
-        this.music = '1'
+        this.music = 'King_of_Kingston'
 
         /* END-USER-CTR-CODE */
     }
