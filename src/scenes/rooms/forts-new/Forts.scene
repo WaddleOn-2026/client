@@ -64,8 +64,8 @@
                 "key": "forts-new",
                 "frame": "Symbol 116"
             },
-            "x": 2266.887727253917,
-            "y": 752.890364020089,
+            "x": 2267.887727253917,
+            "y": 754.890364020089,
             "originX": 0.47221437333727767,
             "originY": 0.8761899731842556
         },
@@ -109,17 +109,40 @@
             "originY": 0.5086130855612904
         },
         {
-            "type": "Image",
-            "id": "0ee2c518-63ea-4549-880a-d132cf3af331",
-            "label": "symbol_121",
-            "texture": {
-                "key": "forts-new",
-                "frame": "Symbol 121"
-            },
-            "x": 711.9039827025872,
-            "y": 785.0585571163858,
-            "originX": 0.5131122532154738,
-            "originY": 0.5681108708692671
+            "type": "Container",
+            "id": "279655d4-5e70-4042-b8b9-cbcff014191a",
+            "label": "flag_top",
+            "x": 711.3633388198256,
+            "y": 785.3470965376018,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "0ee2c518-63ea-4549-880a-d132cf3af331",
+                    "label": "symbol_121",
+                    "texture": {
+                        "key": "forts-new",
+                        "frame": "Symbol 121"
+                    },
+                    "x": -4.36330727260372,
+                    "y": -31.347141140213353
+                },
+                {
+                    "type": "Sprite",
+                    "id": "73a00384-648e-4811-a929-89383eea3d4a",
+                    "label": "symbol_1410001",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "Symbol 141",
+                    "Animation.end": 16,
+                    "texture": {
+                        "key": "forts-new",
+                        "frame": "Symbol 1410001"
+                    },
+                    "x": -48.36330251423431,
+                    "y": -205.3471384968974
+                }
+            ]
         },
         {
             "type": "Image",
@@ -133,24 +156,6 @@
             "y": 822.6687174451846,
             "originX": 0.5102655864482448,
             "originY": 0.5362707842894753
-        },
-        {
-            "type": "Sprite",
-            "id": "73a00384-648e-4811-a929-89383eea3d4a",
-            "label": "symbol_1410001",
-            "components": [
-                "Animation"
-            ],
-            "Animation.key": "Symbol 141",
-            "Animation.end": 16,
-            "texture": {
-                "key": "forts-new",
-                "frame": "Symbol 1410001"
-            },
-            "x": 671.9713614436777,
-            "y": 566.6579752888896,
-            "originX": 0.5906198125624007,
-            "originY": 0.297848110437721
         },
         {
             "type": "Image",
@@ -290,8 +295,8 @@
             "id": "87fa285d-3719-455a-9ec1-0d0b5f11fb8e",
             "label": "dayText",
             "scope": "CLASS",
-            "x": 1818.265601562984,
-            "y": 515.7658515578178,
+            "x": 1819,
+            "y": 531,
             "scaleX": 1.0226119696890932,
             "angle": 4,
             "originX": 0.45458474051392955,
@@ -328,17 +333,40 @@
             "originY": 0.33386241902939773
         },
         {
-            "type": "Image",
-            "id": "47e2480d-94ee-4281-8b80-abf959f4a5f4",
-            "label": "symbol_153",
-            "texture": {
-                "key": "forts-new",
-                "frame": "Symbol 153"
-            },
-            "x": 1474.534437994741,
-            "y": 506.36097087306285,
-            "originX": 0.49826302265260053,
-            "originY": 0.7617395450429081
+            "type": "Container",
+            "id": "86761105-3fed-49d4-b0af-a270219f7a2a",
+            "label": "flag1_top",
+            "x": 1473.851640521198,
+            "y": 506.46794301143257,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "47e2480d-94ee-4281-8b80-abf959f4a5f4",
+                    "label": "symbol_153",
+                    "texture": {
+                        "key": "forts-new",
+                        "frame": "Symbol 153"
+                    },
+                    "x": 1.148252286357092,
+                    "y": -69.46796981099538
+                },
+                {
+                    "type": "Sprite",
+                    "id": "285da16e-c7cf-4afe-94c3-7118084f4caa",
+                    "label": "flag10001",
+                    "components": [
+                        "Animation"
+                    ],
+                    "Animation.key": "flag1",
+                    "Animation.end": 16,
+                    "texture": {
+                        "key": "forts",
+                        "frame": "flag10001"
+                    },
+                    "x": -56.851681463687555,
+                    "y": -168.46798280690507
+                }
+            ]
         },
         {
             "type": "Image",
@@ -352,24 +380,6 @@
             "y": 560.6373241155621,
             "originX": 0.4751426736886658,
             "originY": 0.6903316458894686
-        },
-        {
-            "type": "Sprite",
-            "id": "285da16e-c7cf-4afe-94c3-7118084f4caa",
-            "label": "flag10001",
-            "components": [
-                "Animation"
-            ],
-            "Animation.key": "flag1",
-            "Animation.end": 16,
-            "texture": {
-                "key": "forts",
-                "frame": "flag10001"
-            },
-            "x": 1426.5361343790194,
-            "y": 330.5829793836143,
-            "originX": 0.6271486881430943,
-            "originY": 0.36005647531420276
         }
     ],
     "plainObjects": [],
@@ -389,8 +399,6 @@
                 "66620b17-a4c5-49bc-a66a-dbfe567cfd48",
                 "19ddd7af-6cc9-4758-9588-4076d4904105",
                 "5a55c7e9-8512-4598-9491-5224bcc9dcbe",
-                "0ee2c518-63ea-4549-880a-d132cf3af331",
-                "73a00384-648e-4811-a929-89383eea3d4a",
                 "e58bceed-3fe5-4574-b78e-d861538ca7fd",
                 "45ec5948-a9c5-464f-9bed-14df49405252",
                 "181a4cbe-0bbd-4e7a-b509-5417270ba4f8",
@@ -400,12 +408,12 @@
                 "87fa285d-3719-455a-9ec1-0d0b5f11fb8e",
                 "09557db0-1edd-4b76-ad77-7caed53b2086",
                 "9cb9adee-a5c9-422d-8557-cc87e8b35513",
-                "47e2480d-94ee-4281-8b80-abf959f4a5f4",
                 "82718f75-5e94-4dd4-b8f7-d55719e0bae0",
                 "0e2d399f-05a0-4d41-a87a-5852d72bdc06",
                 "f16381d8-5a14-451d-a50a-2db68b7f028b",
                 "762758f8-2b7e-4297-9149-0bacd55fe014",
-                "285da16e-c7cf-4afe-94c3-7118084f4caa"
+                "279655d4-5e70-4042-b8b9-cbcff014191a",
+                "86761105-3fed-49d4-b0af-a270219f7a2a"
             ]
         }
     ]

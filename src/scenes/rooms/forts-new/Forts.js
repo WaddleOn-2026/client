@@ -20,7 +20,7 @@ export default class Forts extends RoomScene {
         this.ampmText_1;
         /** @type {Phaser.GameObjects.Text} */
         this.dayText;
-        /** @type {Array<Phaser.GameObjects.Image|Phaser.GameObjects.Sprite|Phaser.GameObjects.Text>} */
+        /** @type {Array<Phaser.GameObjects.Image|Phaser.GameObjects.Text|Phaser.GameObjects.Container>} */
         this.sort;
 
 
@@ -33,7 +33,7 @@ export default class Forts extends RoomScene {
         }
 
         this.music = 'Party_In_My_Iggy_Instrumental'
-        
+
         /* END-USER-CTR-CODE */
     }
 
@@ -60,7 +60,7 @@ export default class Forts extends RoomScene {
         symbol_150.setOrigin(0.5127615682209273, 0.38933625169614455);
 
         // symbol_116
-        const symbol_116 = this.add.image(2266.887727253917, 752.890364020089, "forts-new", "Symbol 116");
+        const symbol_116 = this.add.image(2267.887727253917, 754.890364020089, "forts-new", "Symbol 116");
         symbol_116.setOrigin(0.47221437333727767, 0.8761899731842556);
 
         // symbol_181
@@ -76,17 +76,20 @@ export default class Forts extends RoomScene {
         const symbol_115 = this.add.image(1934.774102505144, 222.69501916050442, "forts-new", "Symbol 106");
         symbol_115.setOrigin(0.5145368922617054, 0.5086130855612904);
 
+        // flag_top
+        const flag_top = this.add.container(711.3633388198256, 785.3470965376018);
+
         // symbol_121
-        const symbol_121 = this.add.image(711.9039827025872, 785.0585571163858, "forts-new", "Symbol 121");
-        symbol_121.setOrigin(0.5131122532154738, 0.5681108708692671);
+        const symbol_121 = this.add.image(-4.36330727260372, -31.347141140213353, "forts-new", "Symbol 121");
+        flag_top.add(symbol_121);
+
+        // symbol_1410001
+        const symbol_1410001 = this.add.sprite(-48.36330251423431, -205.3471384968974, "forts-new", "Symbol 1410001");
+        flag_top.add(symbol_1410001);
 
         // symbol_144
         const symbol_144 = this.add.image(994.1207382802664, 822.6687174451846, "forts-new", "Symbol 144");
         symbol_144.setOrigin(0.5102655864482448, 0.5362707842894753);
-
-        // symbol_1410001
-        const symbol_1410001 = this.add.sprite(671.9713614436777, 566.6579752888896, "forts-new", "Symbol 1410001");
-        symbol_1410001.setOrigin(0.5906198125624007, 0.297848110437721);
 
         // symbol_107
         const symbol_107 = this.add.image(1962.4457533828709, 265.8386851153683, "forts-new", "Symbol 107");
@@ -138,7 +141,7 @@ export default class Forts extends RoomScene {
         ampmText_1.setStyle({ "align": "center", "color": "#DBEDF0", "fixedWidth": 50, "fontFamily": "CPLCD", "fontSize": "36px" });
 
         // dayText
-        const dayText = this.add.text(1818.265601562984, 515.7658515578178, "", {});
+        const dayText = this.add.text(1819, 531, "", {});
         dayText.scaleX = 1.0226119696890932;
         dayText.angle = 4;
         dayText.setOrigin(0.45458474051392955, 16.005201704637127);
@@ -152,20 +155,23 @@ export default class Forts extends RoomScene {
         const symbol_157 = this.add.image(1834.94580078125, 520.5682318858455, "forts-new", "Symbol 157");
         symbol_157.setOrigin(0.5449617089759613, 0.33386241902939773);
 
+        // flag1_top
+        const flag1_top = this.add.container(1473.851640521198, 506.46794301143257);
+
         // symbol_153
-        const symbol_153 = this.add.image(1474.534437994741, 506.36097087306285, "forts-new", "Symbol 153");
-        symbol_153.setOrigin(0.49826302265260053, 0.7617395450429081);
+        const symbol_153 = this.add.image(1.148252286357092, -69.46796981099538, "forts-new", "Symbol 153");
+        flag1_top.add(symbol_153);
+
+        // flag10001
+        const flag10001 = this.add.sprite(-56.851681463687555, -168.46798280690507, "forts", "flag10001");
+        flag1_top.add(flag10001);
 
         // symbol_159
         const symbol_159 = this.add.image(1696.8793907798652, 560.6373241155621, "forts-new", "Symbol 159");
         symbol_159.setOrigin(0.4751426736886658, 0.6903316458894686);
 
-        // flag10001
-        const flag10001 = this.add.sprite(1426.5361343790194, 330.5829793836143, "forts", "flag10001");
-        flag10001.setOrigin(0.6271486881430943, 0.36005647531420276);
-
         // lists
-        const sort = [bg, symbol_176, symbol_116, symbol_181, symbol_144, symbol_121, symbol_1410001, timeText, symbol_114, symbol_107, symbol_115, symbol_102, ampmText, dayText, symbol_146, symbol_159, symbol_153, symbol_157, symbol_152, symbol_148, symbol_150, flag10001];
+        const sort = [bg, symbol_176, symbol_116, symbol_181, symbol_144, timeText, symbol_114, symbol_107, symbol_115, symbol_102, ampmText, dayText, symbol_146, symbol_159, symbol_157, symbol_152, symbol_148, symbol_150, flag_top, flag1_top];
 
         // symbol_1410001 (components)
         const symbol_1410001Animation = new Animation(symbol_1410001);
