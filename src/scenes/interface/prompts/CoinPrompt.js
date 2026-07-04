@@ -69,9 +69,9 @@ export default class CoinPrompt extends BaseContainer {
         let newCoins = this.world.client.coins + coins
 
         if (coins == 1) {
-            this.text.text = this.getFormatString('game_over1', newCoins)
+            this.text.text = this.getFormatString('game_over1', this.world.client.coins)
         } else {
-            this.text.text = this.getFormatString('game_over', coins, newCoins)
+            this.text.text = this.getFormatString('game_over', coins, this.world.client.coins)
         }
 
         super.show()
