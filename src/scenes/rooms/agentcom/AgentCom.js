@@ -138,9 +138,9 @@ export default class AgentCom extends RoomScene {
 
         this.roomTriggers = {
             'agentlobbyroom': () => this.triggerRoom(212, 980, 490),
-            'missions': () => null,
-            'defender': () => null,
-            'system': () => null,
+            'missions': () => this.interface.prompt.showWindow('Feature under development.', 'single'),
+            'defender': () => this.interface.prompt.showWindow('Feature under development.', 'single'),
+            'system': () => this.interface.prompt.showWindow('Feature under development.', 'single'),
         }
 
         /* END-USER-CTR-CODE */
