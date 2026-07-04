@@ -70,7 +70,7 @@ export default class Map extends BaseDynamicWidget {
         this.add(forts);
 
         // forest
-        const forest = scene.add.image(422, 135.5, "map", "forest");
+        const forest = scene.add.image(430, 138.5, "map", "forest");
         this.add(forest);
 
         // cove
@@ -217,7 +217,7 @@ export default class Map extends BaseDynamicWidget {
         places.add(places_village);
 
         // places_forest
-        const places_forest = scene.add.image(443.01587984518005, 74.37288037255496, "map", "places/forest");
+        const places_forest = scene.add.image(453.01587984518005, 76.37288037255496, "map", "places/forest");
         places.add(places_forest);
 
         // places_berg
