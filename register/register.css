@@ -106,8 +106,22 @@ body.page-penguin-create {
   cursor: default;
 }
 
+#overlay.overlay-create .form-item-terms label {
+  display: flex;
+  align-items: center;
+}
+
 #overlay.overlay-create .form-item-terms .tou-text {
   cursor: pointer;
+  display: inline;
+  margin-top: 0;
+  padding-left: 0;
+  margin-left: 40px;
+  position: absolute;
+}
+
+#overlay.overlay-create .form-item-terms label.checked .icon.icon-tou {
+  margin-top: 1px;
 }
 
 #overlay.overlay-create #captcha-wrapper.hcaptcha-wrapper {
@@ -164,4 +178,23 @@ body.page-penguin-create {
   width: 302px;
   max-width: 100%;
   min-height: 78px;
+}
+
+#overlay.overlay-create .code-field {
+  display: flex;
+  gap: 16px;
+  width: 80%;
+  margin: 0 auto;
+}
+
+#overlay.overlay-create .code-input {
+  text-align: center;
+}
+
+#overlay.overlay-create .code-note {
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 12px;
+  color: #BFCFD8;
 }
