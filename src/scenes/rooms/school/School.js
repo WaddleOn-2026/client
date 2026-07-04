@@ -67,7 +67,7 @@ export default class School extends RoomScene {
         /* START-USER-CTR-CODE */
         this.roomTriggers = {
             'shack': () => this.triggerRoom(807, 500, 480),
-            'rink': () => this.triggerRoom(802, 1280, 300)
+            'rink': () => this.triggerRoom(809, 2550, 690)
         }
         this.itWasMe = [false, false, false, false, false, false, false, false, false, false]
         this.ROOM_MIDPOINT = 800
