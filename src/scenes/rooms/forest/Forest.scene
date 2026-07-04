@@ -167,10 +167,13 @@
             "id": "5937ce19-f12c-4e65-9686-98c2f5ef317b",
             "label": "door",
             "components": [
-                "Button"
+                "Button",
+                "MoveTo"
             ],
             "Button.spriteName": "door",
             "Button.activeFrame": false,
+            "MoveTo.x": "2545",
+            "MoveTo.y": "590",
             "texture": {
                 "key": "forest",
                 "frame": "door"

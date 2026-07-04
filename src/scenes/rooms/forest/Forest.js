@@ -1,5 +1,5 @@
 import RoomScene from '../RoomScene'
-import { Animation, SimpleButton, Button } from '@components/components'
+import { Animation, Button, MoveTo } from '@components/components'
 
 /* START OF COMPILED CODE */
 
@@ -20,6 +20,8 @@ export default class Forest extends RoomScene {
             'cove': () => this.triggerRoom(810, 520, 416),
             'school': () => this.triggerRoom(122, 520, 416),
         }
+
+        this.music = "Sunshine_Days"
 
         /* END-USER-CTR-CODE */
     }
@@ -539,6 +541,9 @@ export default class Forest extends RoomScene {
         const doorButton = new Button(door);
         doorButton.spriteName = "door";
         doorButton.activeFrame = false;
+        const doorMoveTo = new MoveTo(door);
+        doorMoveTo.x = 2545;
+        doorMoveTo.y = 590;
 
         // water4 (components)
         const water4Animation = new Animation(water4);
