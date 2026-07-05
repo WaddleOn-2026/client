@@ -22,6 +22,7 @@ const keys = [
     'sendJoinLastRoom',
     'buyInventory',
     'stampEarned',
+    'stampIsOwnedByMe'
 ]
 
 export default class RuffleController extends BaseScene {
@@ -217,7 +218,7 @@ export default class RuffleController extends BaseScene {
                 this.stampPrompt.stampEarned(id)
             },
 
-            isStampEarned: (id) => {
+            stampIsOwnedByMe: (id) => {
                 return this.interface.hasStamp(id)
             }
         }
