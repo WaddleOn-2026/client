@@ -183,7 +183,9 @@
         "key": "Berg",
         "path": "berg/Berg",
         "x": 652,
-        "y": 448
+        "y": 448,
+        "maxX": 1624,
+        "maxY": 976
     },
     "806": {
         "key": "Cave",

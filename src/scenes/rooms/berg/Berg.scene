@@ -12,23 +12,257 @@
         ],
         "createMethodName": "_create",
         "sceneKey": "Berg",
-        "borderWidth": 1520,
-        "borderHeight": 960
+        "borderWidth": 1654,
+        "borderHeight": 1066
     },
     "displayList": [
         {
             "type": "Image",
             "id": "009c916f-93cb-4de1-8ffe-0c3d0f4f5b83",
             "label": "bg",
-            "components": [],
             "texture": {
                 "key": "berg",
                 "frame": "bg"
             },
-            "x": -18,
-            "y": -18,
+            "x": -16,
+            "y": -95,
             "originX": 0,
             "originY": 0
+        },
+        {
+            "type": "Sprite",
+            "id": "5ad5f9f7-0077-4f4a-a49f-7f4c9153f40b",
+            "label": "water1",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water1",
+            "Animation.end": 18,
+            "texture": {
+                "key": "berg",
+                "frame": "water/water10001"
+            },
+            "x": 345,
+            "y": 295
+        },
+        {
+            "type": "Sprite",
+            "id": "c12c75c3-95c5-43d9-9594-323ef8a561a6",
+            "label": "water",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water",
+            "Animation.end": 42,
+            "texture": {
+                "key": "berg",
+                "frame": "water/water0001"
+            },
+            "x": 359,
+            "y": 304
+        },
+        {
+            "type": "Sprite",
+            "id": "9a9110bc-0c2c-433d-9cde-6074bef73ba4",
+            "label": "water_1",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water1",
+            "Animation.end": 18,
+            "texture": {
+                "key": "berg",
+                "frame": "water/water10001"
+            },
+            "x": 440,
+            "y": 291
+        },
+        {
+            "type": "Sprite",
+            "id": "ee62f3ab-ede4-4165-a9e1-3cb9f10df228",
+            "label": "water_2",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water",
+            "Animation.end": 42,
+            "texture": {
+                "key": "berg",
+                "frame": "water/water0001"
+            },
+            "x": 497,
+            "y": 303
+        },
+        {
+            "type": "Sprite",
+            "id": "1b6955ce-81ae-4ebc-8585-02fd533a820d",
+            "label": "water_3",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water1",
+            "Animation.end": 18,
+            "texture": {
+                "key": "berg",
+                "frame": "water/water10001"
+            },
+            "x": 525,
+            "y": 281
+        },
+        {
+            "type": "Sprite",
+            "id": "3873132c-953a-4fcf-aae8-1ade1d43f6a8",
+            "label": "water_4",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water",
+            "Animation.end": 42,
+            "texture": {
+                "key": "berg",
+                "frame": "water/water0001"
+            },
+            "x": 760,
+            "y": 281
+        },
+        {
+            "type": "Sprite",
+            "id": "357315ea-020c-42b6-9794-e777039a8640",
+            "label": "water_5",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water1",
+            "Animation.end": 18,
+            "texture": {
+                "key": "berg",
+                "frame": "water/water10001"
+            },
+            "x": 936,
+            "y": 272
+        },
+        {
+            "type": "Sprite",
+            "id": "6dc669e5-5841-4f01-80a0-4855041c63ac",
+            "label": "water_6",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water",
+            "Animation.end": 42,
+            "texture": {
+                "key": "berg",
+                "frame": "water/water0001"
+            },
+            "x": 838,
+            "y": 268
+        },
+        {
+            "type": "Sprite",
+            "id": "aa3edb7b-7b71-4e57-856d-f9865fa81fb8",
+            "label": "water_7",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water1",
+            "Animation.end": 18,
+            "texture": {
+                "key": "berg",
+                "frame": "water/water10001"
+            },
+            "x": 1036,
+            "y": 267
+        },
+        {
+            "type": "Sprite",
+            "id": "0c432d1b-87c2-4053-a410-ae39d0f26287",
+            "label": "water_8",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water",
+            "Animation.end": 42,
+            "texture": {
+                "key": "berg",
+                "frame": "water/water0001"
+            },
+            "x": 1162,
+            "y": 278
+        },
+        {
+            "type": "Sprite",
+            "id": "777529ee-09e1-40ba-a3cd-f863c7ce624a",
+            "label": "water_9",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water1",
+            "Animation.end": 18,
+            "texture": {
+                "key": "berg",
+                "frame": "water/water10001"
+            },
+            "x": 1242,
+            "y": 282
+        },
+        {
+            "type": "Sprite",
+            "id": "5b81e54a-8f80-4ae7-a32c-5380955beddd",
+            "label": "water_10",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water1",
+            "Animation.end": 18,
+            "texture": {
+                "key": "berg",
+                "frame": "water/water10001"
+            },
+            "x": 1292,
+            "y": 272
+        },
+        {
+            "type": "Sprite",
+            "id": "cf5919c9-3805-4f31-a07b-000b894cd182",
+            "label": "water_11",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water1",
+            "Animation.end": 18,
+            "texture": {
+                "key": "berg",
+                "frame": "water/water10001"
+            },
+            "x": 217,
+            "y": 326
+        },
+        {
+            "type": "Sprite",
+            "id": "c13eeffc-4cb1-4e72-8022-ec4120f8ca1c",
+            "label": "water_12",
+            "components": [
+                "Animation"
+            ],
+            "Animation.key": "water/water",
+            "Animation.end": 42,
+            "texture": {
+                "key": "berg",
+                "frame": "water/water0001"
+            },
+            "x": 119,
+            "y": 322
+        },
+        {
+            "type": "Image",
+            "id": "8237d659-d5ae-48a9-8f6b-cbdb56d2d55f",
+            "label": "berg",
+            "texture": {
+                "key": "berg",
+                "frame": "berg"
+            },
+            "x": 773,
+            "y": 823
         },
         {
             "type": "Sprite",
@@ -43,21 +277,23 @@
             "SimpleButton.hoverCallback": "() => this.onAquaOver()",
             "SimpleButton.callback": "() => this.onAquaClick()",
             "SimpleButton.pixelPerfect": true,
+            "MoveTo.x": "1345",
+            "MoveTo.y": "365",
             "ShowHint.text": "sub_hint",
             "texture": {
                 "key": "berg",
-                "frame": "aqua0001"
+                "frame": "aqua/aqua0001"
             },
-            "x": 1255,
-            "y": 325,
+            "x": 1350,
+            "y": 324,
             "originY": 0.4014336917562724
         }
     ],
     "plainObjects": [],
     "meta": {
-        "app": "Phaser Editor 2D - Scene Editor",
-        "url": "https://phasereditor2d.com",
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
-        "version": 3
+        "version": 5
     }
 }
