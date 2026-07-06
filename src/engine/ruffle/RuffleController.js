@@ -22,7 +22,9 @@ const keys = [
     'sendJoinLastRoom',
     'buyInventory',
     'stampEarned',
-    'stampIsOwnedByMe'
+    'stampIsOwnedByMe',
+    'sendJoinRoom',
+    'startMusicById'
 ]
 
 export default class RuffleController extends BaseScene {
@@ -155,6 +157,13 @@ export default class RuffleController extends BaseScene {
                 }
             },
 
+            sendJoinRoom: ([roomName, x, y]) => {
+                //if(roomName === 'underwater') {
+                    //const room = this.crumbs.rooms[815]
+                    //this.world.client.sendJoinRoom(815, room.key, x, y)
+                //}
+            },
+
             buyInventory: ([itemId]) => {
                 this.interface.prompt.showItem(itemId)
             },
@@ -220,6 +229,17 @@ export default class RuffleController extends BaseScene {
 
             stampIsOwnedByMe: (id) => {
                 return this.interface.hasStamp(id)
+            },
+
+            startMusicById: ([id]) => {
+                if (id === 0) return this.stopMusic()
+                if (this.cache.audio.exists(id)) return this.playMusic(id)
+
+                this.load.audio(id, `assets/media/music/${id}.mp3`)
+                this.load.start()
+                this.load.once(`filecomplete-audio-${id}`, () => {
+                    this.playMusic(id)
+                })
             }
         }
     }
