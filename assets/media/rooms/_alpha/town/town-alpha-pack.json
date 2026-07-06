@@ -1,0 +1,25 @@
+{
+    "section1": {
+        "files": [
+            {
+                "type": "multiatlas",
+                "url": "assets/media/rooms/_alpha/town/town-alpha.json",
+                "path": "assets/media/rooms/_alpha/town",
+                "key": "town-alpha"
+            },
+            {
+                "url": "assets/media/rooms/_alpha/town/town-alpha-physics.json",
+                "type": "json",
+                "key": "town-alpha-physics"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

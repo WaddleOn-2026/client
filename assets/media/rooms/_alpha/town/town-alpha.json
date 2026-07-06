@@ -1,0 +1,209 @@
+{
+	"textures": [
+		{
+			"image": "town-alpha.webp",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1308,
+				"h": 762
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "table",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 106,
+						"h": 88
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 106,
+						"h": 88
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 106,
+						"h": 88
+					}
+				},
+				{
+					"filename": "hats",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 126,
+						"h": 95
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 126,
+						"h": 95
+					},
+					"frame": {
+						"x": 109,
+						"y": 1,
+						"w": 126,
+						"h": 95
+					}
+				},
+				{
+					"filename": "table1",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 137,
+						"h": 107
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 137,
+						"h": 107
+					},
+					"frame": {
+						"x": 237,
+						"y": 1,
+						"w": 137,
+						"h": 107
+					}
+				},
+				{
+					"filename": "table2",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 132,
+						"h": 110
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 132,
+						"h": 110
+					},
+					"frame": {
+						"x": 376,
+						"y": 1,
+						"w": 132,
+						"h": 110
+					}
+				},
+				{
+					"filename": "bloons",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 89,
+						"h": 121
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 89,
+						"h": 121
+					},
+					"frame": {
+						"x": 510,
+						"y": 1,
+						"w": 89,
+						"h": 121
+					}
+				},
+				{
+					"filename": "bloons1",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 97,
+						"h": 135
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 97,
+						"h": 135
+					},
+					"frame": {
+						"x": 601,
+						"y": 1,
+						"w": 97,
+						"h": 135
+					}
+				},
+				{
+					"filename": "bloons3",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 144,
+						"h": 164
+					},
+					"spriteSourceSize": {
+						"x": 27,
+						"y": 0,
+						"w": 87,
+						"h": 153
+					},
+					"frame": {
+						"x": 700,
+						"y": 1,
+						"w": 87,
+						"h": 153
+					}
+				},
+				{
+					"filename": "table3",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 379,
+						"h": 242
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 379,
+						"h": 242
+					},
+					"frame": {
+						"x": 789,
+						"y": 1,
+						"w": 379,
+						"h": 242
+					}
+				},
+				{
+					"filename": "alpha",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1306,
+						"h": 516
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1306,
+						"h": 516
+					},
+					"frame": {
+						"x": 1,
+						"y": 245,
+						"w": 1306,
+						"h": 516
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:1534af13d4b69df2e2baad91516bd3b4:475076a94fdd860a02aca141a2470351:2808257ae255b7dd1c8a1103b1a256a8$"
+	}
+}

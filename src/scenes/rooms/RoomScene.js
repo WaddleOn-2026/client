@@ -14,6 +14,8 @@ export default class RoomScene extends BaseUnloadableScene {
         this.block = null
         // Trigger collision bodies
         this.triggers = null
+        // Another physics body
+        this.physicsKey = null
 
         // If room is fully loaded
         this.isReady = false
@@ -203,7 +205,7 @@ export default class RoomScene extends BaseUnloadableScene {
     get roomPhysics() {
         let key = this.key.toLowerCase()
 
-        return this.cache.json.get(`${key}-physics`)
+        return this.cache.json.get(this.physicsKey ? this.physicsKey : `${key}-physics`)
     }
 
 

@@ -1,7 +1,7 @@
 {
     "100": {
         "key": "Town",
-        "path": "town/Town",
+        "path": "_alpha/town/Town",
         "x": 760,
         "y": 660,
         "maxX": 1776,
