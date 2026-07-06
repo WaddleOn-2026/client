@@ -33,6 +33,7 @@ export default class Beacon extends RoomScene {
         }
 
 		this.switchMode = 'on';
+		this.music = "584"
 
 		/* END-USER-CTR-CODE */
 	}

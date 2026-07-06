@@ -20,6 +20,8 @@ export default class Berg extends RoomScene {
             "aqua": () => this.triggerGame(916)
         }
 
+        this.music = "584"
+
         /* END-USER-CTR-CODE */
     }
 

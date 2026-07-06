@@ -391,12 +391,6 @@ export default class Town extends RoomScene {
 
     /* START-USER-CODE */
 
-    create() {
-        super.create()
-
-        this.penguinOnBetaBox = false
-    }
-
     update() {
         super.update()
         this.cameras.main.setBounds(0, 0, 1806, 1300);
